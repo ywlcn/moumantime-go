@@ -1,0 +1,656 @@
+[
+  {
+    "tid": 1,
+    "myth_ploy": 123091,
+    "index": 0,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225101
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 2,
+    "myth_ploy": 123091,
+    "index": 1,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225103,
+      225104,
+      225201
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 3,
+    "myth_ploy": 123091,
+    "index": 2,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225105,
+      225106
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 4,
+    "myth_ploy": 123091,
+    "index": 3,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225102,
+      225202
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 5,
+    "myth_ploy": 123091,
+    "index": 4,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225107,
+      225108
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 6,
+    "myth_ploy": 123091,
+    "index": 5,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225109,
+      225110,
+      225203,
+      225204
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 7,
+    "myth_ploy": 123093,
+    "index": 0,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225101
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 8,
+    "myth_ploy": 123093,
+    "index": 1,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225103,
+      225104,
+      225201
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 9,
+    "myth_ploy": 123093,
+    "index": 2,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225105,
+      225106
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 10,
+    "myth_ploy": 123093,
+    "index": 3,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225102,
+      225202
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 11,
+    "myth_ploy": 123093,
+    "index": 4,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225107,
+      225108
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 12,
+    "myth_ploy": 123093,
+    "index": 5,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225109,
+      225110,
+      225203,
+      225204
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 13,
+    "myth_ploy": 123094,
+    "index": 0,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225101
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 14,
+    "myth_ploy": 123094,
+    "index": 1,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225103,
+      225104,
+      225201
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 15,
+    "myth_ploy": 123094,
+    "index": 2,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225105,
+      225106
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 16,
+    "myth_ploy": 123094,
+    "index": 3,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225102,
+      225202
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 17,
+    "myth_ploy": 123094,
+    "index": 4,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225107,
+      225108
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 18,
+    "myth_ploy": 123094,
+    "index": 5,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225109,
+      225110,
+      225203,
+      225204
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 19,
+    "myth_ploy": 123095,
+    "index": 0,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225101
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 20,
+    "myth_ploy": 123095,
+    "index": 1,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225103,
+      225104,
+      225201
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 21,
+    "myth_ploy": 123095,
+    "index": 2,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225105,
+      225106
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 22,
+    "myth_ploy": 123095,
+    "index": 3,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225102,
+      225202
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 23,
+    "myth_ploy": 123095,
+    "index": 4,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225107,
+      225108
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 24,
+    "myth_ploy": 123095,
+    "index": 5,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225109,
+      225110,
+      225203,
+      225204
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 25,
+    "myth_ploy": 123096,
+    "index": 0,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225101
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 26,
+    "myth_ploy": 123096,
+    "index": 1,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225103,
+      225104,
+      225201
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 27,
+    "myth_ploy": 123096,
+    "index": 2,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225105,
+      225106
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 28,
+    "myth_ploy": 123096,
+    "index": 3,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225102,
+      225202
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 29,
+    "myth_ploy": 123096,
+    "index": 4,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225107,
+      225108
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 30,
+    "myth_ploy": 123096,
+    "index": 5,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225109,
+      225110,
+      225203,
+      225204
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 31,
+    "myth_ploy": 123097,
+    "index": 0,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225101
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 32,
+    "myth_ploy": 123097,
+    "index": 1,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225103,
+      225104,
+      225201
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 33,
+    "myth_ploy": 123097,
+    "index": 2,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225105,
+      225106
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 34,
+    "myth_ploy": 123097,
+    "index": 3,
+    "cost_item": 123092,
+    "cost_count": 15,
+    "skills": [
+      225102,
+      225202
+    ],
+    "power": 72000
+  },
+  {
+    "tid": 35,
+    "myth_ploy": 123097,
+    "index": 4,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225107,
+      225108
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 36,
+    "myth_ploy": 123097,
+    "index": 5,
+    "cost_item": 123092,
+    "cost_count": 20,
+    "skills": [
+      225109,
+      225110,
+      225203,
+      225204
+    ],
+    "power": 96000
+  },
+  {
+    "tid": 101,
+    "myth_ploy": 123099,
+    "index": 0,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221009
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 102,
+    "myth_ploy": 123099,
+    "index": 1,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221010,
+      225413
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 103,
+    "myth_ploy": 123099,
+    "index": 2,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221009
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 104,
+    "myth_ploy": 123099,
+    "index": 3,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221010,
+      225414
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 105,
+    "myth_ploy": 123099,
+    "index": 4,
+    "cost_item": 123098,
+    "cost_count": 20,
+    "skills": [
+      221009
+    ],
+    "power": 120000
+  },
+  {
+    "tid": 106,
+    "myth_ploy": 123099,
+    "index": 5,
+    "cost_item": 123098,
+    "cost_count": 20,
+    "skills": [
+      221010,
+      225415,
+      225416
+    ],
+    "power": 120000
+  },
+  {
+    "tid": 107,
+    "myth_ploy": 123100,
+    "index": 0,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221009
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 108,
+    "myth_ploy": 123100,
+    "index": 1,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221010,
+      225413
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 109,
+    "myth_ploy": 123100,
+    "index": 2,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221009
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 110,
+    "myth_ploy": 123100,
+    "index": 3,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221010,
+      225414
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 111,
+    "myth_ploy": 123100,
+    "index": 4,
+    "cost_item": 123098,
+    "cost_count": 20,
+    "skills": [
+      221009
+    ],
+    "power": 120000
+  },
+  {
+    "tid": 112,
+    "myth_ploy": 123100,
+    "index": 5,
+    "cost_item": 123098,
+    "cost_count": 20,
+    "skills": [
+      221010,
+      225415,
+      225416
+    ],
+    "power": 120000
+  },
+  {
+    "tid": 113,
+    "myth_ploy": 123101,
+    "index": 0,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221009
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 114,
+    "myth_ploy": 123101,
+    "index": 1,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221010,
+      225413
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 115,
+    "myth_ploy": 123101,
+    "index": 2,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221009
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 116,
+    "myth_ploy": 123101,
+    "index": 3,
+    "cost_item": 123098,
+    "cost_count": 15,
+    "skills": [
+      221010,
+      225414
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 117,
+    "myth_ploy": 123101,
+    "index": 4,
+    "cost_item": 123098,
+    "cost_count": 20,
+    "skills": [
+      221009
+    ],
+    "power": 120000
+  },
+  {
+    "tid": 118,
+    "myth_ploy": 123101,
+    "index": 5,
+    "cost_item": 123098,
+    "cost_count": 20,
+    "skills": [
+      221010,
+      225415,
+      225416
+    ],
+    "power": 120000
+  }
+]

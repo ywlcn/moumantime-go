@@ -1,0 +1,49 @@
+[
+  {
+    "tid": 1,
+    "days": [
+      1,
+      5
+    ],
+    "boss": 1,
+    "show_tip": "25788",
+    "effect_tip": "25789",
+    "effect_value": 100,
+    "effect_arg": 4
+  },
+  {
+    "tid": 2,
+    "days": [
+      2,
+      4
+    ],
+    "boss": 4,
+    "show_tip": "25790",
+    "effect_tip": "25791",
+    "effect_value": 100,
+    "effect_arg": 3
+  },
+  {
+    "tid": 3,
+    "days": [
+      3,
+      6
+    ],
+    "boss": 3,
+    "show_tip": "25792",
+    "effect_tip": "25793",
+    "effect_value": 100,
+    "effect_arg": 1
+  },
+  {
+    "tid": 4,
+    "days": [
+      7
+    ],
+    "boss": 2,
+    "show_tip": "25794",
+    "effect_tip": "25795",
+    "effect_value": 100,
+    "effect_arg": 2
+  }
+]

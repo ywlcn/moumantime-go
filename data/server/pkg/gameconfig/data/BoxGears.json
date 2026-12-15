@@ -1,0 +1,101 @@
+[
+  {
+    "tid": 1,
+    "next": 2,
+    "need_point": 10,
+    "reward_item": [
+      110115
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 2,
+    "next": 3,
+    "need_point": 20,
+    "reward_item": [
+      110115
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 3,
+    "next": 4,
+    "need_point": 30,
+    "reward_item": [
+      110116
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 4,
+    "next": 5,
+    "need_point": 40,
+    "reward_item": [
+      110117
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 5,
+    "next": 6,
+    "need_point": 80,
+    "reward_item": [
+      110117
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 6,
+    "next": 7,
+    "need_point": 100,
+    "reward_item": [
+      110117
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 7,
+    "next": 8,
+    "need_point": 70,
+    "reward_item": [
+      110116
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 8,
+    "next": 9,
+    "need_point": 50,
+    "reward_item": [
+      110117
+    ],
+    "reward_count": [
+      1
+    ]
+  },
+  {
+    "tid": 9,
+    "next": 0,
+    "need_point": 100,
+    "reward_item": [
+      110118
+    ],
+    "reward_count": [
+      1
+    ]
+  }
+]

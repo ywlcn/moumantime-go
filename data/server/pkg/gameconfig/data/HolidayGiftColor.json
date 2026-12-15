@@ -1,0 +1,51 @@
+[
+  {
+    "tid": 1,
+    "show_name": "红亮无描边",
+    "color": "DD4F4F",
+    "stroke_color": "",
+    "dark": false
+  },
+  {
+    "tid": 2,
+    "show_name": "红亮描米白",
+    "color": "DD4F4F",
+    "stroke_color": "FDF5D1",
+    "dark": false
+  },
+  {
+    "tid": 3,
+    "show_name": "绿暗描深绿",
+    "color": "A8EC7C",
+    "stroke_color": "264E18",
+    "dark": true
+  },
+  {
+    "tid": 4,
+    "show_name": "暗底描棕绿",
+    "color": "FFF2E6",
+    "stroke_color": "597425",
+    "dark": true
+  },
+  {
+    "tid": 5,
+    "show_name": "白色描灰暗",
+    "color": "FFFFFF",
+    "stroke_color": "454F4B",
+    "dark": false
+  },
+  {
+    "tid": 6,
+    "show_name": "米白描灰暗",
+    "color": "F5F0DA",
+    "stroke_color": "454F4B",
+    "dark": false
+  },
+  {
+    "tid": 7,
+    "show_name": "绿暗无描边",
+    "color": "A8EC7C",
+    "stroke_color": "",
+    "dark": true
+  }
+]

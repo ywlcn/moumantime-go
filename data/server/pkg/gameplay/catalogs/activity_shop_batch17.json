@@ -1,0 +1,721 @@
+{
+  "Version": 1,
+  "Shops": [
+    {
+      "activityId": 831,
+      "offers": [
+        {
+          "id": 40001,
+          "name": "贡运补给·1",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 10,
+          "limit": 3,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 154100,
+              "Count": 2
+            }
+          ]
+        },
+        {
+          "id": 40002,
+          "name": "贡运补给·2",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 20,
+          "limit": 4,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 154101,
+              "Count": 3
+            }
+          ]
+        },
+        {
+          "id": 40003,
+          "name": "贡运补给·3",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 30,
+          "limit": 5,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 154102,
+              "Count": 4
+            }
+          ]
+        },
+        {
+          "id": 40004,
+          "name": "贡运补给·4",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 40,
+          "limit": 3,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 154100,
+              "Count": 5
+            }
+          ]
+        },
+        {
+          "id": 40005,
+          "name": "贡运补给·5",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 50,
+          "limit": 4,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 154101,
+              "Count": 6
+            }
+          ]
+        },
+        {
+          "id": 40006,
+          "name": "贡运补给·6",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 60,
+          "limit": 5,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 154102,
+              "Count": 7
+            }
+          ]
+        },
+        {
+          "id": 40007,
+          "name": "贡运补给·7",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 70,
+          "limit": 3,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 154100,
+              "Count": 8
+            }
+          ]
+        },
+        {
+          "id": 40008,
+          "name": "贡运补给·8",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 80,
+          "limit": 4,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 154101,
+              "Count": 9
+            }
+          ]
+        },
+        {
+          "id": 40009,
+          "name": "贡运补给·9",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 90,
+          "limit": 5,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 154102,
+              "Count": 10
+            }
+          ]
+        },
+        {
+          "id": 40010,
+          "name": "贡运补给·10",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 100,
+          "limit": 3,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 154100,
+              "Count": 11
+            }
+          ]
+        },
+        {
+          "id": 40011,
+          "name": "贡运补给·11",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 110,
+          "limit": 4,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 154101,
+              "Count": 12
+            }
+          ]
+        },
+        {
+          "id": 40012,
+          "name": "贡运补给·12",
+          "shopType": 265,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 120,
+          "limit": 5,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 154102,
+              "Count": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "activityId": 851,
+      "offers": [
+        {
+          "id": 40001,
+          "name": "神佑补给·1",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 10,
+          "limit": 3,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 2
+            }
+          ]
+        },
+        {
+          "id": 40002,
+          "name": "神佑补给·2",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 20,
+          "limit": 4,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 3
+            }
+          ]
+        },
+        {
+          "id": 40003,
+          "name": "神佑补给·3",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 30,
+          "limit": 5,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 4
+            }
+          ]
+        },
+        {
+          "id": 40004,
+          "name": "神佑补给·4",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 40,
+          "limit": 3,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 5
+            }
+          ]
+        },
+        {
+          "id": 40005,
+          "name": "神佑补给·5",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 50,
+          "limit": 4,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 6
+            }
+          ]
+        },
+        {
+          "id": 40006,
+          "name": "神佑补给·6",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 60,
+          "limit": 5,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 7
+            }
+          ]
+        },
+        {
+          "id": 40007,
+          "name": "神佑补给·7",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 70,
+          "limit": 3,
+          "daily": true,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 8
+            }
+          ]
+        },
+        {
+          "id": 40008,
+          "name": "神佑补给·8",
+          "shopType": 227,
+          "param": "2|0|0|0",
+          "costItem": 101000,
+          "cost": 80,
+          "limit": 4,
+          "daily": false,
+          "rewards": [
+            {
+              "Item": 110210,
+              "Count": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "LaurelFund": [
+    {
+      "ID": 38501,
+      "Type": 385,
+      "Target": 1,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110356,
+            "Count": 1
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110021,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110008,
+              "Count": 6
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38502,
+      "Type": 385,
+      "Target": 3,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110124,
+            "Count": 1
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110022,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110178,
+              "Count": 6
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38503,
+      "Type": 385,
+      "Target": 5,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110021,
+            "Count": 1
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110008,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110356,
+              "Count": 6
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38504,
+      "Type": 385,
+      "Target": 10,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110022,
+            "Count": 1
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110178,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110124,
+              "Count": 6
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38505,
+      "Type": 385,
+      "Target": 15,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110008,
+            "Count": 1
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110356,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110021,
+              "Count": 6
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38506,
+      "Type": 385,
+      "Target": 20,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110178,
+            "Count": 1
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110124,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110022,
+              "Count": 6
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38507,
+      "Type": 385,
+      "Target": 30,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110356,
+            "Count": 2
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110021,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110008,
+              "Count": 12
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38508,
+      "Type": 385,
+      "Target": 40,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110124,
+            "Count": 2
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110022,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110178,
+              "Count": 12
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38509,
+      "Type": 385,
+      "Target": 60,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110008,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110356,
+              "Count": 12
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38510,
+      "Type": 385,
+      "Target": 80,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110022,
+            "Count": 2
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110178,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110124,
+              "Count": 12
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38511,
+      "Type": 385,
+      "Target": 120,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110008,
+            "Count": 2
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110356,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110021,
+              "Count": 12
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 38512,
+      "Type": 385,
+      "Target": 200,
+      "SourceID": 1,
+      "Normal": [
+        [
+          {
+            "Item": 110178,
+            "Count": 2
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 110124,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 110022,
+              "Count": 12
+            }
+          ]
+        ]
+      ]
+    }
+  ]
+}

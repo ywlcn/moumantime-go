@@ -1,0 +1,682 @@
+[
+  {
+    "tid": 1,
+    "quality": 5,
+    "star": 0,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 0
+  },
+  {
+    "tid": 2,
+    "quality": 5,
+    "star": 1,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 600000
+  },
+  {
+    "tid": 3,
+    "quality": 5,
+    "star": 2,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 1200000
+  },
+  {
+    "tid": 4,
+    "quality": 5,
+    "star": 3,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 100,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 1800000
+  },
+  {
+    "tid": 5,
+    "quality": 5,
+    "star": 4,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 200,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 3000000
+  },
+  {
+    "tid": 6,
+    "quality": 5,
+    "star": 5,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110326,
+    "cost_count": 600,
+    "power": 5400000
+  },
+  {
+    "tid": 7,
+    "quality": 5,
+    "star": 6,
+    "con": [
+      244,
+      [
+        5,
+        6,
+        5
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110326,
+    "cost_count": 900,
+    "power": 12600000
+  },
+  {
+    "tid": 8,
+    "quality": 5,
+    "star": 7,
+    "con": [
+      244,
+      [
+        10,
+        7,
+        5
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110326,
+    "cost_count": 1200,
+    "power": 23400000
+  },
+  {
+    "tid": 9,
+    "quality": 5,
+    "star": 8,
+    "con": [
+      244,
+      [
+        15,
+        8,
+        5
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110326,
+    "cost_count": 1500,
+    "power": 37800000
+  },
+  {
+    "tid": 10,
+    "quality": 5,
+    "star": 9,
+    "con": [
+      244,
+      [
+        20,
+        9,
+        5
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110326,
+    "cost_count": 1800,
+    "power": 55800000
+  },
+  {
+    "tid": 11,
+    "quality": 5,
+    "star": 10,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 77400000
+  },
+  {
+    "tid": 12,
+    "quality": 3,
+    "star": 0,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 0
+  },
+  {
+    "tid": 13,
+    "quality": 3,
+    "star": 1,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 60000
+  },
+  {
+    "tid": 14,
+    "quality": 3,
+    "star": 2,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 120000
+  },
+  {
+    "tid": 15,
+    "quality": 3,
+    "star": 3,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 100,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 180000
+  },
+  {
+    "tid": 16,
+    "quality": 3,
+    "star": 4,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 200,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 300000
+  },
+  {
+    "tid": 17,
+    "quality": 3,
+    "star": 5,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110324,
+    "cost_count": 600,
+    "power": 540000
+  },
+  {
+    "tid": 18,
+    "quality": 3,
+    "star": 6,
+    "con": [
+      244,
+      [
+        5,
+        6,
+        3
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110324,
+    "cost_count": 900,
+    "power": 1260000
+  },
+  {
+    "tid": 19,
+    "quality": 3,
+    "star": 7,
+    "con": [
+      244,
+      [
+        10,
+        7,
+        3
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110324,
+    "cost_count": 1200,
+    "power": 2340000
+  },
+  {
+    "tid": 20,
+    "quality": 3,
+    "star": 8,
+    "con": [
+      244,
+      [
+        15,
+        8,
+        3
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110324,
+    "cost_count": 1500,
+    "power": 3780000
+  },
+  {
+    "tid": 21,
+    "quality": 3,
+    "star": 9,
+    "con": [
+      244,
+      [
+        20,
+        9,
+        3
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110324,
+    "cost_count": 1800,
+    "power": 5580000
+  },
+  {
+    "tid": 22,
+    "quality": 3,
+    "star": 10,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 7740000
+  },
+  {
+    "tid": 23,
+    "quality": 4,
+    "star": 0,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 0
+  },
+  {
+    "tid": 24,
+    "quality": 4,
+    "star": 1,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 150000
+  },
+  {
+    "tid": 25,
+    "quality": 4,
+    "star": 2,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 300000
+  },
+  {
+    "tid": 26,
+    "quality": 4,
+    "star": 3,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 100,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 450000
+  },
+  {
+    "tid": 27,
+    "quality": 4,
+    "star": 4,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 200,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 750000
+  },
+  {
+    "tid": 28,
+    "quality": 4,
+    "star": 5,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110325,
+    "cost_count": 600,
+    "power": 1350000
+  },
+  {
+    "tid": 29,
+    "quality": 4,
+    "star": 6,
+    "con": [
+      244,
+      [
+        5,
+        6,
+        4
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110325,
+    "cost_count": 900,
+    "power": 3150000
+  },
+  {
+    "tid": 30,
+    "quality": 4,
+    "star": 7,
+    "con": [
+      244,
+      [
+        10,
+        7,
+        4
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110325,
+    "cost_count": 1200,
+    "power": 5850000
+  },
+  {
+    "tid": 31,
+    "quality": 4,
+    "star": 8,
+    "con": [
+      244,
+      [
+        15,
+        8,
+        4
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110325,
+    "cost_count": 1500,
+    "power": 9450000
+  },
+  {
+    "tid": 32,
+    "quality": 4,
+    "star": 9,
+    "con": [
+      244,
+      [
+        20,
+        9,
+        4
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110325,
+    "cost_count": 1800,
+    "power": 13950000
+  },
+  {
+    "tid": 33,
+    "quality": 4,
+    "star": 10,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 19350000
+  },
+  {
+    "tid": 34,
+    "quality": 6,
+    "star": 0,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 100,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 0
+  },
+  {
+    "tid": 35,
+    "quality": 6,
+    "star": 1,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 100,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 2000000
+  },
+  {
+    "tid": 36,
+    "quality": 6,
+    "star": 2,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 100,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 4000000
+  },
+  {
+    "tid": 37,
+    "quality": 6,
+    "star": 3,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 200,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 6000000
+  },
+  {
+    "tid": 38,
+    "quality": 6,
+    "star": 4,
+    "con": [
+      9999,
+      []
+    ],
+    "self": true,
+    "self_count": 400,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 10000000
+  },
+  {
+    "tid": 39,
+    "quality": 6,
+    "star": 5,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110327,
+    "cost_count": 1200,
+    "power": 18000000
+  },
+  {
+    "tid": 40,
+    "quality": 6,
+    "star": 6,
+    "con": [
+      244,
+      [
+        5,
+        6,
+        6
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110327,
+    "cost_count": 1800,
+    "power": 42000000
+  },
+  {
+    "tid": 41,
+    "quality": 6,
+    "star": 7,
+    "con": [
+      244,
+      [
+        10,
+        7,
+        6
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110327,
+    "cost_count": 2400,
+    "power": 78000000
+  },
+  {
+    "tid": 42,
+    "quality": 6,
+    "star": 8,
+    "con": [
+      244,
+      [
+        15,
+        8,
+        6
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110327,
+    "cost_count": 3000,
+    "power": 126000000
+  },
+  {
+    "tid": 43,
+    "quality": 6,
+    "star": 9,
+    "con": [
+      244,
+      [
+        20,
+        9,
+        6
+      ]
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 110327,
+    "cost_count": 3600,
+    "power": 186000000
+  },
+  {
+    "tid": 44,
+    "quality": 6,
+    "star": 10,
+    "con": [
+      9999,
+      []
+    ],
+    "self": false,
+    "self_count": 0,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 258000000
+  }
+]

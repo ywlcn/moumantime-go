@@ -1,0 +1,112 @@
+[
+  {
+    "tid": 2,
+    "weight": 0,
+    "is_personal": false,
+    "show_name": "16861",
+    "icon": "war/slot/event_mass",
+    "spine": "",
+    "event": true,
+    "die_rate": 10,
+    "cost_count": 20
+  },
+  {
+    "tid": 3,
+    "weight": 0,
+    "is_personal": false,
+    "show_name": "16862",
+    "icon": "war/slot/event_soldier",
+    "spine": "",
+    "event": true,
+    "die_rate": 20,
+    "cost_count": 20
+  },
+  {
+    "tid": 4,
+    "weight": 0,
+    "is_personal": false,
+    "show_name": "4099",
+    "icon": "war/slot/event_collect",
+    "spine": "",
+    "event": true,
+    "die_rate": 100,
+    "cost_count": 0
+  },
+  {
+    "tid": 5,
+    "weight": 100,
+    "is_personal": false,
+    "show_name": "16863",
+    "icon": "war/slot/event_mass",
+    "spine": "skels/mass/boss",
+    "event": true,
+    "die_rate": 10,
+    "cost_count": 40
+  },
+  {
+    "tid": 101,
+    "weight": 0,
+    "is_personal": false,
+    "show_name": "0",
+    "icon": "",
+    "spine": "",
+    "event": false,
+    "die_rate": 1000,
+    "cost_count": 0
+  },
+  {
+    "tid": 102,
+    "weight": 0,
+    "is_personal": false,
+    "show_name": "0",
+    "icon": "",
+    "spine": "",
+    "event": false,
+    "die_rate": 10,
+    "cost_count": 0
+  },
+  {
+    "tid": 103,
+    "weight": 0,
+    "is_personal": false,
+    "show_name": "0",
+    "icon": "",
+    "spine": "",
+    "event": false,
+    "die_rate": 10,
+    "cost_count": 0
+  },
+  {
+    "tid": 201,
+    "weight": 1,
+    "is_personal": true,
+    "show_name": "4007",
+    "icon": "war/slot/event_people",
+    "spine": "",
+    "event": true,
+    "die_rate": 10,
+    "cost_count": 0
+  },
+  {
+    "tid": 202,
+    "weight": 2,
+    "is_personal": true,
+    "show_name": "16864",
+    "icon": "war/slot/event_soldier",
+    "spine": "",
+    "event": true,
+    "die_rate": 10,
+    "cost_count": 10
+  },
+  {
+    "tid": 203,
+    "weight": 1,
+    "is_personal": true,
+    "show_name": "4099",
+    "icon": "war/slot/event_collect",
+    "spine": "",
+    "event": true,
+    "die_rate": 10,
+    "cost_count": 0
+  }
+]

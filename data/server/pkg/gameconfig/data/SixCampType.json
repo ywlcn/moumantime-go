@@ -1,0 +1,506 @@
+[
+  {
+    "tid": 1,
+    "city": 4,
+    "color": "ff6060",
+    "show_name": "29779",
+    "mapType": 1,
+    "flag": 0,
+    "init_color": "98534f",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 2,
+    "city": 3,
+    "color": "d97efc",
+    "show_name": "29779",
+    "mapType": 1,
+    "flag": 0,
+    "init_color": "9869a0",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 3,
+    "city": 5,
+    "color": "ff8a3c",
+    "show_name": "29779",
+    "mapType": 1,
+    "flag": 0,
+    "init_color": "aa784f",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 4,
+    "city": 2,
+    "color": "6ed2e9",
+    "show_name": "29779",
+    "mapType": 1,
+    "flag": 0,
+    "init_color": "619e9f",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 5,
+    "city": 6,
+    "color": "e4d04e",
+    "show_name": "29779",
+    "mapType": 1,
+    "flag": 0,
+    "init_color": "ac8e47",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 6,
+    "city": 7,
+    "color": "a8ec7c",
+    "show_name": "29779",
+    "mapType": 1,
+    "flag": 0,
+    "init_color": "8fb153",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 101,
+    "city": 29,
+    "color": "267D15",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 4,
+    "init_color": "267D15",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 102,
+    "city": 30,
+    "color": "93E312",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 2,
+    "init_color": "93E312",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 103,
+    "city": 31,
+    "color": "79EFA0",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 1,
+    "init_color": "79EFA0",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 104,
+    "city": 32,
+    "color": "EDF92C",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 3,
+    "init_color": "EDF92C",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 105,
+    "city": 33,
+    "color": "DF17F1",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 4,
+    "init_color": "DF17F1",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 106,
+    "city": 34,
+    "color": "502986",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 1,
+    "init_color": "502986",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 107,
+    "city": 35,
+    "color": "88E5FC",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 2,
+    "init_color": "88E5FC",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 108,
+    "city": 36,
+    "color": "0B5FD1",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 3,
+    "init_color": "0B5FD1",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 109,
+    "city": 37,
+    "color": "CE292F",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 3,
+    "init_color": "CE292F",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 110,
+    "city": 38,
+    "color": "FEA9A9",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 1,
+    "init_color": "FEA9A9",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 111,
+    "city": 39,
+    "color": "F7A771",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 2,
+    "init_color": "F7A771",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 112,
+    "city": 40,
+    "color": "E65929",
+    "show_name": "29779",
+    "mapType": 2,
+    "flag": 4,
+    "init_color": "E65929",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 201,
+    "city": 101,
+    "color": "ff6060",
+    "show_name": "29779",
+    "mapType": 3,
+    "flag": 0,
+    "init_color": "ff6060",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 202,
+    "city": 102,
+    "color": "d97efc",
+    "show_name": "29779",
+    "mapType": 3,
+    "flag": 0,
+    "init_color": "d97efc",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 203,
+    "city": 103,
+    "color": "ff8a3c",
+    "show_name": "29779",
+    "mapType": 3,
+    "flag": 0,
+    "init_color": "ff8a3c",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 204,
+    "city": 104,
+    "color": "6ed2e9",
+    "show_name": "29779",
+    "mapType": 3,
+    "flag": 0,
+    "init_color": "6ed2e9",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 205,
+    "city": 105,
+    "color": "e4d04e",
+    "show_name": "29779",
+    "mapType": 3,
+    "flag": 0,
+    "init_color": "e4d04e",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 206,
+    "city": 106,
+    "color": "a8ec7c",
+    "show_name": "29779",
+    "mapType": 3,
+    "flag": 0,
+    "init_color": "a8ec7c",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 301,
+    "city": 201,
+    "color": "ff8a3c",
+    "show_name": "29779",
+    "mapType": 4,
+    "flag": 0,
+    "init_color": "aa784f",
+    "init_bg_pos": [
+      965,
+      2375
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 302,
+    "city": 202,
+    "color": "e4d04e",
+    "show_name": "29779",
+    "mapType": 4,
+    "flag": 0,
+    "init_color": "ac8e47",
+    "init_bg_pos": [
+      2758,
+      2375
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 303,
+    "city": 203,
+    "color": "a8ec7c",
+    "show_name": "29779",
+    "mapType": 4,
+    "flag": 0,
+    "init_color": "8fb153",
+    "init_bg_pos": [
+      3500,
+      1382
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 304,
+    "city": 204,
+    "color": "6ed2e9",
+    "show_name": "29779",
+    "mapType": 4,
+    "flag": 0,
+    "init_color": "619e9f",
+    "init_bg_pos": [
+      2758,
+      372
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 305,
+    "city": 205,
+    "color": "d97efc",
+    "show_name": "29779",
+    "mapType": 4,
+    "flag": 0,
+    "init_color": "9869a0",
+    "init_bg_pos": [
+      965,
+      372
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 306,
+    "city": 206,
+    "color": "ff6060",
+    "show_name": "29779",
+    "mapType": 4,
+    "flag": 0,
+    "init_color": "98534f",
+    "init_bg_pos": [
+      286,
+      1282
+    ],
+    "bloc": 0
+  },
+  {
+    "tid": 401,
+    "city": 301,
+    "color": "6ed2e9",
+    "show_name": "29779",
+    "mapType": 5,
+    "flag": 3,
+    "init_color": "aa784f",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 2
+  },
+  {
+    "tid": 402,
+    "city": 302,
+    "color": "6ed2e9",
+    "show_name": "29779",
+    "mapType": 5,
+    "flag": 1,
+    "init_color": "ac8e47",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 2
+  },
+  {
+    "tid": 403,
+    "city": 303,
+    "color": "6ed2e9",
+    "show_name": "29779",
+    "mapType": 5,
+    "flag": 2,
+    "init_color": "8fb153",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 2
+  },
+  {
+    "tid": 404,
+    "city": 304,
+    "color": "e4d04e",
+    "show_name": "29779",
+    "mapType": 5,
+    "flag": 3,
+    "init_color": "619e9f",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 1
+  },
+  {
+    "tid": 405,
+    "city": 305,
+    "color": "e4d04e",
+    "show_name": "29779",
+    "mapType": 5,
+    "flag": 1,
+    "init_color": "9869a0",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 1
+  },
+  {
+    "tid": 406,
+    "city": 306,
+    "color": "e4d04e",
+    "show_name": "29779",
+    "mapType": 5,
+    "flag": 2,
+    "init_color": "98534f",
+    "init_bg_pos": [
+      0,
+      0
+    ],
+    "bloc": 1
+  }
+]

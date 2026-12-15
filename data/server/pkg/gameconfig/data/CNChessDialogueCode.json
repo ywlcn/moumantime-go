@@ -1,0 +1,12 @@
+{
+  "EnterGame": 9001,
+  "DeadProtect": 9002,
+  "EnemyEnter": 9003,
+  "JiangEnter": 9004,
+  "EatEnemy": 9005,
+  "EatMe": 9006,
+  "ItemAlive": 9007,
+  "SkillAlive": 9008,
+  "EnemyOut": 9009,
+  "RoundOut": 9010
+}

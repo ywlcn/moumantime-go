@@ -1,0 +1,87 @@
+[
+  {
+    "tid": 2,
+    "count_weight": [
+      60,
+      40,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prop_type": [
+      1,
+      2
+    ],
+    "replace_count": 10,
+    "score_line": 37325
+  },
+  {
+    "tid": 3,
+    "count_weight": [
+      78,
+      20,
+      2,
+      0,
+      0,
+      0
+    ],
+    "prop_type": [
+      1,
+      2
+    ],
+    "replace_count": 100,
+    "score_line": 37325
+  },
+  {
+    "tid": 4,
+    "count_weight": [
+      0,
+      80,
+      20,
+      0,
+      0,
+      0
+    ],
+    "prop_type": [
+      1,
+      2
+    ],
+    "replace_count": 300,
+    "score_line": 57075
+  },
+  {
+    "tid": 5,
+    "count_weight": [
+      0,
+      0,
+      50,
+      35,
+      15,
+      0
+    ],
+    "prop_type": [
+      1,
+      2
+    ],
+    "replace_count": 1200,
+    "score_line": 110300
+  },
+  {
+    "tid": 6,
+    "count_weight": [
+      0,
+      0,
+      0,
+      50,
+      35,
+      15
+    ],
+    "prop_type": [
+      1,
+      2
+    ],
+    "replace_count": 6000,
+    "score_line": 136125
+  }
+]

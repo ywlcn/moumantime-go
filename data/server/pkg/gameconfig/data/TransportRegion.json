@@ -1,0 +1,225 @@
+[
+  {
+    "tid": 1,
+    "show_name": "37423",
+    "is_advanced": false,
+    "unlock_require_area": 0,
+    "unlock_require_count": 0,
+    "specialty_list": [
+      171308,
+      171309,
+      171310,
+      171311,
+      171312,
+      171313,
+      171314,
+      171315
+    ],
+    "giant": [
+      102062,
+      102081
+    ],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 171302,
+    "extra_cost_count": 1,
+    "res_tag": "liaod",
+    "pos": [
+      401,
+      343
+    ],
+    "center_pos_offset": []
+  },
+  {
+    "tid": 2,
+    "show_name": "16804",
+    "is_advanced": false,
+    "unlock_require_area": 1,
+    "unlock_require_count": 5,
+    "specialty_list": [
+      171316,
+      171317,
+      171318,
+      171319,
+      171320,
+      171321,
+      171322,
+      171323
+    ],
+    "giant": [
+      102037
+    ],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 171303,
+    "extra_cost_count": 1,
+    "res_tag": "xib",
+    "pos": [
+      0,
+      348
+    ],
+    "center_pos_offset": []
+  },
+  {
+    "tid": 3,
+    "show_name": "8927",
+    "is_advanced": false,
+    "unlock_require_area": 2,
+    "unlock_require_count": 5,
+    "specialty_list": [
+      171332,
+      171333,
+      171334,
+      171335,
+      171336,
+      171337,
+      171338,
+      171339
+    ],
+    "giant": [
+      102036,
+      102065,
+      102080,
+      102042
+    ],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 171305,
+    "extra_cost_count": 1,
+    "res_tag": "bas",
+    "pos": [
+      0,
+      748
+    ],
+    "center_pos_offset": []
+  },
+  {
+    "tid": 4,
+    "show_name": "8909",
+    "is_advanced": false,
+    "unlock_require_area": 3,
+    "unlock_require_count": 5,
+    "specialty_list": [
+      171340,
+      171341,
+      171342,
+      171343,
+      171344,
+      171345,
+      171346,
+      171347
+    ],
+    "giant": [
+      102070
+    ],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 171306,
+    "extra_cost_count": 1,
+    "res_tag": "lingn",
+    "pos": [
+      206,
+      1086
+    ],
+    "center_pos_offset": []
+  },
+  {
+    "tid": 5,
+    "show_name": "8913",
+    "is_advanced": false,
+    "unlock_require_area": 4,
+    "unlock_require_count": 5,
+    "specialty_list": [
+      171348,
+      171349,
+      171350,
+      171351,
+      171352,
+      171353,
+      171354,
+      171355
+    ],
+    "giant": [
+      102029,
+      102061,
+      102097,
+      102082
+    ],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 171307,
+    "extra_cost_count": 1,
+    "res_tag": "jiangn",
+    "pos": [
+      368,
+      758
+    ],
+    "center_pos_offset": [
+      50,
+      0
+    ]
+  },
+  {
+    "tid": 6,
+    "show_name": "37424",
+    "is_advanced": false,
+    "unlock_require_area": 5,
+    "unlock_require_count": 5,
+    "specialty_list": [
+      171324,
+      171325,
+      171326,
+      171327,
+      171328,
+      171329,
+      171330,
+      171331
+    ],
+    "giant": [
+      102010,
+      102043,
+      102075,
+      102002,
+      102001
+    ],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 171304,
+    "extra_cost_count": 1,
+    "res_tag": "guann",
+    "pos": [
+      43,
+      644
+    ],
+    "center_pos_offset": []
+  },
+  {
+    "tid": 7,
+    "show_name": "37425",
+    "is_advanced": true,
+    "unlock_require_area": 0,
+    "unlock_require_count": 0,
+    "specialty_list": [
+      171356,
+      171357,
+      171358,
+      171359,
+      171366,
+      171367,
+      171360,
+      171361,
+      171362,
+      171363,
+      171368,
+      171369
+    ],
+    "giant": [],
+    "cost_item": 171301,
+    "cost_count": 1,
+    "extra_cost_item": 0,
+    "extra_cost_count": 0,
+    "res_tag": "linglx",
+    "pos": [],
+    "center_pos_offset": []
+  }
+]

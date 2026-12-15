@@ -1,0 +1,70 @@
+[
+  {
+    "tid": 1001,
+    "army_type": 1,
+    "power": 110018,
+    "soldier_count": 15,
+    "giant_list": [
+      102010,
+      102001,
+      102004,
+      102054,
+      102048
+    ],
+    "robot_skel_tid": 8,
+    "robot_lv": 14,
+    "robot_car_tid": 1,
+    "age": 3
+  },
+  {
+    "tid": 2001,
+    "army_type": 2,
+    "power": 110018,
+    "soldier_count": 15,
+    "giant_list": [
+      102002,
+      102028,
+      102016,
+      102050,
+      102047
+    ],
+    "robot_skel_tid": 8,
+    "robot_lv": 14,
+    "robot_car_tid": 1,
+    "age": 3
+  },
+  {
+    "tid": 3001,
+    "army_type": 3,
+    "power": 110018,
+    "soldier_count": 15,
+    "giant_list": [
+      102003,
+      102012,
+      102020,
+      102046,
+      102056
+    ],
+    "robot_skel_tid": 8,
+    "robot_lv": 14,
+    "robot_car_tid": 1,
+    "age": 3
+  },
+  {
+    "tid": 4001,
+    "army_type": 4,
+    "power": 110018,
+    "soldier_count": 15,
+    "giant_list": [
+      102011,
+      102039,
+      102013,
+      102055,
+      102051
+    ],
+    "robot_skel_tid": 8,
+    "robot_lv": 14,
+    "robot_car_tid": 1,
+    "age": 3
+  }
+]

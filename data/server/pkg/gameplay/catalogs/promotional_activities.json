@@ -1,0 +1,832 @@
+{
+  "Version": 1,
+  "Definitions": [
+    {
+      "ID": 869,
+      "Type": 267,
+      "Child": 0,
+      "Unlock": 1060,
+      "Name": "充值豪礼",
+      "Publish": true,
+      "Mall": [
+        {
+          "ID": 1,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110065,
+                "Count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 101,
+          "RechargeID": 1,
+          "CostItem": 101035,
+          "Cost": 1,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 12
+              }
+            ],
+            [
+              {
+                "Item": 110065,
+                "Count": 2
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 2
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 101,
+            "name": "知己心意",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "1",
+            "rechargeId": "1",
+            "oldPrice": "3",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 1,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 102,
+          "RechargeID": 6,
+          "CostItem": 101035,
+          "Cost": 6,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 72
+              }
+            ],
+            [
+              {
+                "Item": 110066,
+                "Count": 3
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 4
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 102,
+            "name": "良缘佳礼",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "6",
+            "rechargeId": "6",
+            "oldPrice": "18",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 2,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 103,
+          "RechargeID": 10,
+          "CostItem": 101035,
+          "Cost": 10,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 120
+              }
+            ],
+            [
+              {
+                "Item": 110124,
+                "Count": 4
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 6
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 103,
+            "name": "家园添喜",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "10",
+            "rechargeId": "10",
+            "oldPrice": "30",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 3,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 104,
+          "RechargeID": 12,
+          "CostItem": 101035,
+          "Cost": 12,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 144
+              }
+            ],
+            [
+              {
+                "Item": 110130,
+                "Count": 5
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 8
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 104,
+            "name": "异兽相伴",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "12",
+            "rechargeId": "12",
+            "oldPrice": "36",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 4,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 105,
+          "RechargeID": 18,
+          "CostItem": 101035,
+          "Cost": 18,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 216
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 6
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 10
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 105,
+            "name": "育成礼盒",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "18",
+            "rechargeId": "18",
+            "oldPrice": "54",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 5,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 106,
+          "RechargeID": 20,
+          "CostItem": 101035,
+          "Cost": 20,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 240
+              }
+            ],
+            [
+              {
+                "Item": 110021,
+                "Count": 7
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 12
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 106,
+            "name": "才艺进阶",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "20",
+            "rechargeId": "20",
+            "oldPrice": "60",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 6,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 107,
+          "RechargeID": 30,
+          "CostItem": 101035,
+          "Cost": 30,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 360
+              }
+            ],
+            [
+              {
+                "Item": 110178,
+                "Count": 8
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 14
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 107,
+            "name": "文脉传承",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "30",
+            "rechargeId": "30",
+            "oldPrice": "90",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 7,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 108,
+          "RechargeID": 30,
+          "CostItem": 101035,
+          "Cost": 30,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 360
+              }
+            ],
+            [
+              {
+                "Item": 110065,
+                "Count": 9
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 16
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 108,
+            "name": "征途补给",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "30",
+            "rechargeId": "30",
+            "oldPrice": "90",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 8,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 109,
+          "RechargeID": 68,
+          "CostItem": 101035,
+          "Cost": 68,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 816
+              }
+            ],
+            [
+              {
+                "Item": 110066,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 18
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 109,
+            "name": "繁荣献礼",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "68",
+            "rechargeId": "68",
+            "oldPrice": "204",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 9,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 110,
+          "RechargeID": 68,
+          "CostItem": 101035,
+          "Cost": 68,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 816
+              }
+            ],
+            [
+              {
+                "Item": 110124,
+                "Count": 11
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 20
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 110,
+            "name": "星愿宝匣",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "68",
+            "rechargeId": "68",
+            "oldPrice": "204",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 10,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 111,
+          "RechargeID": 128,
+          "CostItem": 101035,
+          "Cost": 128,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 1536
+              }
+            ],
+            [
+              {
+                "Item": 110130,
+                "Count": 12
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 22
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 111,
+            "name": "珍藏华礼",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "128",
+            "rechargeId": "128",
+            "oldPrice": "384",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 11,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        },
+        {
+          "ID": 112,
+          "RechargeID": 198,
+          "CostItem": 101035,
+          "Cost": 198,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 2376
+              }
+            ],
+            [
+              {
+                "Item": 110065,
+                "Count": 13
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 24
+              }
+            ]
+          ],
+          "NativeMall": {
+            "id": 112,
+            "name": "鸿运厚礼",
+            "shopType": 267,
+            "reward": "",
+            "category": 1,
+            "price": "198",
+            "rechargeId": "198",
+            "oldPrice": "594",
+            "priceAdd": 0,
+            "isDouble": 0,
+            "buyLimitType": 1,
+            "buyLimit": 1,
+            "sort": 12,
+            "param": "0|0|0|0",
+            "onePurchaseLimit": 1
+          }
+        }
+      ]
+    },
+    {
+      "ID": 870,
+      "Type": 104,
+      "Child": 5,
+      "Unlock": 1002,
+      "Name": "星河礼遇",
+      "Publish": true,
+      "Conditions": [
+        {
+          "ID": 1,
+          "Type": 1,
+          "Target": 1,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 20
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 2,
+          "Type": 1,
+          "Target": 6,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 40
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 3,
+          "Type": 1,
+          "Target": 18,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 60
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 4,
+          "Type": 1,
+          "Target": 30,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 80
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 5,
+          "Type": 1,
+          "Target": 68,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 100
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 6,
+          "Type": 1,
+          "Target": 128,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 120
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 7,
+          "Type": 1,
+          "Target": 198,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 140
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 8,
+          "Type": 1,
+          "Target": 328,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 160
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 9,
+          "Type": 1,
+          "Target": 648,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 180
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 10,
+          "Type": 1,
+          "Target": 998,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 200
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 11,
+          "Type": 1,
+          "Target": 1998,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 220
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 12,
+          "Type": 1,
+          "Target": 3288,
+          "Normal": [
+            [
+              {
+                "Item": 101000,
+                "Count": 240
+              }
+            ]
+          ]
+        }
+      ],
+      "Mall": [
+        {
+          "ID": 1,
+          "Limit": 1,
+          "Daily": true,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110065,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "Packs": [
+    {
+      "ID": 1,
+      "Name": "每日福礼",
+      "Icon": "0"
+    },
+    {
+      "ID": 101,
+      "Name": "知己心意",
+      "Icon": "1"
+    },
+    {
+      "ID": 102,
+      "Name": "良缘佳礼",
+      "Icon": "2"
+    },
+    {
+      "ID": 103,
+      "Name": "家园添喜",
+      "Icon": "3"
+    },
+    {
+      "ID": 104,
+      "Name": "异兽相伴",
+      "Icon": "4"
+    },
+    {
+      "ID": 105,
+      "Name": "育成礼盒",
+      "Icon": "5"
+    },
+    {
+      "ID": 106,
+      "Name": "才艺进阶",
+      "Icon": "6"
+    },
+    {
+      "ID": 107,
+      "Name": "文脉传承",
+      "Icon": "7"
+    },
+    {
+      "ID": 108,
+      "Name": "征途补给",
+      "Icon": "8"
+    },
+    {
+      "ID": 109,
+      "Name": "繁荣献礼",
+      "Icon": "9"
+    },
+    {
+      "ID": 110,
+      "Name": "星愿宝匣",
+      "Icon": "10"
+    },
+    {
+      "ID": 111,
+      "Name": "珍藏华礼",
+      "Icon": "11"
+    },
+    {
+      "ID": 112,
+      "Name": "鸿运厚礼",
+      "Icon": "12"
+    }
+  ],
+  "Parameters": {
+    "TOP_REWARD_TEXT": "活动期间获取累充积分可享丰厚豪礼",
+    "itemShowList": "101000|110065|110066|110124|110130"
+  }
+}

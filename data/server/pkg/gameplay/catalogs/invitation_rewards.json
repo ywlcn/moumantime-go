@@ -1,0 +1,12 @@
+[
+  {"ID":1,"Threshold":1,"Rewards":[{"Item":101000,"Count":10},{"Item":110065,"Count":1}]},
+  {"ID":2,"Threshold":3,"Rewards":[{"Item":101000,"Count":10},{"Item":110066,"Count":2}]},
+  {"ID":3,"Threshold":5,"Rewards":[{"Item":101000,"Count":10},{"Item":110130,"Count":3}]},
+  {"ID":4,"Threshold":10,"Rewards":[{"Item":101000,"Count":20},{"Item":110065,"Count":5}]},
+  {"ID":5,"Threshold":20,"Rewards":[{"Item":101000,"Count":30},{"Item":110066,"Count":10}]},
+  {"ID":6,"Threshold":30,"Rewards":[{"Item":101000,"Count":40},{"Item":110130,"Count":15}]},
+  {"ID":7,"Threshold":50,"Rewards":[{"Item":101000,"Count":60},{"Item":110065,"Count":15}]},
+  {"ID":8,"Threshold":75,"Rewards":[{"Item":101000,"Count":80},{"Item":110066,"Count":20}]},
+  {"ID":9,"Threshold":100,"Rewards":[{"Item":101000,"Count":100},{"Item":110130,"Count":30}]},
+  {"ID":10,"Threshold":150,"Rewards":[{"Item":101000,"Count":150},{"Item":110065,"Count":30},{"Item":110066,"Count":30}]}
+]

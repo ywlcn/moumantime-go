@@ -1,0 +1,101 @@
+[
+  {
+    "tid": 11,
+    "map_icon": "",
+    "icon": "icons/team_west_land/event_type/soldier1",
+    "show_name": "33305",
+    "desc": "33305",
+    "popup_desc": "33305",
+    "sort_priority": 2
+  },
+  {
+    "tid": 12,
+    "map_icon": "",
+    "icon": "icons/team_west_land/event_type/soldier9",
+    "show_name": "33306",
+    "desc": "33306",
+    "popup_desc": "33306",
+    "sort_priority": 1
+  },
+  {
+    "tid": 21,
+    "map_icon": "icon_point_box",
+    "icon": "icons/team_west_land/event_type/box1",
+    "show_name": "33307",
+    "desc": "33307",
+    "popup_desc": "33307",
+    "sort_priority": 3
+  },
+  {
+    "tid": 31,
+    "map_icon": "icon_point_buff",
+    "icon": "icons/team_west_land/event_type/witch",
+    "show_name": "33269",
+    "desc": "33308",
+    "popup_desc": "33309",
+    "sort_priority": 15
+  },
+  {
+    "tid": 32,
+    "map_icon": "icon_point_buff",
+    "icon": "icons/team_west_land/event_type/witch",
+    "show_name": "33271",
+    "desc": "33310",
+    "popup_desc": "33311",
+    "sort_priority": 16
+  },
+  {
+    "tid": 33,
+    "map_icon": "icon_point_buff",
+    "icon": "icons/team_west_land/event_type/witch",
+    "show_name": "33273",
+    "desc": "33312",
+    "popup_desc": "33313",
+    "sort_priority": 17
+  },
+  {
+    "tid": 34,
+    "map_icon": "icon_point_buff",
+    "icon": "icons/team_west_land/event_type/witch",
+    "show_name": "33275",
+    "desc": "33314",
+    "popup_desc": "33315",
+    "sort_priority": 18
+  },
+  {
+    "tid": 35,
+    "map_icon": "icon_point_buff",
+    "icon": "icons/team_west_land/event_type/witch",
+    "show_name": "33269",
+    "desc": "33316",
+    "popup_desc": "33317",
+    "sort_priority": 19
+  },
+  {
+    "tid": 41,
+    "map_icon": "icon_point_energy",
+    "icon": "icons/team_west_land/event_type/oasis",
+    "show_name": "33318",
+    "desc": "33319",
+    "popup_desc": "33320",
+    "sort_priority": 15
+  },
+  {
+    "tid": 51,
+    "map_icon": "icon_point_trade",
+    "icon": "icons/team_west_land/event_type/bussiness",
+    "show_name": "33321",
+    "desc": "33322",
+    "popup_desc": "33323",
+    "sort_priority": 20
+  },
+  {
+    "tid": 61,
+    "map_icon": "icon_point_box",
+    "icon": "icons/team_west_land/event_type/reward",
+    "show_name": "33324",
+    "desc": "33325",
+    "popup_desc": "33326",
+    "sort_priority": 21
+  }
+]

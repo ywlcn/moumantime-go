@@ -1,0 +1,92 @@
+[
+  {
+    "tid": 1,
+    "can_appoint": false,
+    "show_name": "39391",
+    "show_bg": "yanFire/strategicBg/bg1",
+    "show_icon": "city4",
+    "map_icon": "map_icon5",
+    "score": 10000,
+    "scale": 120
+  },
+  {
+    "tid": 2,
+    "can_appoint": true,
+    "show_name": "31086",
+    "show_bg": "yanFire/strategicBg/bg1",
+    "show_icon": "city5",
+    "map_icon": "map_icon4",
+    "score": 20000,
+    "scale": 120
+  },
+  {
+    "tid": 3,
+    "can_appoint": false,
+    "show_name": "29795",
+    "show_bg": "yanFire/strategicBg/bg2",
+    "show_icon": "city3",
+    "map_icon": "map_icon3",
+    "score": 5000,
+    "scale": 110
+  },
+  {
+    "tid": 4,
+    "can_appoint": false,
+    "show_name": "39392",
+    "show_bg": "yanFire/strategicBg/bg2",
+    "show_icon": "city2",
+    "map_icon": "map_icon2",
+    "score": 2000,
+    "scale": 105
+  },
+  {
+    "tid": 5,
+    "can_appoint": false,
+    "show_name": "39393",
+    "show_bg": "yanFire/strategicBg/bg3",
+    "show_icon": "city1",
+    "map_icon": "map_icon1",
+    "score": 2000,
+    "scale": 100
+  },
+  {
+    "tid": 6,
+    "can_appoint": true,
+    "show_name": "39394",
+    "show_bg": "yanFire/strategicBg/bg1",
+    "show_icon": "city6",
+    "map_icon": "map_icon6",
+    "score": 80000,
+    "scale": 135
+  },
+  {
+    "tid": 7,
+    "can_appoint": false,
+    "show_name": "39395",
+    "show_bg": "yanFire/strategicBg/bg1",
+    "show_icon": "city7",
+    "map_icon": "map_icon7",
+    "score": 0,
+    "scale": 120
+  },
+  {
+    "tid": 8,
+    "can_appoint": false,
+    "show_name": "39396",
+    "show_bg": "yanFire/strategicBg/bg1",
+    "show_icon": "",
+    "map_icon": "",
+    "score": 0,
+    "scale": 100
+  },
+  {
+    "tid": 9,
+    "can_appoint": false,
+    "show_name": "0",
+    "show_bg": "",
+    "show_icon": "",
+    "map_icon": "",
+    "score": 0,
+    "scale": 120
+  }
+]

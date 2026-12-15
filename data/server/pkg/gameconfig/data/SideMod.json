@@ -1,0 +1,92 @@
+[
+  {
+    "tid": 125,
+    "show_name": "25561",
+    "show_icon": "mod/side/mail",
+    "jump_fn": {
+      "$function": "SideMod/row-0/jump_fn"
+    },
+    "sort": 1
+  },
+  {
+    "tid": 110,
+    "show_name": "4095",
+    "show_icon": "mod/side/shop",
+    "jump_fn": {
+      "$function": "SideMod/row-1/jump_fn"
+    },
+    "sort": 2
+  },
+  {
+    "tid": 701,
+    "show_name": "27608",
+    "show_icon": "mod/side/rank",
+    "jump_fn": {
+      "$function": "SideMod/row-2/jump_fn"
+    },
+    "sort": 3
+  },
+  {
+    "tid": 1008,
+    "show_name": "25640",
+    "show_icon": "mod/side/setting",
+    "jump_fn": {
+      "$function": "SideMod/row-3/jump_fn"
+    },
+    "sort": 4
+  },
+  {
+    "tid": 3001,
+    "show_name": "25690",
+    "show_icon": "mod/side/wechat",
+    "jump_fn": {
+      "$function": "SideMod/row-4/jump_fn"
+    },
+    "sort": 5
+  },
+  {
+    "tid": 3002,
+    "show_name": "25765",
+    "show_icon": "mod/side/group",
+    "jump_fn": {
+      "$function": "SideMod/row-5/jump_fn"
+    },
+    "sort": 9
+  },
+  {
+    "tid": 3003,
+    "show_name": "29564",
+    "show_icon": "mod/side/help",
+    "jump_fn": {
+      "$function": "SideMod/row-6/jump_fn"
+    },
+    "sort": 10
+  },
+  {
+    "tid": 3006,
+    "show_name": "29565",
+    "show_icon": "mod/side/forum",
+    "jump_fn": {
+      "$function": "SideMod/row-7/jump_fn"
+    },
+    "sort": 11
+  },
+  {
+    "tid": 5012,
+    "show_name": "29566",
+    "show_icon": "mod/side/book",
+    "jump_fn": {
+      "$function": "SideMod/row-8/jump_fn"
+    },
+    "sort": 12
+  },
+  {
+    "tid": 3007,
+    "show_name": "618",
+    "show_icon": "mod/side/game_club",
+    "jump_fn": {
+      "$function": "SideMod/row-9/jump_fn"
+    },
+    "sort": 13
+  }
+]

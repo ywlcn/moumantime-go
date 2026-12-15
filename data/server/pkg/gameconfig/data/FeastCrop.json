@@ -1,0 +1,322 @@
+[
+  {
+    "tid": 172101,
+    "show_name": "9290",
+    "reward": 172101,
+    "ske": "feast/skel/crop_01",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172102,
+    "show_name": "9291",
+    "reward": 172102,
+    "ske": "feast/skel/crop_02",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172103,
+    "show_name": "9292",
+    "reward": 172103,
+    "ske": "feast/skel/crop_03",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172104,
+    "show_name": "9293",
+    "reward": 172104,
+    "ske": "feast/skel/crop_04",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172105,
+    "show_name": "9294",
+    "reward": 172105,
+    "ske": "feast/skel/crop_05",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172106,
+    "show_name": "9295",
+    "reward": 172106,
+    "ske": "feast/skel/crop_06",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172107,
+    "show_name": "9296",
+    "reward": 172107,
+    "ske": "feast/skel/crop_07",
+    "area": 1,
+    "need_time": 1200,
+    "exp": 10,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 172108,
+    "show_name": "9297",
+    "reward": 172108,
+    "ske": "feast/skel/crop_08",
+    "area": 1,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172110,
+    "show_name": "9298",
+    "reward": 172110,
+    "ske": "feast/skel/crop_10",
+    "area": 1,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172111,
+    "show_name": "9299",
+    "reward": 172111,
+    "ske": "feast/skel/crop_11",
+    "area": 1,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172112,
+    "show_name": "9300",
+    "reward": 172112,
+    "ske": "feast/skel/crop_12",
+    "area": 2,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172113,
+    "show_name": "9301",
+    "reward": 172113,
+    "ske": "feast/skel/crop_13",
+    "area": 2,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172114,
+    "show_name": "9302",
+    "reward": 172114,
+    "ske": "feast/skel/crop_14",
+    "area": 3,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172115,
+    "show_name": "9303",
+    "reward": 172115,
+    "ske": "feast/skel/crop_15",
+    "area": 3,
+    "need_time": 3600,
+    "exp": 30,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172116,
+    "show_name": "9304",
+    "reward": 172116,
+    "ske": "feast/skel/crop_16",
+    "area": 1,
+    "need_time": 7200,
+    "exp": 60,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172117,
+    "show_name": "9305",
+    "reward": 172117,
+    "ske": "feast/skel/crop_17",
+    "area": 2,
+    "need_time": 7200,
+    "exp": 60,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172118,
+    "show_name": "9306",
+    "reward": 172118,
+    "ske": "feast/skel/crop_18",
+    "area": 3,
+    "need_time": 7200,
+    "exp": 60,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172119,
+    "show_name": "9307",
+    "reward": 172119,
+    "ske": "feast/skel/crop_19",
+    "area": 3,
+    "need_time": 7200,
+    "exp": 60,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172120,
+    "show_name": "9308",
+    "reward": 172120,
+    "ske": "feast/skel/crop_20",
+    "area": 2,
+    "need_time": 18000,
+    "exp": 150,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 172121,
+    "show_name": "9309",
+    "reward": 172121,
+    "ske": "feast/skel/crop_21",
+    "area": 3,
+    "need_time": 18000,
+    "exp": 150,
+    "reward_count": 1,
+    "assist_count": 4,
+    "assist_time": 300,
+    "assist_reward_count": [
+      1,
+      1
+    ]
+  }
+]

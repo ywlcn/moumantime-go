@@ -1,0 +1,706 @@
+[
+  {
+    "tid": 172301,
+    "type": 5,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172101,
+      172106
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172302,
+    "type": 2,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172102,
+      172105
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172303,
+    "type": 2,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172112,
+      172106,
+      172105
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172305,
+    "type": 2,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172110,
+      172106,
+      172105
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172304,
+    "type": 2,
+    "dish_type": 1,
+    "method": 3,
+    "need_items": [
+      172113,
+      172104,
+      172108
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      2
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172306,
+    "type": 2,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172114,
+      172103,
+      172107
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172307,
+    "type": 3,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172117,
+      172111,
+      172106
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      15
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172308,
+    "type": 2,
+    "dish_type": 1,
+    "method": 1,
+    "need_items": [
+      172118,
+      172113,
+      172108
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      5
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172309,
+    "type": 4,
+    "dish_type": 1,
+    "method": 3,
+    "need_items": [
+      172120,
+      172119,
+      172115
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172310,
+    "type": 3,
+    "dish_type": 1,
+    "method": 3,
+    "need_items": [
+      172121,
+      172117,
+      172114
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172311,
+    "type": 5,
+    "dish_type": 2,
+    "method": 3,
+    "need_items": [
+      172101,
+      172103
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172312,
+    "type": 1,
+    "dish_type": 2,
+    "method": 5,
+    "need_items": [
+      172102,
+      172105
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172313,
+    "type": 1,
+    "dish_type": 2,
+    "method": 5,
+    "need_items": [
+      172112,
+      172107,
+      172105
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172315,
+    "type": 2,
+    "dish_type": 2,
+    "method": 1,
+    "need_items": [
+      172110,
+      172105,
+      172103
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172314,
+    "type": 2,
+    "dish_type": 2,
+    "method": 1,
+    "need_items": [
+      172113,
+      172105,
+      172107
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172316,
+    "type": 2,
+    "dish_type": 2,
+    "method": 3,
+    "need_items": [
+      172114,
+      172102,
+      172108
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      2
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172317,
+    "type": 3,
+    "dish_type": 2,
+    "method": 4,
+    "need_items": [
+      172117,
+      172111,
+      172101
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      15
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172318,
+    "type": 2,
+    "dish_type": 2,
+    "method": 3,
+    "need_items": [
+      172118,
+      172114,
+      172105
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      15
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172319,
+    "type": 4,
+    "dish_type": 2,
+    "method": 3,
+    "need_items": [
+      172120,
+      172117,
+      172110
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172320,
+    "type": 3,
+    "dish_type": 2,
+    "method": 1,
+    "need_items": [
+      172121,
+      172116,
+      172111
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172321,
+    "type": 5,
+    "dish_type": 3,
+    "method": 2,
+    "need_items": [
+      172101,
+      172103
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172322,
+    "type": 2,
+    "dish_type": 3,
+    "method": 3,
+    "need_items": [
+      172102,
+      172104
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172323,
+    "type": 2,
+    "dish_type": 3,
+    "method": 4,
+    "need_items": [
+      172112,
+      172107,
+      172104
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172325,
+    "type": 2,
+    "dish_type": 3,
+    "method": 1,
+    "need_items": [
+      172110,
+      172104,
+      172103
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172324,
+    "type": 1,
+    "dish_type": 3,
+    "method": 3,
+    "need_items": [
+      172113,
+      172103,
+      172107
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172326,
+    "type": 1,
+    "dish_type": 3,
+    "method": 5,
+    "need_items": [
+      172114,
+      172106,
+      172107
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172327,
+    "type": 3,
+    "dish_type": 3,
+    "method": 4,
+    "need_items": [
+      172117,
+      172110,
+      172107
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      15
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172328,
+    "type": 2,
+    "dish_type": 3,
+    "method": 2,
+    "need_items": [
+      172118,
+      172110,
+      172102
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      15
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172329,
+    "type": 4,
+    "dish_type": 3,
+    "method": 3,
+    "need_items": [
+      172120,
+      172119,
+      172112
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172330,
+    "type": 3,
+    "dish_type": 3,
+    "method": 1,
+    "need_items": [
+      172121,
+      172115,
+      172110
+    ],
+    "need_items_counts": [
+      20,
+      40,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172331,
+    "type": 5,
+    "dish_type": 4,
+    "method": 1,
+    "need_items": [
+      172101,
+      172106
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172332,
+    "type": 2,
+    "dish_type": 4,
+    "method": 1,
+    "need_items": [
+      172102,
+      172104
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 0,
+    "exp": 20
+  },
+  {
+    "tid": 172333,
+    "type": 1,
+    "dish_type": 4,
+    "method": 5,
+    "need_items": [
+      172112,
+      172107,
+      172104
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172335,
+    "type": 2,
+    "dish_type": 4,
+    "method": 3,
+    "need_items": [
+      172110,
+      172106,
+      172104
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      6
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172334,
+    "type": 2,
+    "dish_type": 4,
+    "method": 4,
+    "need_items": [
+      172113,
+      172104,
+      172108
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      2
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172336,
+    "type": 2,
+    "dish_type": 4,
+    "method": 1,
+    "need_items": [
+      172114,
+      172102,
+      172108
+    ],
+    "need_items_counts": [
+      2,
+      2,
+      2
+    ],
+    "score": 0,
+    "exp": 140
+  },
+  {
+    "tid": 172337,
+    "type": 3,
+    "dish_type": 4,
+    "method": 2,
+    "need_items": [
+      172117,
+      172115,
+      172104
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      15
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172338,
+    "type": 2,
+    "dish_type": 4,
+    "method": 4,
+    "need_items": [
+      172118,
+      172112,
+      172108
+    ],
+    "need_items_counts": [
+      5,
+      5,
+      5
+    ],
+    "score": 0,
+    "exp": 600
+  },
+  {
+    "tid": 172339,
+    "type": 4,
+    "dish_type": 4,
+    "method": 3,
+    "need_items": [
+      172120,
+      172117,
+      172113
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  },
+  {
+    "tid": 172340,
+    "type": 3,
+    "dish_type": 4,
+    "method": 2,
+    "need_items": [
+      172121,
+      172116,
+      172112
+    ],
+    "need_items_counts": [
+      20,
+      20,
+      20
+    ],
+    "score": 0,
+    "exp": 4800
+  }
+]

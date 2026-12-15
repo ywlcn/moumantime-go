@@ -1,0 +1,128 @@
+[
+  {
+    "tid": 263001,
+    "activity_type": 263,
+    "buildId": 1,
+    "consumeItem": "0",
+    "attributeAdd": 10
+  },
+  {
+    "tid": 263002,
+    "activity_type": 263,
+    "buildId": 2,
+    "consumeItem": "10003=310201",
+    "attributeAdd": 10
+  },
+  {
+    "tid": 263003,
+    "activity_type": 263,
+    "buildId": 3,
+    "consumeItem": "10005=510201",
+    "attributeAdd": 20
+  },
+  {
+    "tid": 263004,
+    "activity_type": 263,
+    "buildId": 4,
+    "consumeItem": "10007=710201",
+    "attributeAdd": 20
+  },
+  {
+    "tid": 263005,
+    "activity_type": 263,
+    "buildId": 5,
+    "consumeItem": "10008=810201",
+    "attributeAdd": 30
+  },
+  {
+    "tid": 263006,
+    "activity_type": 263,
+    "buildId": 6,
+    "consumeItem": "10010=1010201",
+    "attributeAdd": 30
+  },
+  {
+    "tid": 263007,
+    "activity_type": 263,
+    "buildId": 7,
+    "consumeItem": "10013=1310201",
+    "attributeAdd": 50
+  },
+  {
+    "tid": 263008,
+    "activity_type": 263,
+    "buildId": 8,
+    "consumeItem": "10018=1810201",
+    "attributeAdd": 50
+  },
+  {
+    "tid": 263009,
+    "activity_type": 263,
+    "buildId": 9,
+    "consumeItem": "10024=2410201",
+    "attributeAdd": 80
+  },
+  {
+    "tid": 274001,
+    "activity_type": 274,
+    "buildId": 1,
+    "consumeItem": "0",
+    "attributeAdd": 10
+  },
+  {
+    "tid": 274002,
+    "activity_type": 274,
+    "buildId": 2,
+    "consumeItem": "10003=310201",
+    "attributeAdd": 10
+  },
+  {
+    "tid": 274003,
+    "activity_type": 274,
+    "buildId": 3,
+    "consumeItem": "10005=510201",
+    "attributeAdd": 20
+  },
+  {
+    "tid": 274004,
+    "activity_type": 274,
+    "buildId": 4,
+    "consumeItem": "10007=710201",
+    "attributeAdd": 20
+  },
+  {
+    "tid": 274005,
+    "activity_type": 274,
+    "buildId": 5,
+    "consumeItem": "10008=810201",
+    "attributeAdd": 30
+  },
+  {
+    "tid": 274006,
+    "activity_type": 274,
+    "buildId": 6,
+    "consumeItem": "10010=1010201",
+    "attributeAdd": 30
+  },
+  {
+    "tid": 274007,
+    "activity_type": 274,
+    "buildId": 7,
+    "consumeItem": "10013=1310201",
+    "attributeAdd": 50
+  },
+  {
+    "tid": 274008,
+    "activity_type": 274,
+    "buildId": 8,
+    "consumeItem": "10018=1810201",
+    "attributeAdd": 50
+  },
+  {
+    "tid": 274009,
+    "activity_type": 274,
+    "buildId": 9,
+    "consumeItem": "10024=2410201",
+    "attributeAdd": 80
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "tid": 1,
+    "lv": 0,
+    "show_name": "8875",
+    "upgrade_power": 0,
+    "bg_color": "b3bec1",
+    "award": [],
+    "award_count": [],
+    "icon": "evergrande/gangItem/1"
+  },
+  {
+    "tid": 2,
+    "lv": 1,
+    "show_name": "8876",
+    "upgrade_power": 2000,
+    "bg_color": "b3bec1",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/1"
+  },
+  {
+    "tid": 3,
+    "lv": 2,
+    "show_name": "8877",
+    "upgrade_power": 5000,
+    "bg_color": "b3bec1",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/1"
+  },
+  {
+    "tid": 4,
+    "lv": 3,
+    "show_name": "8878",
+    "upgrade_power": 10000,
+    "bg_color": "2d902f",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/1"
+  },
+  {
+    "tid": 5,
+    "lv": 4,
+    "show_name": "8879",
+    "upgrade_power": 17000,
+    "bg_color": "2d902f",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/2"
+  },
+  {
+    "tid": 6,
+    "lv": 5,
+    "show_name": "8880",
+    "upgrade_power": 26000,
+    "bg_color": "2d902f",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/2"
+  },
+  {
+    "tid": 7,
+    "lv": 6,
+    "show_name": "8881",
+    "upgrade_power": 36000,
+    "bg_color": "50769b",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/2"
+  },
+  {
+    "tid": 8,
+    "lv": 7,
+    "show_name": "8882",
+    "upgrade_power": 47000,
+    "bg_color": "50769b",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/3"
+  },
+  {
+    "tid": 9,
+    "lv": 8,
+    "show_name": "8883",
+    "upgrade_power": 60000,
+    "bg_color": "50769b",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      1
+    ],
+    "icon": "evergrande/gangItem/3"
+  },
+  {
+    "tid": 10,
+    "lv": 9,
+    "show_name": "8884",
+    "upgrade_power": 75000,
+    "bg_color": "8a63a8",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/3"
+  },
+  {
+    "tid": 11,
+    "lv": 10,
+    "show_name": "8885",
+    "upgrade_power": 90000,
+    "bg_color": "8a63a8",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/4"
+  },
+  {
+    "tid": 12,
+    "lv": 11,
+    "show_name": "8886",
+    "upgrade_power": 110000,
+    "bg_color": "8a63a8",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/4"
+  },
+  {
+    "tid": 13,
+    "lv": 12,
+    "show_name": "8887",
+    "upgrade_power": 120000,
+    "bg_color": "b86616",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/4"
+  },
+  {
+    "tid": 14,
+    "lv": 13,
+    "show_name": "8888",
+    "upgrade_power": 150000,
+    "bg_color": "b86616",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/5"
+  },
+  {
+    "tid": 15,
+    "lv": 14,
+    "show_name": "8889",
+    "upgrade_power": 170000,
+    "bg_color": "b86616",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/5"
+  },
+  {
+    "tid": 16,
+    "lv": 15,
+    "show_name": "8890",
+    "upgrade_power": 190000,
+    "bg_color": "dd4f4f",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      2
+    ],
+    "icon": "evergrande/gangItem/5"
+  },
+  {
+    "tid": 17,
+    "lv": 16,
+    "show_name": "8891",
+    "upgrade_power": 220000,
+    "bg_color": "dd4f4f",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/6"
+  },
+  {
+    "tid": 18,
+    "lv": 17,
+    "show_name": "8892",
+    "upgrade_power": 240000,
+    "bg_color": "dd4f4f",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/6"
+  },
+  {
+    "tid": 19,
+    "lv": 18,
+    "show_name": "8893",
+    "upgrade_power": 270000,
+    "bg_color": "cd951b",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/6"
+  },
+  {
+    "tid": 20,
+    "lv": 19,
+    "show_name": "8894",
+    "upgrade_power": 300000,
+    "bg_color": "cd951b",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/7"
+  },
+  {
+    "tid": 21,
+    "lv": 20,
+    "show_name": "8895",
+    "upgrade_power": 330000,
+    "bg_color": "cd951b",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/7"
+  },
+  {
+    "tid": 22,
+    "lv": 21,
+    "show_name": "8896",
+    "upgrade_power": 350000,
+    "bg_color": "5bb6a4",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/7"
+  },
+  {
+    "tid": 23,
+    "lv": 22,
+    "show_name": "8897",
+    "upgrade_power": 380000,
+    "bg_color": "5bb6a4",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      3
+    ],
+    "icon": "evergrande/gangItem/8"
+  },
+  {
+    "tid": 24,
+    "lv": 23,
+    "show_name": "8898",
+    "upgrade_power": 410000,
+    "bg_color": "5bb6a4",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/8"
+  },
+  {
+    "tid": 25,
+    "lv": 24,
+    "show_name": "8899",
+    "upgrade_power": 450000,
+    "bg_color": "a07ad8",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/8"
+  },
+  {
+    "tid": 26,
+    "lv": 25,
+    "show_name": "8900",
+    "upgrade_power": 480000,
+    "bg_color": "a07ad8",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/9"
+  },
+  {
+    "tid": 27,
+    "lv": 26,
+    "show_name": "8901",
+    "upgrade_power": 510000,
+    "bg_color": "a07ad8",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/9"
+  },
+  {
+    "tid": 28,
+    "lv": 27,
+    "show_name": "8902",
+    "upgrade_power": 540000,
+    "bg_color": "e8674d",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/9"
+  },
+  {
+    "tid": 29,
+    "lv": 28,
+    "show_name": "8903",
+    "upgrade_power": 580000,
+    "bg_color": "e8674d",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/10"
+  },
+  {
+    "tid": 30,
+    "lv": 29,
+    "show_name": "8904",
+    "upgrade_power": 610000,
+    "bg_color": "e8674d",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      4
+    ],
+    "icon": "evergrande/gangItem/10"
+  },
+  {
+    "tid": 31,
+    "lv": 30,
+    "show_name": "8905",
+    "upgrade_power": 650000,
+    "bg_color": "e8674d",
+    "award": [
+      156101
+    ],
+    "award_count": [
+      5
+    ],
+    "icon": "evergrande/gangItem/10"
+  }
+]

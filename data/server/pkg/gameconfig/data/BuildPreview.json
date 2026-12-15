@@ -1,0 +1,2315 @@
+[
+  {
+    "tid": 1,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/house02",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 2,
+    "min_lv": 5,
+    "max_lv": 7,
+    "banner": "build/banner/house1",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 3,
+    "min_lv": 8,
+    "max_lv": 10,
+    "banner": "build/banner/house2",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 4,
+    "min_lv": 11,
+    "max_lv": 13,
+    "banner": "build/banner/house3",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 5,
+    "min_lv": 14,
+    "max_lv": 28,
+    "banner": "build/banner/house4",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 6,
+    "min_lv": 29,
+    "max_lv": 55,
+    "banner": "build/banner/house5",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 7,
+    "min_lv": 56,
+    "max_lv": 3250,
+    "banner": "build/banner/house6",
+    "build_banner": "build/buildBanner/house",
+    "age": 0,
+    "show_lv": 56
+  },
+  {
+    "tid": 8,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/city1",
+    "build_banner": "build/buildBanner/city",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 9,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/city2",
+    "build_banner": "build/buildBanner/city",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 10,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/city3",
+    "build_banner": "build/buildBanner/city",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 11,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/city4",
+    "build_banner": "build/buildBanner/city",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 12,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/city5",
+    "build_banner": "build/buildBanner/city",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 13,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/town1",
+    "build_banner": "build/buildBanner/town",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 14,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/town2",
+    "build_banner": "build/buildBanner/town",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 15,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/town3",
+    "build_banner": "build/buildBanner/town",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 16,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/town4",
+    "build_banner": "build/buildBanner/town",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 17,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/town5",
+    "build_banner": "build/buildBanner/town",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 18,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/capital1",
+    "build_banner": "build/buildBanner/capital",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 19,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/capital2",
+    "build_banner": "build/buildBanner/capital",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 20,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/capital3",
+    "build_banner": "build/buildBanner/capital",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 21,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/capital4",
+    "build_banner": "build/buildBanner/capital",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 22,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/capital5",
+    "build_banner": "build/buildBanner/capital",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 23,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/palace1",
+    "build_banner": "build/buildBanner/palace",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 24,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/palace2",
+    "build_banner": "build/buildBanner/palace",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 25,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/palace3",
+    "build_banner": "build/buildBanner/palace",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 26,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/palace4",
+    "build_banner": "build/buildBanner/palace",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 27,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/palace5",
+    "build_banner": "build/buildBanner/palace",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 28,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/farm1",
+    "build_banner": "build/buildBanner/farm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 29,
+    "min_lv": 5,
+    "max_lv": 8,
+    "banner": "build/banner/farm2",
+    "build_banner": "build/buildBanner/farm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 30,
+    "min_lv": 9,
+    "max_lv": 13,
+    "banner": "build/banner/farm3",
+    "build_banner": "build/buildBanner/farm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 31,
+    "min_lv": 14,
+    "max_lv": 17,
+    "banner": "build/banner/farm4",
+    "build_banner": "build/buildBanner/farm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 32,
+    "min_lv": 18,
+    "max_lv": 21,
+    "banner": "build/banner/farm5",
+    "build_banner": "build/buildBanner/farm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 33,
+    "min_lv": 22,
+    "max_lv": 3250,
+    "banner": "build/banner/farm6",
+    "build_banner": "build/buildBanner/farm",
+    "age": 0,
+    "show_lv": 22
+  },
+  {
+    "tid": 34,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/forest1",
+    "build_banner": "build/buildBanner/forest",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 35,
+    "min_lv": 5,
+    "max_lv": 8,
+    "banner": "build/banner/forest2",
+    "build_banner": "build/buildBanner/forest",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 36,
+    "min_lv": 9,
+    "max_lv": 13,
+    "banner": "build/banner/forest3",
+    "build_banner": "build/buildBanner/forest",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 37,
+    "min_lv": 14,
+    "max_lv": 17,
+    "banner": "build/banner/forest4",
+    "build_banner": "build/buildBanner/forest",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 38,
+    "min_lv": 18,
+    "max_lv": 21,
+    "banner": "build/banner/forest5",
+    "build_banner": "build/buildBanner/forest",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 39,
+    "min_lv": 22,
+    "max_lv": 3250,
+    "banner": "build/banner/forest6",
+    "build_banner": "build/buildBanner/forest",
+    "age": 0,
+    "show_lv": 22
+  },
+  {
+    "tid": 40,
+    "min_lv": 1,
+    "max_lv": 6,
+    "banner": "build/banner/quarry1",
+    "build_banner": "build/buildBanner/quarry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 41,
+    "min_lv": 7,
+    "max_lv": 13,
+    "banner": "build/banner/quarry2",
+    "build_banner": "build/buildBanner/quarry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 42,
+    "min_lv": 14,
+    "max_lv": 17,
+    "banner": "build/banner/quarry3",
+    "build_banner": "build/buildBanner/quarry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 43,
+    "min_lv": 18,
+    "max_lv": 21,
+    "banner": "build/banner/quarry4",
+    "build_banner": "build/buildBanner/quarry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 44,
+    "min_lv": 22,
+    "max_lv": 25,
+    "banner": "build/banner/quarry5",
+    "build_banner": "build/buildBanner/quarry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 45,
+    "min_lv": 26,
+    "max_lv": 3250,
+    "banner": "build/banner/quarry6",
+    "build_banner": "build/buildBanner/quarry",
+    "age": 0,
+    "show_lv": 26
+  },
+  {
+    "tid": 46,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/copper1",
+    "build_banner": "build/buildBanner/copper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 47,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/copper2",
+    "build_banner": "build/buildBanner/copper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 48,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/copper3",
+    "build_banner": "build/buildBanner/copper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 49,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/copper4",
+    "build_banner": "build/buildBanner/copper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 50,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/copper5",
+    "build_banner": "build/buildBanner/copper",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 51,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/distillery1",
+    "build_banner": "build/buildBanner/distillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 52,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/distillery2",
+    "build_banner": "build/buildBanner/distillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 53,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/distillery3",
+    "build_banner": "build/buildBanner/distillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 54,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/distillery4",
+    "build_banner": "build/buildBanner/distillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 55,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/distillery5",
+    "build_banner": "build/buildBanner/distillery",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 56,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/iron1",
+    "build_banner": "build/buildBanner/iron",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 57,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/iron2",
+    "build_banner": "build/buildBanner/iron",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 58,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/iron3",
+    "build_banner": "build/buildBanner/iron",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 59,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/iron4",
+    "build_banner": "build/buildBanner/iron",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 60,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/iron5",
+    "build_banner": "build/buildBanner/iron",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 61,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/pasture1",
+    "build_banner": "build/buildBanner/pasture",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 62,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/pasture2",
+    "build_banner": "build/buildBanner/pasture",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 63,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/pasture3",
+    "build_banner": "build/buildBanner/pasture",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 64,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/pasture4",
+    "build_banner": "build/buildBanner/pasture",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 65,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/pasture5",
+    "build_banner": "build/buildBanner/pasture",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 66,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/silk1",
+    "build_banner": "build/buildBanner/silk",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 67,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/silk2",
+    "build_banner": "build/buildBanner/silk",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 68,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/silk3",
+    "build_banner": "build/buildBanner/silk",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 69,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/silk4",
+    "build_banner": "build/buildBanner/silk",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 70,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/silk5",
+    "build_banner": "build/buildBanner/silk",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 71,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/paper1",
+    "build_banner": "build/buildBanner/paper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 72,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/paper2",
+    "build_banner": "build/buildBanner/paper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 73,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/paper3",
+    "build_banner": "build/buildBanner/paper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 74,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/paper4",
+    "build_banner": "build/buildBanner/paper",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 75,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/paper5",
+    "build_banner": "build/buildBanner/paper",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 76,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/porcelain1",
+    "build_banner": "build/buildBanner/porcelain",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 77,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/porcelain2",
+    "build_banner": "build/buildBanner/porcelain",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 78,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/porcelain3",
+    "build_banner": "build/buildBanner/porcelain",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 79,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/porcelain4",
+    "build_banner": "build/buildBanner/porcelain",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 80,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/porcelain5",
+    "build_banner": "build/buildBanner/porcelain",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 81,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/sand1",
+    "build_banner": "build/buildBanner/sand",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 82,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/sand2",
+    "build_banner": "build/buildBanner/sand",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 83,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/sand3",
+    "build_banner": "build/buildBanner/sand",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 84,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/sand4",
+    "build_banner": "build/buildBanner/sand",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 85,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/sand5",
+    "build_banner": "build/buildBanner/sand",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 86,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/tea1",
+    "build_banner": "build/buildBanner/tea",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 87,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/tea2",
+    "build_banner": "build/buildBanner/tea",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 88,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/tea3",
+    "build_banner": "build/buildBanner/tea",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 89,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/tea4",
+    "build_banner": "build/buildBanner/tea",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 90,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/tea5",
+    "build_banner": "build/buildBanner/tea",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 91,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/barrack1",
+    "build_banner": "build/buildBanner/barrack",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 92,
+    "min_lv": 5,
+    "max_lv": 8,
+    "banner": "build/banner/barrack2",
+    "build_banner": "build/buildBanner/barrack",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 93,
+    "min_lv": 9,
+    "max_lv": 13,
+    "banner": "build/banner/barrack3",
+    "build_banner": "build/buildBanner/barrack",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 94,
+    "min_lv": 14,
+    "max_lv": 17,
+    "banner": "build/banner/barrack4",
+    "build_banner": "build/buildBanner/barrack",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 95,
+    "min_lv": 18,
+    "max_lv": 21,
+    "banner": "build/banner/barrack5",
+    "build_banner": "build/buildBanner/barrack",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 96,
+    "min_lv": 22,
+    "max_lv": 3250,
+    "banner": "build/banner/barrack6",
+    "build_banner": "build/buildBanner/barrack",
+    "age": 0,
+    "show_lv": 22
+  },
+  {
+    "tid": 97,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/bowman1",
+    "build_banner": "build/buildBanner/bowman",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 98,
+    "min_lv": 5,
+    "max_lv": 8,
+    "banner": "build/banner/bowman2",
+    "build_banner": "build/buildBanner/bowman",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 99,
+    "min_lv": 9,
+    "max_lv": 13,
+    "banner": "build/banner/bowman3",
+    "build_banner": "build/buildBanner/bowman",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 100,
+    "min_lv": 14,
+    "max_lv": 17,
+    "banner": "build/banner/bowman4",
+    "build_banner": "build/buildBanner/bowman",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 101,
+    "min_lv": 18,
+    "max_lv": 21,
+    "banner": "build/banner/bowman5",
+    "build_banner": "build/buildBanner/bowman",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 102,
+    "min_lv": 22,
+    "max_lv": 3250,
+    "banner": "build/banner/bowman6",
+    "build_banner": "build/buildBanner/bowman",
+    "age": 0,
+    "show_lv": 22
+  },
+  {
+    "tid": 103,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/hypaspist1",
+    "build_banner": "build/buildBanner/hypaspist",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 104,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/hypaspist2",
+    "build_banner": "build/buildBanner/hypaspist",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 105,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/hypaspist3",
+    "build_banner": "build/buildBanner/hypaspist",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 106,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/hypaspist4",
+    "build_banner": "build/buildBanner/hypaspist",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 107,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/hypaspist5",
+    "build_banner": "build/buildBanner/hypaspist",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 108,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/cavalry1",
+    "build_banner": "build/buildBanner/cavalry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 109,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/cavalry2",
+    "build_banner": "build/buildBanner/cavalry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 110,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/cavalry3",
+    "build_banner": "build/buildBanner/cavalry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 111,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/cavalry4",
+    "build_banner": "build/buildBanner/cavalry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 112,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/cavalry5",
+    "build_banner": "build/buildBanner/cavalry",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 113,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/musket1",
+    "build_banner": "build/buildBanner/musket",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 114,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/musket2",
+    "build_banner": "build/buildBanner/musket",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 115,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/musket3",
+    "build_banner": "build/buildBanner/musket",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 116,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/musket4",
+    "build_banner": "build/buildBanner/musket",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 117,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/musket5",
+    "build_banner": "build/buildBanner/musket",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 118,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/modao1",
+    "build_banner": "build/buildBanner/modao",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 119,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/modao2",
+    "build_banner": "build/buildBanner/modao",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 120,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/modao3",
+    "build_banner": "build/buildBanner/modao",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 121,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/modao4",
+    "build_banner": "build/buildBanner/modao",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 122,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/modao5",
+    "build_banner": "build/buildBanner/modao",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 123,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/paladin1",
+    "build_banner": "build/buildBanner/paladin",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 124,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/paladin2",
+    "build_banner": "build/buildBanner/paladin",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 125,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/paladin3",
+    "build_banner": "build/buildBanner/paladin",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 126,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/paladin4",
+    "build_banner": "build/buildBanner/paladin",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 127,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/paladin5",
+    "build_banner": "build/buildBanner/paladin",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 128,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/armor1",
+    "build_banner": "build/buildBanner/armor",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 129,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/armor2",
+    "build_banner": "build/buildBanner/armor",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 130,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/armor3",
+    "build_banner": "build/buildBanner/armor",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 131,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/armor4",
+    "build_banner": "build/buildBanner/armor",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 132,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/armor5",
+    "build_banner": "build/buildBanner/armor",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 133,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/tulou1",
+    "build_banner": "build/buildBanner/tulou",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 134,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/tulou2",
+    "build_banner": "build/buildBanner/tulou",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 135,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/tulou3",
+    "build_banner": "build/buildBanner/tulou",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 136,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/tulou4",
+    "build_banner": "build/buildBanner/tulou",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 137,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/tulou5",
+    "build_banner": "build/buildBanner/tulou",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 138,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/steelmaking1",
+    "build_banner": "build/buildBanner/steelmaking",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 139,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/steelmaking2",
+    "build_banner": "build/buildBanner/steelmaking",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 140,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/steelmaking3",
+    "build_banner": "build/buildBanner/steelmaking",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 141,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/steelmaking4",
+    "build_banner": "build/buildBanner/steelmaking",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 142,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/steelmaking5",
+    "build_banner": "build/buildBanner/steelmaking",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 143,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/firearm1",
+    "build_banner": "build/buildBanner/firearm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 144,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/firearm2",
+    "build_banner": "build/buildBanner/firearm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 145,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/firearm3",
+    "build_banner": "build/buildBanner/firearm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 146,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/firearm4",
+    "build_banner": "build/buildBanner/firearm",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 147,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/firearm5",
+    "build_banner": "build/buildBanner/firearm",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 148,
+    "min_lv": 1,
+    "max_lv": 3250,
+    "banner": "build/banner/lingdimatou1",
+    "build_banner": "build/buildBanner/lingdimatou1",
+    "age": 0,
+    "show_lv": 1
+  },
+  {
+    "tid": 149,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/arcade1",
+    "build_banner": "build/buildBanner/arcade",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 150,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/arcade2",
+    "build_banner": "build/buildBanner/arcade",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 151,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/arcade3",
+    "build_banner": "build/buildBanner/arcade",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 152,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/arcade4",
+    "build_banner": "build/buildBanner/arcade",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 153,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/arcade5",
+    "build_banner": "build/buildBanner/arcade",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 154,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/coal1",
+    "build_banner": "build/buildBanner/coal",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 155,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/coal2",
+    "build_banner": "build/buildBanner/coal",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 156,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/coal3",
+    "build_banner": "build/buildBanner/coal",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 157,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/coal4",
+    "build_banner": "build/buildBanner/coal",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 158,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/coal5",
+    "build_banner": "build/buildBanner/coal",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 159,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/glass1",
+    "build_banner": "build/buildBanner/glass",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 160,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/glass2",
+    "build_banner": "build/buildBanner/glass",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 161,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/glass3",
+    "build_banner": "build/buildBanner/glass",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 162,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/glass4",
+    "build_banner": "build/buildBanner/glass",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 163,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/glass5",
+    "build_banner": "build/buildBanner/glass",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 164,
+    "min_lv": 1,
+    "max_lv": 1,
+    "banner": "build/banner/opinion",
+    "build_banner": "build/buildBanner/opinion",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 165,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/block1",
+    "build_banner": "build/buildBanner/block",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 166,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/block2",
+    "build_banner": "build/buildBanner/block",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 167,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/block3",
+    "build_banner": "build/buildBanner/block",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 168,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/block4",
+    "build_banner": "build/buildBanner/block",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 169,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/block5",
+    "build_banner": "build/buildBanner/block",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 170,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/concrete1",
+    "build_banner": "build/buildBanner/concrete",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 171,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/concrete2",
+    "build_banner": "build/buildBanner/concrete",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 172,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/concrete3",
+    "build_banner": "build/buildBanner/concrete",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 173,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/concrete4",
+    "build_banner": "build/buildBanner/concrete",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 174,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/concrete5",
+    "build_banner": "build/buildBanner/concrete",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 175,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/cocoa1",
+    "build_banner": "build/buildBanner/cocoa",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 176,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/cocoa2",
+    "build_banner": "build/buildBanner/cocoa",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 177,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/cocoa3",
+    "build_banner": "build/buildBanner/cocoa",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 178,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/cocoa4",
+    "build_banner": "build/buildBanner/cocoa",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 179,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/cocoa5",
+    "build_banner": "build/buildBanner/cocoa",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 180,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/apartment1",
+    "build_banner": "build/buildBanner/apartment",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 181,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/apartment2",
+    "build_banner": "build/buildBanner/apartment",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 182,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/apartment3",
+    "build_banner": "build/buildBanner/apartment",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 183,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/apartment4",
+    "build_banner": "build/buildBanner/apartment",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 184,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/apartment5",
+    "build_banner": "build/buildBanner/apartment",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 185,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/machine1",
+    "build_banner": "build/buildBanner/machine",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 186,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/machine2",
+    "build_banner": "build/buildBanner/machine",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 187,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/machine3",
+    "build_banner": "build/buildBanner/machine",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 188,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/machine4",
+    "build_banner": "build/buildBanner/machine",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 189,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/machine5",
+    "build_banner": "build/buildBanner/machine",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 190,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/oilfield1",
+    "build_banner": "build/buildBanner/oilfield",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 191,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/oilfield2",
+    "build_banner": "build/buildBanner/oilfield",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 192,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/oilfield3",
+    "build_banner": "build/buildBanner/oilfield",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 193,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/oilfield4",
+    "build_banner": "build/buildBanner/oilfield",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 194,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/oilfield5",
+    "build_banner": "build/buildBanner/oilfield",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 195,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/artillery1",
+    "build_banner": "build/buildBanner/artillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 196,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/artillery2",
+    "build_banner": "build/buildBanner/artillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 197,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/artillery3",
+    "build_banner": "build/buildBanner/artillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 198,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/artillery4",
+    "build_banner": "build/buildBanner/artillery",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 199,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/artillery5",
+    "build_banner": "build/buildBanner/artillery",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 200,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/infantry1",
+    "build_banner": "build/buildBanner/infantry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 201,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/infantry2",
+    "build_banner": "build/buildBanner/infantry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 202,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/infantry3",
+    "build_banner": "build/buildBanner/infantry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 203,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/infantry4",
+    "build_banner": "build/buildBanner/infantry",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 204,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/infantry5",
+    "build_banner": "build/buildBanner/infantry",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 205,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/aerodrome1",
+    "build_banner": "build/buildBanner/aerodrome",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 206,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/aerodrome2",
+    "build_banner": "build/buildBanner/aerodrome",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 207,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/aerodrome3",
+    "build_banner": "build/buildBanner/aerodrome",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 208,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/aerodrome4",
+    "build_banner": "build/buildBanner/aerodrome",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 209,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/aerodrome5",
+    "build_banner": "build/buildBanner/aerodrome",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 210,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/chariot1",
+    "build_banner": "build/buildBanner/chariot",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 211,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/chariot2",
+    "build_banner": "build/buildBanner/chariot",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 212,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/chariot3",
+    "build_banner": "build/buildBanner/chariot",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 213,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/chariot4",
+    "build_banner": "build/buildBanner/chariot",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 214,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/chariot5",
+    "build_banner": "build/buildBanner/chariot",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 215,
+    "min_lv": 1,
+    "max_lv": 3250,
+    "banner": "build/banner/electric1",
+    "build_banner": "build/buildBanner/electric1",
+    "age": 0,
+    "show_lv": 1
+  },
+  {
+    "tid": 216,
+    "min_lv": 1,
+    "max_lv": 3250,
+    "banner": "build/banner/electric2",
+    "build_banner": "build/buildBanner/electric2",
+    "age": 0,
+    "show_lv": 1
+  },
+  {
+    "tid": 217,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/motdl1",
+    "build_banner": "build/buildBanner/motdl",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 218,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/motdl2",
+    "build_banner": "build/buildBanner/motdl",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 219,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/motdl3",
+    "build_banner": "build/buildBanner/motdl",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 220,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/motdl4",
+    "build_banner": "build/buildBanner/motdl",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 221,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/motdl5",
+    "build_banner": "build/buildBanner/motdl",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 222,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/jinglc1",
+    "build_banner": "build/buildBanner/jinglc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 223,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/jinglc2",
+    "build_banner": "build/buildBanner/jinglc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 224,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/jinglc3",
+    "build_banner": "build/buildBanner/jinglc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 225,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/jinglc4",
+    "build_banner": "build/buildBanner/jinglc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 226,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/jinglc5",
+    "build_banner": "build/buildBanner/jinglc",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 227,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/hejgc1",
+    "build_banner": "build/buildBanner/hejgc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 228,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/hejgc2",
+    "build_banner": "build/buildBanner/hejgc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 229,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/hejgc3",
+    "build_banner": "build/buildBanner/hejgc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 230,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/hejgc4",
+    "build_banner": "build/buildBanner/hejgc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 231,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/hejgc5",
+    "build_banner": "build/buildBanner/hejgc",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 232,
+    "min_lv": 1,
+    "max_lv": 3250,
+    "banner": "build/banner/electric3",
+    "build_banner": "build/buildBanner/electric3",
+    "age": 0,
+    "show_lv": 1
+  },
+  {
+    "tid": 233,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/dianzc1",
+    "build_banner": "build/buildBanner/dianzc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 234,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/dianzc2",
+    "build_banner": "build/buildBanner/dianzc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 235,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/dianzc3",
+    "build_banner": "build/buildBanner/dianzc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 236,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/dianzc4",
+    "build_banner": "build/buildBanner/dianzc",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 237,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/dianzc5",
+    "build_banner": "build/buildBanner/dianzc",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 238,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/ruanjy1",
+    "build_banner": "build/buildBanner/ruanjy",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 239,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/ruanjy2",
+    "build_banner": "build/buildBanner/ruanjy",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 240,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/ruanjy3",
+    "build_banner": "build/buildBanner/ruanjy",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 241,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/ruanjy4",
+    "build_banner": "build/buildBanner/ruanjy",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 242,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/ruanjy5",
+    "build_banner": "build/buildBanner/ruanjy",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 243,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/haijbs1",
+    "build_banner": "build/buildBanner/haijbs",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 244,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/haijbs2",
+    "build_banner": "build/buildBanner/haijbs",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 245,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/haijbs3",
+    "build_banner": "build/buildBanner/haijbs",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 246,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/haijbs4",
+    "build_banner": "build/buildBanner/haijbs",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 247,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/haijbs5",
+    "build_banner": "build/buildBanner/haijbs",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 248,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/suanlzx1",
+    "build_banner": "build/buildBanner/suanlzx",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 249,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/suanlzx2",
+    "build_banner": "build/buildBanner/suanlzx",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 250,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/suanlzx3",
+    "build_banner": "build/buildBanner/suanlzx",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 251,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/suanlzx4",
+    "build_banner": "build/buildBanner/suanlzx",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 252,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/suanlzx5",
+    "build_banner": "build/buildBanner/suanlzx",
+    "age": 0,
+    "show_lv": 23
+  },
+  {
+    "tid": 253,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/zhihds1",
+    "build_banner": "build/buildBanner/zhihds",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 254,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/zhihds2",
+    "build_banner": "build/buildBanner/zhihds",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 255,
+    "min_lv": 10,
+    "max_lv": 15,
+    "banner": "build/banner/zhihds3",
+    "build_banner": "build/buildBanner/zhihds",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 256,
+    "min_lv": 16,
+    "max_lv": 22,
+    "banner": "build/banner/zhihds4",
+    "build_banner": "build/buildBanner/zhihds",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 257,
+    "min_lv": 23,
+    "max_lv": 3250,
+    "banner": "build/banner/zhihds5",
+    "build_banner": "build/buildBanner/zhihds",
+    "age": 0,
+    "show_lv": 23
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "tid": 1,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "max_lv": 100,
+    "cost": 110210,
+    "cost_count": 7211,
+    "skills": [
+      201001
+    ],
+    "show_title": "5634",
+    "show_name": "5635",
+    "god_details": "5636",
+    "skill_name": "5637",
+    "real_god": 1,
+    "rate_sort": 1,
+    "act_rank": 601,
+    "act_name": "5638",
+    "act_tips": "5639",
+    "title_color": "e9e1d9",
+    "act_tips2": "5640",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 2,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "max_lv": 100,
+    "cost": 110211,
+    "cost_count": 7211,
+    "skills": [
+      201002
+    ],
+    "show_title": "5642",
+    "show_name": "5643",
+    "god_details": "5644",
+    "skill_name": "5645",
+    "real_god": 1,
+    "rate_sort": 2,
+    "act_rank": 602,
+    "act_name": "5646",
+    "act_tips": "5647",
+    "title_color": "e9e1d9",
+    "act_tips2": "5648",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 3,
+    "unlock_con": [
+      96,
+      [
+        803
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110212,
+    "cost_count": 7211,
+    "skills": [
+      201003
+    ],
+    "show_title": "5649",
+    "show_name": "5650",
+    "god_details": "5651",
+    "skill_name": "5652",
+    "real_god": 1,
+    "rate_sort": 3,
+    "act_rank": 603,
+    "act_name": "5653",
+    "act_tips": "5654",
+    "title_color": "e9e1d9",
+    "act_tips2": "5655",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 4,
+    "unlock_con": [
+      96,
+      [
+        806
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110214,
+    "cost_count": 7211,
+    "skills": [
+      201005
+    ],
+    "show_title": "5656",
+    "show_name": "5657",
+    "god_details": "5658",
+    "skill_name": "5659",
+    "real_god": 1,
+    "rate_sort": 4,
+    "act_rank": 604,
+    "act_name": "5660",
+    "act_tips": "5661",
+    "title_color": "e9e1d9",
+    "act_tips2": "5662",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 5,
+    "unlock_con": [
+      96,
+      [
+        804
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110213,
+    "cost_count": 7211,
+    "skills": [
+      201004
+    ],
+    "show_title": "5663",
+    "show_name": "5664",
+    "god_details": "5665",
+    "skill_name": "5666",
+    "real_god": 1,
+    "rate_sort": 5,
+    "act_rank": 605,
+    "act_name": "5667",
+    "act_tips": "5668",
+    "title_color": "e9e1d9",
+    "act_tips2": "5669",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 6,
+    "unlock_con": [
+      96,
+      [
+        802
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110215,
+    "cost_count": 7211,
+    "skills": [
+      201006
+    ],
+    "show_title": "5670",
+    "show_name": "5671",
+    "god_details": "5672",
+    "skill_name": "5673",
+    "real_god": 1,
+    "rate_sort": 9,
+    "act_rank": 606,
+    "act_name": "5674",
+    "act_tips": "5675",
+    "title_color": "e9e1d9",
+    "act_tips2": "5676",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 7,
+    "unlock_con": [
+      96,
+      [
+        805
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110216,
+    "cost_count": 7211,
+    "skills": [
+      201007
+    ],
+    "show_title": "5677",
+    "show_name": "5678",
+    "god_details": "5679",
+    "skill_name": "5680",
+    "real_god": 1,
+    "rate_sort": 8,
+    "act_rank": 607,
+    "act_name": "5681",
+    "act_tips": "5682",
+    "title_color": "e9e1d9",
+    "act_tips2": "5683",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 8,
+    "unlock_con": [
+      96,
+      [
+        807
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110217,
+    "cost_count": 7211,
+    "skills": [
+      201008
+    ],
+    "show_title": "5684",
+    "show_name": "5685",
+    "god_details": "5686",
+    "skill_name": "5687",
+    "real_god": 1,
+    "rate_sort": 6,
+    "act_rank": 608,
+    "act_name": "5688",
+    "act_tips": "5689",
+    "title_color": "e9e1d9",
+    "act_tips2": "5690",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 9,
+    "unlock_con": [
+      96,
+      [
+        808
+      ]
+    ],
+    "max_lv": 100,
+    "cost": 110218,
+    "cost_count": 7211,
+    "skills": [
+      201009
+    ],
+    "show_title": "5691",
+    "show_name": "5692",
+    "god_details": "5693",
+    "skill_name": "5694",
+    "real_god": 1,
+    "rate_sort": 7,
+    "act_rank": 609,
+    "act_name": "5695",
+    "act_tips": "5696",
+    "title_color": "e9e1d9",
+    "act_tips2": "5697",
+    "act_tips3": "5641"
+  },
+  {
+    "tid": 10,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "max_lv": 0,
+    "cost": 0,
+    "cost_count": 0,
+    "skills": [],
+    "show_title": "0",
+    "show_name": "0",
+    "god_details": "0",
+    "skill_name": "0",
+    "real_god": 0,
+    "rate_sort": 0,
+    "act_rank": 0,
+    "act_name": "0",
+    "act_tips": "0",
+    "title_color": "",
+    "act_tips2": "0",
+    "act_tips3": "0"
+  },
+  {
+    "tid": 11,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "max_lv": 0,
+    "cost": 0,
+    "cost_count": 0,
+    "skills": [],
+    "show_title": "0",
+    "show_name": "0",
+    "god_details": "0",
+    "skill_name": "0",
+    "real_god": 0,
+    "rate_sort": 0,
+    "act_rank": 0,
+    "act_name": "0",
+    "act_tips": "0",
+    "title_color": "",
+    "act_tips2": "0",
+    "act_tips3": "0"
+  },
+  {
+    "tid": 12,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "max_lv": 0,
+    "cost": 0,
+    "cost_count": 0,
+    "skills": [],
+    "show_title": "0",
+    "show_name": "0",
+    "god_details": "0",
+    "skill_name": "0",
+    "real_god": 0,
+    "rate_sort": 0,
+    "act_rank": 0,
+    "act_name": "0",
+    "act_tips": "0",
+    "title_color": "",
+    "act_tips2": "0",
+    "act_tips3": "0"
+  }
+]

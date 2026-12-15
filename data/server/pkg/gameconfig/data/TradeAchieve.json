@@ -1,0 +1,107 @@
+[
+  {
+    "tid": 1,
+    "build": 4,
+    "unlock_type": 18,
+    "unlock_cons": [
+      18,
+      [
+        4
+      ]
+    ],
+    "award_item": [
+      101000,
+      110021
+    ],
+    "award_count": [
+      50,
+      5
+    ],
+    "show_name": "37249",
+    "distance": 3000
+  },
+  {
+    "tid": 2,
+    "build": 8,
+    "unlock_type": 18,
+    "unlock_cons": [
+      18,
+      [
+        5
+      ]
+    ],
+    "award_item": [
+      101000,
+      110021
+    ],
+    "award_count": [
+      50,
+      5
+    ],
+    "show_name": "37250",
+    "distance": 4500
+  },
+  {
+    "tid": 3,
+    "build": 12,
+    "unlock_type": 18,
+    "unlock_cons": [
+      18,
+      [
+        8
+      ]
+    ],
+    "award_item": [
+      101000,
+      110021
+    ],
+    "award_count": [
+      50,
+      5
+    ],
+    "show_name": "37251",
+    "distance": 9350
+  },
+  {
+    "tid": 4,
+    "build": 16,
+    "unlock_type": 18,
+    "unlock_cons": [
+      18,
+      [
+        9
+      ]
+    ],
+    "award_item": [
+      101000,
+      110021
+    ],
+    "award_count": [
+      50,
+      5
+    ],
+    "show_name": "37252",
+    "distance": 11600
+  },
+  {
+    "tid": 5,
+    "build": 22,
+    "unlock_type": 18,
+    "unlock_cons": [
+      18,
+      [
+        12
+      ]
+    ],
+    "award_item": [
+      101000,
+      110021
+    ],
+    "award_count": [
+      50,
+      5
+    ],
+    "show_name": "37253",
+    "distance": 24500
+  }
+]

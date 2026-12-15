@@ -1,0 +1,147 @@
+[
+  {
+    "tid": 166001,
+    "skel": "assistantFigure/skel/bing_chuan_ji_yi",
+    "type": 0,
+    "skills": [],
+    "need": 1,
+    "param": 1,
+    "show_lock_desc": "2785",
+    "show_lock_args": [
+      1
+    ],
+    "get_desc": "0",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  },
+  {
+    "tid": 166002,
+    "skel": "assistantFigure/skel/yao_feng_qing_xia",
+    "type": 1,
+    "skills": [
+      15006,
+      15007,
+      15003
+    ],
+    "need": 0,
+    "param": 0,
+    "show_lock_desc": "2786",
+    "show_lock_args": [],
+    "get_desc": "2787",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  },
+  {
+    "tid": 166003,
+    "skel": "assistantFigure/skel/xiao_lu_tian_xin",
+    "type": 1,
+    "skills": [
+      15008,
+      15009,
+      15002
+    ],
+    "need": 0,
+    "param": 0,
+    "show_lock_desc": "2786",
+    "show_lock_args": [],
+    "get_desc": "2788",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  },
+  {
+    "tid": 166004,
+    "skel": "assistantFigure/skel/zao_nuan_chun_xuan",
+    "type": 1,
+    "skills": [
+      15010,
+      15011,
+      15001
+    ],
+    "need": 0,
+    "param": 0,
+    "show_lock_desc": "2786",
+    "show_lock_args": [],
+    "get_desc": "2789",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  },
+  {
+    "tid": 166005,
+    "skel": "assistantFigure/skel/ying_kuang_xin_ya",
+    "type": 1,
+    "skills": [
+      15012,
+      15013,
+      15004
+    ],
+    "need": 0,
+    "param": 0,
+    "show_lock_desc": "2786",
+    "show_lock_args": [],
+    "get_desc": "2790",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  },
+  {
+    "tid": 166006,
+    "skel": "assistantFigure/skel/shui_se_xia_lian",
+    "type": 1,
+    "skills": [
+      15006,
+      15007,
+      15003
+    ],
+    "need": 0,
+    "param": 0,
+    "show_lock_desc": "2786",
+    "show_lock_args": [],
+    "get_desc": "2791",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  },
+  {
+    "tid": 166007,
+    "skel": "assistantFigure/skel/run_wu_wu_sheng",
+    "type": 1,
+    "skills": [
+      15008,
+      15009,
+      15002
+    ],
+    "need": 0,
+    "param": 0,
+    "show_lock_desc": "2786",
+    "show_lock_args": [],
+    "get_desc": "2792",
+    "icon": "",
+    "edge": "",
+    "spine": "",
+    "x": 0,
+    "y": 0,
+    "spine_scale": 1500
+  }
+]

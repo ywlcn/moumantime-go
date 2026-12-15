@@ -1,0 +1,101 @@
+[
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "skels/fight/state/silent",
+    "animation": "idle",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "",
+    "animation": "",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "half_transparent": false
+  },
+  {
+    "effect": "skels/fight/state/void",
+    "animation": "idle",
+    "effect_offset": [
+      50,
+      50
+    ],
+    "half_transparent": true
+  }
+]

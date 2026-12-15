@@ -1,0 +1,190 @@
+package progression
+
+import (
+	"bytes"
+	"encoding/base64"
+	"encoding/json"
+	"fmt"
+	"github.com/gorilla/websocket"
+	"github.com/vmihailenco/msgpack/v5"
+	"net/http"
+	"net/http/httptest"
+	"os"
+	"shiguang/game/message"
+	"shiguang/game/modules/user"
+	"shiguang/gateway"
+	"shiguang/pkg/gameconfig"
+	"shiguang/pkg/gameplay"
+	"shiguang/pkg/storage"
+	"shiguang/proto"
+	"strings"
+	"testing"
+	"time"
+)
+
+func TestJoyLifePVEWebSockets(t *testing.T) {
+	cfg, err := gameconfig.Load("../../../pkg/gameconfig/data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	now := time.Date(2026, 10, 20, 2, 0, 20, 0, time.UTC)
+	e := &gameplay.Engine{Config: cfg, Now: func() time.Time { return now }}
+	var store *storage.Store
+	if config := os.Getenv("SHIGUANG_STORAGE_TEST_CONFIG"); config != "" {
+		store, err = storage.OpenConfig(config)
+	} else {
+		store, err = storage.New(t.TempDir())
+	}
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer store.Close()
+	ctx := &message.Context{Store: store, Engine: e, Initialize: user.Initial}
+	reg := message.NewRegistry()
+	m := &Module{Context: ctx}
+	prefix := fmt.Sprintf("joy-pve-ws-%d", time.Now().UnixNano())
+	world, account, peer := prefix+"-world", prefix+"-actor", prefix+"-peer"
+	initial := map[string]func() *storage.Role{account: func() *storage.Role { return user.Initial(account) }, peer: func() *storage.Role { return user.Initial(peer) }}
+	roles, err := store.TransactionMany(initial, func(roles map[string]*storage.Role) error {
+		for _, r := range roles {
+			r.Set(gameplay.Key(2004, 5150), true)
+		}
+		return nil
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	m.registerJoyLifePractice(reg)
+	m.registerJoyLifeEnergy(reg)
+	m.registerJoyLifeEquipment(reg)
+	m.registerJoyLifePVE(reg)
+
+	reg.PollChanges = ctx.PollChanges
+	reg.DrainPushes = ctx.Drain
+	reg.BroadcastResult = ctx.BroadcastResult
+	// Dedicated test ticket route binds only the two pre-created isolated accounts.
+	reg.Register("user", "login", func(s *message.Session, q proto.Request) (message.Result, error) {
+		obj, _ := message.Object(q.Data)
+		account, _ := obj["token"].(string)
+		r := roles[account]
+		if r == nil || account == world {
+			return message.Result{Response: proto.Refuse(q.Sequence, "invalid test ticket")}, nil
+		}
+		s.Account = account
+		s.RoleID = r.ID
+		s.Authenticated = true
+		return message.Result{Response: proto.Response{Sequence: q.Sequence, Data: map[string]any{"id": r.ID}}}, nil
+	})
+	server := httptest.NewServer(&gateway.Gateway{Registry: reg})
+	defer server.Close()
+	write := func(c *websocket.Conn, v any) {
+		t.Helper()
+		raw, err := msgpack.Marshal(v)
+		if err != nil {
+			t.Fatal(err)
+		}
+		c.SetWriteDeadline(time.Now().Add(10 * time.Second))
+		if err = c.WriteMessage(websocket.BinaryMessage, raw); err != nil {
+			t.Fatal(err)
+		}
+	}
+	read := func(c *websocket.Conn) map[string]any {
+		t.Helper()
+		c.SetReadDeadline(time.Now().Add(15 * time.Second))
+		_, raw, err := c.ReadMessage()
+		if err != nil {
+			t.Fatal(err)
+		}
+		d := msgpack.NewDecoder(bytes.NewReader(raw))
+		d.SetMapDecoder(func(d *msgpack.Decoder) (any, error) {
+			n, err := d.DecodeMapLen()
+			if err != nil {
+				return nil, err
+			}
+			m := map[string]any{}
+			for i := 0; i < n; i++ {
+				k, err := d.DecodeInterface()
+				if err != nil {
+					return nil, err
+				}
+				v, err := d.DecodeInterface()
+				if err != nil {
+					return nil, err
+				}
+				m[fmt.Sprint(k)] = v
+			}
+			return m, nil
+		})
+		out := map[string]any{}
+		if err = d.Decode(&out); err != nil {
+			t.Fatal(err)
+		}
+		return out
+	}
+	response := func(c *websocket.Conn, seq int64) map[string]any {
+		t.Helper()
+		for {
+			v := read(c)
+			n, _ := message.Integer(v[""])
+			if n == seq {
+				return v
+			}
+		}
+	}
+	connect := func(account string) *websocket.Conn {
+		t.Helper()
+		c, _, err := websocket.DefaultDialer.Dial(strings.Replace(server.URL, "http", "ws", 1), http.Header{"Origin": []string{server.URL}})
+		if err != nil {
+			t.Fatal(err)
+		}
+		write(c, map[string]any{"": int64(1), "mod": "user", "op": "login", "data": map[string]any{"token": account}})
+		if v := response(c, 1); v["code"] != nil {
+			t.Fatal(v)
+		}
+		return c
+	}
+	a, b := connect(account), connect(peer)
+	defer a.Close()
+	defer b.Close()
+	seq := int64(2)
+	wires := map[string]string{}
+	call := func(c *websocket.Conn, op string, data any, want bool) map[string]any {
+		t.Helper()
+		seq++
+		write(c, map[string]any{"": seq, "mod": "joyLife", "op": op, "data": data})
+		v := response(c, seq)
+		if (v["code"] == nil) != want {
+			t.Fatalf("%s %+v", op, v)
+		}
+		if want {
+			raw, err := msgpack.Marshal(v)
+			if err != nil {
+				t.Fatal(err)
+			}
+			wires[op] = base64.StdEncoding.EncodeToString(raw)
+		}
+		return v
+	}
+	obj := map[string]any{"activityId": 814}
+	call(a, "enterPracticeMenu", obj, true)
+	call(a, "missionEnterFloor", map[string]any{"activityId": 814, "missionId": 10001}, true)
+	grid := map[string]any{"activityId": 814, "missionId": 10001, "x": 1, "y": 3}
+	call(b, "exploreGrid", grid, false)
+	call(a, "exploreGrid", grid, true)
+	call(a, "exploreGrid", grid, false)
+	call(a, "exploreGrid", map[string]any{"activityId": 814, "missionId": 10001, "x": 8, "y": 3}, false)
+	call(a, "leavePracticeMenu", obj, true)
+	c := connect(account)
+	defer c.Close()
+	data := call(c, "getUserDataForEnterActivity", obj, true)
+	list := data["data"].(map[string]any)["userData"].(map[string]any)["missionInfoList"].([]any)
+	if len(list) != 1 || len(list[0].(map[string]any)["hasExploreGridList"].([]any)) != 1 {
+		t.Fatal("reconnect lost mission", list)
+	}
+	if out := os.Getenv("JOY_PVE_WIRE_OUT"); out != "" {
+		raw, _ := json.Marshal(wires)
+		if err = os.WriteFile(out, raw, 0600); err != nil {
+			t.Fatal(err)
+		}
+	}
+}

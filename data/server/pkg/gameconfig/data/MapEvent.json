@@ -1,0 +1,4520 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      1
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 3,
+    "finish_con": [
+      3,
+      [
+        5,
+        100002
+      ]
+    ],
+    "accept_chat": 18,
+    "normal_chat": 19,
+    "normal_jump": null,
+    "finish_chat": 20,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 14,
+    "type": 1,
+    "res": 8,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      4
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      2
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 8,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100002
+    ],
+    "award_count": [
+      50
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      3
+    ],
+    "role": 3,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 9,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100002
+    ],
+    "award_count": [
+      50
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      4
+    ],
+    "role": 3,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 10,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100001
+    ],
+    "award_count": [
+      1000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      5
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 11,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100002
+    ],
+    "award_count": [
+      1000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      6
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 12,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100001
+    ],
+    "award_count": [
+      500
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 7,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      7
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 16,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100002
+    ],
+    "award_count": [
+      100
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 8,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      8
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 13,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100001
+    ],
+    "award_count": [
+      500
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 9,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      9
+    ],
+    "role": 4,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 14,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100001
+    ],
+    "award_count": [
+      2000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 10,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      10
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 15,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100001
+    ],
+    "award_count": [
+      2000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      11
+    ],
+    "role": 5,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 145,
+    "finish_con": [
+      145,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": {
+      "$function": "MapEvent/row-11/normal_jump"
+    },
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 13,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      12
+    ],
+    "role": 5,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 20,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      13
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 4,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 21,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      14
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 5,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 22,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      15
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 6,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 23,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      16
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 1,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 24,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      17
+    ],
+    "role": 8,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 21,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 25,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      18
+    ],
+    "role": 9,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 22,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 26,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      19
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 25,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      30
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 27,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      20
+    ],
+    "role": 3,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 26,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      40
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 28,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      21
+    ],
+    "role": 1,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 23,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      20
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 29,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      22
+    ],
+    "role": 2,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 24,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": true,
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      100
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 30,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      23
+    ],
+    "role": 4,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 17,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 31,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      17
+    ],
+    "role": 4,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 33,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 32,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      24
+    ],
+    "role": 137,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 63,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4011",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 33,
+    "type": 1,
+    "res": 7,
+    "posList": [
+      165
+    ],
+    "role": 154,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 64,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 34,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      52
+    ],
+    "role": 11,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 99,
+    "type": 1,
+    "res": 1,
+    "posList": [
+      25
+    ],
+    "role": 0,
+    "layer": 1,
+    "sortingOrder": 0,
+    "finish_type": 143,
+    "finish_con": [
+      143,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": true,
+    "hide_ui_on_accept": true,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 100,
+    "type": 1,
+    "res": 2,
+    "posList": [
+      26
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 144,
+    "finish_con": [
+      144,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": true,
+    "hide_ui_on_accept": true,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 101,
+    "type": 1,
+    "res": 5,
+    "posList": [
+      160
+    ],
+    "role": 0,
+    "layer": 1,
+    "sortingOrder": 10,
+    "finish_type": 144,
+    "finish_con": [
+      144,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 102,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      159
+    ],
+    "role": 121,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 34,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 103,
+    "type": 1,
+    "res": 6,
+    "posList": [
+      161
+    ],
+    "role": 0,
+    "layer": 1,
+    "sortingOrder": 5,
+    "finish_type": 144,
+    "finish_con": [
+      144,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 104,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      162
+    ],
+    "role": 151,
+    "layer": 1,
+    "sortingOrder": 6,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 35,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      100027
+    ],
+    "award_count": [
+      1000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 105,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      163
+    ],
+    "role": 152,
+    "layer": 1,
+    "sortingOrder": 6,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 36,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      100028
+    ],
+    "award_count": [
+      1000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 106,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      164
+    ],
+    "role": 153,
+    "layer": 1,
+    "sortingOrder": 6,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 37,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      100026
+    ],
+    "award_count": [
+      300
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1001,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 121,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 40,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24624",
+    "show_desc": "24625",
+    "finish_desc": "24626",
+    "mapType": 1
+  },
+  {
+    "tid": 1002,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 114,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 51,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24627",
+    "show_desc": "24628",
+    "finish_desc": "24629",
+    "mapType": 1
+  },
+  {
+    "tid": 1003,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 116,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 52,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24630",
+    "show_desc": "24631",
+    "finish_desc": "24632",
+    "mapType": 1
+  },
+  {
+    "tid": 1004,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 117,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 53,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24633",
+    "show_desc": "24634",
+    "finish_desc": "24635",
+    "mapType": 1
+  },
+  {
+    "tid": 1005,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 113,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 38,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24636",
+    "show_desc": "24637",
+    "finish_desc": "24638",
+    "mapType": 1
+  },
+  {
+    "tid": 1006,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 121,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 54,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24624",
+    "show_desc": "24625",
+    "finish_desc": "24639",
+    "mapType": 1
+  },
+  {
+    "tid": 1101,
+    "type": 4,
+    "res": 4,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 119,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 49,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24640",
+    "show_desc": "24641",
+    "finish_desc": "24642",
+    "mapType": 1
+  },
+  {
+    "tid": 1102,
+    "type": 4,
+    "res": 4,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 118,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 41,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      5
+    ],
+    "show_name": "24643",
+    "show_desc": "24644",
+    "finish_desc": "24645",
+    "mapType": 1
+  },
+  {
+    "tid": 1103,
+    "type": 4,
+    "res": 4,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 119,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 50,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24646",
+    "show_desc": "24647",
+    "finish_desc": "24648",
+    "mapType": 1
+  },
+  {
+    "tid": 1104,
+    "type": 4,
+    "res": 4,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 118,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 42,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      60
+    ],
+    "show_name": "24649",
+    "show_desc": "24650",
+    "finish_desc": "24651",
+    "mapType": 1
+  },
+  {
+    "tid": 1105,
+    "type": 4,
+    "res": 4,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 119,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 48,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24652",
+    "show_desc": "24653",
+    "finish_desc": "24654",
+    "mapType": 1
+  },
+  {
+    "tid": 1201,
+    "type": 5,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 115,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 43,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24655",
+    "show_desc": "24656",
+    "finish_desc": "24657",
+    "mapType": 1
+  },
+  {
+    "tid": 1202,
+    "type": 5,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 120,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 46,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      5
+    ],
+    "show_name": "24658",
+    "show_desc": "24659",
+    "finish_desc": "24660",
+    "mapType": 1
+  },
+  {
+    "tid": 1203,
+    "type": 5,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 115,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 44,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24661",
+    "show_desc": "24662",
+    "finish_desc": "24663",
+    "mapType": 1
+  },
+  {
+    "tid": 1204,
+    "type": 5,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 120,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 47,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      60
+    ],
+    "show_name": "24664",
+    "show_desc": "24665",
+    "finish_desc": "24666",
+    "mapType": 1
+  },
+  {
+    "tid": 1205,
+    "type": 5,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 115,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 45,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24667",
+    "show_desc": "24668",
+    "finish_desc": "24669",
+    "mapType": 1
+  },
+  {
+    "tid": 1301,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 55,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24670",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1302,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 132,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 56,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      5
+    ],
+    "show_name": "24671",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1303,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 133,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 57,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24672",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1304,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 134,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 58,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      5
+    ],
+    "show_name": "24673",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1305,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 135,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 59,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      60
+    ],
+    "show_name": "24674",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1306,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 134,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 60,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      60
+    ],
+    "show_name": "24675",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1307,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 132,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 61,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24676",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1401,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 112,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 39,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24677",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1402,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 136,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 62,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ],
+    "show_name": "24678",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1403,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "role": 7,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      5
+    ],
+    "show_name": "24679",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 1
+  },
+  {
+    "tid": 1404,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      33
+    ],
+    "role": 138,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 65,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 1405,
+    "type": 4,
+    "res": 4,
+    "posList": [
+      34
+    ],
+    "role": 140,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 66,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ],
+    "show_name": "24680",
+    "show_desc": "24681",
+    "finish_desc": "24682",
+    "mapType": 3
+  },
+  {
+    "tid": 1406,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      35
+    ],
+    "role": 139,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 67,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2001,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      36
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 68,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2002,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      37
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 69,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110200
+    ],
+    "award_count": [
+      10
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2003,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      39
+    ],
+    "role": 141,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 70,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110200
+    ],
+    "award_count": [
+      10
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2004,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      42
+    ],
+    "role": 142,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 74,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110200
+    ],
+    "award_count": [
+      10
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2005,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      43
+    ],
+    "role": 143,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 71,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110200
+    ],
+    "award_count": [
+      10
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2101,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      44
+    ],
+    "role": 113,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 75,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2102,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      50
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 76,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2103,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      51
+    ],
+    "role": 113,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 77,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2104,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      36
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 78,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2105,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      36
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 75,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2106,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      36
+    ],
+    "role": 131,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 76,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 3
+  },
+  {
+    "tid": 2151,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      45
+    ],
+    "role": 114,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 79,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24683",
+    "show_desc": "24684",
+    "finish_desc": "24685",
+    "mapType": 3
+  },
+  {
+    "tid": 2152,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      46
+    ],
+    "role": 116,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 80,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24686",
+    "show_desc": "24687",
+    "finish_desc": "24688",
+    "mapType": 3
+  },
+  {
+    "tid": 2153,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      47
+    ],
+    "role": 115,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 81,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24686",
+    "show_desc": "24689",
+    "finish_desc": "24690",
+    "mapType": 3
+  },
+  {
+    "tid": 2154,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      48
+    ],
+    "role": 121,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 82,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24686",
+    "show_desc": "24691",
+    "finish_desc": "24692",
+    "mapType": 3
+  },
+  {
+    "tid": 2155,
+    "type": 3,
+    "res": 3,
+    "posList": [
+      49
+    ],
+    "role": 117,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 83,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "24686",
+    "show_desc": "24693",
+    "finish_desc": "24694",
+    "mapType": 3
+  },
+  {
+    "tid": 2201,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      150
+    ],
+    "role": 8,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 84,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 4
+  },
+  {
+    "tid": 2202,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      151
+    ],
+    "role": 10,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 85,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 4
+  },
+  {
+    "tid": 2203,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      153
+    ],
+    "role": 4,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 87,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 4
+  },
+  {
+    "tid": 2204,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      152
+    ],
+    "role": 10,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 86,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 4
+  },
+  {
+    "tid": 2300,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      166
+    ],
+    "role": 160,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 88,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110247
+    ],
+    "award_count": [
+      3
+    ],
+    "show_name": "24695",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2301,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      167
+    ],
+    "role": 161,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 89,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110247
+    ],
+    "award_count": [
+      3
+    ],
+    "show_name": "24696",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2302,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      168
+    ],
+    "role": 162,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 90,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110247
+    ],
+    "award_count": [
+      3
+    ],
+    "show_name": "24697",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2303,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      169
+    ],
+    "role": 163,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 91,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110247
+    ],
+    "award_count": [
+      3
+    ],
+    "show_name": "24698",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2304,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      170
+    ],
+    "role": 170,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 92,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "24699",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2305,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      171
+    ],
+    "role": 164,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 93,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "24700",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2306,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      172
+    ],
+    "role": 161,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 94,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "24701",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2307,
+    "type": 1,
+    "res": 0,
+    "posList": [
+      173
+    ],
+    "role": 172,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 95,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "24702",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2308,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      174
+    ],
+    "role": 165,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 96,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "4468",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2309,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      175
+    ],
+    "role": 161,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 97,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "4470",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2310,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      176
+    ],
+    "role": 162,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 98,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "4472",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2311,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      177
+    ],
+    "role": 165,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 96,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "4474",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2312,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      178
+    ],
+    "role": 160,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 96,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "4476",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2313,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      179
+    ],
+    "role": 171,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 96,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ],
+    "show_name": "4478",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 5
+  },
+  {
+    "tid": 2400,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2401,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2402,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2403,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2404,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2405,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2406,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2407,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2408,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2409,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2410,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2411,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2412,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2413,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2414,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2500,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4500",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2501,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4502",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2502,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4504",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2503,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4506",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2504,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4508",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2505,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4510",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2506,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4512",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2507,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4514",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2508,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4516",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2509,
+    "type": 2,
+    "res": 0,
+    "posList": [
+      180,
+      181,
+      182
+    ],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "4518",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 7
+  },
+  {
+    "tid": 2600,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2601,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2602,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2603,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2604,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2605,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2606,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2607,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2608,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2609,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2610,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2611,
+    "type": 2,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 0,
+    "normal_chat": 0,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2650,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 101,
+    "normal_chat": 100,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2651,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 103,
+    "normal_chat": 102,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2652,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 105,
+    "normal_chat": 104,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2653,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 107,
+    "normal_chat": 106,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2654,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 109,
+    "normal_chat": 108,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2655,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 111,
+    "normal_chat": 110,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  },
+  {
+    "tid": 2656,
+    "type": 1,
+    "res": 0,
+    "posList": [],
+    "role": 0,
+    "layer": 0,
+    "sortingOrder": 0,
+    "finish_type": 0,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "accept_chat": 113,
+    "normal_chat": 112,
+    "normal_jump": null,
+    "finish_chat": 0,
+    "auto_accept": false,
+    "hide_ui_on_accept": false,
+    "showReward": false,
+    "award_item": [],
+    "award_count": [],
+    "show_name": "0",
+    "show_desc": "0",
+    "finish_desc": "0",
+    "mapType": 0
+  }
+]

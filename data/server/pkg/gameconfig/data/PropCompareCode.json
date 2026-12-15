@@ -1,0 +1,16 @@
+{
+  "Dmg": 1,
+  "Hp": 2,
+  "SoldierMax": 3,
+  "Firepower": 4,
+  "Armour": 5,
+  "FightMorale": 6,
+  "IgnorePloy": 7,
+  "UnignorePloy": 8,
+  "DmgAdd": 9,
+  "DmgDec": 10,
+  "SpecialDmgInc": 11,
+  "SpecialDmgDec": 12,
+  "HealInc": 13,
+  "HealDec": 14
+}

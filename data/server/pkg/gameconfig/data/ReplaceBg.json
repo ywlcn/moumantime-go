@@ -1,0 +1,34 @@
+[
+  {
+    "tid": 1,
+    "staticBg": "fight/replace_bg/static_bg/qinglong_bg",
+    "static_offset": [
+      0,
+      0
+    ],
+    "skel": "fight/replace_bg/qinglong",
+    "ani": "skill2",
+    "skel_offset": [
+      -150,
+      750
+    ],
+    "duration": 3200,
+    "fadeDuration": 250
+  },
+  {
+    "tid": 2,
+    "staticBg": "fight/replace_bg/static_bg/zhuque_bg",
+    "static_offset": [
+      0,
+      0
+    ],
+    "skel": "fight/replace_bg/zhuque",
+    "ani": "skill2",
+    "skel_offset": [
+      -150,
+      750
+    ],
+    "duration": 3200,
+    "fadeDuration": 250
+  }
+]

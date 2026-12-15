@@ -1,0 +1,451 @@
+package progression
+
+import (
+	"bytes"
+	"encoding/json"
+	"fmt"
+	"github.com/gorilla/websocket"
+	"github.com/vmihailenco/msgpack/v5"
+	"net/http"
+	"net/http/httptest"
+	"os"
+	"shiguang/game/message"
+	"shiguang/game/modules/role"
+	"shiguang/game/modules/user"
+	"shiguang/gateway"
+	"shiguang/pkg/gameconfig"
+	"shiguang/pkg/gameplay"
+	"shiguang/pkg/storage"
+	"shiguang/proto"
+	"strings"
+	"sync"
+	"sync/atomic"
+	"testing"
+	"time"
+)
+
+func TestSixCampPeakGuideDualViewWebSockets(t *testing.T) {
+	cfg, err := gameconfig.Load("../../../pkg/gameconfig/data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	var store *storage.Store
+	if p := os.Getenv("SHIGUANG_STORAGE_TEST_CONFIG"); p != "" {
+		store, err = storage.OpenConfig(p)
+	} else {
+		store, err = storage.New(t.TempDir())
+	}
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer store.Close()
+	stamp := time.Now().UnixNano()
+	world := fmt.Sprintf("peak-display-ws-%d-world", stamp)
+	accounts := []string{fmt.Sprintf("peak-display-ws-%d-a", stamp), fmt.Sprintf("peak-display-ws-%d-b", stamp)}
+	ids := map[string]int64{accounts[0]: stamp / 1000, accounts[1]: stamp/1000 + 1}
+	init := func(acc string) *storage.Role {
+		r := user.Initial(acc)
+		r.ID = ids[acc]
+		r.Set(gameplay.Key(2004, 1034), 1)
+		r.Set(gameplay.Key(2021, 1), 101)
+		r.Set(gameplay.Key(55099, 1), 10000)
+		r.Set(gameplay.Key(19147, 1), 777)
+		r.Set(21147, 888)
+		r.Set(gameplay.Key(13005, 101000), 2)
+		r.Set(gameplay.Key(13005, 110193), 20)
+		return r
+	}
+	makers := map[string]func() *storage.Role{world: func() *storage.Role {
+		return &storage.Role{ID: 9000000000611, Account: world, Attributes: map[string]any{}}
+	}}
+	for _, a := range accounts {
+		makers[a] = func() *storage.Role { return init(a) }
+	}
+	_, err = store.TransactionMany(makers, func(rs map[string]*storage.Role) error {
+		u := &gameplay.UnionRegistry{Guilds: map[int64]*gameplay.UnionData{71: {ID: 71, Name: "Peak WS", Leader: ids[accounts[0]], Members: map[int64]gameplay.UnionMember{}}}}
+		for _, a := range accounts {
+			u.Guilds[71].Members[ids[a]] = gameplay.UnionMember{ID: ids[a], Account: a}
+		}
+		raw, e := json.Marshal(u)
+		rs[world].Data = map[string]json.RawMessage{"unions": raw}
+		return e
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	now := time.Date(2026, 10, 23, 12, 0, 0, 0, time.UTC)
+	var clockMS atomic.Int64
+	clockMS.Store(now.UnixMilli())
+	ctx := &message.Context{Store: store, Engine: &gameplay.Engine{Config: cfg, Now: func() time.Time { return time.UnixMilli(clockMS.Load()) }}, Initialize: init}
+	reg := message.NewRegistry()
+	m := &Module{Context: ctx}
+	m.registerSixCampBase(reg, world)
+	m.registerSixCampMilitary(reg, world)
+	m.registerSixCampMovement(reg, world)
+	m.registerSixCampTiles(reg, world)
+	(&role.Module{Context: ctx}).RegisterHandlers(reg)
+	reg.ProjectFrame = ctx.ProjectSixCampFrame
+	reg.PollChanges = ctx.PollChanges
+	reg.DrainPushes = ctx.Drain
+	reg.BroadcastResult = ctx.BroadcastResult
+	reg.Register("user", "login", func(s *message.Session, q proto.Request) (message.Result, error) {
+		o, _ := message.Object(q.Data)
+		a, _ := o["token"].(string)
+		if ids[a] == 0 {
+			return message.Result{Response: proto.Refuse(q.Sequence, "bad login")}, nil
+		}
+		r, e := store.LoadOrCreate(a, makers[a])
+		if e != nil {
+			return message.Result{}, e
+		}
+		s.Account = a
+		s.RoleID = r.ID
+		s.Authenticated = true
+		s.PushAfter = ctx.NotificationCursor()
+		dt, e := r.Snapshot()
+		return message.Result{Response: proto.Response{Sequence: q.Sequence, Data: map[string]any{"dt": dt}}}, e
+	})
+	reg.Register("probe", "all", func(s *message.Session, q proto.Request) (message.Result, error) {
+		r, e := store.LoadOrCreate(s.Account, makers[s.Account])
+		if e != nil {
+			return message.Result{}, e
+		}
+		dt, e := r.Snapshot()
+		p := proto.Push{OpCode: 10230001, Data: map[string]any{"source": "normal"}}
+		return message.Result{BeforeResponse: []proto.Push{p}, Response: proto.Response{Sequence: q.Sequence, Changed: dt}, Pushes: []proto.Push{p, {OpCode: 123456, Data: "marker"}}}, e
+	})
+	var handlers sync.WaitGroup
+	gw := &gateway.Gateway{Registry: reg}
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		handlers.Add(1)
+		defer handlers.Done()
+		gw.ServeHTTP(w, r)
+	}))
+	defer func() { srv.Close(); handlers.Wait() }()
+	decode := func(raw []byte) map[string]any {
+		d := msgpack.NewDecoder(bytes.NewReader(raw))
+		d.SetMapDecoder(func(d *msgpack.Decoder) (any, error) {
+			n, e := d.DecodeMapLen()
+			if e != nil {
+				return nil, e
+			}
+			m := map[string]any{}
+			for i := 0; i < n; i++ {
+				k, e := d.DecodeInterface()
+				if e != nil {
+					return nil, e
+				}
+				v, e := d.DecodeInterface()
+				if e != nil {
+					return nil, e
+				}
+				m[fmt.Sprint(k)] = v
+			}
+			return m, nil
+		})
+		out := map[string]any{}
+		if e := d.Decode(&out); e != nil {
+			t.Fatal(e)
+		}
+		return out
+	}
+	read := func(c *websocket.Conn) map[string]any {
+		c.SetReadDeadline(time.Now().Add(15 * time.Second))
+		_, b, e := c.ReadMessage()
+		if e != nil {
+			t.Fatal(e)
+		}
+		return decode(b)
+	}
+	seq := int64(0)
+	call := func(c *websocket.Conn, mod, op string, data any, want bool) map[string]any {
+		seq++
+		b, _ := msgpack.Marshal(map[string]any{"": seq, "mod": mod, "op": op, "data": data})
+		if e := c.WriteMessage(websocket.BinaryMessage, b); e != nil {
+			t.Fatal(e)
+		}
+		for {
+			out := read(c)
+			n, _ := message.Integer(out[""])
+			if n != seq {
+				continue
+			}
+			if (out["code"] == nil) != want {
+				t.Fatalf("%s: %v", op, out)
+			}
+			return out
+		}
+	}
+	connect := func(a string) *websocket.Conn {
+		c, _, e := websocket.DefaultDialer.Dial(strings.Replace(srv.URL, "http", "ws", 1), http.Header{"Origin": []string{srv.URL}})
+		if e != nil {
+			t.Fatal(e)
+		}
+		call(c, "user", "login", map[string]any{"token": a}, true)
+		return c
+	}
+	normal, peak, peer := connect(accounts[0]), connect(accounts[0]), connect(accounts[1])
+	defer normal.Close()
+	defer peak.Close()
+	defer peer.Close()
+	dtValue := func(out map[string]any, key string) int64 {
+		dt, _ := out["changed"].([]any)
+		for i := 0; i < len(dt); i += 2 {
+			if fmt.Sprint(dt[i]) == key {
+				n, _ := message.Integer(dt[i+1])
+				return n
+			}
+		}
+		return -999
+	}
+	args := map[string]any{"activityId": 815, "floorId": 10000, "groupId": 1}
+	enter := call(peak, "sixCamp", "enter", args, true)
+	if dtValue(enter, "119147") != 0 || dtValue(enter, "26147") != 101 {
+		t.Fatal("peak enter leaked normal", enter)
+	}
+	call(peer, "sixCamp", "enter", args, true)
+	call(peer, "sixCamp", "syncPower", map[string]any{"activityId": 815}, true)
+	call(peak, "sixCamp", "syncPower", map[string]any{"activityId": 815}, true)
+	item := call(peak, "sixCamp", "useCavalryItem", map[string]any{"activityId": 815, "useCount": 10}, true)
+	if dtValue(item, "21147") != 10 {
+		t.Fatal("item reserve", item)
+	}
+	summon := call(peak, "sixCamp", "summon", map[string]any{"activityId": 815, "summonList": []any{map[string]any{"soldierType": 1, "count": 10}}}, true)
+	if dtValue(summon, "119147") != 10 || dtValue(summon, "21147") != 0 {
+		t.Fatal("peak soldier mutation", summon)
+	}
+	call(peak, "sixCamp", "march", map[string]any{"activityId": 815}, false)
+	call(peak, "sixCamp", "summon", map[string]any{"activityId": 812, "summonList": []any{map[string]any{"soldierType": 1, "count": 1}}}, false)
+	call(peak, "role", "updateDt", []any{int64(63147), int64(1)}, false)
+	// Rejected entry and failed login must not switch this connection's view.
+	call(peak, "sixCamp", "enter", map[string]any{"activityId": 812, "floorId": 1, "groupId": 1}, false)
+	call(peak, "user", "login", map[string]any{"token": "bad"}, false)
+	ping := call(peak, "sixCamp", "ping", args, true)
+	if dtValue(ping, "119147") != 10 {
+		t.Fatal("failed request switched view")
+	}
+	heartbeat := func(c *websocket.Conn) map[string]any {
+		if e := c.WriteMessage(websocket.BinaryMessage, []byte{0xa1, 'p'}); e != nil {
+			t.Fatal(e)
+		}
+		for {
+			out := read(c)
+			if out["t"] != nil {
+				return out
+			}
+		}
+	}
+	ctx.MarkChanged(accounts[0])
+	ctx.MarkChanged(accounts[1])
+	if dtValue(heartbeat(normal), "119147") != 777 || dtValue(heartbeat(peak), "119147") != 10 || dtValue(heartbeat(peer), "119147") != 0 {
+		t.Fatal("heartbeat crossed account/view")
+	}
+	// BeforeResponse, direct pushes, and peer broadcasts all use the same outlet.
+	before := call(peak, "probe", "all", nil, true)
+	if dtValue(before, "119147") != 10 {
+		t.Fatal("direct response projection")
+	}
+	marker := read(peak)
+	if n, _ := message.Integer(marker["opCode"]); n != 123456 {
+		t.Fatal("normal direct push reached peak", marker)
+	}
+	heartbeat(normal)
+	queued := read(normal)
+	if n, _ := message.Integer(queued["opCode"]); n != 10230001 {
+		t.Fatal("normal peer broadcast missing", queued)
+	}
+	read(normal)
+	// Queue a normal map push directly, then prove peak skips it but keeps marker.
+	ctx.Enqueue(accounts[0], proto.Push{OpCode: 10230002, Data: map[string]any{"normal": true}})
+	ctx.Enqueue(accounts[0], proto.Push{OpCode: 123457, Data: "queued marker"})
+	heartbeat(peak)
+	queued = read(peak)
+	if n, _ := message.Integer(queued["opCode"]); n != 123457 {
+		t.Fatal("queued normal push reached peak", queued)
+	}
+	// All persistent normal military keys survive peak operations byte-for-byte.
+	var workers sync.WaitGroup
+	for i := 0; i < 12; i++ {
+		workers.Add(1)
+		go func(i int) {
+			defer workers.Done()
+			c, _, er := websocket.DefaultDialer.Dial(strings.Replace(srv.URL, "http", "ws", 1), http.Header{"Origin": []string{srv.URL}})
+			if er != nil {
+				t.Error(er)
+				return
+			}
+			defer c.Close()
+			steps := []proto.Request{{Sequence: 1, Module: "user", Operation: "login", Data: map[string]any{"token": accounts[i%2]}}, {Sequence: 2, Module: "sixCamp", Operation: "enter", Data: args}, {Sequence: 3, Module: "sixCamp", Operation: "useCavalryItem", Data: map[string]any{"activityId": 815, "useCount": 1}}}
+			for _, q := range steps {
+				b, _ := msgpack.Marshal(map[string]any{"": q.Sequence, "mod": q.Module, "op": q.Operation, "data": q.Data})
+				if er = c.WriteMessage(websocket.BinaryMessage, b); er != nil {
+					t.Error(er)
+					return
+				}
+				out := read(c)
+				if out["code"] != nil {
+					t.Error("concurrent peak item refused", out)
+					return
+				}
+			}
+		}(i)
+	}
+	workers.Wait()
+	persisted, e := store.LoadOrCreate(accounts[0], makers[accounts[0]])
+	if e != nil || gameplay.Get(persisted, gameplay.Key(19147, 1)) != 777 || gameplay.Get(persisted, 21147) != 888 || len(persisted.Data["six-camp:military"]) != 0 {
+		t.Fatal("peak changed normal military", e)
+	}
+	var home int64
+	for i := 0; i < len(summon["changed"].([]any)); i += 2 {
+		dt := summon["changed"].([]any)
+		if fmt.Sprint(dt[i]) == "144147" {
+			home, _ = message.Integer(dt[i+1])
+		}
+	}
+	var target int64
+	from := cfg.Get("SixCampTile", home)
+	for _, tile := range cfg.Tables["SixCampTile"] {
+		dx, dy := tile.N("x")-from.N("x"), tile.N("y")-from.N("y")
+		near := (dy == 0 && (dx == 1 || dx == -1)) || ((dy == 1 || dy == -1) && (dx == 0 || (from.N("y")%2 == 0 && dx == -1) || (from.N("y")%2 != 0 && dx == 1)))
+		if tile.N("mapType") == 2 && tile.N("city") == from.N("city") && near {
+			target = tile.N("tid")
+			break
+		}
+	}
+	if target == 0 {
+		t.Fatal("no neighbour")
+	}
+	moved := call(peak, "sixCamp", "move", map[string]any{"activityId": 815, "soldierType": 1, "pathList": []any{home, target}, "homePathList": []any{}}, true)
+	if dtValue(moved, "137147") != 1 {
+		t.Fatal("moving flag absent", moved)
+	}
+	ctx.Enqueue(accounts[0], proto.Push{OpCode: 123459, Data: "movement fence"})
+	ctx.Enqueue(accounts[1], proto.Push{OpCode: 123459, Data: "movement fence"})
+	drainToFence := func(c *websocket.Conn, want bool) map[string]any {
+		heartbeat(c)
+		found := false
+		var notice map[string]any
+		for {
+			p := read(c)
+			op, _ := message.Integer(p["opCode"])
+			if _, leak := p["SixCampActivityID"]; leak {
+				t.Fatal("internal tag serialized")
+			}
+			if op == 10230002 {
+				if data, ok := p["data"].(map[string]any); ok && data["changeSoldierList"] != nil {
+					found = true
+					notice = p
+				}
+			}
+			if op == 123459 {
+				break
+			}
+		}
+		if found != want {
+			t.Fatal("movement push view mismatch", found, want)
+		}
+		return notice
+	}
+	drainToFence(normal, false)
+	pathNotice := drainToFence(peer, true)
+	speed := call(peak, "sixCamp", "speedUp", map[string]any{"activityId": 815, "soldierType": 1}, true)
+
+	key := ""
+	for i := 0; i < len(speed["changed"].([]any)); i += 2 {
+		k := fmt.Sprint(speed["changed"].([]any)[i])
+		if len(k) > 5 && strings.HasSuffix(k, "13147") {
+			key = k
+		}
+	}
+	if key == "" {
+		t.Fatal("period scoped speed count absent")
+	}
+	if dtValue(speed, key) != 0 {
+		t.Fatal("speed response double increments original count", speed)
+	}
+	accepted := call(peak, "role", "updateDt", []any{key, 1}, true)
+	if dtValue(accepted, key) != 1 {
+		t.Fatal("authority absent", accepted)
+	}
+	stale := call(peak, "role", "updateDt", []any{key, 0}, true)
+	if dtValue(stale, key) != 1 {
+		t.Fatal("stale ack clobbered count", stale)
+	}
+	call(peak, "role", "updateDt", []any{key, 2}, false)
+	call(normal, "role", "updateDt", []any{key, 1}, false)
+	cooldown := dtValue(accepted, "2147")
+	call(peak, "role", "updateDt", []any{int64(2147), cooldown}, true)
+	call(peak, "role", "updateDt", []any{int64(2147), cooldown + 1}, false)
+	clockMS.Add(60000)
+	detail := call(peer, "sixCamp", "getTileDetail", map[string]any{"activityId": 815, "tileTid": home}, true)
+	if len(detail["data"].(map[string]any)["defenderList"].([]any)) != 1 {
+		t.Fatal("peer failed to advance actual arrival", detail)
+	}
+	arrived := call(peak, "sixCamp", "ping", args, true)
+	if dtValue(arrived, "137147") != 0 || dtValue(arrived, "144147") != target {
+		t.Fatal("arrival missing", arrived)
+	}
+	if file := os.Getenv("SIX_PEAK_DISPLAY_WS_FIXTURE"); file != "" {
+		raw, _ := json.Marshal(map[string]any{"ack": accepted, "stale": stale, "displayKey": key, "move": moved["data"], "speed": speed["data"], "notice": pathNotice["data"], "detail": detail["data"], "home": home, "target": target})
+		if e := os.WriteFile(file, raw, 0600); e != nil {
+			t.Fatal(e)
+		}
+	}
+
+	guideKey := int64(81563147)
+	guide := call(peak, "role", "updateDt", []any{guideKey, true}, true)
+	if v, ok := guide["changed"].([]any); !ok || len(v) == 0 {
+		t.Fatal("guide missing projection")
+	}
+	staleGuide := call(peak, "role", "updateDt", []any{guideKey, false}, true)
+	call(peak, "role", "updateDt", []any{guideKey, 2}, false)
+	call(peak, "role", "updateDt", []any{int64(81463147), true}, false)
+	stored, _ := store.LoadOrCreate(accounts[0], makers[accounts[0]])
+	if gameplay.Get(stored, guideKey) != 0 {
+		t.Fatal("guide modified authoritative normal attributes")
+	}
+	if file := os.Getenv("SIX_PEAK_GUIDE_WS_FIXTURE"); file != "" {
+		raw, _ := json.Marshal(map[string]any{"guide": guide, "stale": staleGuide})
+		if er := os.WriteFile(file, raw, 0600); er != nil {
+			t.Fatal(er)
+		}
+	}
+	// Successful login resets the view, and a fresh socket also starts normal.
+	call(peak, "user", "login", map[string]any{"token": accounts[0]}, true)
+	ctx.MarkChanged(accounts[0])
+	if dtValue(heartbeat(peak), "119147") != 777 {
+		t.Fatal("login failed to reset view")
+	}
+	reopened := connect(accounts[0])
+	defer reopened.Close()
+	ctx.MarkChanged(accounts[0])
+	if dtValue(heartbeat(reopened), "119147") != 777 {
+		t.Fatal("new socket retained peak view")
+	}
+	again := call(reopened, "sixCamp", "enter", args, true)
+	if dtValue(again, "119147") != 10 {
+		t.Fatal("peak reentry lost troops")
+	}
+	var shown bool
+	dt := again["changed"].([]any)
+	for i := 0; i < len(dt); i += 2 {
+		if fmt.Sprint(dt[i]) == "81563147" {
+			shown, _ = dt[i+1].(bool)
+		}
+	}
+	if !shown {
+		t.Fatal("guide lost after relogin", again)
+	}
+	// A successful normal base explicitly restores this window's normal data.
+	restored := call(reopened, "sixCamp", "playerBaseData", map[string]any{"activityId": 812}, true)
+	if dtValue(restored, "119147") != 777 {
+		t.Fatal("normal view restore failed", restored)
+	}
+	for _, raw := range enter["data"].(map[string]any)["tileInfoList"].([]any) {
+		row := raw.(map[string]any)
+		tile, _ := message.Integer(row["tileTid"])
+		if dtValue(restored, fmt.Sprint(gameplay.Key(38147, tile))) != 0 {
+			t.Fatal("stale peak tile camp survived normal view restore", tile)
+		}
+	}
+}

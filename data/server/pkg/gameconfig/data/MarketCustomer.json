@@ -1,0 +1,690 @@
+[
+  {
+    "tid": 102046,
+    "effect_tip": "4175",
+    "desc": "25074",
+    "type": 1,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102047,
+    "effect_tip": "4175",
+    "desc": "25075",
+    "type": 2,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102048,
+    "effect_tip": "4175",
+    "desc": "25076",
+    "type": 1,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102050,
+    "effect_tip": "4175",
+    "desc": "25077",
+    "type": 1,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102051,
+    "effect_tip": "4175",
+    "desc": "25078",
+    "type": 3,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102001,
+    "effect_tip": "4175",
+    "desc": "25079",
+    "type": 1,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102002,
+    "effect_tip": "4175",
+    "desc": "25080",
+    "type": 2,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102003,
+    "effect_tip": "4175",
+    "desc": "25081",
+    "type": 2,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102004,
+    "effect_tip": "4175",
+    "desc": "25082",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102011,
+    "effect_tip": "4175",
+    "desc": "25083",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102012,
+    "effect_tip": "4175",
+    "desc": "25084",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102013,
+    "effect_tip": "4175",
+    "desc": "25085",
+    "type": 2,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102016,
+    "effect_tip": "4175",
+    "desc": "25086",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102020,
+    "effect_tip": "4175",
+    "desc": "25087",
+    "type": 1,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102028,
+    "effect_tip": "4175",
+    "desc": "25088",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102039,
+    "effect_tip": "4175",
+    "desc": "25089",
+    "type": 2,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102041,
+    "effect_tip": "4175",
+    "desc": "25090",
+    "type": 1,
+    "value": 10,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102005,
+    "effect_tip": "4175",
+    "desc": "25091",
+    "type": 2,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102006,
+    "effect_tip": "4175",
+    "desc": "25092",
+    "type": 2,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102010,
+    "effect_tip": "4175",
+    "desc": "25093",
+    "type": 1,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102014,
+    "effect_tip": "4175",
+    "desc": "25094",
+    "type": 2,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102015,
+    "effect_tip": "4175",
+    "desc": "25095",
+    "type": 3,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102017,
+    "effect_tip": "4175",
+    "desc": "25096",
+    "type": 1,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102029,
+    "effect_tip": "4175",
+    "desc": "25097",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102030,
+    "effect_tip": "4175",
+    "desc": "25098",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102031,
+    "effect_tip": "4175",
+    "desc": "25099",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102032,
+    "effect_tip": "4175",
+    "desc": "25100",
+    "type": 3,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102033,
+    "effect_tip": "4175",
+    "desc": "25101",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102034,
+    "effect_tip": "4175",
+    "desc": "25102",
+    "type": 2,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102035,
+    "effect_tip": "4175",
+    "desc": "25103",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102036,
+    "effect_tip": "4175",
+    "desc": "25104",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102037,
+    "effect_tip": "4175",
+    "desc": "25105",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102038,
+    "effect_tip": "4175",
+    "desc": "25106",
+    "type": 3,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102042,
+    "effect_tip": "4175",
+    "desc": "25107",
+    "type": 1,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102043,
+    "effect_tip": "4175",
+    "desc": "25108",
+    "type": 1,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102044,
+    "effect_tip": "4175",
+    "desc": "25109",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102053,
+    "effect_tip": "4175",
+    "desc": "25110",
+    "type": 2,
+    "value": 20,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102054,
+    "effect_tip": "4175",
+    "desc": "25111",
+    "type": 2,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102056,
+    "effect_tip": "4175",
+    "desc": "25112",
+    "type": 2,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102055,
+    "effect_tip": "4175",
+    "desc": "25113",
+    "type": 3,
+    "value": 5,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102057,
+    "effect_tip": "4175",
+    "desc": "25114",
+    "type": 1,
+    "value": 5,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102058,
+    "effect_tip": "4175",
+    "desc": "25115",
+    "type": 3,
+    "value": 5,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102059,
+    "effect_tip": "4175",
+    "desc": "25116",
+    "type": 1,
+    "value": 5,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102060,
+    "effect_tip": "4175",
+    "desc": "25117",
+    "type": 3,
+    "value": 5,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102061,
+    "effect_tip": "4175",
+    "desc": "25118",
+    "type": 1,
+    "value": 10,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102062,
+    "effect_tip": "4175",
+    "desc": "25119",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102063,
+    "effect_tip": "4175",
+    "desc": "25120",
+    "type": 1,
+    "value": 10,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102064,
+    "effect_tip": "4175",
+    "desc": "25121",
+    "type": 2,
+    "value": 10,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102065,
+    "effect_tip": "4175",
+    "desc": "25122",
+    "type": 3,
+    "value": 20,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102066,
+    "effect_tip": "4175",
+    "desc": "25123",
+    "type": 1,
+    "value": 20,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102067,
+    "effect_tip": "4175",
+    "desc": "25124",
+    "type": 2,
+    "value": 20,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102068,
+    "effect_tip": "4175",
+    "desc": "25125",
+    "type": 3,
+    "value": 10,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102069,
+    "effect_tip": "4175",
+    "desc": "25126",
+    "type": 3,
+    "value": 20,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102070,
+    "effect_tip": "4175",
+    "desc": "25127",
+    "type": 1,
+    "value": 20,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102071,
+    "effect_tip": "4175",
+    "desc": "25128",
+    "type": 2,
+    "value": 10,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102072,
+    "effect_tip": "4175",
+    "desc": "25129",
+    "type": 3,
+    "value": 20,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102073,
+    "effect_tip": "4175",
+    "desc": "25130",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102074,
+    "effect_tip": "4175",
+    "desc": "25131",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102075,
+    "effect_tip": "4175",
+    "desc": "25132",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102076,
+    "effect_tip": "4175",
+    "desc": "25133",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 5003
+  },
+  {
+    "tid": 102077,
+    "effect_tip": "4175",
+    "desc": "25134",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102078,
+    "effect_tip": "4175",
+    "desc": "25135",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102079,
+    "effect_tip": "4175",
+    "desc": "25136",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102080,
+    "effect_tip": "4175",
+    "desc": "25137",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102081,
+    "effect_tip": "4175",
+    "desc": "25138",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102082,
+    "effect_tip": "4175",
+    "desc": "25139",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102083,
+    "effect_tip": "4175",
+    "desc": "25140",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102084,
+    "effect_tip": "4175",
+    "desc": "25141",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102087,
+    "effect_tip": "4175",
+    "desc": "25142",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102085,
+    "effect_tip": "4175",
+    "desc": "25143",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102086,
+    "effect_tip": "4175",
+    "desc": "25144",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102092,
+    "effect_tip": "4175",
+    "desc": "25145",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102089,
+    "effect_tip": "4175",
+    "desc": "25146",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102088,
+    "effect_tip": "4175",
+    "desc": "25147",
+    "type": 1,
+    "value": 40,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102093,
+    "effect_tip": "4175",
+    "desc": "25148",
+    "type": 2,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102094,
+    "effect_tip": "4175",
+    "desc": "25149",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102095,
+    "effect_tip": "4175",
+    "desc": "25150",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102096,
+    "effect_tip": "4175",
+    "desc": "25151",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102097,
+    "effect_tip": "4175",
+    "desc": "25152",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102098,
+    "effect_tip": "4175",
+    "desc": "25093",
+    "type": 1,
+    "value": 40,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102099,
+    "effect_tip": "4175",
+    "desc": "25153",
+    "type": 3,
+    "value": 40,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102102,
+    "effect_tip": "4175",
+    "desc": "25154",
+    "type": 3,
+    "value": 40,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102100,
+    "effect_tip": "4175",
+    "desc": "25155",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102101,
+    "effect_tip": "4175",
+    "desc": "25156",
+    "type": 3,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102103,
+    "effect_tip": "4175",
+    "desc": "25157",
+    "type": 1,
+    "value": 30,
+    "unlockMod": 0
+  },
+  {
+    "tid": 102104,
+    "effect_tip": "4175",
+    "desc": "25158",
+    "type": 1,
+    "value": 40,
+    "unlockMod": 0
+  }
+]

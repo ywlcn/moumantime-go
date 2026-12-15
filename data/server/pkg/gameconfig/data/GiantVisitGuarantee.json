@@ -1,0 +1,44 @@
+[
+  {
+    "tid": 1,
+    "chapter": 1,
+    "visit_count": 100,
+    "award": 241010,
+    "show_tip": "16782"
+  },
+  {
+    "tid": 2,
+    "chapter": 1,
+    "visit_count": 200,
+    "award": 241010,
+    "show_tip": "16782"
+  },
+  {
+    "tid": 3,
+    "chapter": 1,
+    "visit_count": 300,
+    "award": 241011,
+    "show_tip": "16783"
+  },
+  {
+    "tid": 4,
+    "chapter": 2,
+    "visit_count": 100,
+    "award": 241017,
+    "show_tip": "16782"
+  },
+  {
+    "tid": 5,
+    "chapter": 2,
+    "visit_count": 200,
+    "award": 241017,
+    "show_tip": "16782"
+  },
+  {
+    "tid": 6,
+    "chapter": 2,
+    "visit_count": 300,
+    "award": 241018,
+    "show_tip": "16783"
+  }
+]

@@ -1,0 +1,4900 @@
+[
+  {
+    "tid": 1,
+    "build": 901,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 10
+  },
+  {
+    "tid": 2,
+    "build": 901,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 5000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 100
+  },
+  {
+    "tid": 3,
+    "build": 901,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 50000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 500
+  },
+  {
+    "tid": 4,
+    "build": 901,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 69000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 1000
+  },
+  {
+    "tid": 5,
+    "build": 901,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 380000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 1900
+  },
+  {
+    "tid": 6,
+    "build": 901,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 1000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 4300
+  },
+  {
+    "tid": 7,
+    "build": 901,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 2000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 5900
+  },
+  {
+    "tid": 8,
+    "build": 901,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 5100000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 8500
+  },
+  {
+    "tid": 9,
+    "build": 901,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 7300000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 9000
+  },
+  {
+    "tid": 10,
+    "build": 901,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 13000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 9200
+  },
+  {
+    "tid": 11,
+    "build": 901,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 28000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 10000
+  },
+  {
+    "tid": 12,
+    "build": 901,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 60000000,
+    "con": [
+      202,
+      [
+        140,
+        901
+      ]
+    ],
+    "people_hour": 1440,
+    "add_power": 11000
+  },
+  {
+    "tid": 13,
+    "build": 901,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 120000000,
+    "con": [
+      202,
+      [
+        160,
+        901
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 12000
+  },
+  {
+    "tid": 14,
+    "build": 901,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 220000000,
+    "con": [
+      202,
+      [
+        190,
+        901
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 14000
+  },
+  {
+    "tid": 15,
+    "build": 901,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 410000000,
+    "con": [
+      202,
+      [
+        220,
+        901
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 19000
+  },
+  {
+    "tid": 16,
+    "build": 901,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 730000000,
+    "con": [
+      202,
+      [
+        250,
+        901
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 27000
+  },
+  {
+    "tid": 17,
+    "build": 901,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 1100000000,
+    "con": [
+      202,
+      [
+        280,
+        901
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 36000
+  },
+  {
+    "tid": 18,
+    "build": 901,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 1700000000,
+    "con": [
+      202,
+      [
+        320,
+        901
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 48000
+  },
+  {
+    "tid": 19,
+    "build": 901,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 2500000000,
+    "con": [
+      202,
+      [
+        350,
+        901
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 62000
+  },
+  {
+    "tid": 20,
+    "build": 901,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 3600000000,
+    "con": [
+      202,
+      [
+        390,
+        901
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 80000
+  },
+  {
+    "tid": 21,
+    "build": 901,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 5000000000,
+    "con": [
+      202,
+      [
+        430,
+        901
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 100000
+  },
+  {
+    "tid": 22,
+    "build": 901,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 6600000000,
+    "con": [
+      202,
+      [
+        480,
+        901
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 130000
+  },
+  {
+    "tid": 23,
+    "build": 901,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 9000000000,
+    "con": [
+      202,
+      [
+        520,
+        901
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 160000
+  },
+  {
+    "tid": 24,
+    "build": 901,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 12000000000,
+    "con": [
+      202,
+      [
+        570,
+        901
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 200000
+  },
+  {
+    "tid": 25,
+    "build": 901,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 16000000000,
+    "con": [
+      202,
+      [
+        620,
+        901
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 240000
+  },
+  {
+    "tid": 26,
+    "build": 901,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 21000000000,
+    "con": [
+      202,
+      [
+        670,
+        901
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 300000
+  },
+  {
+    "tid": 27,
+    "build": 901,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 27000000000,
+    "con": [
+      202,
+      [
+        720,
+        901
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 360000
+  },
+  {
+    "tid": 28,
+    "build": 901,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 34000000000,
+    "con": [
+      202,
+      [
+        770,
+        901
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 430000
+  },
+  {
+    "tid": 29,
+    "build": 901,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 43000000000,
+    "con": [
+      202,
+      [
+        830,
+        901
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 510000
+  },
+  {
+    "tid": 30,
+    "build": 901,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 53000000000,
+    "con": [
+      202,
+      [
+        890,
+        901
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 610000
+  },
+  {
+    "tid": 31,
+    "build": 901,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 66000000000,
+    "con": [
+      202,
+      [
+        950,
+        901
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 720000
+  },
+  {
+    "tid": 32,
+    "build": 901,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 84000000000,
+    "con": [
+      202,
+      [
+        1010,
+        901
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 840000
+  },
+  {
+    "tid": 33,
+    "build": 901,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 100000000000,
+    "con": [
+      202,
+      [
+        1080,
+        901
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 980000
+  },
+  {
+    "tid": 34,
+    "build": 901,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 130000000000,
+    "con": [
+      202,
+      [
+        1150,
+        901
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 1100000
+  },
+  {
+    "tid": 35,
+    "build": 901,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 150000000000,
+    "con": [
+      202,
+      [
+        1220,
+        901
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 1300000
+  },
+  {
+    "tid": 36,
+    "build": 901,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 190000000000,
+    "con": [
+      202,
+      [
+        1290,
+        901
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 1500000
+  },
+  {
+    "tid": 37,
+    "build": 901,
+    "lv": 37,
+    "cost_item": 110245,
+    "cost_count": 230000000000,
+    "con": [
+      202,
+      [
+        1360,
+        901
+      ]
+    ],
+    "people_hour": 4440,
+    "add_power": 1700000
+  },
+  {
+    "tid": 38,
+    "build": 901,
+    "lv": 38,
+    "cost_item": 110245,
+    "cost_count": 270000000000,
+    "con": [
+      202,
+      [
+        1430,
+        901
+      ]
+    ],
+    "people_hour": 4560,
+    "add_power": 2000000
+  },
+  {
+    "tid": 39,
+    "build": 901,
+    "lv": 39,
+    "cost_item": 110245,
+    "cost_count": 320000000000,
+    "con": [
+      202,
+      [
+        1510,
+        901
+      ]
+    ],
+    "people_hour": 4680,
+    "add_power": 2300000
+  },
+  {
+    "tid": 40,
+    "build": 901,
+    "lv": 40,
+    "cost_item": 110245,
+    "cost_count": 390000000000,
+    "con": [
+      202,
+      [
+        1590,
+        901
+      ]
+    ],
+    "people_hour": 4800,
+    "add_power": 2600000
+  },
+  {
+    "tid": 41,
+    "build": 901,
+    "lv": 41,
+    "cost_item": 110245,
+    "cost_count": 460000000000,
+    "con": [
+      202,
+      [
+        1670,
+        901
+      ]
+    ],
+    "people_hour": 4920,
+    "add_power": 2900000
+  },
+  {
+    "tid": 42,
+    "build": 901,
+    "lv": 42,
+    "cost_item": 110245,
+    "cost_count": 540000000000,
+    "con": [
+      202,
+      [
+        1750,
+        901
+      ]
+    ],
+    "people_hour": 5040,
+    "add_power": 3300000
+  },
+  {
+    "tid": 43,
+    "build": 901,
+    "lv": 43,
+    "cost_item": 110245,
+    "cost_count": 650000000000,
+    "con": [
+      202,
+      [
+        1840,
+        901
+      ]
+    ],
+    "people_hour": 5160,
+    "add_power": 3700000
+  },
+  {
+    "tid": 44,
+    "build": 901,
+    "lv": 44,
+    "cost_item": 110245,
+    "cost_count": 770000000000,
+    "con": [
+      202,
+      [
+        1930,
+        901
+      ]
+    ],
+    "people_hour": 5280,
+    "add_power": 4100000
+  },
+  {
+    "tid": 45,
+    "build": 901,
+    "lv": 45,
+    "cost_item": 110245,
+    "cost_count": 880000000000,
+    "con": [
+      202,
+      [
+        2020,
+        901
+      ]
+    ],
+    "people_hour": 5400,
+    "add_power": 4600000
+  },
+  {
+    "tid": 46,
+    "build": 901,
+    "lv": 46,
+    "cost_item": 110245,
+    "cost_count": 1000000000000,
+    "con": [
+      202,
+      [
+        2110,
+        901
+      ]
+    ],
+    "people_hour": 5520,
+    "add_power": 5100000
+  },
+  {
+    "tid": 47,
+    "build": 902,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 100
+  },
+  {
+    "tid": 48,
+    "build": 902,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 4000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 500
+  },
+  {
+    "tid": 49,
+    "build": 902,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 9500,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1000
+  },
+  {
+    "tid": 50,
+    "build": 902,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 85000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 1500
+  },
+  {
+    "tid": 51,
+    "build": 902,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 290000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2000
+  },
+  {
+    "tid": 52,
+    "build": 902,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 600000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 2500
+  },
+  {
+    "tid": 53,
+    "build": 902,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 940000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 3000
+  },
+  {
+    "tid": 54,
+    "build": 902,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 1500000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 3500
+  },
+  {
+    "tid": 55,
+    "build": 902,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 3000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 4000
+  },
+  {
+    "tid": 56,
+    "build": 902,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 4700000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 5000
+  },
+  {
+    "tid": 57,
+    "build": 902,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 8800000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 7200
+  },
+  {
+    "tid": 58,
+    "build": 902,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 14000000,
+    "con": [
+      202,
+      [
+        140,
+        902
+      ]
+    ],
+    "people_hour": 1440,
+    "add_power": 11000
+  },
+  {
+    "tid": 59,
+    "build": 902,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 21000000,
+    "con": [
+      202,
+      [
+        160,
+        902
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 16000
+  },
+  {
+    "tid": 60,
+    "build": 902,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 32000000,
+    "con": [
+      202,
+      [
+        190,
+        902
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 24000
+  },
+  {
+    "tid": 61,
+    "build": 902,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 47000000,
+    "con": [
+      202,
+      [
+        220,
+        902
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 34000
+  },
+  {
+    "tid": 62,
+    "build": 902,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 71000000,
+    "con": [
+      202,
+      [
+        250,
+        902
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 47000
+  },
+  {
+    "tid": 63,
+    "build": 902,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 98000000,
+    "con": [
+      202,
+      [
+        280,
+        902
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 63000
+  },
+  {
+    "tid": 64,
+    "build": 902,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 140000000,
+    "con": [
+      202,
+      [
+        320,
+        902
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 86000
+  },
+  {
+    "tid": 65,
+    "build": 902,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 200000000,
+    "con": [
+      202,
+      [
+        350,
+        902
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 110000
+  },
+  {
+    "tid": 66,
+    "build": 902,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 260000000,
+    "con": [
+      202,
+      [
+        390,
+        902
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 150000
+  },
+  {
+    "tid": 67,
+    "build": 902,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 350000000,
+    "con": [
+      202,
+      [
+        430,
+        902
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 190000
+  },
+  {
+    "tid": 68,
+    "build": 902,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 480000000,
+    "con": [
+      202,
+      [
+        480,
+        902
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 240000
+  },
+  {
+    "tid": 69,
+    "build": 902,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 620000000,
+    "con": [
+      202,
+      [
+        520,
+        902
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 300000
+  },
+  {
+    "tid": 70,
+    "build": 902,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 800000000,
+    "con": [
+      202,
+      [
+        570,
+        902
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 380000
+  },
+  {
+    "tid": 71,
+    "build": 902,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 1000000000,
+    "con": [
+      202,
+      [
+        620,
+        902
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 470000
+  },
+  {
+    "tid": 72,
+    "build": 902,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 1300000000,
+    "con": [
+      202,
+      [
+        670,
+        902
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 570000
+  },
+  {
+    "tid": 73,
+    "build": 902,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 1600000000,
+    "con": [
+      202,
+      [
+        720,
+        902
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 690000
+  },
+  {
+    "tid": 74,
+    "build": 902,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 2000000000,
+    "con": [
+      202,
+      [
+        780,
+        902
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 840000
+  },
+  {
+    "tid": 75,
+    "build": 902,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 2700000000,
+    "con": [
+      202,
+      [
+        830,
+        902
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 1000000
+  },
+  {
+    "tid": 76,
+    "build": 902,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 3300000000,
+    "con": [
+      202,
+      [
+        890,
+        902
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 1200000
+  },
+  {
+    "tid": 77,
+    "build": 902,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 4000000000,
+    "con": [
+      202,
+      [
+        950,
+        902
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 1400000
+  },
+  {
+    "tid": 78,
+    "build": 902,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 4900000000,
+    "con": [
+      202,
+      [
+        1010,
+        902
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 1700000
+  },
+  {
+    "tid": 79,
+    "build": 902,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 5900000000,
+    "con": [
+      202,
+      [
+        1080,
+        902
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 2000000
+  },
+  {
+    "tid": 80,
+    "build": 902,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 7100000000,
+    "con": [
+      202,
+      [
+        1150,
+        902
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 2300000
+  },
+  {
+    "tid": 81,
+    "build": 902,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 8500000000,
+    "con": [
+      202,
+      [
+        1220,
+        902
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 2700000
+  },
+  {
+    "tid": 82,
+    "build": 902,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 10000000000,
+    "con": [
+      202,
+      [
+        1290,
+        902
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 3100000
+  },
+  {
+    "tid": 83,
+    "build": 902,
+    "lv": 37,
+    "cost_item": 110245,
+    "cost_count": 12000000000,
+    "con": [
+      202,
+      [
+        1360,
+        902
+      ]
+    ],
+    "people_hour": 4440,
+    "add_power": 3600000
+  },
+  {
+    "tid": 84,
+    "build": 902,
+    "lv": 38,
+    "cost_item": 110245,
+    "cost_count": 14000000000,
+    "con": [
+      202,
+      [
+        1430,
+        902
+      ]
+    ],
+    "people_hour": 4560,
+    "add_power": 4100000
+  },
+  {
+    "tid": 85,
+    "build": 902,
+    "lv": 39,
+    "cost_item": 110245,
+    "cost_count": 17000000000,
+    "con": [
+      202,
+      [
+        1510,
+        902
+      ]
+    ],
+    "people_hour": 4680,
+    "add_power": 4700000
+  },
+  {
+    "tid": 86,
+    "build": 902,
+    "lv": 40,
+    "cost_item": 110245,
+    "cost_count": 20000000000,
+    "con": [
+      202,
+      [
+        1590,
+        902
+      ]
+    ],
+    "people_hour": 4800,
+    "add_power": 5400000
+  },
+  {
+    "tid": 87,
+    "build": 902,
+    "lv": 41,
+    "cost_item": 110245,
+    "cost_count": 24000000000,
+    "con": [
+      202,
+      [
+        1670,
+        902
+      ]
+    ],
+    "people_hour": 4920,
+    "add_power": 6100000
+  },
+  {
+    "tid": 88,
+    "build": 902,
+    "lv": 42,
+    "cost_item": 110245,
+    "cost_count": 28000000000,
+    "con": [
+      202,
+      [
+        1750,
+        902
+      ]
+    ],
+    "people_hour": 5040,
+    "add_power": 6900000
+  },
+  {
+    "tid": 89,
+    "build": 902,
+    "lv": 43,
+    "cost_item": 110245,
+    "cost_count": 33000000000,
+    "con": [
+      202,
+      [
+        1840,
+        902
+      ]
+    ],
+    "people_hour": 5160,
+    "add_power": 7800000
+  },
+  {
+    "tid": 90,
+    "build": 902,
+    "lv": 44,
+    "cost_item": 110245,
+    "cost_count": 38000000000,
+    "con": [
+      202,
+      [
+        1930,
+        902
+      ]
+    ],
+    "people_hour": 5280,
+    "add_power": 8800000
+  },
+  {
+    "tid": 91,
+    "build": 902,
+    "lv": 45,
+    "cost_item": 110245,
+    "cost_count": 44000000000,
+    "con": [
+      202,
+      [
+        2020,
+        902
+      ]
+    ],
+    "people_hour": 5400,
+    "add_power": 9900000
+  },
+  {
+    "tid": 92,
+    "build": 903,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 100
+  },
+  {
+    "tid": 93,
+    "build": 903,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 8000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 500
+  },
+  {
+    "tid": 94,
+    "build": 903,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 17000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1000
+  },
+  {
+    "tid": 95,
+    "build": 903,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 92000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 1500
+  },
+  {
+    "tid": 96,
+    "build": 903,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 290000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2000
+  },
+  {
+    "tid": 97,
+    "build": 903,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 620000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 2500
+  },
+  {
+    "tid": 98,
+    "build": 903,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 1100000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 3000
+  },
+  {
+    "tid": 99,
+    "build": 903,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 2300000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 3500
+  },
+  {
+    "tid": 100,
+    "build": 903,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 4100000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 4400
+  },
+  {
+    "tid": 101,
+    "build": 903,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 6700000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 6800
+  },
+  {
+    "tid": 102,
+    "build": 903,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 11000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 11000
+  },
+  {
+    "tid": 103,
+    "build": 903,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 19000000,
+    "con": [
+      202,
+      [
+        140,
+        903
+      ]
+    ],
+    "people_hour": 1440,
+    "add_power": 18000
+  },
+  {
+    "tid": 104,
+    "build": 903,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 27000000,
+    "con": [
+      202,
+      [
+        160,
+        903
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 27000
+  },
+  {
+    "tid": 105,
+    "build": 903,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 44000000,
+    "con": [
+      202,
+      [
+        190,
+        903
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 41000
+  },
+  {
+    "tid": 106,
+    "build": 903,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 63000000,
+    "con": [
+      202,
+      [
+        220,
+        903
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 57000
+  },
+  {
+    "tid": 107,
+    "build": 903,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 94000000,
+    "con": [
+      202,
+      [
+        250,
+        903
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 82000
+  },
+  {
+    "tid": 108,
+    "build": 903,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 130000000,
+    "con": [
+      202,
+      [
+        280,
+        903
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 110000
+  },
+  {
+    "tid": 109,
+    "build": 903,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 190000000,
+    "con": [
+      202,
+      [
+        320,
+        903
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 150000
+  },
+  {
+    "tid": 110,
+    "build": 903,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 260000000,
+    "con": [
+      202,
+      [
+        350,
+        903
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 200000
+  },
+  {
+    "tid": 111,
+    "build": 903,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 360000000,
+    "con": [
+      202,
+      [
+        390,
+        903
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 270000
+  },
+  {
+    "tid": 112,
+    "build": 903,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 480000000,
+    "con": [
+      202,
+      [
+        430,
+        903
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 350000
+  },
+  {
+    "tid": 113,
+    "build": 903,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 640000000,
+    "con": [
+      202,
+      [
+        480,
+        903
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 450000
+  },
+  {
+    "tid": 114,
+    "build": 903,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 850000000,
+    "con": [
+      202,
+      [
+        520,
+        903
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 560000
+  },
+  {
+    "tid": 115,
+    "build": 903,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 1100000000,
+    "con": [
+      202,
+      [
+        570,
+        903
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 710000
+  },
+  {
+    "tid": 116,
+    "build": 903,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 1400000000,
+    "con": [
+      202,
+      [
+        620,
+        903
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 880000
+  },
+  {
+    "tid": 117,
+    "build": 903,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 1800000000,
+    "con": [
+      202,
+      [
+        670,
+        903
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 1100000
+  },
+  {
+    "tid": 118,
+    "build": 903,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 2500000000,
+    "con": [
+      202,
+      [
+        720,
+        903
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 1300000
+  },
+  {
+    "tid": 119,
+    "build": 903,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 3200000000,
+    "con": [
+      202,
+      [
+        770,
+        903
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 1600000
+  },
+  {
+    "tid": 120,
+    "build": 903,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 4000000000,
+    "con": [
+      202,
+      [
+        830,
+        903
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 2000000
+  },
+  {
+    "tid": 121,
+    "build": 903,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 5000000000,
+    "con": [
+      202,
+      [
+        890,
+        903
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 2400000
+  },
+  {
+    "tid": 122,
+    "build": 903,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 6100000000,
+    "con": [
+      202,
+      [
+        950,
+        903
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 2800000
+  },
+  {
+    "tid": 123,
+    "build": 903,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 7500000000,
+    "con": [
+      202,
+      [
+        1010,
+        903
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 3400000
+  },
+  {
+    "tid": 124,
+    "build": 903,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 9100000000,
+    "con": [
+      202,
+      [
+        1080,
+        903
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 4000000
+  },
+  {
+    "tid": 125,
+    "build": 903,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 11000000000,
+    "con": [
+      202,
+      [
+        1150,
+        903
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 4700000
+  },
+  {
+    "tid": 126,
+    "build": 903,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 13000000000,
+    "con": [
+      202,
+      [
+        1220,
+        903
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 5400000
+  },
+  {
+    "tid": 127,
+    "build": 903,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 16000000000,
+    "con": [
+      202,
+      [
+        1290,
+        903
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 6300000
+  },
+  {
+    "tid": 128,
+    "build": 903,
+    "lv": 37,
+    "cost_item": 110245,
+    "cost_count": 19000000000,
+    "con": [
+      202,
+      [
+        1360,
+        903
+      ]
+    ],
+    "people_hour": 4440,
+    "add_power": 7400000
+  },
+  {
+    "tid": 129,
+    "build": 903,
+    "lv": 38,
+    "cost_item": 110245,
+    "cost_count": 22000000000,
+    "con": [
+      202,
+      [
+        1430,
+        903
+      ]
+    ],
+    "people_hour": 4560,
+    "add_power": 8500000
+  },
+  {
+    "tid": 130,
+    "build": 903,
+    "lv": 39,
+    "cost_item": 110245,
+    "cost_count": 27000000000,
+    "con": [
+      202,
+      [
+        1510,
+        903
+      ]
+    ],
+    "people_hour": 4680,
+    "add_power": 9800000
+  },
+  {
+    "tid": 131,
+    "build": 903,
+    "lv": 40,
+    "cost_item": 110245,
+    "cost_count": 32000000000,
+    "con": [
+      202,
+      [
+        1590,
+        903
+      ]
+    ],
+    "people_hour": 4800,
+    "add_power": 11000000
+  },
+  {
+    "tid": 132,
+    "build": 903,
+    "lv": 41,
+    "cost_item": 110245,
+    "cost_count": 37000000000,
+    "con": [
+      202,
+      [
+        1670,
+        903
+      ]
+    ],
+    "people_hour": 4920,
+    "add_power": 13000000
+  },
+  {
+    "tid": 133,
+    "build": 903,
+    "lv": 42,
+    "cost_item": 110245,
+    "cost_count": 44000000000,
+    "con": [
+      202,
+      [
+        1750,
+        903
+      ]
+    ],
+    "people_hour": 5040,
+    "add_power": 15000000
+  },
+  {
+    "tid": 134,
+    "build": 903,
+    "lv": 43,
+    "cost_item": 110245,
+    "cost_count": 52000000000,
+    "con": [
+      202,
+      [
+        1840,
+        903
+      ]
+    ],
+    "people_hour": 5160,
+    "add_power": 17000000
+  },
+  {
+    "tid": 135,
+    "build": 904,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 500
+  },
+  {
+    "tid": 136,
+    "build": 904,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 1000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 1000
+  },
+  {
+    "tid": 137,
+    "build": 904,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 2400000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1500
+  },
+  {
+    "tid": 138,
+    "build": 904,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 3400000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 2000
+  },
+  {
+    "tid": 139,
+    "build": 904,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 4900000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2500
+  },
+  {
+    "tid": 140,
+    "build": 904,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 7500000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 3000
+  },
+  {
+    "tid": 141,
+    "build": 904,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 8400000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 3500
+  },
+  {
+    "tid": 142,
+    "build": 904,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 13000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 5000
+  },
+  {
+    "tid": 143,
+    "build": 904,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 15000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 7000
+  },
+  {
+    "tid": 144,
+    "build": 904,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 21000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 11000
+  },
+  {
+    "tid": 145,
+    "build": 904,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 25000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 18000
+  },
+  {
+    "tid": 146,
+    "build": 904,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 37000000,
+    "con": [
+      202,
+      [
+        140,
+        904
+      ]
+    ],
+    "people_hour": 1440,
+    "add_power": 29000
+  },
+  {
+    "tid": 147,
+    "build": 904,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 54000000,
+    "con": [
+      202,
+      [
+        160,
+        904
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 45000
+  },
+  {
+    "tid": 148,
+    "build": 904,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 78000000,
+    "con": [
+      202,
+      [
+        190,
+        904
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 67000
+  },
+  {
+    "tid": 149,
+    "build": 904,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 110000000,
+    "con": [
+      202,
+      [
+        220,
+        904
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 100000
+  },
+  {
+    "tid": 150,
+    "build": 904,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 160000000,
+    "con": [
+      202,
+      [
+        250,
+        904
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 140000
+  },
+  {
+    "tid": 151,
+    "build": 904,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 220000000,
+    "con": [
+      202,
+      [
+        280,
+        904
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 200000
+  },
+  {
+    "tid": 152,
+    "build": 904,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 270000000,
+    "con": [
+      202,
+      [
+        320,
+        904
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 270000
+  },
+  {
+    "tid": 153,
+    "build": 904,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 370000000,
+    "con": [
+      202,
+      [
+        350,
+        904
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 360000
+  },
+  {
+    "tid": 154,
+    "build": 904,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 500000000,
+    "con": [
+      202,
+      [
+        390,
+        904
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 490000
+  },
+  {
+    "tid": 155,
+    "build": 904,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 670000000,
+    "con": [
+      202,
+      [
+        430,
+        904
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 640000
+  },
+  {
+    "tid": 156,
+    "build": 904,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 990000000,
+    "con": [
+      202,
+      [
+        480,
+        904
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 830000
+  },
+  {
+    "tid": 157,
+    "build": 904,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 1300000000,
+    "con": [
+      202,
+      [
+        520,
+        904
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 1100000
+  },
+  {
+    "tid": 158,
+    "build": 904,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 1700000000,
+    "con": [
+      202,
+      [
+        570,
+        904
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 1300000
+  },
+  {
+    "tid": 159,
+    "build": 904,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 2200000000,
+    "con": [
+      202,
+      [
+        620,
+        904
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 1700000
+  },
+  {
+    "tid": 160,
+    "build": 904,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 2800000000,
+    "con": [
+      202,
+      [
+        670,
+        904
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 2100000
+  },
+  {
+    "tid": 161,
+    "build": 904,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 3500000000,
+    "con": [
+      202,
+      [
+        720,
+        904
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 2600000
+  },
+  {
+    "tid": 162,
+    "build": 904,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 4500000000,
+    "con": [
+      202,
+      [
+        770,
+        904
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 3200000
+  },
+  {
+    "tid": 163,
+    "build": 904,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 5600000000,
+    "con": [
+      202,
+      [
+        830,
+        904
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 3900000
+  },
+  {
+    "tid": 164,
+    "build": 904,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 7000000000,
+    "con": [
+      202,
+      [
+        890,
+        904
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 4700000
+  },
+  {
+    "tid": 165,
+    "build": 904,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 8700000000,
+    "con": [
+      202,
+      [
+        950,
+        904
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 5600000
+  },
+  {
+    "tid": 166,
+    "build": 904,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 11000000000,
+    "con": [
+      202,
+      [
+        1010,
+        904
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 6700000
+  },
+  {
+    "tid": 167,
+    "build": 904,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 13000000000,
+    "con": [
+      202,
+      [
+        1080,
+        904
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 8000000
+  },
+  {
+    "tid": 168,
+    "build": 904,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 16000000000,
+    "con": [
+      202,
+      [
+        1150,
+        904
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 9400000
+  },
+  {
+    "tid": 169,
+    "build": 904,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 19000000000,
+    "con": [
+      202,
+      [
+        1220,
+        904
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 11000000
+  },
+  {
+    "tid": 170,
+    "build": 904,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 23000000000,
+    "con": [
+      202,
+      [
+        1290,
+        904
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 13000000
+  },
+  {
+    "tid": 171,
+    "build": 904,
+    "lv": 37,
+    "cost_item": 110245,
+    "cost_count": 28000000000,
+    "con": [
+      202,
+      [
+        1360,
+        904
+      ]
+    ],
+    "people_hour": 4440,
+    "add_power": 15000000
+  },
+  {
+    "tid": 172,
+    "build": 904,
+    "lv": 38,
+    "cost_item": 110245,
+    "cost_count": 33000000000,
+    "con": [
+      202,
+      [
+        1430,
+        904
+      ]
+    ],
+    "people_hour": 4560,
+    "add_power": 18000000
+  },
+  {
+    "tid": 173,
+    "build": 904,
+    "lv": 39,
+    "cost_item": 110245,
+    "cost_count": 40000000000,
+    "con": [
+      202,
+      [
+        1510,
+        904
+      ]
+    ],
+    "people_hour": 4680,
+    "add_power": 20000000
+  },
+  {
+    "tid": 174,
+    "build": 904,
+    "lv": 40,
+    "cost_item": 110245,
+    "cost_count": 47000000000,
+    "con": [
+      202,
+      [
+        1590,
+        904
+      ]
+    ],
+    "people_hour": 4800,
+    "add_power": 23000000
+  },
+  {
+    "tid": 175,
+    "build": 904,
+    "lv": 41,
+    "cost_item": 110245,
+    "cost_count": 56000000000,
+    "con": [
+      202,
+      [
+        1670,
+        904
+      ]
+    ],
+    "people_hour": 4920,
+    "add_power": 27000000
+  },
+  {
+    "tid": 176,
+    "build": 905,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 500
+  },
+  {
+    "tid": 177,
+    "build": 905,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 150000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 1000
+  },
+  {
+    "tid": 178,
+    "build": 905,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 360000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1500
+  },
+  {
+    "tid": 179,
+    "build": 905,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 1100000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 2000
+  },
+  {
+    "tid": 180,
+    "build": 905,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 2400000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2500
+  },
+  {
+    "tid": 181,
+    "build": 905,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 3800000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 3000
+  },
+  {
+    "tid": 182,
+    "build": 905,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 5900000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 3500
+  },
+  {
+    "tid": 183,
+    "build": 905,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 10000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 6000
+  },
+  {
+    "tid": 184,
+    "build": 905,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 16000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 11000
+  },
+  {
+    "tid": 185,
+    "build": 905,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 19000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 16000
+  },
+  {
+    "tid": 186,
+    "build": 905,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 33000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 29000
+  },
+  {
+    "tid": 187,
+    "build": 905,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 49000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1440,
+    "add_power": 46000
+  },
+  {
+    "tid": 188,
+    "build": 905,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 77000000,
+    "con": [
+      202,
+      [
+        160,
+        905
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 74000
+  },
+  {
+    "tid": 189,
+    "build": 905,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 120000000,
+    "con": [
+      202,
+      [
+        190,
+        905
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 110000
+  },
+  {
+    "tid": 190,
+    "build": 905,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 180000000,
+    "con": [
+      202,
+      [
+        220,
+        905
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 170000
+  },
+  {
+    "tid": 191,
+    "build": 905,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 260000000,
+    "con": [
+      202,
+      [
+        250,
+        905
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 240000
+  },
+  {
+    "tid": 192,
+    "build": 905,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 370000000,
+    "con": [
+      202,
+      [
+        280,
+        905
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 350000
+  },
+  {
+    "tid": 193,
+    "build": 905,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 530000000,
+    "con": [
+      202,
+      [
+        320,
+        905
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 480000
+  },
+  {
+    "tid": 194,
+    "build": 905,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 730000000,
+    "con": [
+      202,
+      [
+        350,
+        905
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 660000
+  },
+  {
+    "tid": 195,
+    "build": 905,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 1000000000,
+    "con": [
+      202,
+      [
+        390,
+        905
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 880000
+  },
+  {
+    "tid": 196,
+    "build": 905,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 1400000000,
+    "con": [
+      202,
+      [
+        430,
+        905
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 1200000
+  },
+  {
+    "tid": 197,
+    "build": 905,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 2100000000,
+    "con": [
+      202,
+      [
+        480,
+        905
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 1500000
+  },
+  {
+    "tid": 198,
+    "build": 905,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 2700000000,
+    "con": [
+      202,
+      [
+        520,
+        905
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 2000000
+  },
+  {
+    "tid": 199,
+    "build": 905,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 3500000000,
+    "con": [
+      202,
+      [
+        570,
+        905
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 2500000
+  },
+  {
+    "tid": 200,
+    "build": 905,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 4600000000,
+    "con": [
+      202,
+      [
+        620,
+        905
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 3200000
+  },
+  {
+    "tid": 201,
+    "build": 905,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 5900000000,
+    "con": [
+      202,
+      [
+        670,
+        905
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 4000000
+  },
+  {
+    "tid": 202,
+    "build": 905,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 7600000000,
+    "con": [
+      202,
+      [
+        720,
+        905
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 5000000
+  },
+  {
+    "tid": 203,
+    "build": 905,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 9700000000,
+    "con": [
+      202,
+      [
+        770,
+        905
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 6200000
+  },
+  {
+    "tid": 204,
+    "build": 905,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 12000000000,
+    "con": [
+      202,
+      [
+        830,
+        905
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 7600000
+  },
+  {
+    "tid": 205,
+    "build": 905,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 15000000000,
+    "con": [
+      202,
+      [
+        890,
+        905
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 9200000
+  },
+  {
+    "tid": 206,
+    "build": 905,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 19000000000,
+    "con": [
+      202,
+      [
+        950,
+        905
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 11000000
+  },
+  {
+    "tid": 207,
+    "build": 905,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 24000000000,
+    "con": [
+      202,
+      [
+        1010,
+        905
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 13000000
+  },
+  {
+    "tid": 208,
+    "build": 905,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 29000000000,
+    "con": [
+      202,
+      [
+        1080,
+        905
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 16000000
+  },
+  {
+    "tid": 209,
+    "build": 905,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 36000000000,
+    "con": [
+      202,
+      [
+        1150,
+        905
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 19000000
+  },
+  {
+    "tid": 210,
+    "build": 905,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 43000000000,
+    "con": [
+      202,
+      [
+        1220,
+        905
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 23000000
+  },
+  {
+    "tid": 211,
+    "build": 905,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 52000000000,
+    "con": [
+      202,
+      [
+        1290,
+        905
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 27000000
+  },
+  {
+    "tid": 212,
+    "build": 905,
+    "lv": 37,
+    "cost_item": 110245,
+    "cost_count": 63000000000,
+    "con": [
+      202,
+      [
+        1360,
+        905
+      ]
+    ],
+    "people_hour": 4440,
+    "add_power": 31000000
+  },
+  {
+    "tid": 213,
+    "build": 905,
+    "lv": 38,
+    "cost_item": 110245,
+    "cost_count": 76000000000,
+    "con": [
+      202,
+      [
+        1430,
+        905
+      ]
+    ],
+    "people_hour": 4560,
+    "add_power": 36000000
+  },
+  {
+    "tid": 214,
+    "build": 905,
+    "lv": 39,
+    "cost_item": 110245,
+    "cost_count": 91000000000,
+    "con": [
+      202,
+      [
+        1510,
+        905
+      ]
+    ],
+    "people_hour": 4680,
+    "add_power": 42000000
+  },
+  {
+    "tid": 215,
+    "build": 905,
+    "lv": 40,
+    "cost_item": 110245,
+    "cost_count": 110000000000,
+    "con": [
+      202,
+      [
+        1590,
+        905
+      ]
+    ],
+    "people_hour": 4800,
+    "add_power": 49000000
+  },
+  {
+    "tid": 216,
+    "build": 906,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 500
+  },
+  {
+    "tid": 217,
+    "build": 906,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 150000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 1000
+  },
+  {
+    "tid": 218,
+    "build": 906,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 280000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1500
+  },
+  {
+    "tid": 219,
+    "build": 906,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 990000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 2000
+  },
+  {
+    "tid": 220,
+    "build": 906,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 2400000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2500
+  },
+  {
+    "tid": 221,
+    "build": 906,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 4600000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 3000
+  },
+  {
+    "tid": 222,
+    "build": 906,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 6000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 5000
+  },
+  {
+    "tid": 223,
+    "build": 906,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 11000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 7700
+  },
+  {
+    "tid": 224,
+    "build": 906,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 24000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 17000
+  },
+  {
+    "tid": 225,
+    "build": 906,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 31000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 28000
+  },
+  {
+    "tid": 226,
+    "build": 906,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 51000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 47000
+  },
+  {
+    "tid": 227,
+    "build": 906,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 78000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1440,
+    "add_power": 76000
+  },
+  {
+    "tid": 228,
+    "build": 906,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 120000000,
+    "con": [
+      202,
+      [
+        160,
+        906
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 120000
+  },
+  {
+    "tid": 229,
+    "build": 906,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 190000000,
+    "con": [
+      202,
+      [
+        190,
+        906
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 190000
+  },
+  {
+    "tid": 230,
+    "build": 906,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 290000000,
+    "con": [
+      202,
+      [
+        220,
+        906
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 290000
+  },
+  {
+    "tid": 231,
+    "build": 906,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 430000000,
+    "con": [
+      202,
+      [
+        250,
+        906
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 430000
+  },
+  {
+    "tid": 232,
+    "build": 906,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 630000000,
+    "con": [
+      202,
+      [
+        280,
+        906
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 610000
+  },
+  {
+    "tid": 233,
+    "build": 906,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 890000000,
+    "con": [
+      202,
+      [
+        320,
+        906
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 860000
+  },
+  {
+    "tid": 234,
+    "build": 906,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 1200000000,
+    "con": [
+      202,
+      [
+        350,
+        906
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 1200000
+  },
+  {
+    "tid": 235,
+    "build": 906,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 1700000000,
+    "con": [
+      202,
+      [
+        390,
+        906
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 1600000
+  },
+  {
+    "tid": 236,
+    "build": 906,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 2700000000,
+    "con": [
+      202,
+      [
+        430,
+        906
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 2100000
+  },
+  {
+    "tid": 237,
+    "build": 906,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 3600000000,
+    "con": [
+      202,
+      [
+        470,
+        906
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 2800000
+  },
+  {
+    "tid": 238,
+    "build": 906,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 4800000000,
+    "con": [
+      202,
+      [
+        520,
+        906
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 3700000
+  },
+  {
+    "tid": 239,
+    "build": 906,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 6300000000,
+    "con": [
+      202,
+      [
+        570,
+        906
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 4800000
+  },
+  {
+    "tid": 240,
+    "build": 906,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 8100000000,
+    "con": [
+      202,
+      [
+        620,
+        906
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 6100000
+  },
+  {
+    "tid": 241,
+    "build": 906,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 11000000000,
+    "con": [
+      202,
+      [
+        670,
+        906
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 7700000
+  },
+  {
+    "tid": 242,
+    "build": 906,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 13000000000,
+    "con": [
+      202,
+      [
+        720,
+        906
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 9700000
+  },
+  {
+    "tid": 243,
+    "build": 906,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 17000000000,
+    "con": [
+      202,
+      [
+        770,
+        906
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 12000000
+  },
+  {
+    "tid": 244,
+    "build": 906,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 22000000000,
+    "con": [
+      202,
+      [
+        830,
+        906
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 15000000
+  },
+  {
+    "tid": 245,
+    "build": 906,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 28000000000,
+    "con": [
+      202,
+      [
+        890,
+        906
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 18000000
+  },
+  {
+    "tid": 246,
+    "build": 906,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 35000000000,
+    "con": [
+      202,
+      [
+        950,
+        906
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 22000000
+  },
+  {
+    "tid": 247,
+    "build": 906,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 43000000000,
+    "con": [
+      202,
+      [
+        1010,
+        906
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 27000000
+  },
+  {
+    "tid": 248,
+    "build": 906,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 53000000000,
+    "con": [
+      202,
+      [
+        1080,
+        906
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 32000000
+  },
+  {
+    "tid": 249,
+    "build": 906,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 65000000000,
+    "con": [
+      202,
+      [
+        1150,
+        906
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 39000000
+  },
+  {
+    "tid": 250,
+    "build": 906,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 79000000000,
+    "con": [
+      202,
+      [
+        1220,
+        906
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 46000000
+  },
+  {
+    "tid": 251,
+    "build": 906,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 96000000000,
+    "con": [
+      202,
+      [
+        1290,
+        906
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 54000000
+  },
+  {
+    "tid": 252,
+    "build": 906,
+    "lv": 37,
+    "cost_item": 110245,
+    "cost_count": 120000000000,
+    "con": [
+      202,
+      [
+        1360,
+        906
+      ]
+    ],
+    "people_hour": 4440,
+    "add_power": 64000000
+  },
+  {
+    "tid": 253,
+    "build": 906,
+    "lv": 38,
+    "cost_item": 110245,
+    "cost_count": 140000000000,
+    "con": [
+      202,
+      [
+        1430,
+        906
+      ]
+    ],
+    "people_hour": 4560,
+    "add_power": 75000000
+  },
+  {
+    "tid": 254,
+    "build": 907,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 500
+  },
+  {
+    "tid": 255,
+    "build": 907,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 500000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 1000
+  },
+  {
+    "tid": 256,
+    "build": 907,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 970000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1500
+  },
+  {
+    "tid": 257,
+    "build": 907,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 2600000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 2000
+  },
+  {
+    "tid": 258,
+    "build": 907,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 5600000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2500
+  },
+  {
+    "tid": 259,
+    "build": 907,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 7900000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 4000
+  },
+  {
+    "tid": 260,
+    "build": 907,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 15000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 6200
+  },
+  {
+    "tid": 261,
+    "build": 907,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 24000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 12000
+  },
+  {
+    "tid": 262,
+    "build": 907,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 42000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 24000
+  },
+  {
+    "tid": 263,
+    "build": 907,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 68000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 45000
+  },
+  {
+    "tid": 264,
+    "build": 907,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 110000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 79000
+  },
+  {
+    "tid": 265,
+    "build": 907,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 140000000,
+    "con": [
+      202,
+      [
+        140,
+        907
+      ]
+    ],
+    "people_hour": 1440,
+    "add_power": 130000
+  },
+  {
+    "tid": 266,
+    "build": 907,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 220000000,
+    "con": [
+      202,
+      [
+        160,
+        907
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 210000
+  },
+  {
+    "tid": 267,
+    "build": 907,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 350000000,
+    "con": [
+      202,
+      [
+        190,
+        907
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 330000
+  },
+  {
+    "tid": 268,
+    "build": 907,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 530000000,
+    "con": [
+      202,
+      [
+        220,
+        907
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 500000
+  },
+  {
+    "tid": 269,
+    "build": 907,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 790000000,
+    "con": [
+      202,
+      [
+        250,
+        907
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 730000
+  },
+  {
+    "tid": 270,
+    "build": 907,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 1200000000,
+    "con": [
+      202,
+      [
+        280,
+        907
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 1100000
+  },
+  {
+    "tid": 271,
+    "build": 907,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 1900000000,
+    "con": [
+      202,
+      [
+        310,
+        907
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 1500000
+  },
+  {
+    "tid": 272,
+    "build": 907,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 2600000000,
+    "con": [
+      202,
+      [
+        350,
+        907
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 2100000
+  },
+  {
+    "tid": 273,
+    "build": 907,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 3600000000,
+    "con": [
+      202,
+      [
+        390,
+        907
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 2900000
+  },
+  {
+    "tid": 274,
+    "build": 907,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 5000000000,
+    "con": [
+      202,
+      [
+        430,
+        907
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 4000000
+  },
+  {
+    "tid": 275,
+    "build": 907,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 6700000000,
+    "con": [
+      202,
+      [
+        470,
+        907
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 5300000
+  },
+  {
+    "tid": 276,
+    "build": 907,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 9100000000,
+    "con": [
+      202,
+      [
+        520,
+        907
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 6900000
+  },
+  {
+    "tid": 277,
+    "build": 907,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 12000000000,
+    "con": [
+      202,
+      [
+        570,
+        907
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 9000000
+  },
+  {
+    "tid": 278,
+    "build": 907,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 15000000000,
+    "con": [
+      202,
+      [
+        620,
+        907
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 12000000
+  },
+  {
+    "tid": 279,
+    "build": 907,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 20000000000,
+    "con": [
+      202,
+      [
+        670,
+        907
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 15000000
+  },
+  {
+    "tid": 280,
+    "build": 907,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 26000000000,
+    "con": [
+      202,
+      [
+        720,
+        907
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 19000000
+  },
+  {
+    "tid": 281,
+    "build": 907,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 33000000000,
+    "con": [
+      202,
+      [
+        770,
+        907
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 23000000
+  },
+  {
+    "tid": 282,
+    "build": 907,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 42000000000,
+    "con": [
+      202,
+      [
+        830,
+        907
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 29000000
+  },
+  {
+    "tid": 283,
+    "build": 907,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 54000000000,
+    "con": [
+      202,
+      [
+        890,
+        907
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 36000000
+  },
+  {
+    "tid": 284,
+    "build": 907,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 67000000000,
+    "con": [
+      202,
+      [
+        950,
+        907
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 44000000
+  },
+  {
+    "tid": 285,
+    "build": 907,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 84000000000,
+    "con": [
+      202,
+      [
+        1010,
+        907
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 54000000
+  },
+  {
+    "tid": 286,
+    "build": 907,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 100000000000,
+    "con": [
+      202,
+      [
+        1080,
+        907
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 65000000
+  },
+  {
+    "tid": 287,
+    "build": 907,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 130000000000,
+    "con": [
+      202,
+      [
+        1150,
+        907
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 78000000
+  },
+  {
+    "tid": 288,
+    "build": 907,
+    "lv": 35,
+    "cost_item": 110245,
+    "cost_count": 160000000000,
+    "con": [
+      202,
+      [
+        1220,
+        907
+      ]
+    ],
+    "people_hour": 4200,
+    "add_power": 94000000
+  },
+  {
+    "tid": 289,
+    "build": 907,
+    "lv": 36,
+    "cost_item": 110245,
+    "cost_count": 190000000000,
+    "con": [
+      202,
+      [
+        1290,
+        907
+      ]
+    ],
+    "people_hour": 4320,
+    "add_power": 110000000
+  },
+  {
+    "tid": 290,
+    "build": 908,
+    "lv": 1,
+    "cost_item": 110245,
+    "cost_count": 100,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 120,
+    "add_power": 500
+  },
+  {
+    "tid": 291,
+    "build": 908,
+    "lv": 2,
+    "cost_item": 110245,
+    "cost_count": 600000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 240,
+    "add_power": 1000
+  },
+  {
+    "tid": 292,
+    "build": 908,
+    "lv": 3,
+    "cost_item": 110245,
+    "cost_count": 1200000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 360,
+    "add_power": 1500
+  },
+  {
+    "tid": 293,
+    "build": 908,
+    "lv": 4,
+    "cost_item": 110245,
+    "cost_count": 3500000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 480,
+    "add_power": 2000
+  },
+  {
+    "tid": 294,
+    "build": 908,
+    "lv": 5,
+    "cost_item": 110245,
+    "cost_count": 5800000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 600,
+    "add_power": 2500
+  },
+  {
+    "tid": 295,
+    "build": 908,
+    "lv": 6,
+    "cost_item": 110245,
+    "cost_count": 11000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 720,
+    "add_power": 4000
+  },
+  {
+    "tid": 296,
+    "build": 908,
+    "lv": 7,
+    "cost_item": 110245,
+    "cost_count": 21000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 840,
+    "add_power": 6900
+  },
+  {
+    "tid": 297,
+    "build": 908,
+    "lv": 8,
+    "cost_item": 110245,
+    "cost_count": 38000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 960,
+    "add_power": 18000
+  },
+  {
+    "tid": 298,
+    "build": 908,
+    "lv": 9,
+    "cost_item": 110245,
+    "cost_count": 50000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1080,
+    "add_power": 33000
+  },
+  {
+    "tid": 299,
+    "build": 908,
+    "lv": 10,
+    "cost_item": 110245,
+    "cost_count": 88000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1200,
+    "add_power": 67000
+  },
+  {
+    "tid": 300,
+    "build": 908,
+    "lv": 11,
+    "cost_item": 110245,
+    "cost_count": 150000000,
+    "con": [
+      9999,
+      []
+    ],
+    "people_hour": 1320,
+    "add_power": 120000
+  },
+  {
+    "tid": 301,
+    "build": 908,
+    "lv": 12,
+    "cost_item": 110245,
+    "cost_count": 250000000,
+    "con": [
+      202,
+      [
+        140,
+        908
+      ]
+    ],
+    "people_hour": 1440,
+    "add_power": 210000
+  },
+  {
+    "tid": 302,
+    "build": 908,
+    "lv": 13,
+    "cost_item": 110245,
+    "cost_count": 380000000,
+    "con": [
+      202,
+      [
+        160,
+        908
+      ]
+    ],
+    "people_hour": 1560,
+    "add_power": 340000
+  },
+  {
+    "tid": 303,
+    "build": 908,
+    "lv": 14,
+    "cost_item": 110245,
+    "cost_count": 600000000,
+    "con": [
+      202,
+      [
+        190,
+        908
+      ]
+    ],
+    "people_hour": 1680,
+    "add_power": 550000
+  },
+  {
+    "tid": 304,
+    "build": 908,
+    "lv": 15,
+    "cost_item": 110245,
+    "cost_count": 1100000000,
+    "con": [
+      202,
+      [
+        220,
+        908
+      ]
+    ],
+    "people_hour": 1800,
+    "add_power": 850000
+  },
+  {
+    "tid": 305,
+    "build": 908,
+    "lv": 16,
+    "cost_item": 110245,
+    "cost_count": 1600000000,
+    "con": [
+      202,
+      [
+        250,
+        908
+      ]
+    ],
+    "people_hour": 1920,
+    "add_power": 1300000
+  },
+  {
+    "tid": 306,
+    "build": 908,
+    "lv": 17,
+    "cost_item": 110245,
+    "cost_count": 2300000000,
+    "con": [
+      202,
+      [
+        280,
+        908
+      ]
+    ],
+    "people_hour": 2040,
+    "add_power": 1900000
+  },
+  {
+    "tid": 307,
+    "build": 908,
+    "lv": 18,
+    "cost_item": 110245,
+    "cost_count": 3300000000,
+    "con": [
+      202,
+      [
+        310,
+        908
+      ]
+    ],
+    "people_hour": 2160,
+    "add_power": 2700000
+  },
+  {
+    "tid": 308,
+    "build": 908,
+    "lv": 19,
+    "cost_item": 110245,
+    "cost_count": 4700000000,
+    "con": [
+      202,
+      [
+        350,
+        908
+      ]
+    ],
+    "people_hour": 2280,
+    "add_power": 3800000
+  },
+  {
+    "tid": 309,
+    "build": 908,
+    "lv": 20,
+    "cost_item": 110245,
+    "cost_count": 6600000000,
+    "con": [
+      202,
+      [
+        390,
+        908
+      ]
+    ],
+    "people_hour": 2400,
+    "add_power": 5300000
+  },
+  {
+    "tid": 310,
+    "build": 908,
+    "lv": 21,
+    "cost_item": 110245,
+    "cost_count": 9200000000,
+    "con": [
+      202,
+      [
+        430,
+        908
+      ]
+    ],
+    "people_hour": 2520,
+    "add_power": 7300000
+  },
+  {
+    "tid": 311,
+    "build": 908,
+    "lv": 22,
+    "cost_item": 110245,
+    "cost_count": 12000000000,
+    "con": [
+      202,
+      [
+        470,
+        908
+      ]
+    ],
+    "people_hour": 2640,
+    "add_power": 9800000
+  },
+  {
+    "tid": 312,
+    "build": 908,
+    "lv": 23,
+    "cost_item": 110245,
+    "cost_count": 17000000000,
+    "con": [
+      202,
+      [
+        520,
+        908
+      ]
+    ],
+    "people_hour": 2760,
+    "add_power": 13000000
+  },
+  {
+    "tid": 313,
+    "build": 908,
+    "lv": 24,
+    "cost_item": 110245,
+    "cost_count": 22000000000,
+    "con": [
+      202,
+      [
+        570,
+        908
+      ]
+    ],
+    "people_hour": 2880,
+    "add_power": 17000000
+  },
+  {
+    "tid": 314,
+    "build": 908,
+    "lv": 25,
+    "cost_item": 110245,
+    "cost_count": 29000000000,
+    "con": [
+      202,
+      [
+        620,
+        908
+      ]
+    ],
+    "people_hour": 3000,
+    "add_power": 22000000
+  },
+  {
+    "tid": 315,
+    "build": 908,
+    "lv": 26,
+    "cost_item": 110245,
+    "cost_count": 38000000000,
+    "con": [
+      202,
+      [
+        670,
+        908
+      ]
+    ],
+    "people_hour": 3120,
+    "add_power": 28000000
+  },
+  {
+    "tid": 316,
+    "build": 908,
+    "lv": 27,
+    "cost_item": 110245,
+    "cost_count": 49000000000,
+    "con": [
+      202,
+      [
+        720,
+        908
+      ]
+    ],
+    "people_hour": 3240,
+    "add_power": 36000000
+  },
+  {
+    "tid": 317,
+    "build": 908,
+    "lv": 28,
+    "cost_item": 110245,
+    "cost_count": 63000000000,
+    "con": [
+      202,
+      [
+        770,
+        908
+      ]
+    ],
+    "people_hour": 3360,
+    "add_power": 46000000
+  },
+  {
+    "tid": 318,
+    "build": 908,
+    "lv": 29,
+    "cost_item": 110245,
+    "cost_count": 81000000000,
+    "con": [
+      202,
+      [
+        830,
+        908
+      ]
+    ],
+    "people_hour": 3480,
+    "add_power": 57000000
+  },
+  {
+    "tid": 319,
+    "build": 908,
+    "lv": 30,
+    "cost_item": 110245,
+    "cost_count": 100000000000,
+    "con": [
+      202,
+      [
+        890,
+        908
+      ]
+    ],
+    "people_hour": 3600,
+    "add_power": 71000000
+  },
+  {
+    "tid": 320,
+    "build": 908,
+    "lv": 31,
+    "cost_item": 110245,
+    "cost_count": 130000000000,
+    "con": [
+      202,
+      [
+        950,
+        908
+      ]
+    ],
+    "people_hour": 3720,
+    "add_power": 88000000
+  },
+  {
+    "tid": 321,
+    "build": 908,
+    "lv": 32,
+    "cost_item": 110245,
+    "cost_count": 160000000000,
+    "con": [
+      202,
+      [
+        1010,
+        908
+      ]
+    ],
+    "people_hour": 3840,
+    "add_power": 110000000
+  },
+  {
+    "tid": 322,
+    "build": 908,
+    "lv": 33,
+    "cost_item": 110245,
+    "cost_count": 220000000000,
+    "con": [
+      202,
+      [
+        1080,
+        908
+      ]
+    ],
+    "people_hour": 3960,
+    "add_power": 130000000
+  },
+  {
+    "tid": 323,
+    "build": 908,
+    "lv": 34,
+    "cost_item": 110245,
+    "cost_count": 270000000000,
+    "con": [
+      202,
+      [
+        1150,
+        908
+      ]
+    ],
+    "people_hour": 4080,
+    "add_power": 160000000
+  }
+]

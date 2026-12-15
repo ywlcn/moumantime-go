@@ -1,0 +1,9878 @@
+[
+  {
+    "tid": 148000,
+    "chapter": 1,
+    "piece": 149000,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2835",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102033,
+      102037,
+      102078,
+      102089,
+      102095
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2839"
+    ],
+    "suits": []
+  },
+  {
+    "tid": 148001,
+    "chapter": 1,
+    "piece": 149001,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2840",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102087,
+      102033,
+      102079,
+      102080,
+      102092
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2842"
+    ],
+    "suits": [
+      29
+    ]
+  },
+  {
+    "tid": 148002,
+    "chapter": 1,
+    "piece": 149002,
+    "unlockDay": 30,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "2843",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102087,
+      102030,
+      102035,
+      102037
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2844"
+    ],
+    "suits": [
+      28
+    ]
+  },
+  {
+    "tid": 148003,
+    "chapter": 1,
+    "piece": 149003,
+    "unlockDay": 23,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "2845",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102086,
+      102030,
+      102029,
+      102044
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2848"
+    ],
+    "suits": [
+      28
+    ]
+  },
+  {
+    "tid": 148004,
+    "chapter": 1,
+    "piece": 149004,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2849",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102077,
+      102037,
+      102078,
+      102076,
+      102029
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2850"
+    ],
+    "suits": [
+      26
+    ]
+  },
+  {
+    "tid": 148005,
+    "chapter": 1,
+    "piece": 149005,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 11,
+    "book_type": 1,
+    "short_desc": "2851",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102087,
+      102033,
+      102079,
+      102086,
+      102095
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2852"
+    ],
+    "suits": []
+  },
+  {
+    "tid": 148006,
+    "chapter": 1,
+    "piece": 149006,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2853",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102080,
+      102081,
+      102077,
+      102082,
+      102036
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2854"
+    ],
+    "suits": [
+      26
+    ]
+  },
+  {
+    "tid": 148007,
+    "chapter": 1,
+    "piece": 149007,
+    "unlockDay": 62,
+    "limit_draw": true,
+    "dynasty": 6,
+    "book_type": 1,
+    "short_desc": "2855",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102085,
+      102074,
+      102081,
+      102084,
+      102089
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2856"
+    ],
+    "suits": [
+      50
+    ]
+  },
+  {
+    "tid": 148008,
+    "chapter": 1,
+    "piece": 149008,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2857",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102073,
+      102078,
+      102079,
+      102080,
+      102094
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2858"
+    ],
+    "suits": [
+      29
+    ]
+  },
+  {
+    "tid": 148009,
+    "chapter": 1,
+    "piece": 149009,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2859",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102030,
+      102037,
+      102075,
+      102083,
+      102085
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      39
+    ]
+  },
+  {
+    "tid": 148010,
+    "chapter": 1,
+    "piece": 149010,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 12,
+    "book_type": 1,
+    "short_desc": "2861",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102029,
+      102031,
+      102082,
+      102075,
+      102076
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2862"
+    ],
+    "suits": [
+      30
+    ]
+  },
+  {
+    "tid": 148011,
+    "chapter": 1,
+    "piece": 149011,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2863",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102031,
+      102036,
+      102074,
+      102085,
+      102093
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2864"
+    ],
+    "suits": [
+      30
+    ]
+  },
+  {
+    "tid": 148012,
+    "chapter": 1,
+    "piece": 149012,
+    "unlockDay": 170,
+    "limit_draw": true,
+    "dynasty": 8,
+    "book_type": 2,
+    "short_desc": "2865",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102036,
+      102080,
+      102078,
+      102083,
+      102092
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2866"
+    ],
+    "suits": [
+      35
+    ]
+  },
+  {
+    "tid": 148013,
+    "chapter": 1,
+    "piece": 149013,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 5,
+    "book_type": 2,
+    "short_desc": "2867",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102035,
+      102036,
+      102081,
+      102030,
+      102084
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      27
+    ]
+  },
+  {
+    "tid": 148014,
+    "chapter": 1,
+    "piece": 149014,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 3,
+    "short_desc": "2869",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102086,
+      102073,
+      102075,
+      102083,
+      102092
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2870"
+    ],
+    "suits": []
+  },
+  {
+    "tid": 148015,
+    "chapter": 1,
+    "piece": 149015,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 3,
+    "short_desc": "2871",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102086,
+      102073,
+      102074,
+      102089,
+      102094
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2872"
+    ],
+    "suits": []
+  },
+  {
+    "tid": 148016,
+    "chapter": 1,
+    "piece": 149016,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2873",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102031,
+      102044,
+      102084,
+      102082,
+      102074
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2874"
+    ],
+    "suits": [
+      27
+    ]
+  },
+  {
+    "tid": 148017,
+    "chapter": 1,
+    "piece": 149017,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2875",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102035,
+      102044,
+      102079,
+      102081,
+      102042
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2876"
+    ],
+    "suits": []
+  },
+  {
+    "tid": 148018,
+    "chapter": 1,
+    "piece": 149018,
+    "unlockDay": 170,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 5,
+    "short_desc": "2877",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102029,
+      102085,
+      102076,
+      102082,
+      102095
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2878"
+    ],
+    "suits": [
+      35
+    ]
+  },
+  {
+    "tid": 148019,
+    "chapter": 1,
+    "piece": 149019,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 11,
+    "book_type": 5,
+    "short_desc": "2879",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102033,
+      102044,
+      102075,
+      102077,
+      102087
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2880"
+    ],
+    "suits": []
+  },
+  {
+    "tid": 148020,
+    "chapter": 1,
+    "piece": 149020,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "2881",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      129,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2882",
+    "base_short_desc": "2836",
+    "add_value": 800,
+    "max_con": 15,
+    "giants": [
+      102078,
+      102030,
+      102070,
+      102066
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2839"
+    ],
+    "suits": [
+      25
+    ]
+  },
+  {
+    "tid": 148021,
+    "chapter": 1,
+    "piece": 149021,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2883",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      44,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2884",
+    "base_short_desc": "2841",
+    "add_value": 8000,
+    "max_con": 15,
+    "giants": [
+      102077,
+      102084,
+      102038,
+      102067
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2842"
+    ],
+    "suits": [
+      25
+    ]
+  },
+  {
+    "tid": 148022,
+    "chapter": 1,
+    "piece": 149022,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 10,
+    "book_type": 1,
+    "short_desc": "2885",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102033,
+      102031,
+      102072,
+      102014
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2844"
+    ],
+    "suits": [
+      25
+    ]
+  },
+  {
+    "tid": 148023,
+    "chapter": 1,
+    "piece": 149023,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2886",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      23,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2887",
+    "base_short_desc": "2836",
+    "add_value": 75,
+    "max_con": 150,
+    "giants": [
+      102074,
+      102078,
+      102067,
+      102038
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2848"
+    ],
+    "suits": [
+      25
+    ]
+  },
+  {
+    "tid": 148024,
+    "chapter": 1,
+    "piece": 149024,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 5,
+    "book_type": 1,
+    "short_desc": "2888",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      39,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2889",
+    "base_short_desc": "2841",
+    "add_value": 2000,
+    "max_con": 80,
+    "giants": [
+      102073,
+      102075,
+      102053,
+      102010
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2850"
+    ],
+    "suits": [
+      24
+    ]
+  },
+  {
+    "tid": 148025,
+    "chapter": 1,
+    "piece": 149025,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2890",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102033,
+      102079,
+      102015,
+      102032
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2852"
+    ],
+    "suits": [
+      24
+    ]
+  },
+  {
+    "tid": 148026,
+    "chapter": 1,
+    "piece": 149026,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2891",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102084,
+      102037,
+      102017,
+      102042
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2854"
+    ],
+    "suits": [
+      24
+    ]
+  },
+  {
+    "tid": 148027,
+    "chapter": 1,
+    "piece": 149027,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2892",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      128,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2893",
+    "base_short_desc": "2836",
+    "add_value": 150,
+    "max_con": 80,
+    "giants": [
+      102080,
+      102036,
+      102065,
+      102032
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2856"
+    ],
+    "suits": [
+      24
+    ]
+  },
+  {
+    "tid": 148028,
+    "chapter": 1,
+    "piece": 149028,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2894",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102075,
+      102030,
+      102006,
+      102005
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2858"
+    ],
+    "suits": [
+      23
+    ]
+  },
+  {
+    "tid": 148029,
+    "chapter": 1,
+    "piece": 149029,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 11,
+    "book_type": 1,
+    "short_desc": "2895",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      131,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2896",
+    "base_short_desc": "2841",
+    "add_value": 8000,
+    "max_con": 15,
+    "giants": [
+      102077,
+      102031,
+      102014,
+      102066
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      23
+    ]
+  },
+  {
+    "tid": 148030,
+    "chapter": 1,
+    "piece": 149030,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 4,
+    "book_type": 1,
+    "short_desc": "2897",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      132,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2898",
+    "base_short_desc": "2836",
+    "add_value": 800,
+    "max_con": 15,
+    "giants": [
+      102083,
+      102074,
+      102032,
+      102010
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2862"
+    ],
+    "suits": [
+      23
+    ]
+  },
+  {
+    "tid": 148031,
+    "chapter": 1,
+    "piece": 149031,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "2899",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102083,
+      102077,
+      102005,
+      102015
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2864"
+    ],
+    "suits": [
+      23
+    ]
+  },
+  {
+    "tid": 148032,
+    "chapter": 1,
+    "piece": 149032,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "2900",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      24,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2901",
+    "base_short_desc": "2841",
+    "add_value": 1000,
+    "max_con": 120,
+    "giants": [
+      102081,
+      102035,
+      102043,
+      102067
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2866"
+    ],
+    "suits": [
+      22
+    ]
+  },
+  {
+    "tid": 148033,
+    "chapter": 1,
+    "piece": 149033,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2902",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102083,
+      102077,
+      102034,
+      102006
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      22
+    ]
+  },
+  {
+    "tid": 148034,
+    "chapter": 1,
+    "piece": 149034,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 10,
+    "book_type": 1,
+    "short_desc": "2903",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      127,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2904",
+    "base_short_desc": "2836",
+    "add_value": 800,
+    "max_con": 15,
+    "giants": [
+      102083,
+      102081,
+      102072,
+      102006
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2870"
+    ],
+    "suits": [
+      22
+    ]
+  },
+  {
+    "tid": 148035,
+    "chapter": 1,
+    "piece": 149035,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 1,
+    "short_desc": "2905",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102073,
+      102076,
+      102072,
+      102042
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2872"
+    ],
+    "suits": [
+      22
+    ]
+  },
+  {
+    "tid": 148036,
+    "chapter": 1,
+    "piece": 149036,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 2,
+    "short_desc": "2906",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102076,
+      102082,
+      102066,
+      102072
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2874"
+    ],
+    "suits": [
+      21
+    ]
+  },
+  {
+    "tid": 148037,
+    "chapter": 1,
+    "piece": 149037,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 5,
+    "book_type": 2,
+    "short_desc": "2907",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      130,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2908",
+    "base_short_desc": "2841",
+    "add_value": 1500,
+    "max_con": 80,
+    "giants": [
+      102077,
+      102079,
+      102067,
+      102034
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      21
+    ]
+  },
+  {
+    "tid": 148038,
+    "chapter": 1,
+    "piece": 149038,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 2,
+    "short_desc": "2909",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      124,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2910",
+    "base_short_desc": "2836",
+    "add_value": 15,
+    "max_con": 750,
+    "giants": [
+      102030,
+      102084,
+      102017,
+      102043
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2878"
+    ],
+    "suits": [
+      21
+    ]
+  },
+  {
+    "tid": 148039,
+    "chapter": 1,
+    "piece": 149039,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 2,
+    "short_desc": "2911",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102033,
+      102036,
+      102006,
+      102038
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2880"
+    ],
+    "suits": [
+      21
+    ]
+  },
+  {
+    "tid": 148040,
+    "chapter": 1,
+    "piece": 149040,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 5,
+    "book_type": 2,
+    "short_desc": "2912",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102031,
+      102078,
+      102014,
+      102032
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2839"
+    ],
+    "suits": [
+      20
+    ]
+  },
+  {
+    "tid": 148041,
+    "chapter": 1,
+    "piece": 149041,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 2,
+    "short_desc": "2913",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102037,
+      102044,
+      102065,
+      102070
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2842"
+    ],
+    "suits": [
+      20
+    ]
+  },
+  {
+    "tid": 148042,
+    "chapter": 1,
+    "piece": 149042,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 2,
+    "short_desc": "2914",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102082,
+      102073,
+      102043,
+      102005
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2844"
+    ],
+    "suits": [
+      20
+    ]
+  },
+  {
+    "tid": 148043,
+    "chapter": 1,
+    "piece": 149043,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 2,
+    "short_desc": "2915",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102078,
+      102035,
+      102043,
+      102014
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2848"
+    ],
+    "suits": [
+      20
+    ]
+  },
+  {
+    "tid": 148044,
+    "chapter": 1,
+    "piece": 149044,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 2,
+    "short_desc": "2916",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      126,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2917",
+    "base_short_desc": "2841",
+    "add_value": 2500,
+    "max_con": 50,
+    "giants": [
+      102075,
+      102035,
+      102072,
+      102065
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2850"
+    ],
+    "suits": [
+      19
+    ]
+  },
+  {
+    "tid": 148045,
+    "chapter": 1,
+    "piece": 149045,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 3,
+    "short_desc": "2918",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102082,
+      102075,
+      102038,
+      102053
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2852"
+    ],
+    "suits": [
+      19
+    ]
+  },
+  {
+    "tid": 148046,
+    "chapter": 1,
+    "piece": 149046,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 3,
+    "short_desc": "2919",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102036,
+      102074,
+      102015,
+      102065
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2854"
+    ],
+    "suits": [
+      19
+    ]
+  },
+  {
+    "tid": 148047,
+    "chapter": 1,
+    "piece": 149047,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 3,
+    "short_desc": "2920",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102073,
+      102044,
+      102032,
+      102043
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2856"
+    ],
+    "suits": [
+      19
+    ]
+  },
+  {
+    "tid": 148048,
+    "chapter": 1,
+    "piece": 149048,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 3,
+    "short_desc": "2921",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      123,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2922",
+    "base_short_desc": "2841",
+    "add_value": 15000,
+    "max_con": 8,
+    "giants": [
+      102035,
+      102078,
+      102005,
+      102017
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2858"
+    ],
+    "suits": [
+      18
+    ]
+  },
+  {
+    "tid": 148049,
+    "chapter": 1,
+    "piece": 149049,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 5,
+    "book_type": 4,
+    "short_desc": "2923",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102029,
+      102036,
+      102006,
+      102066
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      18
+    ]
+  },
+  {
+    "tid": 148050,
+    "chapter": 1,
+    "piece": 149050,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 4,
+    "short_desc": "2924",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      120,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2925",
+    "base_short_desc": "2841",
+    "add_value": 15000,
+    "max_con": 8,
+    "giants": [
+      102080,
+      102081,
+      102005,
+      102042
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2862"
+    ],
+    "suits": [
+      18
+    ]
+  },
+  {
+    "tid": 148051,
+    "chapter": 1,
+    "piece": 149051,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 6,
+    "short_desc": "2926",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      122,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2927",
+    "base_short_desc": "2841",
+    "add_value": 2500,
+    "max_con": 50,
+    "giants": [
+      102044,
+      102080,
+      102010,
+      102053
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2864"
+    ],
+    "suits": [
+      18
+    ]
+  },
+  {
+    "tid": 148052,
+    "chapter": 1,
+    "piece": 149052,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 6,
+    "short_desc": "2928",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102079,
+      102037,
+      102069,
+      102038
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2866"
+    ],
+    "suits": [
+      17
+    ]
+  },
+  {
+    "tid": 148053,
+    "chapter": 1,
+    "piece": 149053,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 12,
+    "book_type": 7,
+    "short_desc": "2929",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102073,
+      102074,
+      102070,
+      102065
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      17
+    ]
+  },
+  {
+    "tid": 148054,
+    "chapter": 1,
+    "piece": 149054,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 12,
+    "book_type": 7,
+    "short_desc": "2930",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102029,
+      102037,
+      102010,
+      102066
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2870"
+    ],
+    "suits": [
+      17
+    ]
+  },
+  {
+    "tid": 148055,
+    "chapter": 1,
+    "piece": 149055,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 7,
+    "short_desc": "2931",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      40,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2932",
+    "base_short_desc": "2841",
+    "add_value": 10000,
+    "max_con": 15,
+    "giants": [
+      102084,
+      102030,
+      102034,
+      102070
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2872"
+    ],
+    "suits": [
+      17
+    ]
+  },
+  {
+    "tid": 148056,
+    "chapter": 1,
+    "piece": 149056,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 13,
+    "book_type": 7,
+    "short_desc": "2933",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102029,
+      102076,
+      102034,
+      102014
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2874"
+    ],
+    "suits": [
+      16
+    ]
+  },
+  {
+    "tid": 148057,
+    "chapter": 1,
+    "piece": 149057,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "2934",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102044,
+      102079,
+      102070,
+      102042
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      16
+    ]
+  },
+  {
+    "tid": 148058,
+    "chapter": 1,
+    "piece": 149058,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "2935",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102030,
+      102036,
+      102017,
+      102015
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2878"
+    ],
+    "suits": [
+      15
+    ]
+  },
+  {
+    "tid": 148059,
+    "chapter": 1,
+    "piece": 149059,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "2936",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102031,
+      102082,
+      102053,
+      102010
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2880"
+    ],
+    "suits": [
+      15
+    ]
+  },
+  {
+    "tid": 148060,
+    "chapter": 1,
+    "piece": 149060,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "2937",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102037,
+      102081,
+      102015,
+      102043
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2839"
+    ],
+    "suits": [
+      14
+    ]
+  },
+  {
+    "tid": 148061,
+    "chapter": 1,
+    "piece": 149061,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 10,
+    "book_type": 5,
+    "short_desc": "2938",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      26,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2939",
+    "base_short_desc": "2836",
+    "add_value": 150,
+    "max_con": 80,
+    "giants": [
+      102033,
+      102029,
+      102005,
+      102032
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2842"
+    ],
+    "suits": [
+      14
+    ]
+  },
+  {
+    "tid": 148062,
+    "chapter": 1,
+    "piece": 149062,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2940",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102033,
+      102035,
+      102010,
+      102042
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2844"
+    ],
+    "suits": [
+      13
+    ]
+  },
+  {
+    "tid": 148063,
+    "chapter": 1,
+    "piece": 149063,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2941",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102076,
+      102084,
+      102042,
+      102069
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2848"
+    ],
+    "suits": [
+      13
+    ]
+  },
+  {
+    "tid": 148064,
+    "chapter": 1,
+    "piece": 149064,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 8,
+    "book_type": 5,
+    "short_desc": "2942",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102074,
+      102080,
+      102053,
+      102034
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2850"
+    ],
+    "suits": [
+      12
+    ]
+  },
+  {
+    "tid": 148065,
+    "chapter": 1,
+    "piece": 149065,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "2943",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102076,
+      102029,
+      102010,
+      102014
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2852"
+    ],
+    "suits": [
+      12
+    ]
+  },
+  {
+    "tid": 148066,
+    "chapter": 1,
+    "piece": 149066,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 5,
+    "short_desc": "2944",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      185,
+      [
+        140
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2945",
+    "base_short_desc": "2841",
+    "add_value": 400,
+    "max_con": 300,
+    "giants": [
+      102044,
+      102080,
+      102032,
+      102034
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2854"
+    ],
+    "suits": [
+      11
+    ]
+  },
+  {
+    "tid": 148067,
+    "chapter": 1,
+    "piece": 149067,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 10,
+    "book_type": 5,
+    "short_desc": "2946",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102075,
+      102082,
+      102067,
+      102043
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2856"
+    ],
+    "suits": [
+      11
+    ]
+  },
+  {
+    "tid": 148068,
+    "chapter": 1,
+    "piece": 149068,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "2947",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102031,
+      102081,
+      102006,
+      102065
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2858"
+    ],
+    "suits": [
+      10
+    ]
+  },
+  {
+    "tid": 148069,
+    "chapter": 1,
+    "piece": 149069,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2948",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      133,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2949",
+    "base_short_desc": "2841",
+    "add_value": 8000,
+    "max_con": 15,
+    "giants": [
+      102083,
+      102079,
+      102014,
+      102066
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      9
+    ]
+  },
+  {
+    "tid": 148070,
+    "chapter": 1,
+    "piece": 149070,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2950",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102075,
+      102017,
+      102013,
+      102064
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2839"
+    ],
+    "suits": [
+      5
+    ]
+  },
+  {
+    "tid": 148071,
+    "chapter": 1,
+    "piece": 149071,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "2951",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      39,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2952",
+    "base_short_desc": "2836",
+    "add_value": 100,
+    "max_con": 80,
+    "giants": [
+      102083,
+      102017,
+      102041,
+      102004
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2842"
+    ],
+    "suits": [
+      16
+    ]
+  },
+  {
+    "tid": 148072,
+    "chapter": 1,
+    "piece": 149072,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2953",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      133,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2949",
+    "base_short_desc": "2841",
+    "add_value": 4000,
+    "max_con": 15,
+    "giants": [
+      102081,
+      102053,
+      102013,
+      102061
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2844"
+    ],
+    "suits": [
+      16
+    ]
+  },
+  {
+    "tid": 148073,
+    "chapter": 1,
+    "piece": 149073,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 1,
+    "short_desc": "2954",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      131,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2955",
+    "base_short_desc": "2836",
+    "add_value": 400,
+    "max_con": 15,
+    "giants": [
+      102033,
+      102070,
+      102028,
+      102041
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2848"
+    ],
+    "suits": [
+      15
+    ]
+  },
+  {
+    "tid": 148074,
+    "chapter": 1,
+    "piece": 149074,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "2956",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      132,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2957",
+    "base_short_desc": "2841",
+    "add_value": 4000,
+    "max_con": 15,
+    "giants": [
+      102077,
+      102042,
+      102020,
+      102041
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2850"
+    ],
+    "suits": [
+      15
+    ]
+  },
+  {
+    "tid": 148075,
+    "chapter": 1,
+    "piece": 149075,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2958",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      23,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2887",
+    "base_short_desc": "2836",
+    "add_value": 40,
+    "max_con": 150,
+    "giants": [
+      102030,
+      102053,
+      102004,
+      102003
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2852"
+    ],
+    "suits": [
+      14
+    ]
+  },
+  {
+    "tid": 148076,
+    "chapter": 1,
+    "piece": 149076,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "2959",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      123,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2922",
+    "base_short_desc": "2841",
+    "add_value": 7500,
+    "max_con": 8,
+    "giants": [
+      102029,
+      102005,
+      102062,
+      102011
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2854"
+    ],
+    "suits": [
+      14
+    ]
+  },
+  {
+    "tid": 148077,
+    "chapter": 1,
+    "piece": 149077,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "2960",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      44,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2961",
+    "base_short_desc": "2836",
+    "add_value": 400,
+    "max_con": 15,
+    "giants": [
+      102082,
+      102005,
+      102063,
+      102012
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2856"
+    ],
+    "suits": [
+      13
+    ]
+  },
+  {
+    "tid": 148078,
+    "chapter": 1,
+    "piece": 149078,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 10,
+    "book_type": 2,
+    "short_desc": "2962",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 10000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102036,
+      102072,
+      102064,
+      102016
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2858"
+    ],
+    "suits": [
+      13
+    ]
+  },
+  {
+    "tid": 148079,
+    "chapter": 1,
+    "piece": 149079,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 3,
+    "short_desc": "2963",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102079,
+      102015,
+      102064,
+      102012
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      12
+    ]
+  },
+  {
+    "tid": 148080,
+    "chapter": 1,
+    "piece": 149080,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 3,
+    "short_desc": "2964",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      126,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2917",
+    "base_short_desc": "2841",
+    "add_value": 1250,
+    "max_con": 50,
+    "giants": [
+      102084,
+      102066,
+      102011,
+      102071
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2862"
+    ],
+    "suits": [
+      12
+    ]
+  },
+  {
+    "tid": 148081,
+    "chapter": 1,
+    "piece": 149081,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 3,
+    "short_desc": "2965",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      127,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2904",
+    "base_short_desc": "2836",
+    "add_value": 400,
+    "max_con": 15,
+    "giants": [
+      102044,
+      102065,
+      102028,
+      102011
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2864"
+    ],
+    "suits": [
+      11
+    ]
+  },
+  {
+    "tid": 148082,
+    "chapter": 1,
+    "piece": 149082,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 3,
+    "short_desc": "2966",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 10000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102078,
+      102069,
+      102039,
+      102012
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2866"
+    ],
+    "suits": [
+      11
+    ]
+  },
+  {
+    "tid": 148083,
+    "chapter": 1,
+    "piece": 149083,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 5,
+    "book_type": 4,
+    "short_desc": "2967",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      40,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2932",
+    "base_short_desc": "2841",
+    "add_value": 5000,
+    "max_con": 15,
+    "giants": [
+      102037,
+      102066,
+      102062,
+      102016
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      10
+    ]
+  },
+  {
+    "tid": 148084,
+    "chapter": 1,
+    "piece": 149084,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 12,
+    "book_type": 4,
+    "short_desc": "2968",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      122,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2969",
+    "base_short_desc": "2836",
+    "add_value": 125,
+    "max_con": 50,
+    "giants": [
+      102080,
+      102072,
+      102012,
+      102001
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2870"
+    ],
+    "suits": [
+      10
+    ]
+  },
+  {
+    "tid": 148085,
+    "chapter": 1,
+    "piece": 149085,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 4,
+    "short_desc": "2970",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      120,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2925",
+    "base_short_desc": "2841",
+    "add_value": 7500,
+    "max_con": 8,
+    "giants": [
+      102035,
+      102072,
+      102068,
+      102061
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2872"
+    ],
+    "suits": [
+      10
+    ]
+  },
+  {
+    "tid": 148086,
+    "chapter": 1,
+    "piece": 149086,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 4,
+    "short_desc": "2971",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102074,
+      102015,
+      102020,
+      102004
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2874"
+    ],
+    "suits": [
+      9
+    ]
+  },
+  {
+    "tid": 148087,
+    "chapter": 1,
+    "piece": 149087,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 4,
+    "short_desc": "2972",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      128,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2893",
+    "base_short_desc": "2836",
+    "add_value": 75,
+    "max_con": 80,
+    "giants": [
+      102073,
+      102015,
+      102064,
+      102002
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      9
+    ]
+  },
+  {
+    "tid": 148088,
+    "chapter": 1,
+    "piece": 149088,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 6,
+    "short_desc": "2973",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      24,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2901",
+    "base_short_desc": "2841",
+    "add_value": 500,
+    "max_con": 120,
+    "giants": [
+      102076,
+      102010,
+      102068,
+      102011
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2878"
+    ],
+    "suits": [
+      9
+    ]
+  },
+  {
+    "tid": 148089,
+    "chapter": 1,
+    "piece": 149089,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 6,
+    "short_desc": "2974",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102031,
+      102038,
+      102004,
+      102068
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2880"
+    ],
+    "suits": [
+      8
+    ]
+  },
+  {
+    "tid": 148090,
+    "chapter": 1,
+    "piece": 149090,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 6,
+    "short_desc": "2975",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      241,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2976",
+    "base_short_desc": "2841",
+    "add_value": 200,
+    "max_con": 300,
+    "giants": [
+      102087,
+      102038,
+      102041,
+      102001
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2862"
+    ],
+    "suits": [
+      8
+    ]
+  },
+  {
+    "tid": 148091,
+    "chapter": 1,
+    "piece": 149091,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "2977",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102085,
+      102067,
+      102061,
+      102028
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2864"
+    ],
+    "suits": [
+      8
+    ]
+  },
+  {
+    "tid": 148092,
+    "chapter": 1,
+    "piece": 149092,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "2978",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      124,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2979",
+    "base_short_desc": "2841",
+    "add_value": 100,
+    "max_con": 750,
+    "giants": [
+      102086,
+      102006,
+      102028,
+      102002
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2866"
+    ],
+    "suits": [
+      8
+    ]
+  },
+  {
+    "tid": 148093,
+    "chapter": 1,
+    "piece": 149093,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 13,
+    "book_type": 7,
+    "short_desc": "2980",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      130,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2981",
+    "base_short_desc": "2836",
+    "add_value": 75,
+    "max_con": 80,
+    "giants": [
+      102069,
+      102001,
+      102003
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      7
+    ]
+  },
+  {
+    "tid": 148094,
+    "chapter": 1,
+    "piece": 149094,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 12,
+    "book_type": 7,
+    "short_desc": "2982",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 10000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102006,
+      102039,
+      102041
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2870"
+    ],
+    "suits": [
+      7
+    ]
+  },
+  {
+    "tid": 148095,
+    "chapter": 1,
+    "piece": 149095,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 12,
+    "book_type": 7,
+    "short_desc": "2983",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      129,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2984",
+    "base_short_desc": "2841",
+    "add_value": 4000,
+    "max_con": 15,
+    "giants": [
+      102032,
+      102004,
+      102071
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2872"
+    ],
+    "suits": [
+      7
+    ]
+  },
+  {
+    "tid": 148096,
+    "chapter": 1,
+    "piece": 149096,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2985",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102070,
+      102003,
+      102062
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2874"
+    ],
+    "suits": [
+      7
+    ]
+  },
+  {
+    "tid": 148097,
+    "chapter": 1,
+    "piece": 149097,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2986",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 10000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102017,
+      102063,
+      102002
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      6
+    ]
+  },
+  {
+    "tid": 148098,
+    "chapter": 1,
+    "piece": 149098,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2987",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 1000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102038,
+      102020,
+      102061
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2878"
+    ],
+    "suits": [
+      6
+    ]
+  },
+  {
+    "tid": 148099,
+    "chapter": 1,
+    "piece": 149099,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "2988",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110325,
+    "replace_count": 1,
+    "finish_con": [
+      26,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2989",
+    "base_short_desc": "2841",
+    "add_value": 750,
+    "max_con": 80,
+    "giants": [
+      102069,
+      102016,
+      102062
+    ],
+    "star_effect": [
+      1011,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4608,
+      4608,
+      4609
+    ],
+    "star_effect_desc": [
+      "2838",
+      "2847",
+      "2880"
+    ],
+    "suits": [
+      5
+    ]
+  },
+  {
+    "tid": 148100,
+    "chapter": 1,
+    "piece": 149100,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "2990",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      44,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2991",
+    "base_short_desc": "2838",
+    "add_value": 200,
+    "max_con": 15,
+    "giants": [
+      102013,
+      102060,
+      102054
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2839"
+    ],
+    "suits": [
+      1
+    ]
+  },
+  {
+    "tid": 148101,
+    "chapter": 1,
+    "piece": 149101,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 1,
+    "short_desc": "2993",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      131,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2994",
+    "base_short_desc": "2847",
+    "add_value": 2000,
+    "max_con": 15,
+    "giants": [
+      102071,
+      102055,
+      102050
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2842"
+    ],
+    "suits": [
+      4
+    ]
+  },
+  {
+    "tid": 148102,
+    "chapter": 1,
+    "piece": 149102,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 2,
+    "short_desc": "2995",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      130,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2996",
+    "base_short_desc": "2838",
+    "add_value": 40,
+    "max_con": 80,
+    "giants": [
+      102063,
+      102055,
+      102048
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2844"
+    ],
+    "suits": [
+      4
+    ]
+  },
+  {
+    "tid": 148103,
+    "chapter": 1,
+    "piece": 149103,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 2,
+    "short_desc": "2997",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      126,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "2998",
+    "base_short_desc": "2847",
+    "add_value": 600,
+    "max_con": 50,
+    "giants": [
+      102013,
+      102047,
+      102046
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2848"
+    ],
+    "suits": [
+      3
+    ]
+  },
+  {
+    "tid": 148104,
+    "chapter": 1,
+    "piece": 149104,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 5,
+    "book_type": 2,
+    "short_desc": "2999",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      24,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "3000",
+    "base_short_desc": "2838",
+    "add_value": 25,
+    "max_con": 120,
+    "giants": [
+      102002,
+      102056,
+      102055
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2850"
+    ],
+    "suits": [
+      3
+    ]
+  },
+  {
+    "tid": 148105,
+    "chapter": 1,
+    "piece": 149105,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 1,
+    "book_type": 2,
+    "short_desc": "3001",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 5000,
+    "base_effect_desc": "2847",
+    "base_short_desc": "2847",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102002,
+      102051,
+      102058
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2852"
+    ],
+    "suits": [
+      2
+    ]
+  },
+  {
+    "tid": 148106,
+    "chapter": 1,
+    "piece": 149106,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 13,
+    "book_type": 3,
+    "short_desc": "3002",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 500,
+    "base_effect_desc": "2838",
+    "base_short_desc": "2838",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102020,
+      102050,
+      102051
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2854"
+    ],
+    "suits": [
+      6
+    ]
+  },
+  {
+    "tid": 148107,
+    "chapter": 1,
+    "piece": 149107,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 13,
+    "book_type": 3,
+    "short_desc": "3003",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 5000,
+    "base_effect_desc": "2847",
+    "base_short_desc": "2847",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102061,
+      102054,
+      102058
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2856"
+    ],
+    "suits": [
+      6
+    ]
+  },
+  {
+    "tid": 148108,
+    "chapter": 1,
+    "piece": 149108,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 4,
+    "short_desc": "3004",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 500,
+    "base_effect_desc": "2838",
+    "base_short_desc": "2838",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102011,
+      102059,
+      102060
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2858"
+    ],
+    "suits": [
+      5
+    ]
+  },
+  {
+    "tid": 148109,
+    "chapter": 1,
+    "piece": 149109,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 4,
+    "short_desc": "3005",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      122,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "3006",
+    "base_short_desc": "2847",
+    "add_value": 600,
+    "max_con": 50,
+    "giants": [
+      102012,
+      102047,
+      102057
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2860"
+    ],
+    "suits": [
+      5
+    ]
+  },
+  {
+    "tid": 148110,
+    "chapter": 1,
+    "piece": 149110,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 2,
+    "book_type": 6,
+    "short_desc": "3007",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 5000,
+    "base_effect_desc": "2847",
+    "base_short_desc": "2847",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102039,
+      102051,
+      102048
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2862"
+    ],
+    "suits": [
+      4
+    ]
+  },
+  {
+    "tid": 148111,
+    "chapter": 1,
+    "piece": 149111,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 6,
+    "short_desc": "3008",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 500,
+    "base_effect_desc": "2838",
+    "base_short_desc": "2838",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102039,
+      102050,
+      102056
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2864"
+    ],
+    "suits": [
+      4
+    ]
+  },
+  {
+    "tid": 148112,
+    "chapter": 1,
+    "piece": 149112,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 7,
+    "book_type": 6,
+    "short_desc": "3009",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 5000,
+    "base_effect_desc": "2847",
+    "base_short_desc": "2847",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102028,
+      102048,
+      102060
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2866"
+    ],
+    "suits": [
+      3
+    ]
+  },
+  {
+    "tid": 148113,
+    "chapter": 1,
+    "piece": 149113,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "3010",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 500,
+    "base_effect_desc": "2838",
+    "base_short_desc": "2838",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102001,
+      102046,
+      102058
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2868"
+    ],
+    "suits": [
+      3
+    ]
+  },
+  {
+    "tid": 148114,
+    "chapter": 1,
+    "piece": 149114,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "3011",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 5000,
+    "base_effect_desc": "2847",
+    "base_short_desc": "2847",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102063,
+      102059,
+      102057
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2870"
+    ],
+    "suits": [
+      2
+    ]
+  },
+  {
+    "tid": 148115,
+    "chapter": 1,
+    "piece": 149115,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 7,
+    "short_desc": "3012",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 500,
+    "base_effect_desc": "2838",
+    "base_short_desc": "2838",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102016,
+      102057,
+      102046
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2872"
+    ],
+    "suits": [
+      2
+    ]
+  },
+  {
+    "tid": 148116,
+    "chapter": 1,
+    "piece": 149116,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 6,
+    "book_type": 5,
+    "short_desc": "3013",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 5000,
+    "base_effect_desc": "2847",
+    "base_short_desc": "2847",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102071,
+      102054,
+      102048
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2874"
+    ],
+    "suits": [
+      2
+    ]
+  },
+  {
+    "tid": 148117,
+    "chapter": 1,
+    "piece": 149117,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3014",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 500,
+    "base_effect_desc": "2838",
+    "base_short_desc": "2838",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102003,
+      102051,
+      102054
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2876"
+    ],
+    "suits": [
+      1
+    ]
+  },
+  {
+    "tid": 148118,
+    "chapter": 1,
+    "piece": 149118,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3015",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      241,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1024,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "3016",
+    "base_short_desc": "2838",
+    "add_value": 10,
+    "max_con": 300,
+    "giants": [
+      102003,
+      102047,
+      102056
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2878"
+    ],
+    "suits": [
+      1
+    ]
+  },
+  {
+    "tid": 148119,
+    "chapter": 1,
+    "piece": 149119,
+    "unlockDay": 0,
+    "limit_draw": false,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3017",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110324,
+    "replace_count": 1,
+    "finish_con": [
+      23,
+      [
+        1
+      ]
+    ],
+    "base_effect": 1124,
+    "base_effect_param": 0,
+    "base_value": 0,
+    "base_effect_desc": "3018",
+    "base_short_desc": "2847",
+    "add_value": 200,
+    "max_con": 150,
+    "giants": [
+      102039,
+      102058,
+      102047
+    ],
+    "star_effect": [
+      1023,
+      1123,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4610,
+      4611,
+      4612
+    ],
+    "star_effect_desc": [
+      "2836",
+      "2992",
+      "2880"
+    ],
+    "suits": [
+      1
+    ]
+  },
+  {
+    "tid": 148122,
+    "chapter": 1,
+    "piece": 149122,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3019",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102035,
+      102083,
+      102073,
+      102084,
+      102095
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2839"
+    ],
+    "suits": [
+      31
+    ]
+  },
+  {
+    "tid": 148123,
+    "chapter": 1,
+    "piece": 149123,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 3,
+    "short_desc": "3020",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102086,
+      102033,
+      102031,
+      102077,
+      102092
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2842"
+    ],
+    "suits": [
+      31
+    ]
+  },
+  {
+    "tid": 148124,
+    "chapter": 1,
+    "piece": 149124,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "3021",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102037,
+      102031,
+      102015,
+      102017
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2844"
+    ],
+    "suits": [
+      32
+    ]
+  },
+  {
+    "tid": 148125,
+    "chapter": 1,
+    "piece": 149125,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 3,
+    "short_desc": "3022",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102079,
+      102044,
+      102038,
+      102069
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2848"
+    ],
+    "suits": [
+      32
+    ]
+  },
+  {
+    "tid": 148126,
+    "chapter": 1,
+    "piece": 149126,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "3023",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102083,
+      102029,
+      102053,
+      102067
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2850"
+    ],
+    "suits": [
+      32
+    ]
+  },
+  {
+    "tid": 148120,
+    "chapter": 1,
+    "piece": 149120,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 14,
+    "book_type": 1,
+    "short_desc": "3024",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102093,
+      102029,
+      102087,
+      102076
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2856"
+    ],
+    "suits": [
+      33
+    ]
+  },
+  {
+    "tid": 148121,
+    "chapter": 1,
+    "piece": 149121,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 14,
+    "book_type": 2,
+    "short_desc": "3025",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102093,
+      102089,
+      102074,
+      102085
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2862"
+    ],
+    "suits": [
+      33
+    ]
+  },
+  {
+    "tid": 148127,
+    "chapter": 1,
+    "piece": 149127,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 4,
+    "short_desc": "3026",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102093,
+      102017,
+      102072
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2852"
+    ],
+    "suits": [
+      34
+    ]
+  },
+  {
+    "tid": 148128,
+    "chapter": 1,
+    "piece": 149128,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 4,
+    "short_desc": "3027",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102093,
+      102069,
+      102065
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2858"
+    ],
+    "suits": [
+      34
+    ]
+  },
+  {
+    "tid": 148129,
+    "chapter": 1,
+    "piece": 149129,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3028",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102093,
+      102070,
+      102069
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2860"
+    ],
+    "suits": [
+      34
+    ]
+  },
+  {
+    "tid": 148132,
+    "chapter": 1,
+    "piece": 149132,
+    "unlockDay": 170,
+    "limit_draw": true,
+    "dynasty": 11,
+    "book_type": 2,
+    "short_desc": "3029",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102096,
+      102094,
+      102089,
+      102030
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2868"
+    ],
+    "suits": [
+      37
+    ]
+  },
+  {
+    "tid": 148133,
+    "chapter": 1,
+    "piece": 149133,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 7,
+    "short_desc": "3030",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102096,
+      102094,
+      102095,
+      102073
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2872"
+    ],
+    "suits": [
+      37
+    ]
+  },
+  {
+    "tid": 148134,
+    "chapter": 1,
+    "piece": 149134,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 5,
+    "short_desc": "3031",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102096,
+      102089,
+      102069,
+      102017
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2854"
+    ],
+    "suits": [
+      36
+    ]
+  },
+  {
+    "tid": 148135,
+    "chapter": 1,
+    "piece": 149135,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 5,
+    "short_desc": "2886",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102096,
+      102095,
+      102014,
+      102005
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2866"
+    ],
+    "suits": [
+      36
+    ]
+  },
+  {
+    "tid": 148136,
+    "chapter": 1,
+    "piece": 149136,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 7,
+    "short_desc": "3032",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102096,
+      102094,
+      102015,
+      102053
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2864"
+    ],
+    "suits": [
+      36
+    ]
+  },
+  {
+    "tid": 148130,
+    "chapter": 1,
+    "piece": 149130,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 5,
+    "short_desc": "3033",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102037,
+      102096,
+      102080,
+      102077,
+      102082
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2870"
+    ],
+    "suits": [
+      38
+    ]
+  },
+  {
+    "tid": 148131,
+    "chapter": 1,
+    "piece": 149131,
+    "unlockDay": 310,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 4,
+    "short_desc": "3034",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102079,
+      102096,
+      102081,
+      102036,
+      102093
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2874"
+    ],
+    "suits": [
+      38
+    ]
+  },
+  {
+    "tid": 148137,
+    "chapter": 1,
+    "piece": 149137,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3035",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102083,
+      102078,
+      102075,
+      102097
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2878"
+    ],
+    "suits": [
+      39
+    ]
+  },
+  {
+    "tid": 148138,
+    "chapter": 1,
+    "piece": 149138,
+    "unlockDay": 286,
+    "limit_draw": true,
+    "dynasty": 13,
+    "book_type": 5,
+    "short_desc": "3036",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102037,
+      102083,
+      102079,
+      102094,
+      102086
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2880"
+    ],
+    "suits": [
+      40
+    ]
+  },
+  {
+    "tid": 148139,
+    "chapter": 1,
+    "piece": 149139,
+    "unlockDay": 170,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "3037",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102086,
+      102073,
+      102074,
+      102089,
+      102094
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2872"
+    ],
+    "suits": [
+      41
+    ]
+  },
+  {
+    "tid": 148140,
+    "chapter": 1,
+    "piece": 149140,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 4,
+    "short_desc": "3038",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102089,
+      102006,
+      102067
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2839"
+    ],
+    "suits": [
+      42
+    ]
+  },
+  {
+    "tid": 148141,
+    "chapter": 1,
+    "piece": 149141,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 6,
+    "book_type": 4,
+    "short_desc": "3039",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102095,
+      102034,
+      102070
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2842"
+    ],
+    "suits": [
+      42
+    ]
+  },
+  {
+    "tid": 148142,
+    "chapter": 1,
+    "piece": 149142,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 4,
+    "short_desc": "3040",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102097,
+      102038,
+      102072
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      408
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2856"
+    ],
+    "suits": [
+      42
+    ]
+  },
+  {
+    "tid": 148143,
+    "chapter": 1,
+    "piece": 149143,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3041",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102033,
+      102042,
+      102069
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2862"
+    ],
+    "suits": [
+      43
+    ]
+  },
+  {
+    "tid": 148144,
+    "chapter": 1,
+    "piece": 149144,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3042",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102097,
+      102066,
+      102005
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2868"
+    ],
+    "suits": [
+      43
+    ]
+  },
+  {
+    "tid": 148145,
+    "chapter": 1,
+    "piece": 149145,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3043",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102094,
+      102095,
+      102010,
+      102070
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2870"
+    ],
+    "suits": [
+      43
+    ]
+  },
+  {
+    "tid": 148146,
+    "chapter": 1,
+    "piece": 149146,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "3044",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102044,
+      102097,
+      102076,
+      102084
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2844"
+    ],
+    "suits": [
+      44
+    ]
+  },
+  {
+    "tid": 148149,
+    "chapter": 1,
+    "piece": 149149,
+    "unlockDay": 170,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "3045",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102086,
+      102073,
+      102075,
+      102083,
+      102092
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2870"
+    ],
+    "suits": [
+      41
+    ]
+  },
+  {
+    "tid": 148148,
+    "chapter": 1,
+    "piece": 149148,
+    "unlockDay": 170,
+    "limit_draw": true,
+    "dynasty": 10,
+    "book_type": 1,
+    "short_desc": "3046",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102036,
+      102097,
+      102083,
+      102100
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2858"
+    ],
+    "suits": [
+      45
+    ]
+  },
+  {
+    "tid": 148150,
+    "chapter": 1,
+    "piece": 149150,
+    "unlockDay": 30,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 7,
+    "short_desc": "3047",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102089,
+      102006,
+      102065
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2872"
+    ],
+    "suits": [
+      46
+    ]
+  },
+  {
+    "tid": 148151,
+    "chapter": 1,
+    "piece": 149151,
+    "unlockDay": 30,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 3,
+    "short_desc": "3048",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102092,
+      102015,
+      102067
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2874"
+    ],
+    "suits": [
+      46
+    ]
+  },
+  {
+    "tid": 148152,
+    "chapter": 1,
+    "piece": 149152,
+    "unlockDay": 30,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 7,
+    "short_desc": "3049",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102097,
+      102042,
+      102066
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      46
+    ]
+  },
+  {
+    "tid": 148156,
+    "chapter": 1,
+    "piece": 149156,
+    "unlockDay": 30,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "3050",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102097,
+      102031,
+      102096,
+      102092
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2864"
+    ],
+    "suits": [
+      47
+    ]
+  },
+  {
+    "tid": 148157,
+    "chapter": 1,
+    "piece": 149157,
+    "unlockDay": 30,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3051",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102035,
+      102097,
+      102093,
+      102073
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2866"
+    ],
+    "suits": [
+      47
+    ]
+  },
+  {
+    "tid": 148147,
+    "chapter": 1,
+    "piece": 149147,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "3052",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102094,
+      102100,
+      102030,
+      102075
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      404
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2848"
+    ],
+    "suits": [
+      48
+    ]
+  },
+  {
+    "tid": 148158,
+    "chapter": 1,
+    "piece": 149158,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "3053",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102037,
+      102031,
+      102074,
+      102100
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      405
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2850"
+    ],
+    "suits": [
+      44
+    ]
+  },
+  {
+    "tid": 148159,
+    "chapter": 1,
+    "piece": 149159,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "3054",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102101,
+      102079,
+      102076,
+      102029
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      406
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2852"
+    ],
+    "suits": [
+      48
+    ]
+  },
+  {
+    "tid": 148153,
+    "chapter": 1,
+    "piece": 149153,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 3,
+    "short_desc": "3055",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102101,
+      102017,
+      102069
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2862"
+    ],
+    "suits": [
+      49
+    ]
+  },
+  {
+    "tid": 148154,
+    "chapter": 1,
+    "piece": 149154,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3056",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102092,
+      102032,
+      102043
+    ],
+    "star_effect": [
+      1601,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      412
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2838",
+      "2864"
+    ],
+    "suits": [
+      49
+    ]
+  },
+  {
+    "tid": 148155,
+    "chapter": 1,
+    "piece": 149155,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 7,
+    "short_desc": "3057",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102100,
+      102034,
+      102072
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2866"
+    ],
+    "suits": [
+      49
+    ]
+  },
+  {
+    "tid": 148160,
+    "chapter": 1,
+    "piece": 149160,
+    "unlockDay": 286,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 4,
+    "short_desc": "3058",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102033,
+      102077,
+      102101,
+      102100
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      407
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2854"
+    ],
+    "suits": [
+      40
+    ]
+  },
+  {
+    "tid": 148161,
+    "chapter": 1,
+    "piece": 149161,
+    "unlockDay": 23,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 1,
+    "short_desc": "3059",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102078,
+      102079,
+      102044,
+      102101
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      51
+    ]
+  },
+  {
+    "tid": 148162,
+    "chapter": 1,
+    "piece": 149162,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 1,
+    "short_desc": "3060",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102088,
+      102031,
+      102101,
+      102078,
+      102074
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      52
+    ]
+  },
+  {
+    "tid": 148163,
+    "chapter": 1,
+    "piece": 149163,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 3,
+    "book_type": 5,
+    "short_desc": "3061",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102035,
+      102101,
+      102100,
+      102029
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2870"
+    ],
+    "suits": [
+      50
+    ]
+  },
+  {
+    "tid": 148164,
+    "chapter": 1,
+    "piece": 149164,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 1,
+    "short_desc": "3062",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102037,
+      102033,
+      102082,
+      102073,
+      102101
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      52
+    ]
+  },
+  {
+    "tid": 148165,
+    "chapter": 1,
+    "piece": 149165,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 6,
+    "book_type": 1,
+    "short_desc": "3063",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102094,
+      102081,
+      102036,
+      102076,
+      102093
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2839"
+    ],
+    "suits": [
+      53
+    ]
+  },
+  {
+    "tid": 148166,
+    "chapter": 1,
+    "piece": 149166,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3064",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102094,
+      102038,
+      102065
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      419
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2878"
+    ],
+    "suits": [
+      54
+    ]
+  },
+  {
+    "tid": 148167,
+    "chapter": 1,
+    "piece": 149167,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 4,
+    "short_desc": "3065",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102100,
+      102053,
+      102069
+    ],
+    "star_effect": [
+      1601,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      420
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2838",
+      "2880"
+    ],
+    "suits": [
+      54
+    ]
+  },
+  {
+    "tid": 148168,
+    "chapter": 1,
+    "piece": 149168,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 7,
+    "book_type": 4,
+    "short_desc": "3066",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102101,
+      102005,
+      102070
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      414
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2868"
+    ],
+    "suits": [
+      54
+    ]
+  },
+  {
+    "tid": 148169,
+    "chapter": 1,
+    "piece": 149169,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 1,
+    "book_type": 1,
+    "short_desc": "3067",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102098,
+      102035,
+      102030,
+      102084,
+      102080
+    ],
+    "star_effect": [
+      1501,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      402
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2847",
+      "2842"
+    ],
+    "suits": [
+      53
+    ]
+  },
+  {
+    "tid": 148170,
+    "chapter": 1,
+    "piece": 149170,
+    "unlockDay": 384,
+    "limit_draw": true,
+    "dynasty": 6,
+    "book_type": 1,
+    "short_desc": "3068",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102099,
+      102044,
+      102087,
+      102075,
+      102096
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      417
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2874"
+    ],
+    "suits": [
+      55
+    ]
+  },
+  {
+    "tid": 148171,
+    "chapter": 1,
+    "piece": 149171,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 6,
+    "book_type": 1,
+    "short_desc": "3069",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102083,
+      102087,
+      102082,
+      102077,
+      102097
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      416
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2872"
+    ],
+    "suits": [
+      56
+    ]
+  },
+  {
+    "tid": 148172,
+    "chapter": 1,
+    "piece": 149172,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 10,
+    "book_type": 2,
+    "short_desc": "3070",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102100,
+      102089,
+      102032,
+      102042
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      401
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2839"
+    ],
+    "suits": [
+      57
+    ]
+  },
+  {
+    "tid": 148173,
+    "chapter": 1,
+    "piece": 149173,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 2,
+    "book_type": 2,
+    "short_desc": "3071",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102092,
+      102095,
+      102034,
+      102043
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      410
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2860"
+    ],
+    "suits": [
+      57
+    ]
+  },
+  {
+    "tid": 148174,
+    "chapter": 1,
+    "piece": 149174,
+    "unlockDay": 9999,
+    "limit_draw": true,
+    "dynasty": 8,
+    "book_type": 2,
+    "short_desc": "3072",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102087,
+      102093,
+      102038,
+      102053
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      411
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2862"
+    ],
+    "suits": [
+      57
+    ]
+  },
+  {
+    "tid": 148175,
+    "chapter": 1,
+    "piece": 149175,
+    "unlockDay": 23,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3073",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102102,
+      102103,
+      102100,
+      102030,
+      102073
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2844"
+    ],
+    "suits": [
+      51
+    ]
+  },
+  {
+    "tid": 148176,
+    "chapter": 1,
+    "piece": 149176,
+    "unlockDay": 58,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 1,
+    "short_desc": "3074",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 6000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102102,
+      102092,
+      102101,
+      102035,
+      102074
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      413
+    ],
+    "star_effect_value": [
+      4601,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2866"
+    ],
+    "suits": [
+      56
+    ]
+  },
+  {
+    "tid": 148177,
+    "chapter": 1,
+    "piece": 149177,
+    "unlockDay": 99999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3075",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102102,
+      102096,
+      102067,
+      102066
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      403
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2844"
+    ],
+    "suits": [
+      58
+    ]
+  },
+  {
+    "tid": 148178,
+    "chapter": 1,
+    "piece": 149178,
+    "unlockDay": 99999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 2,
+    "short_desc": "3076",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1023,
+    "base_effect_param": 0,
+    "base_value": 2000,
+    "base_effect_desc": "2836",
+    "base_short_desc": "2836",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102102,
+      102092,
+      102017,
+      102014
+    ],
+    "star_effect": [
+      1601,
+      1111,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      418
+    ],
+    "star_effect_value": [
+      4606,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2847",
+      "2876"
+    ],
+    "suits": [
+      58
+    ]
+  },
+  {
+    "tid": 148179,
+    "chapter": 1,
+    "piece": 149179,
+    "unlockDay": 99999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 5,
+    "short_desc": "3077",
+    "piece_count": 50,
+    "awake": true,
+    "replace_item": 110326,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 20000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102102,
+      102087,
+      102006,
+      102015
+    ],
+    "star_effect": [
+      1501,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      415
+    ],
+    "star_effect_value": [
+      4605,
+      4604,
+      4607
+    ],
+    "star_effect_desc": [
+      "2837",
+      "2838",
+      "2870"
+    ],
+    "suits": [
+      58
+    ]
+  },
+  {
+    "tid": 148180,
+    "chapter": 1,
+    "piece": 149180,
+    "unlockDay": 99999,
+    "limit_draw": true,
+    "dynasty": 9,
+    "book_type": 1,
+    "short_desc": "3078",
+    "piece_count": 100,
+    "awake": true,
+    "replace_item": 110327,
+    "replace_count": 1,
+    "finish_con": [
+      9999,
+      []
+    ],
+    "base_effect": 1123,
+    "base_effect_param": 0,
+    "base_value": 60000,
+    "base_effect_desc": "2841",
+    "base_short_desc": "2841",
+    "add_value": 0,
+    "max_con": 0,
+    "giants": [
+      102104,
+      102079,
+      102044,
+      102085,
+      102097
+    ],
+    "star_effect": [
+      1601,
+      1011,
+      3004
+    ],
+    "star_effect_param": [
+      0,
+      0,
+      409
+    ],
+    "star_effect_value": [
+      4602,
+      4613,
+      4603
+    ],
+    "star_effect_desc": [
+      "2846",
+      "2838",
+      "2858"
+    ],
+    "suits": [
+      59
+    ]
+  }
+]

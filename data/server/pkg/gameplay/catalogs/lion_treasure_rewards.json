@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "Activity": 844,
+  "Conditions": [
+    {
+      "ID": 700,
+      "Type": 1,
+      "Target": 1,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110065,
+            "Count": 2
+          }
+        ]
+      ],
+      "Label": "每日夺宝1次"
+    },
+    {
+      "ID": 701,
+      "Type": 1,
+      "Target": 3,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110066,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "每日夺宝3次"
+    },
+    {
+      "ID": 702,
+      "Type": 1,
+      "Target": 5,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110065,
+            "Count": 4
+          }
+        ]
+      ],
+      "Label": "每日夺宝5次"
+    },
+    {
+      "ID": 703,
+      "Type": 1,
+      "Target": 10,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110066,
+            "Count": 5
+          }
+        ]
+      ],
+      "Label": "每日夺宝10次"
+    },
+    {
+      "ID": 704,
+      "Type": 1,
+      "Target": 20,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110065,
+            "Count": 6
+          }
+        ]
+      ],
+      "Label": "每日夺宝20次"
+    },
+    {
+      "ID": 705,
+      "Type": 1,
+      "Target": 30,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110066,
+            "Count": 7
+          }
+        ]
+      ],
+      "Label": "每日夺宝30次"
+    },
+    {
+      "ID": 706,
+      "Type": 1,
+      "Target": 50,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110065,
+            "Count": 8
+          }
+        ]
+      ],
+      "Label": "每日夺宝50次"
+    },
+    {
+      "ID": 707,
+      "Type": 1,
+      "Target": 80,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 110066,
+            "Count": 9
+          }
+        ]
+      ],
+      "Label": "每日夺宝80次"
+    }
+  ],
+  "Mall": []
+}

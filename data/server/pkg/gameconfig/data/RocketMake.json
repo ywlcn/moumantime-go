@@ -1,0 +1,178 @@
+[
+  {
+    "tid": 1,
+    "name": "22519",
+    "desc": "28084",
+    "carryingCapacity": 1,
+    "site": 1,
+    "voyage": 3000
+  },
+  {
+    "tid": 2,
+    "name": "22521",
+    "desc": "28085",
+    "carryingCapacity": 1,
+    "site": 1,
+    "voyage": 1000
+  },
+  {
+    "tid": 3,
+    "name": "22523",
+    "desc": "28086",
+    "carryingCapacity": 5,
+    "site": 1,
+    "voyage": 8000
+  },
+  {
+    "tid": 4,
+    "name": "22525",
+    "desc": "28087",
+    "carryingCapacity": 8,
+    "site": 1,
+    "voyage": 20000
+  },
+  {
+    "tid": 5,
+    "name": "22527",
+    "desc": "28088",
+    "carryingCapacity": 20,
+    "site": 1,
+    "voyage": 100000
+  },
+  {
+    "tid": 6,
+    "name": "22529",
+    "desc": "28089",
+    "carryingCapacity": 35,
+    "site": 1,
+    "voyage": 150000
+  },
+  {
+    "tid": 7,
+    "name": "22531",
+    "desc": "28090",
+    "carryingCapacity": 25,
+    "site": 2,
+    "voyage": 400000
+  },
+  {
+    "tid": 8,
+    "name": "22533",
+    "desc": "28091",
+    "carryingCapacity": 60,
+    "site": 2,
+    "voyage": 800000
+  },
+  {
+    "tid": 9,
+    "name": "22535",
+    "desc": "28092",
+    "carryingCapacity": 50,
+    "site": 2,
+    "voyage": 5000000
+  },
+  {
+    "tid": 10,
+    "name": "22537",
+    "desc": "28093",
+    "carryingCapacity": 150,
+    "site": 2,
+    "voyage": 2000000
+  },
+  {
+    "tid": 11,
+    "name": "22539",
+    "desc": "28094",
+    "carryingCapacity": 80,
+    "site": 3,
+    "voyage": 50000000
+  },
+  {
+    "tid": 12,
+    "name": "22541",
+    "desc": "28095",
+    "carryingCapacity": 100,
+    "site": 3,
+    "voyage": 10000000
+  },
+  {
+    "tid": 13,
+    "name": "28096",
+    "desc": "28097",
+    "carryingCapacity": 0,
+    "site": 3,
+    "voyage": 0
+  },
+  {
+    "tid": 14,
+    "name": "28098",
+    "desc": "28099",
+    "carryingCapacity": 0,
+    "site": 4,
+    "voyage": 0
+  },
+  {
+    "tid": 15,
+    "name": "28100",
+    "desc": "28101",
+    "carryingCapacity": 0,
+    "site": 4,
+    "voyage": 0
+  },
+  {
+    "tid": 16,
+    "name": "28102",
+    "desc": "28103",
+    "carryingCapacity": 0,
+    "site": 4,
+    "voyage": 0
+  },
+  {
+    "tid": 17,
+    "name": "28104",
+    "desc": "28105",
+    "carryingCapacity": 0,
+    "site": 5,
+    "voyage": 0
+  },
+  {
+    "tid": 18,
+    "name": "28106",
+    "desc": "28107",
+    "carryingCapacity": 0,
+    "site": 5,
+    "voyage": 0
+  },
+  {
+    "tid": 19,
+    "name": "28108",
+    "desc": "28109",
+    "carryingCapacity": 0,
+    "site": 6,
+    "voyage": 0
+  },
+  {
+    "tid": 20,
+    "name": "28110",
+    "desc": "28111",
+    "carryingCapacity": 0,
+    "site": 6,
+    "voyage": 0
+  },
+  {
+    "tid": 21,
+    "name": "28112",
+    "desc": "28113",
+    "carryingCapacity": 0,
+    "site": 6,
+    "voyage": 0
+  },
+  {
+    "tid": 22,
+    "name": "28114",
+    "desc": "28115",
+    "carryingCapacity": 0,
+    "site": 6,
+    "voyage": 0
+  }
+]

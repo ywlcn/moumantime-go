@@ -1,0 +1,83 @@
+[
+  {
+    "tid": 1,
+    "award": 100000,
+    "count": 5000,
+    "weight": 1,
+    "weight_show": 667,
+    "tick": 0,
+    "eff": "giant/effect/giant_visit_card3"
+  },
+  {
+    "tid": 2,
+    "award": 100000,
+    "count": 2000,
+    "weight": 2,
+    "weight_show": 1334,
+    "tick": 1,
+    "eff": "giant/effect/giant_visit_card2"
+  },
+  {
+    "tid": 3,
+    "award": 110005,
+    "count": 100000,
+    "weight": 1,
+    "weight_show": 667,
+    "tick": 0,
+    "eff": "giant/effect/giant_visit_card3"
+  },
+  {
+    "tid": 4,
+    "award": 100000,
+    "count": 1000,
+    "weight": 2,
+    "weight_show": 1334,
+    "tick": 2,
+    "eff": "giant/effect/giant_visit_card1"
+  },
+  {
+    "tid": 5,
+    "award": 110008,
+    "count": 20,
+    "weight": 2,
+    "weight_show": 1334,
+    "tick": 1,
+    "eff": "giant/effect/giant_visit_card2"
+  },
+  {
+    "tid": 6,
+    "award": 110005,
+    "count": 20000,
+    "weight": 2,
+    "weight_show": 1334,
+    "tick": 2,
+    "eff": "giant/effect/giant_visit_card1"
+  },
+  {
+    "tid": 7,
+    "award": 110005,
+    "count": 40000,
+    "weight": 2,
+    "weight_show": 1334,
+    "tick": 1,
+    "eff": "giant/effect/giant_visit_card2"
+  },
+  {
+    "tid": 8,
+    "award": 110008,
+    "count": 50,
+    "weight": 1,
+    "weight_show": 667,
+    "tick": 0,
+    "eff": "giant/effect/giant_visit_card3"
+  },
+  {
+    "tid": 9,
+    "award": 110008,
+    "count": 10,
+    "weight": 2,
+    "weight_show": 1334,
+    "tick": 2,
+    "eff": "giant/effect/giant_visit_card1"
+  }
+]

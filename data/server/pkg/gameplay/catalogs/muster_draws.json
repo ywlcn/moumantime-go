@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "Guarantee": 100,
+  "Rows": [
+    {"ID":1,"Level":2,"Weight":10,"Pool":"muster.choice"},
+    {"ID":2,"Level":1,"Weight":180,"Item":101000,"Count":5},
+    {"ID":3,"Level":1,"Weight":100,"Item":101000,"Count":10},
+    {"ID":4,"Level":1,"Weight":180,"Item":110065,"Count":2},
+    {"ID":5,"Level":1,"Weight":100,"Item":110065,"Count":5},
+    {"ID":6,"Level":1,"Weight":180,"Item":110066,"Count":2},
+    {"ID":7,"Level":1,"Weight":100,"Item":110066,"Count":5},
+    {"ID":8,"Level":1,"Weight":50,"Item":112001,"Count":1},
+    {"ID":9,"Level":1,"Weight":50,"Item":112002,"Count":1},
+    {"ID":10,"Level":1,"Weight":50,"Item":112003,"Count":1}
+  ]
+}

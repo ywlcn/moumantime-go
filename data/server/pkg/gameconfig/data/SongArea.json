@@ -1,0 +1,242 @@
+[
+  {
+    "tid": 1,
+    "show_name": "30991",
+    "unlock_con": [
+      [
+        245,
+        [
+          30
+        ]
+      ]
+    ],
+    "city_list": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mask": "AreaMask_HeBeiLu",
+    "mask_pos": [
+      1200,
+      107
+    ],
+    "center_pos_offset": [],
+    "talk": 9
+  },
+  {
+    "tid": 2,
+    "show_name": "30992",
+    "unlock_con": [
+      [
+        245,
+        [
+          10
+        ]
+      ]
+    ],
+    "city_list": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "mask": "AreaMask_HuaiHaiLu",
+    "mask_pos": [
+      2237,
+      749
+    ],
+    "center_pos_offset": [],
+    "talk": 5
+  },
+  {
+    "tid": 3,
+    "show_name": "30993",
+    "unlock_con": [
+      [
+        245,
+        [
+          20
+        ]
+      ]
+    ],
+    "city_list": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "mask": "AreaMask_JianNanLu",
+    "mask_pos": [
+      43,
+      1368
+    ],
+    "center_pos_offset": [],
+    "talk": 7
+  },
+  {
+    "tid": 4,
+    "show_name": "30994",
+    "unlock_con": [],
+    "city_list": [
+      19,
+      21,
+      22
+    ],
+    "mask": "AreaMask_LiangZheLu",
+    "mask_pos": [
+      3047,
+      1772
+    ],
+    "center_pos_offset": [],
+    "talk": 2
+  },
+  {
+    "tid": 5,
+    "show_name": "30995",
+    "unlock_con": [
+      [
+        245,
+        [
+          35
+        ]
+      ]
+    ],
+    "city_list": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "mask": "AreaMask_JingJiLu",
+    "mask_pos": [
+      1340,
+      1241
+    ],
+    "center_pos_offset": [],
+    "talk": 10
+  },
+  {
+    "tid": 6,
+    "show_name": "30996",
+    "unlock_con": [
+      [
+        245,
+        [
+          6
+        ]
+      ]
+    ],
+    "city_list": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "mask": "AreaMask_JingHuLu",
+    "mask_pos": [
+      1413,
+      1935
+    ],
+    "center_pos_offset": [],
+    "talk": 4
+  },
+  {
+    "tid": 7,
+    "show_name": "30997",
+    "unlock_con": [
+      [
+        245,
+        [
+          15
+        ]
+      ]
+    ],
+    "city_list": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "mask": "AreaMask_LingHaiLu",
+    "mask_pos": [
+      804,
+      2305
+    ],
+    "center_pos_offset": [
+      30,
+      100
+    ],
+    "talk": 6
+  },
+  {
+    "tid": 8,
+    "show_name": "30998",
+    "unlock_con": [
+      [
+        245,
+        [
+          25
+        ]
+      ]
+    ],
+    "city_list": [
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "mask": "AreaMask_ShanXiLu",
+    "mask_pos": [
+      147,
+      563
+    ],
+    "center_pos_offset": [],
+    "talk": 8
+  },
+  {
+    "tid": 9,
+    "show_name": "30999",
+    "unlock_con": [
+      [
+        245,
+        [
+          3
+        ]
+      ]
+    ],
+    "city_list": [
+      20,
+      23,
+      24,
+      25,
+      26
+    ],
+    "mask": "AreaMask_JiangNanLu",
+    "mask_pos": [
+      2321,
+      1779
+    ],
+    "center_pos_offset": [],
+    "talk": 3
+  }
+]

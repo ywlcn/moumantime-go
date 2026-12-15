@@ -1,0 +1,42 @@
+[
+  {
+    "tid": 1,
+    "maxValue": 3000,
+    "drop_step": 10,
+    "add_value": 1500,
+    "tip": "39133",
+    "color": "72b076",
+    "animation": "idle",
+    "sound": 126
+  },
+  {
+    "tid": 2,
+    "maxValue": 2000,
+    "drop_step": 10,
+    "add_value": 1000,
+    "tip": "39133",
+    "color": "72b076",
+    "animation": "idle1",
+    "sound": 125
+  },
+  {
+    "tid": 3,
+    "maxValue": 5000,
+    "drop_step": 10,
+    "add_value": 1000,
+    "tip": "39134",
+    "color": "ffd263",
+    "animation": "idle1",
+    "sound": 124
+  },
+  {
+    "tid": 4,
+    "maxValue": 10000,
+    "drop_step": 10,
+    "add_value": 1000,
+    "tip": "39135",
+    "color": "d15346",
+    "animation": "idle1",
+    "sound": 0
+  }
+]

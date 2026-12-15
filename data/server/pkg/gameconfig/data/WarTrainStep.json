@@ -1,0 +1,200 @@
+[
+  {
+    "tid": 1,
+    "show_name": "38592",
+    "total_lv": 1,
+    "lv_limit": 5,
+    "power": 50000,
+    "power_rate": 2,
+    "res": 1
+  },
+  {
+    "tid": 2,
+    "show_name": "38593",
+    "total_lv": 15,
+    "lv_limit": 10,
+    "power": 55000,
+    "power_rate": 4,
+    "res": 1
+  },
+  {
+    "tid": 3,
+    "show_name": "38594",
+    "total_lv": 30,
+    "lv_limit": 15,
+    "power": 62500,
+    "power_rate": 6,
+    "res": 2
+  },
+  {
+    "tid": 4,
+    "show_name": "38595",
+    "total_lv": 50,
+    "lv_limit": 20,
+    "power": 70000,
+    "power_rate": 8,
+    "res": 2
+  },
+  {
+    "tid": 5,
+    "show_name": "38596",
+    "total_lv": 70,
+    "lv_limit": 25,
+    "power": 77500,
+    "power_rate": 10,
+    "res": 3
+  },
+  {
+    "tid": 6,
+    "show_name": "38597",
+    "total_lv": 80,
+    "lv_limit": 30,
+    "power": 87500,
+    "power_rate": 12,
+    "res": 3
+  },
+  {
+    "tid": 7,
+    "show_name": "38598",
+    "total_lv": 90,
+    "lv_limit": 40,
+    "power": 97500,
+    "power_rate": 14,
+    "res": 4
+  },
+  {
+    "tid": 8,
+    "show_name": "38599",
+    "total_lv": 130,
+    "lv_limit": 50,
+    "power": 107500,
+    "power_rate": 17,
+    "res": 4
+  },
+  {
+    "tid": 9,
+    "show_name": "38600",
+    "total_lv": 150,
+    "lv_limit": 60,
+    "power": 120000,
+    "power_rate": 20,
+    "res": 5
+  },
+  {
+    "tid": 10,
+    "show_name": "38601",
+    "total_lv": 170,
+    "lv_limit": 70,
+    "power": 132500,
+    "power_rate": 23,
+    "res": 5
+  },
+  {
+    "tid": 11,
+    "show_name": "38602",
+    "total_lv": 200,
+    "lv_limit": 80,
+    "power": 145000,
+    "power_rate": 26,
+    "res": 6
+  },
+  {
+    "tid": 12,
+    "show_name": "38603",
+    "total_lv": 220,
+    "lv_limit": 100,
+    "power": 160000,
+    "power_rate": 30,
+    "res": 6
+  },
+  {
+    "tid": 13,
+    "show_name": "38604",
+    "total_lv": 280,
+    "lv_limit": 120,
+    "power": 175000,
+    "power_rate": 30,
+    "res": 7
+  },
+  {
+    "tid": 14,
+    "show_name": "38605",
+    "total_lv": 340,
+    "lv_limit": 140,
+    "power": 192500,
+    "power_rate": 30,
+    "res": 7
+  },
+  {
+    "tid": 15,
+    "show_name": "38606",
+    "total_lv": 390,
+    "lv_limit": 160,
+    "power": 210000,
+    "power_rate": 30,
+    "res": 8
+  },
+  {
+    "tid": 16,
+    "show_name": "38607",
+    "total_lv": 450,
+    "lv_limit": 190,
+    "power": 230000,
+    "power_rate": 30,
+    "res": 8
+  },
+  {
+    "tid": 17,
+    "show_name": "38608",
+    "total_lv": 530,
+    "lv_limit": 220,
+    "power": 250000,
+    "power_rate": 30,
+    "res": 9
+  },
+  {
+    "tid": 18,
+    "show_name": "38609",
+    "total_lv": 620,
+    "lv_limit": 260,
+    "power": 270000,
+    "power_rate": 30,
+    "res": 9
+  },
+  {
+    "tid": 19,
+    "show_name": "38610",
+    "total_lv": 730,
+    "lv_limit": 300,
+    "power": 292500,
+    "power_rate": 30,
+    "res": 10
+  },
+  {
+    "tid": 20,
+    "show_name": "38611",
+    "total_lv": 840,
+    "lv_limit": 350,
+    "power": 315000,
+    "power_rate": 30,
+    "res": 10
+  },
+  {
+    "tid": 21,
+    "show_name": "38612",
+    "total_lv": 980,
+    "lv_limit": 400,
+    "power": 340000,
+    "power_rate": 30,
+    "res": 11
+  },
+  {
+    "tid": 22,
+    "show_name": "38613",
+    "total_lv": 1100,
+    "lv_limit": 450,
+    "power": 365000,
+    "power_rate": 30,
+    "res": 12
+  }
+]

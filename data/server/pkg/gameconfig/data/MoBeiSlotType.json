@@ -1,0 +1,66 @@
+[
+  {
+    "tid": 1,
+    "show_name": "25508",
+    "soldier_type": 1,
+    "effect": 0,
+    "effect_value": 100,
+    "skill_desc": "25509"
+  },
+  {
+    "tid": 2,
+    "show_name": "25510",
+    "soldier_type": 2,
+    "effect": 0,
+    "effect_value": 100,
+    "skill_desc": "25511"
+  },
+  {
+    "tid": 3,
+    "show_name": "25512",
+    "soldier_type": 3,
+    "effect": 0,
+    "effect_value": 100,
+    "skill_desc": "25513"
+  },
+  {
+    "tid": 4,
+    "show_name": "25514",
+    "soldier_type": 4,
+    "effect": 0,
+    "effect_value": 100,
+    "skill_desc": "25515"
+  },
+  {
+    "tid": 5,
+    "show_name": "25516",
+    "soldier_type": 1,
+    "effect": 1,
+    "effect_value": 100,
+    "skill_desc": "25517"
+  },
+  {
+    "tid": 6,
+    "show_name": "25518",
+    "soldier_type": 2,
+    "effect": 1,
+    "effect_value": 100,
+    "skill_desc": "25519"
+  },
+  {
+    "tid": 7,
+    "show_name": "25520",
+    "soldier_type": 3,
+    "effect": 1,
+    "effect_value": 100,
+    "skill_desc": "25521"
+  },
+  {
+    "tid": 8,
+    "show_name": "25522",
+    "soldier_type": 4,
+    "effect": 1,
+    "effect_value": 100,
+    "skill_desc": "25523"
+  }
+]

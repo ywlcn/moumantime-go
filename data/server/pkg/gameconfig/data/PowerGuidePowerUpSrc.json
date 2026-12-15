@@ -1,0 +1,252 @@
+[
+  {
+    "tid": 1,
+    "title": "4911",
+    "show_con": [],
+    "power_src": [
+      2113
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-0/jump_fn"
+    }
+  },
+  {
+    "tid": 2,
+    "title": "27275",
+    "show_con": [],
+    "power_src": [
+      2107
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      20000000,
+      30000000,
+      40000000,
+      50000000,
+      60000000,
+      70000000,
+      80000000,
+      90000000,
+      1000000,
+      1000000,
+      1000000,
+      1000000,
+      90000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-1/jump_fn"
+    }
+  },
+  {
+    "tid": 3,
+    "title": "27276",
+    "show_con": [],
+    "power_src": [
+      2108
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      20000000,
+      30000000,
+      40000000,
+      50000000,
+      60000000,
+      70000000,
+      80000000,
+      90000000,
+      1000000,
+      1000000,
+      1000000,
+      1000000,
+      800000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-2/jump_fn"
+    }
+  },
+  {
+    "tid": 4,
+    "title": "27231",
+    "show_con": [],
+    "power_src": [
+      2119,
+      2122
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-3/jump_fn"
+    }
+  },
+  {
+    "tid": 5,
+    "title": "27277",
+    "show_con": [],
+    "power_src": [
+      2117
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-4/jump_fn"
+    }
+  },
+  {
+    "tid": 6,
+    "title": "27236",
+    "show_con": [
+      [
+        53,
+        [
+          149
+        ]
+      ]
+    ],
+    "power_src": [
+      2121
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-5/jump_fn"
+    }
+  },
+  {
+    "tid": 7,
+    "title": "27278",
+    "show_con": [
+      [
+        53,
+        [
+          118
+        ]
+      ]
+    ],
+    "power_src": [
+      2116
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-6/jump_fn"
+    }
+  },
+  {
+    "tid": 8,
+    "title": "4987",
+    "show_con": [
+      [
+        53,
+        [
+          164
+        ]
+      ]
+    ],
+    "power_src": [
+      2115
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-7/jump_fn"
+    }
+  },
+  {
+    "tid": 9,
+    "title": "27279",
+    "show_con": [
+      [
+        53,
+        [
+          970
+        ]
+      ]
+    ],
+    "power_src": [
+      2118
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-8/jump_fn"
+    }
+  },
+  {
+    "tid": 10,
+    "title": "27264",
+    "show_con": [
+      [
+        53,
+        [
+          5005
+        ]
+      ]
+    ],
+    "power_src": [
+      2120
+    ],
+    "target_power": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      1000000
+    ],
+    "jump_fn": {
+      "$function": "PowerGuidePowerUpSrc/row-9/jump_fn"
+    }
+  }
+]

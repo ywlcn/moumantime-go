@@ -1,0 +1,729 @@
+[
+  {
+    "tid": 999,
+    "pre": 0,
+    "trade_type": [],
+    "trade_cons": [],
+    "duration": 0,
+    "show_name": "23645",
+    "city_img": "trade/city/999"
+  },
+  {
+    "tid": 1,
+    "pre": 999,
+    "trade_type": [
+      168,
+      18
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          4
+        ]
+      ]
+    ],
+    "duration": 600,
+    "show_name": "37254",
+    "city_img": "trade/city/1"
+  },
+  {
+    "tid": 2,
+    "pre": 1,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          2
+        ]
+      ],
+      [
+        18,
+        [
+          4
+        ]
+      ],
+      [
+        169,
+        [
+          11,
+          1
+        ]
+      ]
+    ],
+    "duration": 1200,
+    "show_name": "37255",
+    "city_img": "trade/city/1"
+  },
+  {
+    "tid": 3,
+    "pre": 2,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          3
+        ]
+      ],
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        169,
+        [
+          11,
+          2
+        ]
+      ]
+    ],
+    "duration": 1800,
+    "show_name": "8942",
+    "city_img": "trade/city/2"
+  },
+  {
+    "tid": 4,
+    "pre": 3,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          4
+        ]
+      ],
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        169,
+        [
+          11,
+          3
+        ]
+      ]
+    ],
+    "duration": 2400,
+    "show_name": "33335",
+    "city_img": "trade/city/3"
+  },
+  {
+    "tid": 5,
+    "pre": 4,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          5
+        ]
+      ],
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        169,
+        [
+          11,
+          4
+        ]
+      ]
+    ],
+    "duration": 3000,
+    "show_name": "33416",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 6,
+    "pre": 5,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          6
+        ]
+      ],
+      [
+        18,
+        [
+          6
+        ]
+      ],
+      [
+        169,
+        [
+          21,
+          5
+        ]
+      ]
+    ],
+    "duration": 3600,
+    "show_name": "8944",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 7,
+    "pre": 6,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          7
+        ]
+      ],
+      [
+        18,
+        [
+          6
+        ]
+      ],
+      [
+        169,
+        [
+          21,
+          6
+        ]
+      ]
+    ],
+    "duration": 4200,
+    "show_name": "8943",
+    "city_img": "trade/city/5"
+  },
+  {
+    "tid": 8,
+    "pre": 7,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          8
+        ]
+      ],
+      [
+        18,
+        [
+          7
+        ]
+      ],
+      [
+        169,
+        [
+          21,
+          7
+        ]
+      ]
+    ],
+    "duration": 4800,
+    "show_name": "33347",
+    "city_img": "trade/city/3"
+  },
+  {
+    "tid": 9,
+    "pre": 8,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          9
+        ]
+      ],
+      [
+        18,
+        [
+          8
+        ]
+      ],
+      [
+        169,
+        [
+          21,
+          8
+        ]
+      ]
+    ],
+    "duration": 5400,
+    "show_name": "33440",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 10,
+    "pre": 9,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          10
+        ]
+      ],
+      [
+        18,
+        [
+          8
+        ]
+      ],
+      [
+        169,
+        [
+          21,
+          9
+        ]
+      ]
+    ],
+    "duration": 6000,
+    "show_name": "33460",
+    "city_img": "trade/city/6"
+  },
+  {
+    "tid": 11,
+    "pre": 10,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          11
+        ]
+      ],
+      [
+        18,
+        [
+          9
+        ]
+      ],
+      [
+        169,
+        [
+          31,
+          10
+        ]
+      ]
+    ],
+    "duration": 6600,
+    "show_name": "33534",
+    "city_img": "trade/city/5"
+  },
+  {
+    "tid": 12,
+    "pre": 11,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          12
+        ]
+      ],
+      [
+        18,
+        [
+          9
+        ]
+      ],
+      [
+        169,
+        [
+          41,
+          11
+        ]
+      ]
+    ],
+    "duration": 7200,
+    "show_name": "33468",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 13,
+    "pre": 12,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          13
+        ]
+      ],
+      [
+        18,
+        [
+          10
+        ]
+      ],
+      [
+        169,
+        [
+          51,
+          12
+        ]
+      ]
+    ],
+    "duration": 7800,
+    "show_name": "37256",
+    "city_img": "trade/city/6"
+  },
+  {
+    "tid": 14,
+    "pre": 13,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          14
+        ]
+      ],
+      [
+        18,
+        [
+          10
+        ]
+      ],
+      [
+        169,
+        [
+          61,
+          13
+        ]
+      ]
+    ],
+    "duration": 8400,
+    "show_name": "33595",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 15,
+    "pre": 14,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          15
+        ]
+      ],
+      [
+        18,
+        [
+          11
+        ]
+      ],
+      [
+        169,
+        [
+          71,
+          14
+        ]
+      ]
+    ],
+    "duration": 9000,
+    "show_name": "33599",
+    "city_img": "trade/city/6"
+  },
+  {
+    "tid": 16,
+    "pre": 15,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          16
+        ]
+      ],
+      [
+        18,
+        [
+          11
+        ]
+      ],
+      [
+        169,
+        [
+          81,
+          15
+        ]
+      ]
+    ],
+    "duration": 9600,
+    "show_name": "37257",
+    "city_img": "trade/city/5"
+  },
+  {
+    "tid": 17,
+    "pre": 16,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          17
+        ]
+      ],
+      [
+        18,
+        [
+          12
+        ]
+      ],
+      [
+        169,
+        [
+          91,
+          16
+        ]
+      ]
+    ],
+    "duration": 10200,
+    "show_name": "37258",
+    "city_img": "trade/city/5"
+  },
+  {
+    "tid": 18,
+    "pre": 17,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          18
+        ]
+      ],
+      [
+        18,
+        [
+          12
+        ]
+      ],
+      [
+        169,
+        [
+          101,
+          17
+        ]
+      ]
+    ],
+    "duration": 10800,
+    "show_name": "37259",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 19,
+    "pre": 18,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          19
+        ]
+      ],
+      [
+        18,
+        [
+          13
+        ]
+      ],
+      [
+        169,
+        [
+          121,
+          18
+        ]
+      ]
+    ],
+    "duration": 11400,
+    "show_name": "37260",
+    "city_img": "trade/city/6"
+  },
+  {
+    "tid": 20,
+    "pre": 19,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          20
+        ]
+      ],
+      [
+        18,
+        [
+          14
+        ]
+      ],
+      [
+        169,
+        [
+          151,
+          19
+        ]
+      ]
+    ],
+    "duration": 12000,
+    "show_name": "37261",
+    "city_img": "trade/city/4"
+  },
+  {
+    "tid": 21,
+    "pre": 20,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          21
+        ]
+      ],
+      [
+        18,
+        [
+          14
+        ]
+      ],
+      [
+        169,
+        [
+          181,
+          20
+        ]
+      ]
+    ],
+    "duration": 12600,
+    "show_name": "37262",
+    "city_img": "trade/city/5"
+  },
+  {
+    "tid": 22,
+    "pre": 21,
+    "trade_type": [
+      168,
+      18,
+      169
+    ],
+    "trade_cons": [
+      [
+        168,
+        [
+          22
+        ]
+      ],
+      [
+        18,
+        [
+          14
+        ]
+      ],
+      [
+        169,
+        [
+          201,
+          21
+        ]
+      ]
+    ],
+    "duration": 13200,
+    "show_name": "37263",
+    "city_img": "trade/city/6"
+  }
+]

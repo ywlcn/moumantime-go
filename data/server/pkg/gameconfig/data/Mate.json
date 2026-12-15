@@ -1,0 +1,1158 @@
+[
+  {
+    "tid": 103000,
+    "default_skin": 10300001,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112501,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10003,
+      10004
+    ],
+    "add_power": 50000,
+    "talent_skill": 11001,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25315",
+    "unlock_talent_desc": "25316",
+    "art_skill": [
+      6,
+      2,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25317",
+    "tour_desc": "25318",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103001,
+    "default_skin": 10300101,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112502,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10005,
+      10006
+    ],
+    "add_power": 200000,
+    "talent_skill": 11002,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25319",
+    "unlock_talent_desc": "25320",
+    "art_skill": [
+      9,
+      4,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25321",
+    "tour_desc": "25322",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103002,
+    "default_skin": 10300201,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112503,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10007,
+      10008
+    ],
+    "add_power": 50000,
+    "talent_skill": 11003,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25323",
+    "unlock_talent_desc": "25324",
+    "art_skill": [
+      8,
+      1,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25325",
+    "tour_desc": "25326",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103003,
+    "default_skin": 10300301,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112504,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11004,
+    "ext_talent_skill": [
+      11022
+    ],
+    "lock_talent_desc": "25327",
+    "unlock_talent_desc": "25328",
+    "art_skill": [
+      8,
+      3,
+      5
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25329",
+    "tour_desc": "25330",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103004,
+    "default_skin": 10300401,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112505,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10001,
+      10002
+    ],
+    "add_power": 200000,
+    "talent_skill": 11005,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25331",
+    "unlock_talent_desc": "25332",
+    "art_skill": [
+      6,
+      3,
+      5
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25333",
+    "tour_desc": "25334",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103007,
+    "default_skin": 10300701,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112506,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11006,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25335",
+    "unlock_talent_desc": "17733",
+    "art_skill": [
+      9,
+      2,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25336",
+    "tour_desc": "25337",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103008,
+    "default_skin": 10300801,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112507,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10001,
+      10002
+    ],
+    "add_power": 50000,
+    "talent_skill": 11007,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25338",
+    "unlock_talent_desc": "25339",
+    "art_skill": [
+      11,
+      1,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25340",
+    "tour_desc": "25341",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103009,
+    "default_skin": 10300901,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112508,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10005,
+      10006
+    ],
+    "add_power": 50000,
+    "talent_skill": 11008,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25342",
+    "unlock_talent_desc": "25343",
+    "art_skill": [
+      10,
+      3,
+      8
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25344",
+    "tour_desc": "0",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103010,
+    "default_skin": 10301001,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112509,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10003,
+      10004
+    ],
+    "add_power": 200000,
+    "talent_skill": 11009,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25345",
+    "unlock_talent_desc": "25346",
+    "art_skill": [
+      9,
+      2,
+      10
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25347",
+    "tour_desc": "25348",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103011,
+    "default_skin": 10301101,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112510,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11010,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25349",
+    "unlock_talent_desc": "25350",
+    "art_skill": [
+      10,
+      4,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25351",
+    "tour_desc": "25352",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103012,
+    "default_skin": 10301201,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112511,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10007,
+      10008
+    ],
+    "add_power": 200000,
+    "talent_skill": 11011,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25353",
+    "unlock_talent_desc": "25354",
+    "art_skill": [
+      5,
+      4,
+      11
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25347",
+    "tour_desc": "0",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103013,
+    "default_skin": 10301301,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112512,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11013,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9872",
+    "unlock_talent_desc": "10725",
+    "art_skill": [
+      10,
+      4,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25355",
+    "tour_desc": "25356",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103014,
+    "default_skin": 10301401,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112513,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11014,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9870",
+    "unlock_talent_desc": "10724",
+    "art_skill": [
+      8,
+      3,
+      5
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25357",
+    "tour_desc": "25352",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103015,
+    "default_skin": 10301501,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112514,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11015,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25358",
+    "unlock_talent_desc": "25359",
+    "art_skill": [
+      11,
+      1,
+      6
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25357",
+    "tour_desc": "25352",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103016,
+    "default_skin": 10301601,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112515,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11016,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25360",
+    "unlock_talent_desc": "25361",
+    "art_skill": [
+      5,
+      3,
+      10
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25362",
+    "tour_desc": "25363",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103017,
+    "default_skin": 10301701,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112516,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11017,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25364",
+    "unlock_talent_desc": "25365",
+    "art_skill": [
+      9,
+      2,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25366",
+    "tour_desc": "25352",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103018,
+    "default_skin": 10301801,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112517,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11018,
+    "ext_talent_skill": [
+      11021
+    ],
+    "lock_talent_desc": "25367",
+    "unlock_talent_desc": "25328",
+    "art_skill": [
+      6,
+      4,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25368",
+    "tour_desc": "25368",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103019,
+    "default_skin": 10301901,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112518,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11019,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25349",
+    "unlock_talent_desc": "25350",
+    "art_skill": [
+      5,
+      3,
+      11
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25369",
+    "tour_desc": "25370",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103020,
+    "default_skin": 10302001,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112519,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11020,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25371",
+    "unlock_talent_desc": "25372",
+    "art_skill": [
+      9,
+      2,
+      10
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25373",
+    "tour_desc": "25374",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103021,
+    "default_skin": 10302101,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112520,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11012,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25375",
+    "unlock_talent_desc": "25376",
+    "art_skill": [
+      8,
+      1,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25377",
+    "tour_desc": "25378",
+    "source": "478",
+    "show_condition": 10,
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 103022,
+    "default_skin": 10302201,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112521,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11023,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9872",
+    "unlock_talent_desc": "10725",
+    "art_skill": [
+      8,
+      3,
+      5
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25379",
+    "tour_desc": "25380",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103023,
+    "default_skin": 10302301,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112522,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11024,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9870",
+    "unlock_talent_desc": "10724",
+    "art_skill": [
+      9,
+      2,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25381",
+    "tour_desc": "25382",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103024,
+    "default_skin": 10302401,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112523,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11025,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25335",
+    "unlock_talent_desc": "17733",
+    "art_skill": [
+      11,
+      1,
+      8
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25383",
+    "tour_desc": "25384",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103025,
+    "default_skin": 10302501,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112524,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11026,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9870",
+    "unlock_talent_desc": "10724",
+    "art_skill": [
+      11,
+      1,
+      6
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25385",
+    "tour_desc": "25386",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103026,
+    "default_skin": 10302601,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112525,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11027,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9872",
+    "unlock_talent_desc": "10725",
+    "art_skill": [
+      8,
+      3,
+      5
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25387",
+    "tour_desc": "25388",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103027,
+    "default_skin": 10302701,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112526,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11028,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25349",
+    "unlock_talent_desc": "25350",
+    "art_skill": [
+      6,
+      4,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25389",
+    "tour_desc": "25390",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103028,
+    "default_skin": 10302801,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112527,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11029,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25335",
+    "unlock_talent_desc": "17733",
+    "art_skill": [
+      10,
+      4,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25391",
+    "tour_desc": "25392",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103029,
+    "default_skin": 10302901,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112528,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11030,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9870",
+    "unlock_talent_desc": "10724",
+    "art_skill": [
+      11,
+      1,
+      6
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25393",
+    "tour_desc": "25394",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103030,
+    "default_skin": 10303001,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112529,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11031,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9872",
+    "unlock_talent_desc": "10725",
+    "art_skill": [
+      9,
+      2,
+      10
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25395",
+    "tour_desc": "25396",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103031,
+    "default_skin": 10303101,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112530,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11032,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25335",
+    "unlock_talent_desc": "17733",
+    "art_skill": [
+      9,
+      2,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25397",
+    "tour_desc": "25398",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103032,
+    "default_skin": 10303201,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112531,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11033,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25349",
+    "unlock_talent_desc": "25350",
+    "art_skill": [
+      8,
+      1,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25399",
+    "tour_desc": "25400",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103033,
+    "default_skin": 10303301,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112532,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11034,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9870",
+    "unlock_talent_desc": "10724",
+    "art_skill": [
+      5,
+      3,
+      11
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25401",
+    "tour_desc": "25402",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103034,
+    "default_skin": 10303401,
+    "soldier_type": 2,
+    "init_charm": 0,
+    "charm_item": 112533,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11035,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "9872",
+    "unlock_talent_desc": "10725",
+    "art_skill": [
+      8,
+      3,
+      5
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25403",
+    "tour_desc": "25404",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103036,
+    "default_skin": 10303601,
+    "soldier_type": 1,
+    "init_charm": 0,
+    "charm_item": 112535,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11036,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25335",
+    "unlock_talent_desc": "17733",
+    "art_skill": [
+      6,
+      4,
+      12
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25405",
+    "tour_desc": "25406",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103035,
+    "default_skin": 10303501,
+    "soldier_type": 3,
+    "init_charm": 0,
+    "charm_item": 112534,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11037,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25349",
+    "unlock_talent_desc": "25350",
+    "art_skill": [
+      10,
+      4,
+      7
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25407",
+    "tour_desc": "25408",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 103037,
+    "default_skin": 10303701,
+    "soldier_type": 4,
+    "init_charm": 0,
+    "charm_item": 112536,
+    "level_skills": [
+      10009,
+      10010
+    ],
+    "stage_skills": [
+      10011,
+      10012
+    ],
+    "add_power": 600000,
+    "talent_skill": 11038,
+    "ext_talent_skill": [],
+    "lock_talent_desc": "25409",
+    "unlock_talent_desc": "25410",
+    "art_skill": [
+      11,
+      1,
+      6
+    ],
+    "tang_art_exp_config": 5015,
+    "unlock_desc": "25411",
+    "tour_desc": "25412",
+    "source": "478",
+    "show_condition": 1,
+    "banType": 1,
+    "banValue": 99999
+  }
+]

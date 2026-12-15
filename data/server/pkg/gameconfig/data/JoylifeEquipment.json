@@ -1,0 +1,2802 @@
+[
+  {
+    "tid": 263001,
+    "activity_type": 263,
+    "id": 1001,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=54",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263002,
+    "activity_type": 263,
+    "id": 1002,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=66",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263003,
+    "activity_type": 263,
+    "id": 1003,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263004,
+    "activity_type": 263,
+    "id": 1004,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=83",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263005,
+    "activity_type": 263,
+    "id": 1005,
+    "equipId": 10003,
+    "type": 1,
+    "quality": 3,
+    "attribute": "1=0|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263006,
+    "activity_type": 263,
+    "id": 1006,
+    "equipId": 10004,
+    "type": 1,
+    "quality": 4,
+    "attribute": "1=0|2=105",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263007,
+    "activity_type": 263,
+    "id": 1007,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=108",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263008,
+    "activity_type": 263,
+    "id": 1008,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=132",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263009,
+    "activity_type": 263,
+    "id": 1009,
+    "equipId": 20001,
+    "type": 2,
+    "quality": 1,
+    "attribute": "1=0|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263010,
+    "activity_type": 263,
+    "id": 1010,
+    "equipId": 20002,
+    "type": 2,
+    "quality": 2,
+    "attribute": "1=0|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263011,
+    "activity_type": 263,
+    "id": 1011,
+    "equipId": 20003,
+    "type": 2,
+    "quality": 3,
+    "attribute": "1=0|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263012,
+    "activity_type": 263,
+    "id": 1012,
+    "equipId": 20004,
+    "type": 2,
+    "quality": 4,
+    "attribute": "1=0|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263013,
+    "activity_type": 263,
+    "id": 1013,
+    "equipId": 20005,
+    "type": 2,
+    "quality": 5,
+    "attribute": "1=0|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263014,
+    "activity_type": 263,
+    "id": 1014,
+    "equipId": 30001,
+    "type": 3,
+    "quality": 1,
+    "attribute": "1=50|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263015,
+    "activity_type": 263,
+    "id": 1015,
+    "equipId": 30002,
+    "type": 3,
+    "quality": 2,
+    "attribute": "1=63|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263016,
+    "activity_type": 263,
+    "id": 1016,
+    "equipId": 30003,
+    "type": 3,
+    "quality": 3,
+    "attribute": "1=75|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263017,
+    "activity_type": 263,
+    "id": 1017,
+    "equipId": 30004,
+    "type": 3,
+    "quality": 4,
+    "attribute": "1=88|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263018,
+    "activity_type": 263,
+    "id": 1018,
+    "equipId": 30005,
+    "type": 3,
+    "quality": 5,
+    "attribute": "1=100|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263019,
+    "activity_type": 263,
+    "id": 1019,
+    "equipId": 50001,
+    "type": 5,
+    "quality": 1,
+    "attribute": "1=600|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263020,
+    "activity_type": 263,
+    "id": 1020,
+    "equipId": 50002,
+    "type": 5,
+    "quality": 2,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263021,
+    "activity_type": 263,
+    "id": 1021,
+    "equipId": 50003,
+    "type": 5,
+    "quality": 3,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263022,
+    "activity_type": 263,
+    "id": 1022,
+    "equipId": 50004,
+    "type": 5,
+    "quality": 4,
+    "attribute": "1=1050|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263023,
+    "activity_type": 263,
+    "id": 1023,
+    "equipId": 50005,
+    "type": 5,
+    "quality": 5,
+    "attribute": "1=1200|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263024,
+    "activity_type": 263,
+    "id": 1024,
+    "equipId": 40001,
+    "type": 4,
+    "quality": 1,
+    "attribute": "1=500|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263025,
+    "activity_type": 263,
+    "id": 1025,
+    "equipId": 40002,
+    "type": 4,
+    "quality": 2,
+    "attribute": "1=625|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263026,
+    "activity_type": 263,
+    "id": 1026,
+    "equipId": 40003,
+    "type": 4,
+    "quality": 3,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263027,
+    "activity_type": 263,
+    "id": 1027,
+    "equipId": 40004,
+    "type": 4,
+    "quality": 4,
+    "attribute": "1=875|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263028,
+    "activity_type": 263,
+    "id": 1028,
+    "equipId": 40005,
+    "type": 4,
+    "quality": 5,
+    "attribute": "1=1000|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263029,
+    "activity_type": 263,
+    "id": 1029,
+    "equipId": 60001,
+    "type": 6,
+    "quality": 1,
+    "attribute": "1=550|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263030,
+    "activity_type": 263,
+    "id": 1030,
+    "equipId": 60002,
+    "type": 6,
+    "quality": 2,
+    "attribute": "1=688|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263031,
+    "activity_type": 263,
+    "id": 1031,
+    "equipId": 60003,
+    "type": 6,
+    "quality": 3,
+    "attribute": "1=825|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263032,
+    "activity_type": 263,
+    "id": 1032,
+    "equipId": 60004,
+    "type": 6,
+    "quality": 4,
+    "attribute": "1=963|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263033,
+    "activity_type": 263,
+    "id": 1033,
+    "equipId": 60005,
+    "type": 6,
+    "quality": 5,
+    "attribute": "1=1100|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263034,
+    "activity_type": 263,
+    "id": 1034,
+    "equipId": 70001,
+    "type": 7,
+    "quality": 1,
+    "attribute": "1=450|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263035,
+    "activity_type": 263,
+    "id": 1035,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=506|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263036,
+    "activity_type": 263,
+    "id": 1036,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=619|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263037,
+    "activity_type": 263,
+    "id": 1037,
+    "equipId": 70003,
+    "type": 7,
+    "quality": 3,
+    "attribute": "1=675|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263038,
+    "activity_type": 263,
+    "id": 1038,
+    "equipId": 70004,
+    "type": 7,
+    "quality": 4,
+    "attribute": "1=788|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263039,
+    "activity_type": 263,
+    "id": 1039,
+    "equipId": 70005,
+    "type": 7,
+    "quality": 5,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263040,
+    "activity_type": 263,
+    "id": 1040,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=54|2=32",
+    "passiveAttribute": "1=10"
+  },
+  {
+    "tid": 263041,
+    "activity_type": 263,
+    "id": 1041,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=66|2=39",
+    "passiveAttribute": "1=10"
+  },
+  {
+    "tid": 263042,
+    "activity_type": 263,
+    "id": 1042,
+    "equipId": 80002,
+    "type": 8,
+    "quality": 2,
+    "attribute": "1=75|2=44",
+    "passiveAttribute": "1=20"
+  },
+  {
+    "tid": 263043,
+    "activity_type": 263,
+    "id": 1043,
+    "equipId": 80003,
+    "type": 8,
+    "quality": 3,
+    "attribute": "1=90|2=53",
+    "passiveAttribute": "1=30"
+  },
+  {
+    "tid": 263044,
+    "activity_type": 263,
+    "id": 1044,
+    "equipId": 80004,
+    "type": 8,
+    "quality": 4,
+    "attribute": "1=105|2=61",
+    "passiveAttribute": "1=40"
+  },
+  {
+    "tid": 263045,
+    "activity_type": 263,
+    "id": 1045,
+    "equipId": 80005,
+    "type": 8,
+    "quality": 5,
+    "attribute": "1=120|2=70",
+    "passiveAttribute": "1=50"
+  },
+  {
+    "tid": 263046,
+    "activity_type": 263,
+    "id": 1046,
+    "equipId": 90001,
+    "type": 9,
+    "quality": 1,
+    "attribute": "1=300|2=50",
+    "passiveAttribute": "1=10"
+  },
+  {
+    "tid": 263047,
+    "activity_type": 263,
+    "id": 1047,
+    "equipId": 90002,
+    "type": 9,
+    "quality": 2,
+    "attribute": "1=375|2=63",
+    "passiveAttribute": "1=20"
+  },
+  {
+    "tid": 263048,
+    "activity_type": 263,
+    "id": 1048,
+    "equipId": 90003,
+    "type": 9,
+    "quality": 3,
+    "attribute": "1=450|2=75",
+    "passiveAttribute": "1=30"
+  },
+  {
+    "tid": 263049,
+    "activity_type": 263,
+    "id": 1049,
+    "equipId": 90004,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=473|2=79",
+    "passiveAttribute": "1=40"
+  },
+  {
+    "tid": 263050,
+    "activity_type": 263,
+    "id": 1050,
+    "equipId": 90005,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=578|2=96",
+    "passiveAttribute": "1=40"
+  },
+  {
+    "tid": 263051,
+    "activity_type": 263,
+    "id": 1051,
+    "equipId": 90006,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=540|2=90",
+    "passiveAttribute": "1=50"
+  },
+  {
+    "tid": 263052,
+    "activity_type": 263,
+    "id": 1052,
+    "equipId": 90007,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=660|2=110",
+    "passiveAttribute": "1=50"
+  },
+  {
+    "tid": 263053,
+    "activity_type": 263,
+    "id": 1053,
+    "equipId": 100001,
+    "type": 10,
+    "quality": 1,
+    "attribute": "1=350|2=40",
+    "passiveAttribute": "2=10"
+  },
+  {
+    "tid": 263054,
+    "activity_type": 263,
+    "id": 1054,
+    "equipId": 100002,
+    "type": 10,
+    "quality": 2,
+    "attribute": "1=438|2=50",
+    "passiveAttribute": "2=20"
+  },
+  {
+    "tid": 263055,
+    "activity_type": 263,
+    "id": 1055,
+    "equipId": 100003,
+    "type": 10,
+    "quality": 3,
+    "attribute": "1=525|2=60",
+    "passiveAttribute": "2=30"
+  },
+  {
+    "tid": 263056,
+    "activity_type": 263,
+    "id": 1056,
+    "equipId": 100004,
+    "type": 10,
+    "quality": 4,
+    "attribute": "1=613|2=70",
+    "passiveAttribute": "2=40"
+  },
+  {
+    "tid": 263057,
+    "activity_type": 263,
+    "id": 1057,
+    "equipId": 100005,
+    "type": 10,
+    "quality": 5,
+    "attribute": "1=700|2=80",
+    "passiveAttribute": "2=50"
+  },
+  {
+    "tid": 263058,
+    "activity_type": 263,
+    "id": 1058,
+    "equipId": 110001,
+    "type": 11,
+    "quality": 1,
+    "attribute": "1=500|2=45",
+    "passiveAttribute": "2=10"
+  },
+  {
+    "tid": 263059,
+    "activity_type": 263,
+    "id": 1059,
+    "equipId": 110002,
+    "type": 11,
+    "quality": 2,
+    "attribute": "1=625|2=56",
+    "passiveAttribute": "2=20"
+  },
+  {
+    "tid": 263060,
+    "activity_type": 263,
+    "id": 1060,
+    "equipId": 110003,
+    "type": 11,
+    "quality": 3,
+    "attribute": "1=750|2=68",
+    "passiveAttribute": "2=30"
+  },
+  {
+    "tid": 263061,
+    "activity_type": 263,
+    "id": 1061,
+    "equipId": 110004,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=788|2=71",
+    "passiveAttribute": "2=40"
+  },
+  {
+    "tid": 263062,
+    "activity_type": 263,
+    "id": 1062,
+    "equipId": 110005,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=875|2=79",
+    "passiveAttribute": "2=40"
+  },
+  {
+    "tid": 263063,
+    "activity_type": 263,
+    "id": 1063,
+    "equipId": 110006,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=963|2=87",
+    "passiveAttribute": "2=40"
+  },
+  {
+    "tid": 263064,
+    "activity_type": 263,
+    "id": 1064,
+    "equipId": 110007,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=900|2=81",
+    "passiveAttribute": "2=50"
+  },
+  {
+    "tid": 263065,
+    "activity_type": 263,
+    "id": 1065,
+    "equipId": 110008,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=1100|2=99",
+    "passiveAttribute": "2=50"
+  },
+  {
+    "tid": 263066,
+    "activity_type": 263,
+    "id": 1066,
+    "equipId": 120001,
+    "type": 12,
+    "quality": 1,
+    "attribute": "1=350|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263067,
+    "activity_type": 263,
+    "id": 1067,
+    "equipId": 120002,
+    "type": 12,
+    "quality": 2,
+    "attribute": "1=438|2=94",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263068,
+    "activity_type": 263,
+    "id": 1068,
+    "equipId": 120003,
+    "type": 12,
+    "quality": 3,
+    "attribute": "1=525|2=113",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263069,
+    "activity_type": 263,
+    "id": 1069,
+    "equipId": 120004,
+    "type": 12,
+    "quality": 4,
+    "attribute": "1=613|2=131",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 263070,
+    "activity_type": 263,
+    "id": 1070,
+    "equipId": 120005,
+    "type": 12,
+    "quality": 5,
+    "attribute": "1=700|2=150",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220001,
+    "activity_type": 220,
+    "id": 1001,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=54",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220002,
+    "activity_type": 220,
+    "id": 1002,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=66",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220003,
+    "activity_type": 220,
+    "id": 1003,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220004,
+    "activity_type": 220,
+    "id": 1004,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=83",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220005,
+    "activity_type": 220,
+    "id": 1005,
+    "equipId": 10003,
+    "type": 1,
+    "quality": 3,
+    "attribute": "1=0|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220006,
+    "activity_type": 220,
+    "id": 1006,
+    "equipId": 10004,
+    "type": 1,
+    "quality": 4,
+    "attribute": "1=0|2=105",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220007,
+    "activity_type": 220,
+    "id": 1007,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=108",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220008,
+    "activity_type": 220,
+    "id": 1008,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=132",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220009,
+    "activity_type": 220,
+    "id": 1009,
+    "equipId": 20001,
+    "type": 2,
+    "quality": 1,
+    "attribute": "1=0|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220010,
+    "activity_type": 220,
+    "id": 1010,
+    "equipId": 20002,
+    "type": 2,
+    "quality": 2,
+    "attribute": "1=0|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220011,
+    "activity_type": 220,
+    "id": 1011,
+    "equipId": 20003,
+    "type": 2,
+    "quality": 3,
+    "attribute": "1=0|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220012,
+    "activity_type": 220,
+    "id": 1012,
+    "equipId": 20004,
+    "type": 2,
+    "quality": 4,
+    "attribute": "1=0|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220013,
+    "activity_type": 220,
+    "id": 1013,
+    "equipId": 20005,
+    "type": 2,
+    "quality": 5,
+    "attribute": "1=0|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220014,
+    "activity_type": 220,
+    "id": 1014,
+    "equipId": 30001,
+    "type": 3,
+    "quality": 1,
+    "attribute": "1=50|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220015,
+    "activity_type": 220,
+    "id": 1015,
+    "equipId": 30002,
+    "type": 3,
+    "quality": 2,
+    "attribute": "1=63|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220016,
+    "activity_type": 220,
+    "id": 1016,
+    "equipId": 30003,
+    "type": 3,
+    "quality": 3,
+    "attribute": "1=75|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220017,
+    "activity_type": 220,
+    "id": 1017,
+    "equipId": 30004,
+    "type": 3,
+    "quality": 4,
+    "attribute": "1=88|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220018,
+    "activity_type": 220,
+    "id": 1018,
+    "equipId": 30005,
+    "type": 3,
+    "quality": 5,
+    "attribute": "1=100|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220019,
+    "activity_type": 220,
+    "id": 1019,
+    "equipId": 50001,
+    "type": 5,
+    "quality": 1,
+    "attribute": "1=600|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220020,
+    "activity_type": 220,
+    "id": 1020,
+    "equipId": 50002,
+    "type": 5,
+    "quality": 2,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220021,
+    "activity_type": 220,
+    "id": 1021,
+    "equipId": 50003,
+    "type": 5,
+    "quality": 3,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220022,
+    "activity_type": 220,
+    "id": 1022,
+    "equipId": 50004,
+    "type": 5,
+    "quality": 4,
+    "attribute": "1=1050|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220023,
+    "activity_type": 220,
+    "id": 1023,
+    "equipId": 50005,
+    "type": 5,
+    "quality": 5,
+    "attribute": "1=1200|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220024,
+    "activity_type": 220,
+    "id": 1024,
+    "equipId": 40001,
+    "type": 4,
+    "quality": 1,
+    "attribute": "1=500|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220025,
+    "activity_type": 220,
+    "id": 1025,
+    "equipId": 40002,
+    "type": 4,
+    "quality": 2,
+    "attribute": "1=625|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220026,
+    "activity_type": 220,
+    "id": 1026,
+    "equipId": 40003,
+    "type": 4,
+    "quality": 3,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220027,
+    "activity_type": 220,
+    "id": 1027,
+    "equipId": 40004,
+    "type": 4,
+    "quality": 4,
+    "attribute": "1=875|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220028,
+    "activity_type": 220,
+    "id": 1028,
+    "equipId": 40005,
+    "type": 4,
+    "quality": 5,
+    "attribute": "1=1000|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220029,
+    "activity_type": 220,
+    "id": 1029,
+    "equipId": 60001,
+    "type": 6,
+    "quality": 1,
+    "attribute": "1=550|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220030,
+    "activity_type": 220,
+    "id": 1030,
+    "equipId": 60002,
+    "type": 6,
+    "quality": 2,
+    "attribute": "1=688|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220031,
+    "activity_type": 220,
+    "id": 1031,
+    "equipId": 60003,
+    "type": 6,
+    "quality": 3,
+    "attribute": "1=825|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220032,
+    "activity_type": 220,
+    "id": 1032,
+    "equipId": 60004,
+    "type": 6,
+    "quality": 4,
+    "attribute": "1=963|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220033,
+    "activity_type": 220,
+    "id": 1033,
+    "equipId": 60005,
+    "type": 6,
+    "quality": 5,
+    "attribute": "1=1100|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220034,
+    "activity_type": 220,
+    "id": 1034,
+    "equipId": 70001,
+    "type": 7,
+    "quality": 1,
+    "attribute": "1=450|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220035,
+    "activity_type": 220,
+    "id": 1035,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=506|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220036,
+    "activity_type": 220,
+    "id": 1036,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=619|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220037,
+    "activity_type": 220,
+    "id": 1037,
+    "equipId": 70003,
+    "type": 7,
+    "quality": 3,
+    "attribute": "1=675|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220038,
+    "activity_type": 220,
+    "id": 1038,
+    "equipId": 70004,
+    "type": 7,
+    "quality": 4,
+    "attribute": "1=788|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220039,
+    "activity_type": 220,
+    "id": 1039,
+    "equipId": 70005,
+    "type": 7,
+    "quality": 5,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220040,
+    "activity_type": 220,
+    "id": 1040,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=54|2=32",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220041,
+    "activity_type": 220,
+    "id": 1041,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=66|2=39",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220042,
+    "activity_type": 220,
+    "id": 1042,
+    "equipId": 80002,
+    "type": 8,
+    "quality": 2,
+    "attribute": "1=75|2=44",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220043,
+    "activity_type": 220,
+    "id": 1043,
+    "equipId": 80003,
+    "type": 8,
+    "quality": 3,
+    "attribute": "1=90|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220044,
+    "activity_type": 220,
+    "id": 1044,
+    "equipId": 80004,
+    "type": 8,
+    "quality": 4,
+    "attribute": "1=105|2=61",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220045,
+    "activity_type": 220,
+    "id": 1045,
+    "equipId": 80005,
+    "type": 8,
+    "quality": 5,
+    "attribute": "1=120|2=70",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220046,
+    "activity_type": 220,
+    "id": 1046,
+    "equipId": 90001,
+    "type": 9,
+    "quality": 1,
+    "attribute": "1=300|2=50",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220047,
+    "activity_type": 220,
+    "id": 1047,
+    "equipId": 90002,
+    "type": 9,
+    "quality": 2,
+    "attribute": "1=375|2=63",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220048,
+    "activity_type": 220,
+    "id": 1048,
+    "equipId": 90003,
+    "type": 9,
+    "quality": 3,
+    "attribute": "1=450|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220049,
+    "activity_type": 220,
+    "id": 1049,
+    "equipId": 90004,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=473|2=79",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220050,
+    "activity_type": 220,
+    "id": 1050,
+    "equipId": 90005,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=578|2=96",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220051,
+    "activity_type": 220,
+    "id": 1051,
+    "equipId": 90006,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=540|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220052,
+    "activity_type": 220,
+    "id": 1052,
+    "equipId": 90007,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=660|2=110",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220053,
+    "activity_type": 220,
+    "id": 1053,
+    "equipId": 100001,
+    "type": 10,
+    "quality": 1,
+    "attribute": "1=350|2=40",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220054,
+    "activity_type": 220,
+    "id": 1054,
+    "equipId": 100002,
+    "type": 10,
+    "quality": 2,
+    "attribute": "1=438|2=50",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220055,
+    "activity_type": 220,
+    "id": 1055,
+    "equipId": 100003,
+    "type": 10,
+    "quality": 3,
+    "attribute": "1=525|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220056,
+    "activity_type": 220,
+    "id": 1056,
+    "equipId": 100004,
+    "type": 10,
+    "quality": 4,
+    "attribute": "1=613|2=70",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220057,
+    "activity_type": 220,
+    "id": 1057,
+    "equipId": 100005,
+    "type": 10,
+    "quality": 5,
+    "attribute": "1=700|2=80",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220058,
+    "activity_type": 220,
+    "id": 1058,
+    "equipId": 110001,
+    "type": 11,
+    "quality": 1,
+    "attribute": "1=500|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220059,
+    "activity_type": 220,
+    "id": 1059,
+    "equipId": 110002,
+    "type": 11,
+    "quality": 2,
+    "attribute": "1=625|2=56",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220060,
+    "activity_type": 220,
+    "id": 1060,
+    "equipId": 110003,
+    "type": 11,
+    "quality": 3,
+    "attribute": "1=750|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220061,
+    "activity_type": 220,
+    "id": 1061,
+    "equipId": 110004,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=788|2=71",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220062,
+    "activity_type": 220,
+    "id": 1062,
+    "equipId": 110005,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=875|2=79",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220063,
+    "activity_type": 220,
+    "id": 1063,
+    "equipId": 110006,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=963|2=87",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220064,
+    "activity_type": 220,
+    "id": 1064,
+    "equipId": 110007,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=900|2=81",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220065,
+    "activity_type": 220,
+    "id": 1065,
+    "equipId": 110008,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=1100|2=99",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220066,
+    "activity_type": 220,
+    "id": 1066,
+    "equipId": 120001,
+    "type": 12,
+    "quality": 1,
+    "attribute": "1=350|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220067,
+    "activity_type": 220,
+    "id": 1067,
+    "equipId": 120002,
+    "type": 12,
+    "quality": 2,
+    "attribute": "1=438|2=94",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220068,
+    "activity_type": 220,
+    "id": 1068,
+    "equipId": 120003,
+    "type": 12,
+    "quality": 3,
+    "attribute": "1=525|2=113",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220069,
+    "activity_type": 220,
+    "id": 1069,
+    "equipId": 120004,
+    "type": 12,
+    "quality": 4,
+    "attribute": "1=613|2=131",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 220070,
+    "activity_type": 220,
+    "id": 1070,
+    "equipId": 120005,
+    "type": 12,
+    "quality": 5,
+    "attribute": "1=700|2=150",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274001,
+    "activity_type": 274,
+    "id": 1001,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=54",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274002,
+    "activity_type": 274,
+    "id": 1002,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=66",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274003,
+    "activity_type": 274,
+    "id": 1003,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274004,
+    "activity_type": 274,
+    "id": 1004,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=83",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274005,
+    "activity_type": 274,
+    "id": 1005,
+    "equipId": 10003,
+    "type": 1,
+    "quality": 3,
+    "attribute": "1=0|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274006,
+    "activity_type": 274,
+    "id": 1006,
+    "equipId": 10004,
+    "type": 1,
+    "quality": 4,
+    "attribute": "1=0|2=105",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274007,
+    "activity_type": 274,
+    "id": 1007,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=108",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274008,
+    "activity_type": 274,
+    "id": 1008,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=132",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274009,
+    "activity_type": 274,
+    "id": 1009,
+    "equipId": 20001,
+    "type": 2,
+    "quality": 1,
+    "attribute": "1=0|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274010,
+    "activity_type": 274,
+    "id": 1010,
+    "equipId": 20002,
+    "type": 2,
+    "quality": 2,
+    "attribute": "1=0|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274011,
+    "activity_type": 274,
+    "id": 1011,
+    "equipId": 20003,
+    "type": 2,
+    "quality": 3,
+    "attribute": "1=0|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274012,
+    "activity_type": 274,
+    "id": 1012,
+    "equipId": 20004,
+    "type": 2,
+    "quality": 4,
+    "attribute": "1=0|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274013,
+    "activity_type": 274,
+    "id": 1013,
+    "equipId": 20005,
+    "type": 2,
+    "quality": 5,
+    "attribute": "1=0|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274014,
+    "activity_type": 274,
+    "id": 1014,
+    "equipId": 30001,
+    "type": 3,
+    "quality": 1,
+    "attribute": "1=50|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274015,
+    "activity_type": 274,
+    "id": 1015,
+    "equipId": 30002,
+    "type": 3,
+    "quality": 2,
+    "attribute": "1=63|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274016,
+    "activity_type": 274,
+    "id": 1016,
+    "equipId": 30003,
+    "type": 3,
+    "quality": 3,
+    "attribute": "1=75|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274017,
+    "activity_type": 274,
+    "id": 1017,
+    "equipId": 30004,
+    "type": 3,
+    "quality": 4,
+    "attribute": "1=88|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274018,
+    "activity_type": 274,
+    "id": 1018,
+    "equipId": 30005,
+    "type": 3,
+    "quality": 5,
+    "attribute": "1=100|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274019,
+    "activity_type": 274,
+    "id": 1019,
+    "equipId": 50001,
+    "type": 5,
+    "quality": 1,
+    "attribute": "1=600|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274020,
+    "activity_type": 274,
+    "id": 1020,
+    "equipId": 50002,
+    "type": 5,
+    "quality": 2,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274021,
+    "activity_type": 274,
+    "id": 1021,
+    "equipId": 50003,
+    "type": 5,
+    "quality": 3,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274022,
+    "activity_type": 274,
+    "id": 1022,
+    "equipId": 50004,
+    "type": 5,
+    "quality": 4,
+    "attribute": "1=1050|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274023,
+    "activity_type": 274,
+    "id": 1023,
+    "equipId": 50005,
+    "type": 5,
+    "quality": 5,
+    "attribute": "1=1200|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274024,
+    "activity_type": 274,
+    "id": 1024,
+    "equipId": 40001,
+    "type": 4,
+    "quality": 1,
+    "attribute": "1=500|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274025,
+    "activity_type": 274,
+    "id": 1025,
+    "equipId": 40002,
+    "type": 4,
+    "quality": 2,
+    "attribute": "1=625|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274026,
+    "activity_type": 274,
+    "id": 1026,
+    "equipId": 40003,
+    "type": 4,
+    "quality": 3,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274027,
+    "activity_type": 274,
+    "id": 1027,
+    "equipId": 40004,
+    "type": 4,
+    "quality": 4,
+    "attribute": "1=875|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274028,
+    "activity_type": 274,
+    "id": 1028,
+    "equipId": 40005,
+    "type": 4,
+    "quality": 5,
+    "attribute": "1=1000|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274029,
+    "activity_type": 274,
+    "id": 1029,
+    "equipId": 60001,
+    "type": 6,
+    "quality": 1,
+    "attribute": "1=550|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274030,
+    "activity_type": 274,
+    "id": 1030,
+    "equipId": 60002,
+    "type": 6,
+    "quality": 2,
+    "attribute": "1=688|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274031,
+    "activity_type": 274,
+    "id": 1031,
+    "equipId": 60003,
+    "type": 6,
+    "quality": 3,
+    "attribute": "1=825|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274032,
+    "activity_type": 274,
+    "id": 1032,
+    "equipId": 60004,
+    "type": 6,
+    "quality": 4,
+    "attribute": "1=963|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274033,
+    "activity_type": 274,
+    "id": 1033,
+    "equipId": 60005,
+    "type": 6,
+    "quality": 5,
+    "attribute": "1=1100|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274034,
+    "activity_type": 274,
+    "id": 1034,
+    "equipId": 70001,
+    "type": 7,
+    "quality": 1,
+    "attribute": "1=450|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274035,
+    "activity_type": 274,
+    "id": 1035,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=506|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274036,
+    "activity_type": 274,
+    "id": 1036,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=619|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274037,
+    "activity_type": 274,
+    "id": 1037,
+    "equipId": 70003,
+    "type": 7,
+    "quality": 3,
+    "attribute": "1=675|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274038,
+    "activity_type": 274,
+    "id": 1038,
+    "equipId": 70004,
+    "type": 7,
+    "quality": 4,
+    "attribute": "1=788|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274039,
+    "activity_type": 274,
+    "id": 1039,
+    "equipId": 70005,
+    "type": 7,
+    "quality": 5,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274040,
+    "activity_type": 274,
+    "id": 1040,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=54|2=32",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274041,
+    "activity_type": 274,
+    "id": 1041,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=66|2=39",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274042,
+    "activity_type": 274,
+    "id": 1042,
+    "equipId": 80002,
+    "type": 8,
+    "quality": 2,
+    "attribute": "1=75|2=44",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274043,
+    "activity_type": 274,
+    "id": 1043,
+    "equipId": 80003,
+    "type": 8,
+    "quality": 3,
+    "attribute": "1=90|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274044,
+    "activity_type": 274,
+    "id": 1044,
+    "equipId": 80004,
+    "type": 8,
+    "quality": 4,
+    "attribute": "1=105|2=61",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274045,
+    "activity_type": 274,
+    "id": 1045,
+    "equipId": 80005,
+    "type": 8,
+    "quality": 5,
+    "attribute": "1=120|2=70",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274046,
+    "activity_type": 274,
+    "id": 1046,
+    "equipId": 90001,
+    "type": 9,
+    "quality": 1,
+    "attribute": "1=300|2=50",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274047,
+    "activity_type": 274,
+    "id": 1047,
+    "equipId": 90002,
+    "type": 9,
+    "quality": 2,
+    "attribute": "1=375|2=63",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274048,
+    "activity_type": 274,
+    "id": 1048,
+    "equipId": 90003,
+    "type": 9,
+    "quality": 3,
+    "attribute": "1=450|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274049,
+    "activity_type": 274,
+    "id": 1049,
+    "equipId": 90004,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=473|2=79",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274050,
+    "activity_type": 274,
+    "id": 1050,
+    "equipId": 90005,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=578|2=96",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274051,
+    "activity_type": 274,
+    "id": 1051,
+    "equipId": 90006,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=540|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274052,
+    "activity_type": 274,
+    "id": 1052,
+    "equipId": 90007,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=660|2=110",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274053,
+    "activity_type": 274,
+    "id": 1053,
+    "equipId": 100001,
+    "type": 10,
+    "quality": 1,
+    "attribute": "1=350|2=40",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274054,
+    "activity_type": 274,
+    "id": 1054,
+    "equipId": 100002,
+    "type": 10,
+    "quality": 2,
+    "attribute": "1=438|2=50",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274055,
+    "activity_type": 274,
+    "id": 1055,
+    "equipId": 100003,
+    "type": 10,
+    "quality": 3,
+    "attribute": "1=525|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274056,
+    "activity_type": 274,
+    "id": 1056,
+    "equipId": 100004,
+    "type": 10,
+    "quality": 4,
+    "attribute": "1=613|2=70",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274057,
+    "activity_type": 274,
+    "id": 1057,
+    "equipId": 100005,
+    "type": 10,
+    "quality": 5,
+    "attribute": "1=700|2=80",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274058,
+    "activity_type": 274,
+    "id": 1058,
+    "equipId": 110001,
+    "type": 11,
+    "quality": 1,
+    "attribute": "1=500|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274059,
+    "activity_type": 274,
+    "id": 1059,
+    "equipId": 110002,
+    "type": 11,
+    "quality": 2,
+    "attribute": "1=625|2=56",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274060,
+    "activity_type": 274,
+    "id": 1060,
+    "equipId": 110003,
+    "type": 11,
+    "quality": 3,
+    "attribute": "1=750|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274061,
+    "activity_type": 274,
+    "id": 1061,
+    "equipId": 110004,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=788|2=71",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274062,
+    "activity_type": 274,
+    "id": 1062,
+    "equipId": 110005,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=875|2=79",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274063,
+    "activity_type": 274,
+    "id": 1063,
+    "equipId": 110006,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=963|2=87",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274064,
+    "activity_type": 274,
+    "id": 1064,
+    "equipId": 110007,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=900|2=81",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274065,
+    "activity_type": 274,
+    "id": 1065,
+    "equipId": 110008,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=1100|2=99",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274066,
+    "activity_type": 274,
+    "id": 1066,
+    "equipId": 120001,
+    "type": 12,
+    "quality": 1,
+    "attribute": "1=350|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274067,
+    "activity_type": 274,
+    "id": 1067,
+    "equipId": 120002,
+    "type": 12,
+    "quality": 2,
+    "attribute": "1=438|2=94",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274068,
+    "activity_type": 274,
+    "id": 1068,
+    "equipId": 120003,
+    "type": 12,
+    "quality": 3,
+    "attribute": "1=525|2=113",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274069,
+    "activity_type": 274,
+    "id": 1069,
+    "equipId": 120004,
+    "type": 12,
+    "quality": 4,
+    "attribute": "1=613|2=131",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 274070,
+    "activity_type": 274,
+    "id": 1070,
+    "equipId": 120005,
+    "type": 12,
+    "quality": 5,
+    "attribute": "1=700|2=150",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265001,
+    "activity_type": 265,
+    "id": 1001,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=54",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265002,
+    "activity_type": 265,
+    "id": 1002,
+    "equipId": 10001,
+    "type": 1,
+    "quality": 1,
+    "attribute": "1=0|2=66",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265003,
+    "activity_type": 265,
+    "id": 1003,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265004,
+    "activity_type": 265,
+    "id": 1004,
+    "equipId": 10002,
+    "type": 1,
+    "quality": 2,
+    "attribute": "1=0|2=83",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265005,
+    "activity_type": 265,
+    "id": 1005,
+    "equipId": 10003,
+    "type": 1,
+    "quality": 3,
+    "attribute": "1=0|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265006,
+    "activity_type": 265,
+    "id": 1006,
+    "equipId": 10004,
+    "type": 1,
+    "quality": 4,
+    "attribute": "1=0|2=105",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265007,
+    "activity_type": 265,
+    "id": 1007,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=108",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265008,
+    "activity_type": 265,
+    "id": 1008,
+    "equipId": 10005,
+    "type": 1,
+    "quality": 5,
+    "attribute": "1=0|2=132",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265009,
+    "activity_type": 265,
+    "id": 1009,
+    "equipId": 20001,
+    "type": 2,
+    "quality": 1,
+    "attribute": "1=0|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265010,
+    "activity_type": 265,
+    "id": 1010,
+    "equipId": 20002,
+    "type": 2,
+    "quality": 2,
+    "attribute": "1=0|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265011,
+    "activity_type": 265,
+    "id": 1011,
+    "equipId": 20003,
+    "type": 2,
+    "quality": 3,
+    "attribute": "1=0|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265012,
+    "activity_type": 265,
+    "id": 1012,
+    "equipId": 20004,
+    "type": 2,
+    "quality": 4,
+    "attribute": "1=0|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265013,
+    "activity_type": 265,
+    "id": 1013,
+    "equipId": 20005,
+    "type": 2,
+    "quality": 5,
+    "attribute": "1=0|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265014,
+    "activity_type": 265,
+    "id": 1014,
+    "equipId": 30001,
+    "type": 3,
+    "quality": 1,
+    "attribute": "1=50|2=30",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265015,
+    "activity_type": 265,
+    "id": 1015,
+    "equipId": 30002,
+    "type": 3,
+    "quality": 2,
+    "attribute": "1=63|2=38",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265016,
+    "activity_type": 265,
+    "id": 1016,
+    "equipId": 30003,
+    "type": 3,
+    "quality": 3,
+    "attribute": "1=75|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265017,
+    "activity_type": 265,
+    "id": 1017,
+    "equipId": 30004,
+    "type": 3,
+    "quality": 4,
+    "attribute": "1=88|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265018,
+    "activity_type": 265,
+    "id": 1018,
+    "equipId": 30005,
+    "type": 3,
+    "quality": 5,
+    "attribute": "1=100|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265019,
+    "activity_type": 265,
+    "id": 1019,
+    "equipId": 50001,
+    "type": 5,
+    "quality": 1,
+    "attribute": "1=600|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265020,
+    "activity_type": 265,
+    "id": 1020,
+    "equipId": 50002,
+    "type": 5,
+    "quality": 2,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265021,
+    "activity_type": 265,
+    "id": 1021,
+    "equipId": 50003,
+    "type": 5,
+    "quality": 3,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265022,
+    "activity_type": 265,
+    "id": 1022,
+    "equipId": 50004,
+    "type": 5,
+    "quality": 4,
+    "attribute": "1=1050|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265023,
+    "activity_type": 265,
+    "id": 1023,
+    "equipId": 50005,
+    "type": 5,
+    "quality": 5,
+    "attribute": "1=1200|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265024,
+    "activity_type": 265,
+    "id": 1024,
+    "equipId": 40001,
+    "type": 4,
+    "quality": 1,
+    "attribute": "1=500|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265025,
+    "activity_type": 265,
+    "id": 1025,
+    "equipId": 40002,
+    "type": 4,
+    "quality": 2,
+    "attribute": "1=625|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265026,
+    "activity_type": 265,
+    "id": 1026,
+    "equipId": 40003,
+    "type": 4,
+    "quality": 3,
+    "attribute": "1=750|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265027,
+    "activity_type": 265,
+    "id": 1027,
+    "equipId": 40004,
+    "type": 4,
+    "quality": 4,
+    "attribute": "1=875|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265028,
+    "activity_type": 265,
+    "id": 1028,
+    "equipId": 40005,
+    "type": 4,
+    "quality": 5,
+    "attribute": "1=1000|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265029,
+    "activity_type": 265,
+    "id": 1029,
+    "equipId": 60001,
+    "type": 6,
+    "quality": 1,
+    "attribute": "1=550|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265030,
+    "activity_type": 265,
+    "id": 1030,
+    "equipId": 60002,
+    "type": 6,
+    "quality": 2,
+    "attribute": "1=688|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265031,
+    "activity_type": 265,
+    "id": 1031,
+    "equipId": 60003,
+    "type": 6,
+    "quality": 3,
+    "attribute": "1=825|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265032,
+    "activity_type": 265,
+    "id": 1032,
+    "equipId": 60004,
+    "type": 6,
+    "quality": 4,
+    "attribute": "1=963|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265033,
+    "activity_type": 265,
+    "id": 1033,
+    "equipId": 60005,
+    "type": 6,
+    "quality": 5,
+    "attribute": "1=1100|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265034,
+    "activity_type": 265,
+    "id": 1034,
+    "equipId": 70001,
+    "type": 7,
+    "quality": 1,
+    "attribute": "1=450|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265035,
+    "activity_type": 265,
+    "id": 1035,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=506|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265036,
+    "activity_type": 265,
+    "id": 1036,
+    "equipId": 70002,
+    "type": 7,
+    "quality": 2,
+    "attribute": "1=619|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265037,
+    "activity_type": 265,
+    "id": 1037,
+    "equipId": 70003,
+    "type": 7,
+    "quality": 3,
+    "attribute": "1=675|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265038,
+    "activity_type": 265,
+    "id": 1038,
+    "equipId": 70004,
+    "type": 7,
+    "quality": 4,
+    "attribute": "1=788|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265039,
+    "activity_type": 265,
+    "id": 1039,
+    "equipId": 70005,
+    "type": 7,
+    "quality": 5,
+    "attribute": "1=900|2=0",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265040,
+    "activity_type": 265,
+    "id": 1040,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=54|2=32",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265041,
+    "activity_type": 265,
+    "id": 1041,
+    "equipId": 80001,
+    "type": 8,
+    "quality": 1,
+    "attribute": "1=66|2=39",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265042,
+    "activity_type": 265,
+    "id": 1042,
+    "equipId": 80002,
+    "type": 8,
+    "quality": 2,
+    "attribute": "1=75|2=44",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265043,
+    "activity_type": 265,
+    "id": 1043,
+    "equipId": 80003,
+    "type": 8,
+    "quality": 3,
+    "attribute": "1=90|2=53",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265044,
+    "activity_type": 265,
+    "id": 1044,
+    "equipId": 80004,
+    "type": 8,
+    "quality": 4,
+    "attribute": "1=105|2=61",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265045,
+    "activity_type": 265,
+    "id": 1045,
+    "equipId": 80005,
+    "type": 8,
+    "quality": 5,
+    "attribute": "1=120|2=70",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265046,
+    "activity_type": 265,
+    "id": 1046,
+    "equipId": 90001,
+    "type": 9,
+    "quality": 1,
+    "attribute": "1=300|2=50",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265047,
+    "activity_type": 265,
+    "id": 1047,
+    "equipId": 90002,
+    "type": 9,
+    "quality": 2,
+    "attribute": "1=375|2=63",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265048,
+    "activity_type": 265,
+    "id": 1048,
+    "equipId": 90003,
+    "type": 9,
+    "quality": 3,
+    "attribute": "1=450|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265049,
+    "activity_type": 265,
+    "id": 1049,
+    "equipId": 90004,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=473|2=79",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265050,
+    "activity_type": 265,
+    "id": 1050,
+    "equipId": 90005,
+    "type": 9,
+    "quality": 4,
+    "attribute": "1=578|2=96",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265051,
+    "activity_type": 265,
+    "id": 1051,
+    "equipId": 90006,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=540|2=90",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265052,
+    "activity_type": 265,
+    "id": 1052,
+    "equipId": 90007,
+    "type": 9,
+    "quality": 5,
+    "attribute": "1=660|2=110",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265053,
+    "activity_type": 265,
+    "id": 1053,
+    "equipId": 100001,
+    "type": 10,
+    "quality": 1,
+    "attribute": "1=350|2=40",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265054,
+    "activity_type": 265,
+    "id": 1054,
+    "equipId": 100002,
+    "type": 10,
+    "quality": 2,
+    "attribute": "1=438|2=50",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265055,
+    "activity_type": 265,
+    "id": 1055,
+    "equipId": 100003,
+    "type": 10,
+    "quality": 3,
+    "attribute": "1=525|2=60",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265056,
+    "activity_type": 265,
+    "id": 1056,
+    "equipId": 100004,
+    "type": 10,
+    "quality": 4,
+    "attribute": "1=613|2=70",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265057,
+    "activity_type": 265,
+    "id": 1057,
+    "equipId": 100005,
+    "type": 10,
+    "quality": 5,
+    "attribute": "1=700|2=80",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265058,
+    "activity_type": 265,
+    "id": 1058,
+    "equipId": 110001,
+    "type": 11,
+    "quality": 1,
+    "attribute": "1=500|2=45",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265059,
+    "activity_type": 265,
+    "id": 1059,
+    "equipId": 110002,
+    "type": 11,
+    "quality": 2,
+    "attribute": "1=625|2=56",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265060,
+    "activity_type": 265,
+    "id": 1060,
+    "equipId": 110003,
+    "type": 11,
+    "quality": 3,
+    "attribute": "1=750|2=68",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265061,
+    "activity_type": 265,
+    "id": 1061,
+    "equipId": 110004,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=788|2=71",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265062,
+    "activity_type": 265,
+    "id": 1062,
+    "equipId": 110005,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=875|2=79",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265063,
+    "activity_type": 265,
+    "id": 1063,
+    "equipId": 110006,
+    "type": 11,
+    "quality": 4,
+    "attribute": "1=963|2=87",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265064,
+    "activity_type": 265,
+    "id": 1064,
+    "equipId": 110007,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=900|2=81",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265065,
+    "activity_type": 265,
+    "id": 1065,
+    "equipId": 110008,
+    "type": 11,
+    "quality": 5,
+    "attribute": "1=1100|2=99",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265066,
+    "activity_type": 265,
+    "id": 1066,
+    "equipId": 120001,
+    "type": 12,
+    "quality": 1,
+    "attribute": "1=350|2=75",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265067,
+    "activity_type": 265,
+    "id": 1067,
+    "equipId": 120002,
+    "type": 12,
+    "quality": 2,
+    "attribute": "1=438|2=94",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265068,
+    "activity_type": 265,
+    "id": 1068,
+    "equipId": 120003,
+    "type": 12,
+    "quality": 3,
+    "attribute": "1=525|2=113",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265069,
+    "activity_type": 265,
+    "id": 1069,
+    "equipId": 120004,
+    "type": 12,
+    "quality": 4,
+    "attribute": "1=613|2=131",
+    "passiveAttribute": "0"
+  },
+  {
+    "tid": 265070,
+    "activity_type": 265,
+    "id": 1070,
+    "equipId": 120005,
+    "type": 12,
+    "quality": 5,
+    "attribute": "1=700|2=150",
+    "passiveAttribute": "0"
+  }
+]

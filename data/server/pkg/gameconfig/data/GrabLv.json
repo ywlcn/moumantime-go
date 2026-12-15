@@ -1,0 +1,752 @@
+[
+  {
+    "tid": 1,
+    "count": 2,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      1
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      100,
+      10,
+      0,
+      0
+    ],
+    "collect_ratio": 0,
+    "ready_add": 100
+  },
+  {
+    "tid": 2,
+    "count": 10,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      2
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      90,
+      20,
+      10,
+      0
+    ],
+    "collect_ratio": 50,
+    "ready_add": 200
+  },
+  {
+    "tid": 3,
+    "count": 30,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      3
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      80,
+      30,
+      20,
+      0
+    ],
+    "collect_ratio": 100,
+    "ready_add": 300
+  },
+  {
+    "tid": 4,
+    "count": 50,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      4
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      75,
+      35,
+      30,
+      5
+    ],
+    "collect_ratio": 150,
+    "ready_add": 400
+  },
+  {
+    "tid": 5,
+    "count": 80,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      5
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      70,
+      40,
+      40,
+      10
+    ],
+    "collect_ratio": 200,
+    "ready_add": 500
+  },
+  {
+    "tid": 6,
+    "count": 100,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      6
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      65,
+      45,
+      50,
+      15
+    ],
+    "collect_ratio": 250,
+    "ready_add": 600
+  },
+  {
+    "tid": 7,
+    "count": 130,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      7
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      60,
+      50,
+      60,
+      20
+    ],
+    "collect_ratio": 300,
+    "ready_add": 700
+  },
+  {
+    "tid": 8,
+    "count": 160,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      8
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      55,
+      55,
+      70,
+      25
+    ],
+    "collect_ratio": 350,
+    "ready_add": 800
+  },
+  {
+    "tid": 9,
+    "count": 200,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      9
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      50,
+      60,
+      80,
+      30
+    ],
+    "collect_ratio": 400,
+    "ready_add": 900
+  },
+  {
+    "tid": 10,
+    "count": 230,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      10
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      45,
+      57,
+      80,
+      32
+    ],
+    "collect_ratio": 450,
+    "ready_add": 1000
+  },
+  {
+    "tid": 11,
+    "count": 260,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      11
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      40,
+      54,
+      80,
+      34
+    ],
+    "collect_ratio": 500,
+    "ready_add": 1100
+  },
+  {
+    "tid": 12,
+    "count": 290,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      12
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      35,
+      51,
+      80,
+      36
+    ],
+    "collect_ratio": 550,
+    "ready_add": 1200
+  },
+  {
+    "tid": 13,
+    "count": 330,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      13
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      30,
+      48,
+      80,
+      38
+    ],
+    "collect_ratio": 600,
+    "ready_add": 1300
+  },
+  {
+    "tid": 14,
+    "count": 360,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      14
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      25,
+      45,
+      80,
+      40
+    ],
+    "collect_ratio": 650,
+    "ready_add": 1400
+  },
+  {
+    "tid": 15,
+    "count": 400,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      15
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      20,
+      42,
+      80,
+      42
+    ],
+    "collect_ratio": 700,
+    "ready_add": 1500
+  },
+  {
+    "tid": 16,
+    "count": 430,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      16
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      39,
+      80,
+      44
+    ],
+    "collect_ratio": 750,
+    "ready_add": 1600
+  },
+  {
+    "tid": 17,
+    "count": 470,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      17
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      36,
+      80,
+      46
+    ],
+    "collect_ratio": 800,
+    "ready_add": 1700
+  },
+  {
+    "tid": 18,
+    "count": 500,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      18
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      33,
+      80,
+      48
+    ],
+    "collect_ratio": 850,
+    "ready_add": 1800
+  },
+  {
+    "tid": 19,
+    "count": 540,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      19
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      30,
+      80,
+      50
+    ],
+    "collect_ratio": 900,
+    "ready_add": 1900
+  },
+  {
+    "tid": 20,
+    "count": 580,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      20
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      27,
+      80,
+      52
+    ],
+    "collect_ratio": 950,
+    "ready_add": 2000
+  },
+  {
+    "tid": 21,
+    "count": 610,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      21
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      24,
+      80,
+      54
+    ],
+    "collect_ratio": 1000,
+    "ready_add": 2100
+  },
+  {
+    "tid": 22,
+    "count": 650,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      22
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      21,
+      80,
+      56
+    ],
+    "collect_ratio": 1050,
+    "ready_add": 2200
+  },
+  {
+    "tid": 23,
+    "count": 690,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      23
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      18,
+      80,
+      58
+    ],
+    "collect_ratio": 1100,
+    "ready_add": 2300
+  },
+  {
+    "tid": 24,
+    "count": 730,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      24
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      15,
+      80,
+      60
+    ],
+    "collect_ratio": 1150,
+    "ready_add": 2400
+  },
+  {
+    "tid": 25,
+    "count": 770,
+    "award": [
+      110171
+    ],
+    "award_count": [
+      5
+    ],
+    "target_lv": [
+      25
+    ],
+    "target_weight": [
+      1
+    ],
+    "target_quality": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "target_quality_weight": [
+      0,
+      12,
+      80,
+      62
+    ],
+    "collect_ratio": 1200,
+    "ready_add": 2500
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "tid": 1,
+    "show_name": "846",
+    "show_sub_name": "17309",
+    "show_desc": "17310",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        1
+      ]
+    ],
+    "show_age": 1,
+    "unlock_tip": "17311",
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "slot_list": [
+      1,
+      2,
+      3
+    ],
+    "npc_pos": [
+      [
+        542,
+        906
+      ],
+      [
+        408,
+        927
+      ]
+    ],
+    "start_x": 62
+  },
+  {
+    "tid": 2,
+    "show_name": "850",
+    "show_sub_name": "17312",
+    "show_desc": "17313",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        2
+      ]
+    ],
+    "show_age": 2,
+    "unlock_tip": "17311",
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "slot_list": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "npc_pos": [
+      [
+        146,
+        1001
+      ],
+      [
+        618,
+        857
+      ]
+    ],
+    "start_x": 107
+  },
+  {
+    "tid": 3,
+    "show_name": "854",
+    "show_sub_name": "17314",
+    "show_desc": "17315",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "show_age": 3,
+    "unlock_tip": "17311",
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "slot_list": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      33
+    ],
+    "npc_pos": [
+      [
+        556,
+        795
+      ],
+      [
+        503,
+        885
+      ]
+    ],
+    "start_x": 133
+  },
+  {
+    "tid": 4,
+    "show_name": "858",
+    "show_sub_name": "17316",
+    "show_desc": "17317",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "show_age": 4,
+    "unlock_tip": "17311",
+    "show_type": 18,
+    "show_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "slot_list": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "npc_pos": [
+      [
+        848,
+        962
+      ],
+      [
+        645,
+        938
+      ]
+    ],
+    "start_x": 374
+  },
+  {
+    "tid": 5,
+    "show_name": "862",
+    "show_sub_name": "17318",
+    "show_desc": "17319",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "show_age": 5,
+    "unlock_tip": "17311",
+    "show_type": 18,
+    "show_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "slot_list": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "npc_pos": [
+      [
+        1461,
+        943
+      ],
+      [
+        1300,
+        762
+      ]
+    ],
+    "start_x": 595
+  },
+  {
+    "tid": 6,
+    "show_name": "866",
+    "show_sub_name": "17320",
+    "show_desc": "17321",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "show_age": 6,
+    "unlock_tip": "17311",
+    "show_type": 18,
+    "show_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "slot_list": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "npc_pos": [
+      [
+        1771,
+        888
+      ]
+    ],
+    "start_x": 1084
+  }
+]

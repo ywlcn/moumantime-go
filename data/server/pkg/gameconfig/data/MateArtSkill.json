@@ -1,0 +1,254 @@
+[
+  {
+    "tid": 1,
+    "show_name": "25413",
+    "short_name": "25413",
+    "icon": "skill/mate/art_wushu",
+    "icon2": "skill/mate/art_wushu2",
+    "icon3": "mate/skill/1",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231011,
+      234001
+    ],
+    "link_build": [
+      403,
+      417
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25414"
+  },
+  {
+    "tid": 2,
+    "show_name": "25415",
+    "short_name": "25415",
+    "icon": "skill/mate/art_sheji",
+    "icon2": "skill/mate/art_sheji2",
+    "icon3": "mate/skill/2",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231012,
+      231019
+    ],
+    "link_build": [
+      404,
+      414
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25416"
+  },
+  {
+    "tid": 3,
+    "show_name": "25417",
+    "short_name": "25417",
+    "icon": "skill/mate/art_wujian",
+    "icon2": "skill/mate/art_wujian2",
+    "icon3": "mate/skill/3",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231013,
+      231020
+    ],
+    "link_build": [
+      405,
+      413
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25418"
+  },
+  {
+    "tid": 4,
+    "show_name": "25419",
+    "short_name": "25419",
+    "icon": "skill/mate/art_qishu",
+    "icon2": "skill/mate/art_qishu2",
+    "icon3": "mate/skill/4",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231015,
+      231026
+    ],
+    "link_build": [
+      407,
+      420
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25420"
+  },
+  {
+    "tid": 5,
+    "show_name": "25421",
+    "short_name": "25421",
+    "icon": "skill/mate/art_qin",
+    "icon2": "skill/mate/art_qin2",
+    "icon3": "mate/skill/5",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231010,
+      231023
+    ],
+    "link_build": [
+      402,
+      415
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25422"
+  },
+  {
+    "tid": 6,
+    "show_name": "25423",
+    "short_name": "25423",
+    "icon": "skill/mate/art_qi",
+    "icon2": "skill/mate/art_qi2",
+    "icon3": "mate/skill/6",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231022,
+      234002
+    ],
+    "link_build": [
+      411,
+      418
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25424"
+  },
+  {
+    "tid": 7,
+    "show_name": "25425",
+    "short_name": "25425",
+    "icon": "skill/mate/art_shu",
+    "icon2": "skill/mate/art_shu2",
+    "icon3": "mate/skill/7",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231016,
+      231025
+    ],
+    "link_build": [
+      408,
+      419
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25426"
+  },
+  {
+    "tid": 8,
+    "show_name": "25427",
+    "short_name": "25427",
+    "icon": "skill/mate/art_hua",
+    "icon2": "skill/mate/art_hua2",
+    "icon3": "mate/skill/8",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231018,
+      234005
+    ],
+    "link_build": [
+      410,
+      427
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25428"
+  },
+  {
+    "tid": 9,
+    "show_name": "25429",
+    "short_name": "25429",
+    "icon": "skill/mate/art_shi",
+    "icon2": "skill/mate/art_shi2",
+    "icon3": "mate/skill/9",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231017,
+      234003
+    ],
+    "link_build": [
+      409,
+      425
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25430"
+  },
+  {
+    "tid": 10,
+    "show_name": "18033",
+    "short_name": "18033",
+    "icon": "skill/mate/art_jiu",
+    "icon2": "skill/mate/art_jiu2",
+    "icon3": "mate/skill/10",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231014,
+      234004
+    ],
+    "link_build": [
+      406,
+      426
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25431"
+  },
+  {
+    "tid": 11,
+    "show_name": "25432",
+    "short_name": "25432",
+    "icon": "skill/mate/art_cha",
+    "icon2": "skill/mate/art_cha2",
+    "icon3": "mate/skill/11",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231021,
+      234006
+    ],
+    "link_build": [
+      412,
+      428
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25433"
+  },
+  {
+    "tid": 12,
+    "show_name": "25434",
+    "short_name": "25434",
+    "icon": "skill/mate/art_chahua",
+    "icon2": "skill/mate/art_chahua2",
+    "icon3": "mate/skill/12",
+    "max_level": 100,
+    "level_config": 5014,
+    "power_config": 5017,
+    "skills": [
+      231009,
+      231024
+    ],
+    "link_build": [
+      401,
+      416
+    ],
+    "skill_lv_config": 5016,
+    "desc": "25435"
+  }
+]

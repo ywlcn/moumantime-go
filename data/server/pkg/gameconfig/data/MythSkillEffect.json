@@ -1,0 +1,866 @@
+[
+  {
+    "tid": 101,
+    "ploy": 123091,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 0,
+    "fight_skill": 70001
+  },
+  {
+    "tid": 102,
+    "ploy": 123091,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 0,
+    "fight_skill": 70002
+  },
+  {
+    "tid": 103,
+    "ploy": 123091,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 0,
+    "fight_skill": 70002
+  },
+  {
+    "tid": 104,
+    "ploy": 123091,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 0,
+    "fight_skill": 70003
+  },
+  {
+    "tid": 105,
+    "ploy": 123091,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 0,
+    "fight_skill": 70003
+  },
+  {
+    "tid": 106,
+    "ploy": 123091,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 0,
+    "fight_skill": 70003
+  },
+  {
+    "tid": 112,
+    "ploy": 123091,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 1,
+    "fight_skill": 70011
+  },
+  {
+    "tid": 113,
+    "ploy": 123091,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 1,
+    "fight_skill": 70011
+  },
+  {
+    "tid": 114,
+    "ploy": 123091,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 1,
+    "fight_skill": 70011
+  },
+  {
+    "tid": 115,
+    "ploy": 123091,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 1,
+    "fight_skill": 70011
+  },
+  {
+    "tid": 116,
+    "ploy": 123091,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 1,
+    "fight_skill": 70011
+  },
+  {
+    "tid": 117,
+    "ploy": 123091,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 1,
+    "fight_skill": 70011
+  },
+  {
+    "tid": 123,
+    "ploy": 123091,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 2,
+    "fight_skill": 70013
+  },
+  {
+    "tid": 124,
+    "ploy": 123091,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 2,
+    "fight_skill": 70013
+  },
+  {
+    "tid": 125,
+    "ploy": 123091,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 2,
+    "fight_skill": 70013
+  },
+  {
+    "tid": 126,
+    "ploy": 123091,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 2,
+    "fight_skill": 70013
+  },
+  {
+    "tid": 127,
+    "ploy": 123091,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 2,
+    "fight_skill": 70013
+  },
+  {
+    "tid": 128,
+    "ploy": 123091,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 2,
+    "fight_skill": 70013
+  },
+  {
+    "tid": 134,
+    "ploy": 123094,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 0,
+    "fight_skill": 80001
+  },
+  {
+    "tid": 135,
+    "ploy": 123094,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 0,
+    "fight_skill": 80001
+  },
+  {
+    "tid": 136,
+    "ploy": 123094,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 0,
+    "fight_skill": 80001
+  },
+  {
+    "tid": 137,
+    "ploy": 123094,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 0,
+    "fight_skill": 80002
+  },
+  {
+    "tid": 138,
+    "ploy": 123094,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 0,
+    "fight_skill": 80002
+  },
+  {
+    "tid": 139,
+    "ploy": 123094,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 0,
+    "fight_skill": 80002
+  },
+  {
+    "tid": 145,
+    "ploy": 123094,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 1,
+    "fight_skill": 80013
+  },
+  {
+    "tid": 146,
+    "ploy": 123094,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 1,
+    "fight_skill": 80013
+  },
+  {
+    "tid": 147,
+    "ploy": 123094,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 1,
+    "fight_skill": 80013
+  },
+  {
+    "tid": 148,
+    "ploy": 123094,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 1,
+    "fight_skill": 80013
+  },
+  {
+    "tid": 149,
+    "ploy": 123094,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 1,
+    "fight_skill": 80013
+  },
+  {
+    "tid": 150,
+    "ploy": 123094,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 1,
+    "fight_skill": 80013
+  },
+  {
+    "tid": 156,
+    "ploy": 123094,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 2,
+    "fight_skill": 80015
+  },
+  {
+    "tid": 157,
+    "ploy": 123094,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 2,
+    "fight_skill": 80015
+  },
+  {
+    "tid": 158,
+    "ploy": 123094,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 2,
+    "fight_skill": 80015
+  },
+  {
+    "tid": 159,
+    "ploy": 123094,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 2,
+    "fight_skill": 80015
+  },
+  {
+    "tid": 160,
+    "ploy": 123094,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 2,
+    "fight_skill": 80015
+  },
+  {
+    "tid": 161,
+    "ploy": 123094,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 2,
+    "fight_skill": 80015
+  },
+  {
+    "tid": 167,
+    "ploy": 123096,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 0,
+    "fight_skill": 90001
+  },
+  {
+    "tid": 168,
+    "ploy": 123096,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 0,
+    "fight_skill": 90001
+  },
+  {
+    "tid": 169,
+    "ploy": 123096,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 0,
+    "fight_skill": 90001
+  },
+  {
+    "tid": 170,
+    "ploy": 123096,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 0,
+    "fight_skill": 90002
+  },
+  {
+    "tid": 171,
+    "ploy": 123096,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 0,
+    "fight_skill": 90002
+  },
+  {
+    "tid": 172,
+    "ploy": 123096,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 0,
+    "fight_skill": 90002
+  },
+  {
+    "tid": 178,
+    "ploy": 123096,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 1,
+    "fight_skill": 90013
+  },
+  {
+    "tid": 179,
+    "ploy": 123096,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 1,
+    "fight_skill": 90013
+  },
+  {
+    "tid": 180,
+    "ploy": 123096,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 1,
+    "fight_skill": 90013
+  },
+  {
+    "tid": 181,
+    "ploy": 123096,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 1,
+    "fight_skill": 90013
+  },
+  {
+    "tid": 182,
+    "ploy": 123096,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 1,
+    "fight_skill": 90013
+  },
+  {
+    "tid": 183,
+    "ploy": 123096,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 1,
+    "fight_skill": 90013
+  },
+  {
+    "tid": 189,
+    "ploy": 123096,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 2,
+    "fight_skill": 90015
+  },
+  {
+    "tid": 190,
+    "ploy": 123096,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 2,
+    "fight_skill": 90015
+  },
+  {
+    "tid": 191,
+    "ploy": 123096,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 2,
+    "fight_skill": 90015
+  },
+  {
+    "tid": 192,
+    "ploy": 123096,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 2,
+    "fight_skill": 90015
+  },
+  {
+    "tid": 193,
+    "ploy": 123096,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 2,
+    "fight_skill": 90015
+  },
+  {
+    "tid": 194,
+    "ploy": 123096,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 2,
+    "fight_skill": 90015
+  },
+  {
+    "tid": 200,
+    "ploy": 123093,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 0,
+    "fight_skill": 70004
+  },
+  {
+    "tid": 201,
+    "ploy": 123093,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 0,
+    "fight_skill": 70005
+  },
+  {
+    "tid": 202,
+    "ploy": 123093,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 0,
+    "fight_skill": 70005
+  },
+  {
+    "tid": 203,
+    "ploy": 123093,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 0,
+    "fight_skill": 70006
+  },
+  {
+    "tid": 204,
+    "ploy": 123093,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 0,
+    "fight_skill": 70006
+  },
+  {
+    "tid": 205,
+    "ploy": 123093,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 0,
+    "fight_skill": 70006
+  },
+  {
+    "tid": 211,
+    "ploy": 123093,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 1,
+    "fight_skill": 70012
+  },
+  {
+    "tid": 212,
+    "ploy": 123093,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 1,
+    "fight_skill": 70012
+  },
+  {
+    "tid": 213,
+    "ploy": 123093,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 1,
+    "fight_skill": 70012
+  },
+  {
+    "tid": 214,
+    "ploy": 123093,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 1,
+    "fight_skill": 70012
+  },
+  {
+    "tid": 215,
+    "ploy": 123093,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 1,
+    "fight_skill": 70012
+  },
+  {
+    "tid": 216,
+    "ploy": 123093,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 1,
+    "fight_skill": 70012
+  },
+  {
+    "tid": 222,
+    "ploy": 123093,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 2,
+    "fight_skill": 70015
+  },
+  {
+    "tid": 223,
+    "ploy": 123093,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 2,
+    "fight_skill": 70015
+  },
+  {
+    "tid": 224,
+    "ploy": 123093,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 2,
+    "fight_skill": 70015
+  },
+  {
+    "tid": 225,
+    "ploy": 123093,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 2,
+    "fight_skill": 70015
+  },
+  {
+    "tid": 226,
+    "ploy": 123093,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 2,
+    "fight_skill": 70015
+  },
+  {
+    "tid": 227,
+    "ploy": 123093,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 2,
+    "fight_skill": 70015
+  },
+  {
+    "tid": 233,
+    "ploy": 123095,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 0,
+    "fight_skill": 80003
+  },
+  {
+    "tid": 234,
+    "ploy": 123095,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 0,
+    "fight_skill": 80003
+  },
+  {
+    "tid": 235,
+    "ploy": 123095,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 0,
+    "fight_skill": 80003
+  },
+  {
+    "tid": 236,
+    "ploy": 123095,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 0,
+    "fight_skill": 80003
+  },
+  {
+    "tid": 237,
+    "ploy": 123095,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 0,
+    "fight_skill": 80003
+  },
+  {
+    "tid": 238,
+    "ploy": 123095,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 0,
+    "fight_skill": 80003
+  },
+  {
+    "tid": 244,
+    "ploy": 123095,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 1,
+    "fight_skill": 80014
+  },
+  {
+    "tid": 245,
+    "ploy": 123095,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 1,
+    "fight_skill": 80014
+  },
+  {
+    "tid": 246,
+    "ploy": 123095,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 1,
+    "fight_skill": 80014
+  },
+  {
+    "tid": 247,
+    "ploy": 123095,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 1,
+    "fight_skill": 80014
+  },
+  {
+    "tid": 248,
+    "ploy": 123095,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 1,
+    "fight_skill": 80014
+  },
+  {
+    "tid": 249,
+    "ploy": 123095,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 1,
+    "fight_skill": 80014
+  },
+  {
+    "tid": 255,
+    "ploy": 123095,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 2,
+    "fight_skill": 80016
+  },
+  {
+    "tid": 256,
+    "ploy": 123095,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 2,
+    "fight_skill": 80016
+  },
+  {
+    "tid": 257,
+    "ploy": 123095,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 2,
+    "fight_skill": 80016
+  },
+  {
+    "tid": 258,
+    "ploy": 123095,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 2,
+    "fight_skill": 80016
+  },
+  {
+    "tid": 259,
+    "ploy": 123095,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 2,
+    "fight_skill": 80016
+  },
+  {
+    "tid": 260,
+    "ploy": 123095,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 2,
+    "fight_skill": 80016
+  },
+  {
+    "tid": 266,
+    "ploy": 123097,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 0,
+    "fight_skill": 90003
+  },
+  {
+    "tid": 267,
+    "ploy": 123097,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 0,
+    "fight_skill": 90003
+  },
+  {
+    "tid": 268,
+    "ploy": 123097,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 0,
+    "fight_skill": 90003
+  },
+  {
+    "tid": 269,
+    "ploy": 123097,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 0,
+    "fight_skill": 90004
+  },
+  {
+    "tid": 270,
+    "ploy": 123097,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 0,
+    "fight_skill": 90004
+  },
+  {
+    "tid": 271,
+    "ploy": 123097,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 0,
+    "fight_skill": 90004
+  },
+  {
+    "tid": 277,
+    "ploy": 123097,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 1,
+    "fight_skill": 90014
+  },
+  {
+    "tid": 278,
+    "ploy": 123097,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 1,
+    "fight_skill": 90014
+  },
+  {
+    "tid": 279,
+    "ploy": 123097,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 1,
+    "fight_skill": 90014
+  },
+  {
+    "tid": 280,
+    "ploy": 123097,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 1,
+    "fight_skill": 90014
+  },
+  {
+    "tid": 281,
+    "ploy": 123097,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 1,
+    "fight_skill": 90014
+  },
+  {
+    "tid": 282,
+    "ploy": 123097,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 1,
+    "fight_skill": 90014
+  },
+  {
+    "tid": 288,
+    "ploy": 123097,
+    "skill_lv": 1,
+    "skill_real_lv": 1,
+    "skill_index": 2,
+    "fight_skill": 90016
+  },
+  {
+    "tid": 289,
+    "ploy": 123097,
+    "skill_lv": 2,
+    "skill_real_lv": 2,
+    "skill_index": 2,
+    "fight_skill": 90016
+  },
+  {
+    "tid": 290,
+    "ploy": 123097,
+    "skill_lv": 3,
+    "skill_real_lv": 3,
+    "skill_index": 2,
+    "fight_skill": 90016
+  },
+  {
+    "tid": 291,
+    "ploy": 123097,
+    "skill_lv": 4,
+    "skill_real_lv": 4,
+    "skill_index": 2,
+    "fight_skill": 90016
+  },
+  {
+    "tid": 292,
+    "ploy": 123097,
+    "skill_lv": 5,
+    "skill_real_lv": 5,
+    "skill_index": 2,
+    "fight_skill": 90016
+  },
+  {
+    "tid": 293,
+    "ploy": 123097,
+    "skill_lv": 6,
+    "skill_real_lv": 6,
+    "skill_index": 2,
+    "fight_skill": 90016
+  }
+]

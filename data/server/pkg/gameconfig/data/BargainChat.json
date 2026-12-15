@@ -1,0 +1,37 @@
+[
+  {
+    "tid": 1,
+    "chat_text": "2827",
+    "npc_spine": 36,
+    "max_discount": 100,
+    "min_discount": 70
+  },
+  {
+    "tid": 2,
+    "chat_text": "2828",
+    "npc_spine": 37,
+    "max_discount": 70,
+    "min_discount": 50
+  },
+  {
+    "tid": 3,
+    "chat_text": "2829",
+    "npc_spine": 38,
+    "max_discount": 50,
+    "min_discount": 20
+  },
+  {
+    "tid": 4,
+    "chat_text": "2830",
+    "npc_spine": 39,
+    "max_discount": 20,
+    "min_discount": 0
+  },
+  {
+    "tid": 5,
+    "chat_text": "2831",
+    "npc_spine": 40,
+    "max_discount": 0,
+    "min_discount": -100
+  }
+]

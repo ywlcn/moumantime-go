@@ -1,0 +1,490 @@
+[
+  {
+    "tid": 0,
+    "cost_count": 1,
+    "need_star": 0,
+    "power": 0,
+    "tag": "",
+    "round": 1
+  },
+  {
+    "tid": 1,
+    "cost_count": 2,
+    "need_star": 0,
+    "power": 50000,
+    "tag": "giant/godHood/engravingTag/1",
+    "round": 1
+  },
+  {
+    "tid": 2,
+    "cost_count": 3,
+    "need_star": 0,
+    "power": 150000,
+    "tag": "giant/godHood/engravingTag/2",
+    "round": 1
+  },
+  {
+    "tid": 3,
+    "cost_count": 5,
+    "need_star": 0,
+    "power": 300000,
+    "tag": "giant/godHood/engravingTag/3",
+    "round": 1
+  },
+  {
+    "tid": 4,
+    "cost_count": 7,
+    "need_star": 0,
+    "power": 550000,
+    "tag": "giant/godHood/engravingTag/4",
+    "round": 1
+  },
+  {
+    "tid": 5,
+    "cost_count": 10,
+    "need_star": 0,
+    "power": 900000,
+    "tag": "giant/godHood/engravingTag/1",
+    "round": 1
+  },
+  {
+    "tid": 6,
+    "cost_count": 10,
+    "need_star": 0,
+    "power": 1400000,
+    "tag": "giant/godHood/engravingTag/2",
+    "round": 1
+  },
+  {
+    "tid": 7,
+    "cost_count": 10,
+    "need_star": 0,
+    "power": 1900000,
+    "tag": "giant/godHood/engravingTag/3",
+    "round": 1
+  },
+  {
+    "tid": 8,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 2400000,
+    "tag": "giant/godHood/engravingTag/4",
+    "round": 1
+  },
+  {
+    "tid": 9,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 3150000,
+    "tag": "giant/godHood/engravingTag/1",
+    "round": 1
+  },
+  {
+    "tid": 10,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 3900000,
+    "tag": "giant/godHood/engravingTag/2",
+    "round": 1
+  },
+  {
+    "tid": 11,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 4650000,
+    "tag": "giant/godHood/engravingTag/3",
+    "round": 1
+  },
+  {
+    "tid": 12,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 5400000,
+    "tag": "giant/godHood/engravingTag/4",
+    "round": 1
+  },
+  {
+    "tid": 13,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 6150000,
+    "tag": "giant/godHood/engravingTag/1",
+    "round": 1
+  },
+  {
+    "tid": 14,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 6900000,
+    "tag": "giant/godHood/engravingTag/2",
+    "round": 1
+  },
+  {
+    "tid": 15,
+    "cost_count": 15,
+    "need_star": 3,
+    "power": 7650000,
+    "tag": "giant/godHood/engravingTag/3",
+    "round": 1
+  },
+  {
+    "tid": 16,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 8400000,
+    "tag": "giant/godHood/engravingTag/4",
+    "round": 1
+  },
+  {
+    "tid": 17,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 9150000,
+    "tag": "giant/godHood/engravingTag/1",
+    "round": 2
+  },
+  {
+    "tid": 18,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 9900000,
+    "tag": "giant/godHood/engravingTag/2",
+    "round": 2
+  },
+  {
+    "tid": 19,
+    "cost_count": 15,
+    "need_star": 6,
+    "power": 10650000,
+    "tag": "giant/godHood/engravingTag/3",
+    "round": 2
+  },
+  {
+    "tid": 20,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 11400000,
+    "tag": "giant/godHood/engravingTag/4",
+    "round": 2
+  },
+  {
+    "tid": 21,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 12150000,
+    "tag": "giant/godHood/engravingTag/5",
+    "round": 2
+  },
+  {
+    "tid": 22,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 12900000,
+    "tag": "giant/godHood/engravingTag/6",
+    "round": 2
+  },
+  {
+    "tid": 23,
+    "cost_count": 15,
+    "need_star": 9,
+    "power": 13650000,
+    "tag": "giant/godHood/engravingTag/7",
+    "round": 2
+  },
+  {
+    "tid": 24,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 14400000,
+    "tag": "giant/godHood/engravingTag/8",
+    "round": 2
+  },
+  {
+    "tid": 25,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 15150000,
+    "tag": "giant/godHood/engravingTag/5",
+    "round": 2
+  },
+  {
+    "tid": 26,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 15900000,
+    "tag": "giant/godHood/engravingTag/6",
+    "round": 2
+  },
+  {
+    "tid": 27,
+    "cost_count": 15,
+    "need_star": 12,
+    "power": 16650000,
+    "tag": "giant/godHood/engravingTag/7",
+    "round": 2
+  },
+  {
+    "tid": 28,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 17400000,
+    "tag": "giant/godHood/engravingTag/8",
+    "round": 2
+  },
+  {
+    "tid": 29,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 18150000,
+    "tag": "giant/godHood/engravingTag/5",
+    "round": 2
+  },
+  {
+    "tid": 30,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 18900000,
+    "tag": "giant/godHood/engravingTag/6",
+    "round": 2
+  },
+  {
+    "tid": 31,
+    "cost_count": 15,
+    "need_star": 15,
+    "power": 19650000,
+    "tag": "giant/godHood/engravingTag/7",
+    "round": 2
+  },
+  {
+    "tid": 32,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 20400000,
+    "tag": "giant/godHood/engravingTag/8",
+    "round": 2
+  },
+  {
+    "tid": 33,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 21150000,
+    "tag": "giant/godHood/engravingTag/5",
+    "round": 2
+  },
+  {
+    "tid": 34,
+    "cost_count": 15,
+    "need_star": 0,
+    "power": 21900000,
+    "tag": "giant/godHood/engravingTag/6",
+    "round": 2
+  },
+  {
+    "tid": 35,
+    "cost_count": 15,
+    "need_star": 18,
+    "power": 22650000,
+    "tag": "giant/godHood/engravingTag/7",
+    "round": 2
+  },
+  {
+    "tid": 36,
+    "cost_count": 20,
+    "need_star": 0,
+    "power": 23400000,
+    "tag": "giant/godHood/engravingTag/8",
+    "round": 2
+  },
+  {
+    "tid": 37,
+    "cost_count": 20,
+    "need_star": 0,
+    "power": 24400000,
+    "tag": "giant/godHood/engravingTag/5",
+    "round": 2
+  },
+  {
+    "tid": 38,
+    "cost_count": 20,
+    "need_star": 0,
+    "power": 25400000,
+    "tag": "giant/godHood/engravingTag/6",
+    "round": 2
+  },
+  {
+    "tid": 39,
+    "cost_count": 20,
+    "need_star": 21,
+    "power": 26400000,
+    "tag": "giant/godHood/engravingTag/7",
+    "round": 2
+  },
+  {
+    "tid": 40,
+    "cost_count": 30,
+    "need_star": 0,
+    "power": 27400000,
+    "tag": "giant/godHood/engravingTag/8",
+    "round": 2
+  },
+  {
+    "tid": 41,
+    "cost_count": 30,
+    "need_star": 0,
+    "power": 28900000,
+    "tag": "giant/godHood/engravingTag/9",
+    "round": 3
+  },
+  {
+    "tid": 42,
+    "cost_count": 30,
+    "need_star": 0,
+    "power": 30400000,
+    "tag": "giant/godHood/engravingTag/10",
+    "round": 3
+  },
+  {
+    "tid": 43,
+    "cost_count": 30,
+    "need_star": 25,
+    "power": 31900000,
+    "tag": "giant/godHood/engravingTag/11",
+    "round": 3
+  },
+  {
+    "tid": 44,
+    "cost_count": 50,
+    "need_star": 0,
+    "power": 33400000,
+    "tag": "giant/godHood/engravingTag/12",
+    "round": 3
+  },
+  {
+    "tid": 45,
+    "cost_count": 50,
+    "need_star": 0,
+    "power": 35900000,
+    "tag": "giant/godHood/engravingTag/9",
+    "round": 3
+  },
+  {
+    "tid": 46,
+    "cost_count": 50,
+    "need_star": 0,
+    "power": 38400000,
+    "tag": "giant/godHood/engravingTag/10",
+    "round": 3
+  },
+  {
+    "tid": 47,
+    "cost_count": 50,
+    "need_star": 29,
+    "power": 40900000,
+    "tag": "giant/godHood/engravingTag/11",
+    "round": 3
+  },
+  {
+    "tid": 48,
+    "cost_count": 80,
+    "need_star": 0,
+    "power": 43400000,
+    "tag": "giant/godHood/engravingTag/12",
+    "round": 3
+  },
+  {
+    "tid": 49,
+    "cost_count": 80,
+    "need_star": 0,
+    "power": 47400000,
+    "tag": "giant/godHood/engravingTag/9",
+    "round": 3
+  },
+  {
+    "tid": 50,
+    "cost_count": 80,
+    "need_star": 0,
+    "power": 51400000,
+    "tag": "giant/godHood/engravingTag/10",
+    "round": 3
+  },
+  {
+    "tid": 51,
+    "cost_count": 80,
+    "need_star": 33,
+    "power": 55400000,
+    "tag": "giant/godHood/engravingTag/11",
+    "round": 3
+  },
+  {
+    "tid": 52,
+    "cost_count": 120,
+    "need_star": 0,
+    "power": 59400000,
+    "tag": "giant/godHood/engravingTag/12",
+    "round": 3
+  },
+  {
+    "tid": 53,
+    "cost_count": 120,
+    "need_star": 0,
+    "power": 65400000,
+    "tag": "giant/godHood/engravingTag/9",
+    "round": 3
+  },
+  {
+    "tid": 54,
+    "cost_count": 120,
+    "need_star": 0,
+    "power": 71400000,
+    "tag": "giant/godHood/engravingTag/10",
+    "round": 3
+  },
+  {
+    "tid": 55,
+    "cost_count": 120,
+    "need_star": 37,
+    "power": 77400000,
+    "tag": "giant/godHood/engravingTag/11",
+    "round": 3
+  },
+  {
+    "tid": 56,
+    "cost_count": 160,
+    "need_star": 0,
+    "power": 83400000,
+    "tag": "giant/godHood/engravingTag/12",
+    "round": 3
+  },
+  {
+    "tid": 57,
+    "cost_count": 160,
+    "need_star": 0,
+    "power": 91400000,
+    "tag": "giant/godHood/engravingTag/9",
+    "round": 3
+  },
+  {
+    "tid": 58,
+    "cost_count": 160,
+    "need_star": 0,
+    "power": 99400000,
+    "tag": "giant/godHood/engravingTag/10",
+    "round": 3
+  },
+  {
+    "tid": 59,
+    "cost_count": 160,
+    "need_star": 41,
+    "power": 107400000,
+    "tag": "giant/godHood/engravingTag/11",
+    "round": 3
+  },
+  {
+    "tid": 60,
+    "cost_count": 0,
+    "need_star": 0,
+    "power": 115400000,
+    "tag": "giant/godHood/engravingTag/12",
+    "round": 3
+  }
+]

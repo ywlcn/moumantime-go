@@ -1,0 +1,83 @@
+[
+  {
+    "tid": 1,
+    "map": 1,
+    "star": 2,
+    "map_spine": "fourSea/robber/mapAsia1",
+    "ui_spine": "fourSea/robber/uiAsia1",
+    "show_name": "10965",
+    "desc": "10979"
+  },
+  {
+    "tid": 2,
+    "map": 1,
+    "star": 3,
+    "map_spine": "fourSea/robber/mapAsia2",
+    "ui_spine": "fourSea/robber/uiAsia2",
+    "show_name": "10966",
+    "desc": "10980"
+  },
+  {
+    "tid": 3,
+    "map": 1,
+    "star": 4,
+    "map_spine": "fourSea/robber/mapAsia3",
+    "ui_spine": "fourSea/robber/uiAsia3",
+    "show_name": "10967",
+    "desc": "10981"
+  },
+  {
+    "tid": 4,
+    "map": 2,
+    "star": 5,
+    "map_spine": "fourSea/robber/mapIndian1",
+    "ui_spine": "fourSea/robber/uiIndian1",
+    "show_name": "10972",
+    "desc": "10982"
+  },
+  {
+    "tid": 5,
+    "map": 2,
+    "star": 6,
+    "map_spine": "fourSea/robber/mapIndian2",
+    "ui_spine": "fourSea/robber/uiIndian2",
+    "show_name": "10973",
+    "desc": "10983"
+  },
+  {
+    "tid": 6,
+    "map": 2,
+    "star": 7,
+    "map_spine": "fourSea/robber/mapIndian3",
+    "ui_spine": "fourSea/robber/uiIndian3",
+    "show_name": "10974",
+    "desc": "10984"
+  },
+  {
+    "tid": 7,
+    "map": 3,
+    "star": 8,
+    "map_spine": "fourSea/robber/mapArica1",
+    "ui_spine": "fourSea/robber/uiArica1",
+    "show_name": "10976",
+    "desc": "10985"
+  },
+  {
+    "tid": 8,
+    "map": 3,
+    "star": 9,
+    "map_spine": "fourSea/robber/mapArica2",
+    "ui_spine": "fourSea/robber/uiArica2",
+    "show_name": "10977",
+    "desc": "10986"
+  },
+  {
+    "tid": 9,
+    "map": 3,
+    "star": 10,
+    "map_spine": "fourSea/robber/mapArica3",
+    "ui_spine": "fourSea/robber/uiArica3",
+    "show_name": "10978",
+    "desc": "10987"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "tid": 1,
+    "show_name": "31082",
+    "short_name": "31083",
+    "show_desc": "0",
+    "building_list": [
+      1,
+      2,
+      3
+    ],
+    "icon": "song/city_icon/1"
+  },
+  {
+    "tid": 2,
+    "show_name": "31084",
+    "short_name": "31085",
+    "show_desc": "0",
+    "building_list": [
+      1,
+      2,
+      3
+    ],
+    "icon": "song/city_icon/2"
+  },
+  {
+    "tid": 3,
+    "show_name": "31086",
+    "short_name": "31087",
+    "show_desc": "0",
+    "building_list": [
+      1,
+      2,
+      3
+    ],
+    "icon": "song/city_icon/3"
+  },
+  {
+    "tid": 4,
+    "show_name": "8915",
+    "short_name": "31088",
+    "show_desc": "0",
+    "building_list": [
+      1,
+      2,
+      3
+    ],
+    "icon": "song/city_icon/4"
+  }
+]

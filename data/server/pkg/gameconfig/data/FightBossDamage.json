@@ -1,0 +1,10666 @@
+[
+  {
+    "tid": 1,
+    "boss": 1,
+    "hp": 31460,
+    "attack": 52000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 2,
+    "boss": 1,
+    "hp": 72600,
+    "attack": 56000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 3,
+    "boss": 1,
+    "hp": 128865,
+    "attack": 61000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 4,
+    "boss": 1,
+    "hp": 196020,
+    "attack": 66000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 5,
+    "boss": 1,
+    "hp": 683650,
+    "attack": 98000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 6,
+    "boss": 1,
+    "hp": 2032800,
+    "attack": 150000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 7,
+    "boss": 1,
+    "hp": 5844300,
+    "attack": 270000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 8,
+    "boss": 1,
+    "hp": 7598800,
+    "attack": 400000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 9,
+    "boss": 1,
+    "hp": 13558050,
+    "attack": 590000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 10,
+    "boss": 1,
+    "hp": 31157500,
+    "attack": 970000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 11,
+    "boss": 1,
+    "hp": 16093000,
+    "attack": 1100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 12,
+    "boss": 1,
+    "hp": 23595000,
+    "attack": 1300000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 13,
+    "boss": 1,
+    "hp": 26015000,
+    "attack": 1500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 14,
+    "boss": 1,
+    "hp": 38115000,
+    "attack": 1800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 15,
+    "boss": 1,
+    "hp": 45919500,
+    "attack": 2100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 16,
+    "boss": 1,
+    "hp": 106722000,
+    "attack": 2800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 17,
+    "boss": 1,
+    "hp": 81882075,
+    "attack": 3200000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 18,
+    "boss": 1,
+    "hp": 179620630,
+    "attack": 4100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 19,
+    "boss": 1,
+    "hp": 127077316,
+    "attack": 4800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 20,
+    "boss": 1,
+    "hp": 135549137,
+    "attack": 5500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 21,
+    "boss": 1,
+    "hp": 1337559622,
+    "attack": 12000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 22,
+    "boss": 1,
+    "hp": 2178808038,
+    "attack": 22000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 23,
+    "boss": 1,
+    "hp": 3220216197,
+    "attack": 36000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 24,
+    "boss": 1,
+    "hp": 4842342560,
+    "attack": 56000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 25,
+    "boss": 1,
+    "hp": 6355951949,
+    "attack": 81000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 26,
+    "boss": 1,
+    "hp": 7725146627,
+    "attack": 110000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 27,
+    "boss": 1,
+    "hp": 11138053025,
+    "attack": 150000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 28,
+    "boss": 1,
+    "hp": 14527695600,
+    "attack": 200000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 29,
+    "boss": 1,
+    "hp": 15140200625,
+    "attack": 250000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 30,
+    "boss": 1,
+    "hp": 18888285130,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 31,
+    "boss": 1,
+    "hp": 1888828513000,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 32,
+    "boss": 2,
+    "hp": 31460,
+    "attack": 52000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 33,
+    "boss": 2,
+    "hp": 72600,
+    "attack": 56000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 34,
+    "boss": 2,
+    "hp": 128865,
+    "attack": 61000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 35,
+    "boss": 2,
+    "hp": 196020,
+    "attack": 66000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 36,
+    "boss": 2,
+    "hp": 683650,
+    "attack": 98000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 37,
+    "boss": 2,
+    "hp": 2032800,
+    "attack": 150000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 38,
+    "boss": 2,
+    "hp": 5844300,
+    "attack": 270000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 39,
+    "boss": 2,
+    "hp": 7598800,
+    "attack": 400000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 40,
+    "boss": 2,
+    "hp": 13558050,
+    "attack": 590000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 41,
+    "boss": 2,
+    "hp": 31157500,
+    "attack": 970000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 42,
+    "boss": 2,
+    "hp": 16093000,
+    "attack": 1100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 43,
+    "boss": 2,
+    "hp": 23595000,
+    "attack": 1300000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 44,
+    "boss": 2,
+    "hp": 26015000,
+    "attack": 1500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 45,
+    "boss": 2,
+    "hp": 38115000,
+    "attack": 1800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 46,
+    "boss": 2,
+    "hp": 45919500,
+    "attack": 2100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 47,
+    "boss": 2,
+    "hp": 106722000,
+    "attack": 2800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 48,
+    "boss": 2,
+    "hp": 81882075,
+    "attack": 3200000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 49,
+    "boss": 2,
+    "hp": 179620630,
+    "attack": 4100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 50,
+    "boss": 2,
+    "hp": 127077316,
+    "attack": 4800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 51,
+    "boss": 2,
+    "hp": 135549137,
+    "attack": 5500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 52,
+    "boss": 2,
+    "hp": 1337559622,
+    "attack": 12000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 53,
+    "boss": 2,
+    "hp": 2178808038,
+    "attack": 22000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 54,
+    "boss": 2,
+    "hp": 3220216197,
+    "attack": 36000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 55,
+    "boss": 2,
+    "hp": 4842342560,
+    "attack": 56000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 56,
+    "boss": 2,
+    "hp": 6355951949,
+    "attack": 81000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 57,
+    "boss": 2,
+    "hp": 7725146627,
+    "attack": 110000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 58,
+    "boss": 2,
+    "hp": 11138053025,
+    "attack": 150000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 59,
+    "boss": 2,
+    "hp": 14527695600,
+    "attack": 200000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 60,
+    "boss": 2,
+    "hp": 15140200625,
+    "attack": 250000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 61,
+    "boss": 2,
+    "hp": 18888285130,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 62,
+    "boss": 2,
+    "hp": 1888828513000,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 63,
+    "boss": 3,
+    "hp": 31460,
+    "attack": 52000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 64,
+    "boss": 3,
+    "hp": 72600,
+    "attack": 56000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 65,
+    "boss": 3,
+    "hp": 128865,
+    "attack": 61000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 66,
+    "boss": 3,
+    "hp": 196020,
+    "attack": 66000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 67,
+    "boss": 3,
+    "hp": 683650,
+    "attack": 98000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 68,
+    "boss": 3,
+    "hp": 2032800,
+    "attack": 150000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 69,
+    "boss": 3,
+    "hp": 5844300,
+    "attack": 270000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 70,
+    "boss": 3,
+    "hp": 7598800,
+    "attack": 400000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 71,
+    "boss": 3,
+    "hp": 13558050,
+    "attack": 590000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 72,
+    "boss": 3,
+    "hp": 31157500,
+    "attack": 970000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 73,
+    "boss": 3,
+    "hp": 16093000,
+    "attack": 1100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 74,
+    "boss": 3,
+    "hp": 23595000,
+    "attack": 1300000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 75,
+    "boss": 3,
+    "hp": 26015000,
+    "attack": 1500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 76,
+    "boss": 3,
+    "hp": 38115000,
+    "attack": 1800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 77,
+    "boss": 3,
+    "hp": 45919500,
+    "attack": 2100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 78,
+    "boss": 3,
+    "hp": 106722000,
+    "attack": 2800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 79,
+    "boss": 3,
+    "hp": 81882075,
+    "attack": 3200000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 80,
+    "boss": 3,
+    "hp": 179620630,
+    "attack": 4100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 81,
+    "boss": 3,
+    "hp": 127077316,
+    "attack": 4800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 82,
+    "boss": 3,
+    "hp": 135549137,
+    "attack": 5500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 83,
+    "boss": 3,
+    "hp": 1337559622,
+    "attack": 12000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 84,
+    "boss": 3,
+    "hp": 2178808038,
+    "attack": 22000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 85,
+    "boss": 3,
+    "hp": 3220216197,
+    "attack": 36000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 86,
+    "boss": 3,
+    "hp": 4842342560,
+    "attack": 56000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 87,
+    "boss": 3,
+    "hp": 6355951949,
+    "attack": 81000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 88,
+    "boss": 3,
+    "hp": 7725146627,
+    "attack": 110000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 89,
+    "boss": 3,
+    "hp": 11138053025,
+    "attack": 150000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 90,
+    "boss": 3,
+    "hp": 14527695600,
+    "attack": 200000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 91,
+    "boss": 3,
+    "hp": 15140200625,
+    "attack": 250000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 92,
+    "boss": 3,
+    "hp": 18888285130,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 93,
+    "boss": 3,
+    "hp": 1888828513000,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 94,
+    "boss": 4,
+    "hp": 31460,
+    "attack": 52000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 95,
+    "boss": 4,
+    "hp": 72600,
+    "attack": 56000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 96,
+    "boss": 4,
+    "hp": 128865,
+    "attack": 61000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 97,
+    "boss": 4,
+    "hp": 196020,
+    "attack": 66000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 98,
+    "boss": 4,
+    "hp": 683650,
+    "attack": 98000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 99,
+    "boss": 4,
+    "hp": 2032800,
+    "attack": 150000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 100,
+    "boss": 4,
+    "hp": 5844300,
+    "attack": 270000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 101,
+    "boss": 4,
+    "hp": 7598800,
+    "attack": 400000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 102,
+    "boss": 4,
+    "hp": 13558050,
+    "attack": 590000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 103,
+    "boss": 4,
+    "hp": 31157500,
+    "attack": 970000,
+    "packA": 241043,
+    "packB": 241045
+  },
+  {
+    "tid": 104,
+    "boss": 4,
+    "hp": 16093000,
+    "attack": 1100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 105,
+    "boss": 4,
+    "hp": 23595000,
+    "attack": 1300000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 106,
+    "boss": 4,
+    "hp": 26015000,
+    "attack": 1500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 107,
+    "boss": 4,
+    "hp": 38115000,
+    "attack": 1800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 108,
+    "boss": 4,
+    "hp": 45919500,
+    "attack": 2100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 109,
+    "boss": 4,
+    "hp": 106722000,
+    "attack": 2800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 110,
+    "boss": 4,
+    "hp": 81882075,
+    "attack": 3200000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 111,
+    "boss": 4,
+    "hp": 179620630,
+    "attack": 4100000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 112,
+    "boss": 4,
+    "hp": 127077316,
+    "attack": 4800000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 113,
+    "boss": 4,
+    "hp": 135549137,
+    "attack": 5500000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 114,
+    "boss": 4,
+    "hp": 1337559622,
+    "attack": 12000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 115,
+    "boss": 4,
+    "hp": 2178808038,
+    "attack": 22000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 116,
+    "boss": 4,
+    "hp": 3220216197,
+    "attack": 36000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 117,
+    "boss": 4,
+    "hp": 4842342560,
+    "attack": 56000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 118,
+    "boss": 4,
+    "hp": 6355951949,
+    "attack": 81000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 119,
+    "boss": 4,
+    "hp": 7725146627,
+    "attack": 110000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 120,
+    "boss": 4,
+    "hp": 11138053025,
+    "attack": 150000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 121,
+    "boss": 4,
+    "hp": 14527695600,
+    "attack": 200000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 122,
+    "boss": 4,
+    "hp": 15140200625,
+    "attack": 250000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 123,
+    "boss": 4,
+    "hp": 18888285130,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 124,
+    "boss": 4,
+    "hp": 1888828513000,
+    "attack": 310000000,
+    "packA": 241044,
+    "packB": 241046
+  },
+  {
+    "tid": 125,
+    "boss": 11,
+    "hp": 7500,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 126,
+    "boss": 11,
+    "hp": 2173,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 127,
+    "boss": 11,
+    "hp": 4171,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 128,
+    "boss": 11,
+    "hp": 6668,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 129,
+    "boss": 11,
+    "hp": 9472,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 130,
+    "boss": 11,
+    "hp": 55064,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 131,
+    "boss": 11,
+    "hp": 31681,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 132,
+    "boss": 11,
+    "hp": 38703,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 133,
+    "boss": 11,
+    "hp": 46111,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 134,
+    "boss": 11,
+    "hp": 53878,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 135,
+    "boss": 11,
+    "hp": 220678,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 136,
+    "boss": 11,
+    "hp": 105591,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 137,
+    "boss": 11,
+    "hp": 118662,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 138,
+    "boss": 11,
+    "hp": 132159,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 139,
+    "boss": 11,
+    "hp": 146062,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 140,
+    "boss": 11,
+    "hp": 539997,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 141,
+    "boss": 11,
+    "hp": 233360,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 142,
+    "boss": 11,
+    "hp": 253395,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 143,
+    "boss": 11,
+    "hp": 273894,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 144,
+    "boss": 11,
+    "hp": 294841,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 145,
+    "boss": 11,
+    "hp": 1038793,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 146,
+    "boss": 11,
+    "hp": 422531,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 147,
+    "boss": 11,
+    "hp": 450296,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 148,
+    "boss": 11,
+    "hp": 478559,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 149,
+    "boss": 11,
+    "hp": 507308,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 150,
+    "boss": 11,
+    "hp": 1738146,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 151,
+    "boss": 11,
+    "hp": 679458,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 152,
+    "boss": 11,
+    "hp": 715621,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 153,
+    "boss": 11,
+    "hp": 752314,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 154,
+    "boss": 11,
+    "hp": 789526,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 155,
+    "boss": 11,
+    "hp": 2656222,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 156,
+    "boss": 11,
+    "hp": 1009707,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 157,
+    "boss": 11,
+    "hp": 1054865,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 158,
+    "boss": 11,
+    "hp": 1100582,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 159,
+    "boss": 11,
+    "hp": 1146848,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 160,
+    "boss": 11,
+    "hp": 3809152,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 161,
+    "boss": 11,
+    "hp": 1418274,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 162,
+    "boss": 11,
+    "hp": 1472968,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 163,
+    "boss": 11,
+    "hp": 1528250,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 164,
+    "boss": 11,
+    "hp": 1584108,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 165,
+    "boss": 11,
+    "hp": 5211551,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 166,
+    "boss": 11,
+    "hp": 1909713,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 167,
+    "boss": 11,
+    "hp": 1974445,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 168,
+    "boss": 11,
+    "hp": 2039789,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 169,
+    "boss": 11,
+    "hp": 2105737,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 170,
+    "boss": 11,
+    "hp": 6876847,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 171,
+    "boss": 11,
+    "hp": 2488234,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 172,
+    "boss": 11,
+    "hp": 2563469,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 173,
+    "boss": 11,
+    "hp": 2639339,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 174,
+    "boss": 11,
+    "hp": 2715838,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 175,
+    "boss": 11,
+    "hp": 8817509,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 176,
+    "boss": 11,
+    "hp": 3157760,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 177,
+    "boss": 11,
+    "hp": 3243933,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 178,
+    "boss": 11,
+    "hp": 3330765,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 179,
+    "boss": 11,
+    "hp": 3418249,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 180,
+    "boss": 11,
+    "hp": 11045208,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 181,
+    "boss": 11,
+    "hp": 3921974,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 182,
+    "boss": 11,
+    "hp": 4019498,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 183,
+    "boss": 11,
+    "hp": 4117702,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 184,
+    "boss": 11,
+    "hp": 4216580,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 185,
+    "boss": 11,
+    "hp": 13570946,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 186,
+    "boss": 11,
+    "hp": 4784358,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 187,
+    "boss": 11,
+    "hp": 4893622,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 188,
+    "boss": 11,
+    "hp": 5003588,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 189,
+    "boss": 11,
+    "hp": 5114249,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 190,
+    "boss": 11,
+    "hp": 16405144,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 191,
+    "boss": 11,
+    "hp": 5748216,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 192,
+    "boss": 11,
+    "hp": 5869593,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 193,
+    "boss": 11,
+    "hp": 5991692,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 194,
+    "boss": 11,
+    "hp": 6114505,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 195,
+    "boss": 11,
+    "hp": 19557719,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 196,
+    "boss": 11,
+    "hp": 6816700,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 197,
+    "boss": 11,
+    "hp": 6950545,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 198,
+    "boss": 11,
+    "hp": 7085131,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 199,
+    "boss": 11,
+    "hp": 7220451,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 200,
+    "boss": 11,
+    "hp": 23038146,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 201,
+    "boss": 11,
+    "hp": 7992823,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 202,
+    "boss": 11,
+    "hp": 8139478,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 203,
+    "boss": 11,
+    "hp": 77118272,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 204,
+    "boss": 11,
+    "hp": 10543822,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 205,
+    "boss": 11,
+    "hp": 10729964,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 206,
+    "boss": 11,
+    "hp": 10917034,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 207,
+    "boss": 11,
+    "hp": 11105024,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 208,
+    "boss": 11,
+    "hp": 11293927,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 209,
+    "boss": 11,
+    "hp": 11483738,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 210,
+    "boss": 11,
+    "hp": 11674450,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 211,
+    "boss": 11,
+    "hp": 11866056,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 212,
+    "boss": 11,
+    "hp": 12058550,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 213,
+    "boss": 11,
+    "hp": 12251926,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 214,
+    "boss": 11,
+    "hp": 12446177,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 215,
+    "boss": 11,
+    "hp": 12641300,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 216,
+    "boss": 11,
+    "hp": 12837286,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 217,
+    "boss": 11,
+    "hp": 13034131,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 218,
+    "boss": 11,
+    "hp": 13231829,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 219,
+    "boss": 11,
+    "hp": 67000625,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 220,
+    "boss": 11,
+    "hp": 14992739,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 221,
+    "boss": 11,
+    "hp": 15212987,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 222,
+    "boss": 11,
+    "hp": 15434149,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 223,
+    "boss": 11,
+    "hp": 15656220,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 224,
+    "boss": 11,
+    "hp": 82260821,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 225,
+    "boss": 11,
+    "hp": 5052931,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 226,
+    "boss": 11,
+    "hp": 5088401,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 227,
+    "boss": 11,
+    "hp": 5124120,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 228,
+    "boss": 11,
+    "hp": 5160090,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 229,
+    "boss": 11,
+    "hp": 5196313,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 230,
+    "boss": 11,
+    "hp": 5232790,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 231,
+    "boss": 11,
+    "hp": 5269522,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 232,
+    "boss": 11,
+    "hp": 5306513,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 233,
+    "boss": 11,
+    "hp": 5343763,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 234,
+    "boss": 11,
+    "hp": 5381275,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 235,
+    "boss": 11,
+    "hp": 5419050,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 236,
+    "boss": 11,
+    "hp": 5457090,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 237,
+    "boss": 11,
+    "hp": 5495398,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 238,
+    "boss": 11,
+    "hp": 5533974,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 239,
+    "boss": 11,
+    "hp": 5572821,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 240,
+    "boss": 11,
+    "hp": 5611941,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 241,
+    "boss": 11,
+    "hp": 5651335,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 242,
+    "boss": 11,
+    "hp": 5691006,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 243,
+    "boss": 11,
+    "hp": 5730955,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 244,
+    "boss": 11,
+    "hp": 5771185,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 245,
+    "boss": 11,
+    "hp": 5811697,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 246,
+    "boss": 11,
+    "hp": 5852494,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 247,
+    "boss": 11,
+    "hp": 5893577,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 248,
+    "boss": 11,
+    "hp": 5934948,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 249,
+    "boss": 11,
+    "hp": 5976610,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 250,
+    "boss": 11,
+    "hp": 6018564,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 251,
+    "boss": 11,
+    "hp": 6060812,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 252,
+    "boss": 11,
+    "hp": 6103358,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 253,
+    "boss": 11,
+    "hp": 6146202,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 254,
+    "boss": 11,
+    "hp": 6189346,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 255,
+    "boss": 11,
+    "hp": 6232794,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 256,
+    "boss": 11,
+    "hp": 6276546,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 257,
+    "boss": 11,
+    "hp": 6320606,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 258,
+    "boss": 11,
+    "hp": 6364975,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 259,
+    "boss": 11,
+    "hp": 6409656,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 260,
+    "boss": 11,
+    "hp": 6454650,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 261,
+    "boss": 11,
+    "hp": 6499959,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 262,
+    "boss": 11,
+    "hp": 6545587,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 263,
+    "boss": 11,
+    "hp": 6591536,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 264,
+    "boss": 11,
+    "hp": 6637807,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 265,
+    "boss": 11,
+    "hp": 6684402,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 266,
+    "boss": 11,
+    "hp": 6731325,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 267,
+    "boss": 11,
+    "hp": 6778577,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 268,
+    "boss": 11,
+    "hp": 6826161,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 269,
+    "boss": 11,
+    "hp": 6874079,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 270,
+    "boss": 11,
+    "hp": 6922333,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 271,
+    "boss": 11,
+    "hp": 6970926,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 272,
+    "boss": 11,
+    "hp": 7019860,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 273,
+    "boss": 11,
+    "hp": 7069137,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 274,
+    "boss": 11,
+    "hp": 7118761,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 275,
+    "boss": 11,
+    "hp": 7168732,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 276,
+    "boss": 11,
+    "hp": 7219055,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 277,
+    "boss": 11,
+    "hp": 7269731,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 278,
+    "boss": 11,
+    "hp": 7320762,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 279,
+    "boss": 11,
+    "hp": 7372152,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 280,
+    "boss": 11,
+    "hp": 7423903,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 281,
+    "boss": 11,
+    "hp": 7476017,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 282,
+    "boss": 11,
+    "hp": 7528496,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 283,
+    "boss": 11,
+    "hp": 7581344,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 284,
+    "boss": 11,
+    "hp": 7634563,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 285,
+    "boss": 11,
+    "hp": 7688156,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 286,
+    "boss": 11,
+    "hp": 7742125,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 287,
+    "boss": 11,
+    "hp": 7796472,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 288,
+    "boss": 11,
+    "hp": 7851201,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 289,
+    "boss": 11,
+    "hp": 7906315,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 290,
+    "boss": 11,
+    "hp": 7961815,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 291,
+    "boss": 11,
+    "hp": 8017705,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 292,
+    "boss": 11,
+    "hp": 8073987,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 293,
+    "boss": 11,
+    "hp": 8130664,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 294,
+    "boss": 11,
+    "hp": 9244821,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 295,
+    "boss": 11,
+    "hp": 8252635,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 296,
+    "boss": 11,
+    "hp": 8310566,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 297,
+    "boss": 11,
+    "hp": 8368904,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 298,
+    "boss": 11,
+    "hp": 8427652,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 299,
+    "boss": 11,
+    "hp": 8486812,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 300,
+    "boss": 11,
+    "hp": 8546387,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 301,
+    "boss": 11,
+    "hp": 13018144,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 302,
+    "boss": 11,
+    "hp": 8697764,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 303,
+    "boss": 11,
+    "hp": 8758820,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 304,
+    "boss": 11,
+    "hp": 8820305,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 305,
+    "boss": 11,
+    "hp": 8882221,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 306,
+    "boss": 11,
+    "hp": 8944572,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 307,
+    "boss": 11,
+    "hp": 9007360,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 308,
+    "boss": 11,
+    "hp": 9070589,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 309,
+    "boss": 11,
+    "hp": 13722832,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 310,
+    "boss": 11,
+    "hp": 9230593,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 311,
+    "boss": 11,
+    "hp": 9295389,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 312,
+    "boss": 11,
+    "hp": 9360640,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 313,
+    "boss": 11,
+    "hp": 9426350,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 314,
+    "boss": 11,
+    "hp": 9492520,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 315,
+    "boss": 11,
+    "hp": 9559155,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 316,
+    "boss": 11,
+    "hp": 9626258,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 317,
+    "boss": 11,
+    "hp": 77895239,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 318,
+    "boss": 11,
+    "hp": 10240635,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 319,
+    "boss": 11,
+    "hp": 10312522,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 320,
+    "boss": 11,
+    "hp": 10384913,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 321,
+    "boss": 11,
+    "hp": 10457812,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 322,
+    "boss": 11,
+    "hp": 10531223,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 323,
+    "boss": 11,
+    "hp": 10605149,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 324,
+    "boss": 11,
+    "hp": 46264309,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 325,
+    "boss": 11,
+    "hp": 10790766,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 326,
+    "boss": 11,
+    "hp": 10866514,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 327,
+    "boss": 11,
+    "hp": 10942794,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 328,
+    "boss": 11,
+    "hp": 11019610,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 329,
+    "boss": 11,
+    "hp": 11096964,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 330,
+    "boss": 11,
+    "hp": 16468580,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 331,
+    "boss": 11,
+    "hp": 11290467,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 332,
+    "boss": 11,
+    "hp": 11369723,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 333,
+    "boss": 11,
+    "hp": 11449535,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 334,
+    "boss": 11,
+    "hp": 11529908,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 335,
+    "boss": 11,
+    "hp": 11610845,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 336,
+    "boss": 11,
+    "hp": 17127386,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 337,
+    "boss": 11,
+    "hp": 11812580,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 338,
+    "boss": 11,
+    "hp": 11895501,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 339,
+    "boss": 11,
+    "hp": 11979004,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 340,
+    "boss": 11,
+    "hp": 12063093,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 341,
+    "boss": 11,
+    "hp": 12147773,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 342,
+    "boss": 11,
+    "hp": 17814515,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 343,
+    "boss": 11,
+    "hp": 12358100,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 344,
+    "boss": 11,
+    "hp": 12444851,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 345,
+    "boss": 11,
+    "hp": 12532210,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 346,
+    "boss": 11,
+    "hp": 12620183,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 347,
+    "boss": 11,
+    "hp": 12708773,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 348,
+    "boss": 11,
+    "hp": 18531168,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 349,
+    "boss": 11,
+    "hp": 12928069,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 350,
+    "boss": 11,
+    "hp": 13018821,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 351,
+    "boss": 11,
+    "hp": 13110210,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 352,
+    "boss": 11,
+    "hp": 13202240,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 353,
+    "boss": 11,
+    "hp": 13294916,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 354,
+    "boss": 11,
+    "hp": 19278595,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 355,
+    "boss": 11,
+    "hp": 13523573,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 356,
+    "boss": 11,
+    "hp": 13618505,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 357,
+    "boss": 11,
+    "hp": 13714103,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 358,
+    "boss": 11,
+    "hp": 13810373,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 359,
+    "boss": 11,
+    "hp": 13907318,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 360,
+    "boss": 11,
+    "hp": 20058102,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 361,
+    "boss": 11,
+    "hp": 14145746,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 362,
+    "boss": 11,
+    "hp": 14245045,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 363,
+    "boss": 11,
+    "hp": 14345042,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 364,
+    "boss": 11,
+    "hp": 14445740,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 365,
+    "boss": 11,
+    "hp": 14547145,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 366,
+    "boss": 11,
+    "hp": 20871055,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 367,
+    "boss": 11,
+    "hp": 14795771,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 368,
+    "boss": 11,
+    "hp": 14899634,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 369,
+    "boss": 11,
+    "hp": 15004225,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 370,
+    "boss": 11,
+    "hp": 15109551,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 371,
+    "boss": 11,
+    "hp": 15215616,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 372,
+    "boss": 11,
+    "hp": 21718873,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 373,
+    "boss": 11,
+    "hp": 15474886,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 374,
+    "boss": 11,
+    "hp": 15583515,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 375,
+    "boss": 11,
+    "hp": 15692908,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 376,
+    "boss": 11,
+    "hp": 15803068,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 377,
+    "boss": 11,
+    "hp": 22445482,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 378,
+    "boss": 11,
+    "hp": 16071562,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 379,
+    "boss": 11,
+    "hp": 16184380,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 380,
+    "boss": 11,
+    "hp": 16297990,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 381,
+    "boss": 11,
+    "hp": 16412398,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 382,
+    "boss": 11,
+    "hp": 16527608,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 383,
+    "boss": 11,
+    "hp": 23361123,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 384,
+    "boss": 11,
+    "hp": 16807616,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 385,
+    "boss": 11,
+    "hp": 16925601,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 386,
+    "boss": 11,
+    "hp": 17044415,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 387,
+    "boss": 11,
+    "hp": 17164062,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 388,
+    "boss": 11,
+    "hp": 17284549,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 389,
+    "boss": 11,
+    "hp": 24316004,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 390,
+    "boss": 11,
+    "hp": 17576574,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 391,
+    "boss": 11,
+    "hp": 17699956,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 392,
+    "boss": 11,
+    "hp": 17824205,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 393,
+    "boss": 11,
+    "hp": 17949327,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 394,
+    "boss": 11,
+    "hp": 18075326,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 395,
+    "boss": 11,
+    "hp": 25311799,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 396,
+    "boss": 11,
+    "hp": 18379892,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 397,
+    "boss": 11,
+    "hp": 18508914,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 398,
+    "boss": 11,
+    "hp": 18638841,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 399,
+    "boss": 11,
+    "hp": 18769681,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 400,
+    "boss": 11,
+    "hp": 18901439,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 401,
+    "boss": 11,
+    "hp": 26350254,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 402,
+    "boss": 11,
+    "hp": 19219094,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 403,
+    "boss": 11,
+    "hp": 19354007,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 404,
+    "boss": 11,
+    "hp": 19489867,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 405,
+    "boss": 11,
+    "hp": 19626680,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 406,
+    "boss": 11,
+    "hp": 19764454,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 407,
+    "boss": 11,
+    "hp": 27433192,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 408,
+    "boss": 11,
+    "hp": 20095769,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 409,
+    "boss": 11,
+    "hp": 20236836,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 410,
+    "boss": 11,
+    "hp": 20378893,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 411,
+    "boss": 11,
+    "hp": 20521948,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 412,
+    "boss": 11,
+    "hp": 20666006,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 413,
+    "boss": 11,
+    "hp": 28562513,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 414,
+    "boss": 11,
+    "hp": 21011577,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 415,
+    "boss": 11,
+    "hp": 21159073,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 416,
+    "boss": 11,
+    "hp": 21307604,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 417,
+    "boss": 11,
+    "hp": 21457177,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 418,
+    "boss": 11,
+    "hp": 21607801,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 419,
+    "boss": 11,
+    "hp": 29740201,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 420,
+    "boss": 11,
+    "hp": 21968250,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 421,
+    "boss": 11,
+    "hp": 22122461,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 422,
+    "boss": 11,
+    "hp": 22277755,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 423,
+    "boss": 11,
+    "hp": 22434139,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 424,
+    "boss": 11,
+    "hp": 95118505,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 425,
+    "boss": 11,
+    "hp": 22807495,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 426,
+    "boss": 11,
+    "hp": 22967597,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 427,
+    "boss": 11,
+    "hp": 23128823,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 428,
+    "boss": 11,
+    "hp": 23291182,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 429,
+    "boss": 11,
+    "hp": 23454679,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 430,
+    "boss": 11,
+    "hp": 179708118,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 431,
+    "boss": 11,
+    "hp": 24880828,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 432,
+    "boss": 11,
+    "hp": 25055484,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 433,
+    "boss": 11,
+    "hp": 25231367,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 434,
+    "boss": 11,
+    "hp": 25408485,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 435,
+    "boss": 11,
+    "hp": 34557925,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 436,
+    "boss": 11,
+    "hp": 25829433,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 437,
+    "boss": 11,
+    "hp": 26010748,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 438,
+    "boss": 11,
+    "hp": 26193337,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 439,
+    "boss": 11,
+    "hp": 26377207,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 440,
+    "boss": 11,
+    "hp": 35740158,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 441,
+    "boss": 11,
+    "hp": 26813254,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 442,
+    "boss": 11,
+    "hp": 27001476,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 443,
+    "boss": 11,
+    "hp": 27191019,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 444,
+    "boss": 11,
+    "hp": 27381893,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 445,
+    "boss": 11,
+    "hp": 27574106,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 446,
+    "boss": 11,
+    "hp": 37224233,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 447,
+    "boss": 11,
+    "hp": 28028973,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 448,
+    "boss": 11,
+    "hp": 28225729,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 449,
+    "boss": 11,
+    "hp": 28423866,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 450,
+    "boss": 11,
+    "hp": 28623394,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 451,
+    "boss": 11,
+    "hp": 38501594,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 452,
+    "boss": 11,
+    "hp": 29094593,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 453,
+    "boss": 11,
+    "hp": 29298830,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 454,
+    "boss": 11,
+    "hp": 29504500,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 455,
+    "boss": 11,
+    "hp": 29711613,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 456,
+    "boss": 11,
+    "hp": 39824697,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 457,
+    "boss": 11,
+    "hp": 30199739,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 458,
+    "boss": 11,
+    "hp": 30411734,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 459,
+    "boss": 11,
+    "hp": 30625216,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 460,
+    "boss": 11,
+    "hp": 30840197,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 461,
+    "boss": 11,
+    "hp": 41195172,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 462,
+    "boss": 11,
+    "hp": 31345865,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 463,
+    "boss": 11,
+    "hp": 31565905,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 464,
+    "boss": 11,
+    "hp": 31787489,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 465,
+    "boss": 11,
+    "hp": 32010629,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 466,
+    "boss": 11,
+    "hp": 32235335,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 467,
+    "boss": 11,
+    "hp": 42913847,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 468,
+    "boss": 11,
+    "hp": 32762862,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 469,
+    "boss": 11,
+    "hp": 32992848,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 470,
+    "boss": 11,
+    "hp": 33224449,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 471,
+    "boss": 11,
+    "hp": 33457676,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 472,
+    "boss": 11,
+    "hp": 44394504,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 473,
+    "boss": 11,
+    "hp": 34004177,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 474,
+    "boss": 11,
+    "hp": 34242878,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 475,
+    "boss": 11,
+    "hp": 34483253,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 476,
+    "boss": 11,
+    "hp": 34725317,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 477,
+    "boss": 11,
+    "hp": 45928144,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 478,
+    "boss": 11,
+    "hp": 35291482,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 479,
+    "boss": 11,
+    "hp": 35539219,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 480,
+    "boss": 11,
+    "hp": 35788695,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 481,
+    "boss": 11,
+    "hp": 36039922,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 482,
+    "boss": 11,
+    "hp": 47516657,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 483,
+    "boss": 11,
+    "hp": 36626466,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 484,
+    "boss": 11,
+    "hp": 36883574,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 485,
+    "boss": 11,
+    "hp": 37142487,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 486,
+    "boss": 11,
+    "hp": 37403217,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 487,
+    "boss": 11,
+    "hp": 37665778,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 488,
+    "boss": 11,
+    "hp": 49507102,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 489,
+    "boss": 11,
+    "hp": 38277708,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 490,
+    "boss": 11,
+    "hp": 38546407,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 491,
+    "boss": 11,
+    "hp": 38816993,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 492,
+    "boss": 11,
+    "hp": 39089478,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 493,
+    "boss": 11,
+    "hp": 51223261,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 494,
+    "boss": 11,
+    "hp": 39723449,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 495,
+    "boss": 11,
+    "hp": 40002297,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 496,
+    "boss": 11,
+    "hp": 40283102,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 497,
+    "boss": 11,
+    "hp": 40565879,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 498,
+    "boss": 11,
+    "hp": 53000804,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 499,
+    "boss": 11,
+    "hp": 41222692,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 500,
+    "boss": 11,
+    "hp": 41512064,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 501,
+    "boss": 11,
+    "hp": 41803467,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 502,
+    "boss": 11,
+    "hp": 42096917,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 503,
+    "boss": 11,
+    "hp": 54841921,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 504,
+    "boss": 11,
+    "hp": 42777401,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 505,
+    "boss": 11,
+    "hp": 43077687,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 506,
+    "boss": 11,
+    "hp": 43380081,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 507,
+    "boss": 11,
+    "hp": 43684597,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 508,
+    "boss": 11,
+    "hp": 43991251,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 509,
+    "boss": 11,
+    "hp": 57147244,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 510,
+    "boss": 11,
+    "hp": 44701217,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 511,
+    "boss": 11,
+    "hp": 45015007,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 512,
+    "boss": 11,
+    "hp": 45331000,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 513,
+    "boss": 11,
+    "hp": 45649212,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 514,
+    "boss": 11,
+    "hp": 59136264,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 515,
+    "boss": 11,
+    "hp": 46384778,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 516,
+    "boss": 11,
+    "hp": 46710386,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 517,
+    "boss": 11,
+    "hp": 47038281,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 518,
+    "boss": 11,
+    "hp": 47368477,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 519,
+    "boss": 11,
+    "hp": 61196410,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 520,
+    "boss": 11,
+    "hp": 48130573,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 521,
+    "boss": 11,
+    "hp": 48468437,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 522,
+    "boss": 11,
+    "hp": 48808672,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 523,
+    "boss": 11,
+    "hp": 49151296,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 524,
+    "boss": 11,
+    "hp": 204350791,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 525,
+    "boss": 11,
+    "hp": 49940886,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 526,
+    "boss": 11,
+    "hp": 50291458,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 527,
+    "boss": 11,
+    "hp": 50644490,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 528,
+    "boss": 11,
+    "hp": 65083468,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 529,
+    "boss": 11,
+    "hp": 51456869,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 530,
+    "boss": 11,
+    "hp": 51818083,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 531,
+    "boss": 11,
+    "hp": 52181832,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 532,
+    "boss": 11,
+    "hp": 66887121,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 533,
+    "boss": 11,
+    "hp": 53017664,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 534,
+    "boss": 11,
+    "hp": 53389834,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 535,
+    "boss": 11,
+    "hp": 390235664,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 536,
+    "boss": 11,
+    "hp": 56503965,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 537,
+    "boss": 11,
+    "hp": 56900608,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 538,
+    "boss": 11,
+    "hp": 57300035,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 539,
+    "boss": 11,
+    "hp": 73082224,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 540,
+    "boss": 11,
+    "hp": 58215283,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 541,
+    "boss": 11,
+    "hp": 58623939,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 542,
+    "boss": 11,
+    "hp": 74589837,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 543,
+    "boss": 11,
+    "hp": 59559064,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 544,
+    "boss": 11,
+    "hp": 59977153,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 545,
+    "boss": 11,
+    "hp": 60398176,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 546,
+    "boss": 11,
+    "hp": 76664828,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 547,
+    "boss": 11,
+    "hp": 61360322,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 548,
+    "boss": 11,
+    "hp": 61791055,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 549,
+    "boss": 11,
+    "hp": 78250111,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 550,
+    "boss": 11,
+    "hp": 62774106,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 551,
+    "boss": 11,
+    "hp": 63214763,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 552,
+    "boss": 11,
+    "hp": 63658514,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 553,
+    "boss": 11,
+    "hp": 80430668,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 554,
+    "boss": 11,
+    "hp": 64669981,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 555,
+    "boss": 11,
+    "hp": 65123947,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 556,
+    "boss": 11,
+    "hp": 65581100,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 557,
+    "boss": 11,
+    "hp": 82673821,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 558,
+    "boss": 11,
+    "hp": 66621810,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 559,
+    "boss": 11,
+    "hp": 67089477,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 560,
+    "boss": 11,
+    "hp": 84388968,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 561,
+    "boss": 11,
+    "hp": 68152815,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 562,
+    "boss": 11,
+    "hp": 68631229,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 563,
+    "boss": 11,
+    "hp": 69113002,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 564,
+    "boss": 11,
+    "hp": 86746176,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 565,
+    "boss": 11,
+    "hp": 70207092,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 566,
+    "boss": 11,
+    "hp": 70699926,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 567,
+    "boss": 11,
+    "hp": 88549426,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 568,
+    "boss": 11,
+    "hp": 71817814,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 569,
+    "boss": 11,
+    "hp": 72321956,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 570,
+    "boss": 11,
+    "hp": 72829637,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 571,
+    "boss": 11,
+    "hp": 91026447,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 572,
+    "boss": 11,
+    "hp": 73979862,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 573,
+    "boss": 11,
+    "hp": 74499181,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 574,
+    "boss": 11,
+    "hp": 92922235,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 575,
+    "boss": 11,
+    "hp": 75674434,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 576,
+    "boss": 11,
+    "hp": 76205649,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 577,
+    "boss": 11,
+    "hp": 76740592,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 578,
+    "boss": 11,
+    "hp": 95525125,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 579,
+    "boss": 11,
+    "hp": 77949851,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 580,
+    "boss": 11,
+    "hp": 78497038,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 581,
+    "boss": 11,
+    "hp": 79048066,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 582,
+    "boss": 11,
+    "hp": 98202664,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 583,
+    "boss": 11,
+    "hp": 80292318,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 584,
+    "boss": 11,
+    "hp": 80855949,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 585,
+    "boss": 11,
+    "hp": 100253235,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 586,
+    "boss": 11,
+    "hp": 82127287,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 587,
+    "boss": 11,
+    "hp": 82703798,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 588,
+    "boss": 11,
+    "hp": 83284357,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 589,
+    "boss": 11,
+    "hp": 103066784,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 590,
+    "boss": 11,
+    "hp": 84592492,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 591,
+    "boss": 11,
+    "hp": 85186308,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 592,
+    "boss": 11,
+    "hp": 105222369,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 593,
+    "boss": 11,
+    "hp": 86522926,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 594,
+    "boss": 11,
+    "hp": 87130294,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 595,
+    "boss": 11,
+    "hp": 87741925,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 596,
+    "boss": 11,
+    "hp": 108178808,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 597,
+    "boss": 11,
+    "hp": 89117236,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 598,
+    "boss": 11,
+    "hp": 89742815,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 599,
+    "boss": 11,
+    "hp": 110444709,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 600,
+    "boss": 11,
+    "hp": 91148078,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 601,
+    "boss": 11,
+    "hp": 91787913,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 602,
+    "boss": 11,
+    "hp": 92432239,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 603,
+    "boss": 11,
+    "hp": 113551272,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 604,
+    "boss": 11,
+    "hp": 93878188,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 605,
+    "boss": 11,
+    "hp": 94537188,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 606,
+    "boss": 11,
+    "hp": 95200813,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 607,
+    "boss": 11,
+    "hp": 116746881,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 608,
+    "boss": 11,
+    "hp": 96688629,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 609,
+    "boss": 11,
+    "hp": 97367357,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 610,
+    "boss": 11,
+    "hp": 119197349,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 611,
+    "boss": 11,
+    "hp": 98887583,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 612,
+    "boss": 11,
+    "hp": 99581748,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 613,
+    "boss": 11,
+    "hp": 100280785,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 614,
+    "boss": 11,
+    "hp": 122555193,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 615,
+    "boss": 11,
+    "hp": 101845033,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 616,
+    "boss": 11,
+    "hp": 102559958,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 617,
+    "boss": 11,
+    "hp": 125130885,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 618,
+    "boss": 11,
+    "hp": 104158287,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 619,
+    "boss": 11,
+    "hp": 104889450,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 620,
+    "boss": 11,
+    "hp": 105625746,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 621,
+    "boss": 11,
+    "hp": 128659183,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 622,
+    "boss": 11,
+    "hp": 107270363,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 623,
+    "boss": 11,
+    "hp": 108023372,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 624,
+    "boss": 11,
+    "hp": 441297575,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 625,
+    "boss": 11,
+    "hp": 109703824,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 626,
+    "boss": 11,
+    "hp": 133197240,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 627,
+    "boss": 11,
+    "hp": 134113682,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 628,
+    "boss": 11,
+    "hp": 112350366,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 629,
+    "boss": 11,
+    "hp": 135985877,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 630,
+    "boss": 11,
+    "hp": 136924538,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 631,
+    "boss": 11,
+    "hp": 115054794,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 632,
+    "boss": 11,
+    "hp": 138838957,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 633,
+    "boss": 11,
+    "hp": 139800231,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 634,
+    "boss": 11,
+    "hp": 117818420,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 635,
+    "boss": 11,
+    "hp": 141757733,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 636,
+    "boss": 11,
+    "hp": 142742030,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 637,
+    "boss": 11,
+    "hp": 120642585,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 638,
+    "boss": 11,
+    "hp": 144743496,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 639,
+    "boss": 11,
+    "hp": 145751237,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 640,
+    "boss": 11,
+    "hp": 146767302,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 641,
+    "boss": 11,
+    "hp": 124558926,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 642,
+    "boss": 11,
+    "hp": 869529345,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 643,
+    "boss": 11,
+    "hp": 155864042,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 644,
+    "boss": 11,
+    "hp": 132631282,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 645,
+    "boss": 11,
+    "hp": 158056351,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 646,
+    "boss": 11,
+    "hp": 159163487,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 647,
+    "boss": 11,
+    "hp": 135789116,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 648,
+    "boss": 11,
+    "hp": 161404737,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 649,
+    "boss": 11,
+    "hp": 162537807,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 650,
+    "boss": 11,
+    "hp": 139016309,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 651,
+    "boss": 11,
+    "hp": 164829019,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 652,
+    "boss": 11,
+    "hp": 165988522,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 653,
+    "boss": 11,
+    "hp": 167157339,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 654,
+    "boss": 11,
+    "hp": 143487816,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 655,
+    "boss": 11,
+    "hp": 169517189,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 656,
+    "boss": 11,
+    "hp": 170713120,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 657,
+    "boss": 11,
+    "hp": 146883387,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 658,
+    "boss": 11,
+    "hp": 173125404,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 659,
+    "boss": 11,
+    "hp": 174348981,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 660,
+    "boss": 11,
+    "hp": 150353646,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 661,
+    "boss": 11,
+    "hp": 176814803,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 662,
+    "boss": 11,
+    "hp": 178066571,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 663,
+    "boss": 11,
+    "hp": 153900260,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 664,
+    "boss": 11,
+    "hp": 180587060,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 665,
+    "boss": 11,
+    "hp": 181867581,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 666,
+    "boss": 11,
+    "hp": 157524933,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 667,
+    "boss": 11,
+    "hp": 184443892,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 668,
+    "boss": 11,
+    "hp": 185753741,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 669,
+    "boss": 11,
+    "hp": 187073849,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 670,
+    "boss": 11,
+    "hp": 162542611,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 671,
+    "boss": 11,
+    "hp": 189726823,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 672,
+    "boss": 11,
+    "hp": 191077043,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 673,
+    "boss": 11,
+    "hp": 166356758,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 674,
+    "boss": 11,
+    "hp": 193788641,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 675,
+    "boss": 11,
+    "hp": 195169584,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 676,
+    "boss": 11,
+    "hp": 170254920,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 677,
+    "boss": 11,
+    "hp": 197941052,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 678,
+    "boss": 11,
+    "hp": 199353342,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 679,
+    "boss": 11,
+    "hp": 174238963,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 680,
+    "boss": 11,
+    "hp": 202185955,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 681,
+    "boss": 11,
+    "hp": 203630233,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 682,
+    "boss": 11,
+    "hp": 205085650,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 683,
+    "boss": 11,
+    "hp": 179750441,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 684,
+    "boss": 11,
+    "hp": 208002217,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 685,
+    "boss": 11,
+    "hp": 209490495,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 686,
+    "boss": 11,
+    "hp": 183942927,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 687,
+    "boss": 11,
+    "hp": 212471298,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 688,
+    "boss": 11,
+    "hp": 213993116,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 689,
+    "boss": 11,
+    "hp": 188227823,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 690,
+    "boss": 11,
+    "hp": 217039528,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 691,
+    "boss": 11,
+    "hp": 218595578,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 692,
+    "boss": 11,
+    "hp": 192607173,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 693,
+    "boss": 11,
+    "hp": 221709005,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 694,
+    "boss": 11,
+    "hp": 223299997,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 695,
+    "boss": 11,
+    "hp": 197083067,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 696,
+    "boss": 11,
+    "hp": 226481873,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 697,
+    "boss": 11,
+    "hp": 228108533,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 698,
+    "boss": 11,
+    "hp": 229747562,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 699,
+    "boss": 11,
+    "hp": 203270406,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 700,
+    "boss": 11,
+    "hp": 233023399,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 701,
+    "boss": 11,
+    "hp": 234699088,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 702,
+    "boss": 11,
+    "hp": 207980596,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 703,
+    "boss": 11,
+    "hp": 238046854,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 704,
+    "boss": 11,
+    "hp": 239759970,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 705,
+    "boss": 11,
+    "hp": 212794639,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 706,
+    "boss": 11,
+    "hp": 243181212,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 707,
+    "boss": 11,
+    "hp": 244932538,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 708,
+    "boss": 11,
+    "hp": 217714828,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 709,
+    "boss": 11,
+    "hp": 248428834,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 710,
+    "boss": 11,
+    "hp": 250219173,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 711,
+    "boss": 11,
+    "hp": 252023005,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 712,
+    "boss": 11,
+    "hp": 224512636,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 713,
+    "boss": 11,
+    "hp": 255622310,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 714,
+    "boss": 11,
+    "hp": 257466250,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 715,
+    "boss": 11,
+    "hp": 229690399,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 716,
+    "boss": 11,
+    "hp": 261144437,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 717,
+    "boss": 11,
+    "hp": 263029332,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 718,
+    "boss": 11,
+    "hp": 234982323,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 719,
+    "boss": 11,
+    "hp": 266788099,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 720,
+    "boss": 11,
+    "hp": 268714812,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 721,
+    "boss": 11,
+    "hp": 240390922,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 722,
+    "boss": 11,
+    "hp": 272555896,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 723,
+    "boss": 11,
+    "hp": 274525312,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 724,
+    "boss": 11,
+    "hp": 977159540,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 725,
+    "boss": 11,
+    "hp": 247859787,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 726,
+    "boss": 11,
+    "hp": 280463508,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 727,
+    "boss": 11,
+    "hp": 282491572,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 728,
+    "boss": 11,
+    "hp": 253551489,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 729,
+    "boss": 11,
+    "hp": 286532138,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 730,
+    "boss": 11,
+    "hp": 288605045,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 731,
+    "boss": 11,
+    "hp": 259368661,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 732,
+    "boss": 11,
+    "hp": 292734000,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 733,
+    "boss": 11,
+    "hp": 294852701,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 734,
+    "boss": 11,
+    "hp": 265314060,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 735,
+    "boss": 11,
+    "hp": 299071953,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 736,
+    "boss": 11,
+    "hp": 301237420,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 737,
+    "boss": 11,
+    "hp": 303418998,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 738,
+    "boss": 11,
+    "hp": 273520424,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 739,
+    "boss": 11,
+    "hp": 307762146,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 740,
+    "boss": 11,
+    "hp": 309991822,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 741,
+    "boss": 11,
+    "hp": 279776931,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 742,
+    "boss": 11,
+    "hp": 314429887,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 743,
+    "boss": 11,
+    "hp": 316708686,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 744,
+    "boss": 11,
+    "hp": 286171313,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 745,
+    "boss": 11,
+    "hp": 321243718,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 746,
+    "boss": 11,
+    "hp": 323572685,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 747,
+    "boss": 11,
+    "hp": 325918916,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 748,
+    "boss": 11,
+    "hp": 294994460,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 749,
+    "boss": 11,
+    "hp": 330586985,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 750,
+    "boss": 11,
+    "hp": 332984817,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 751,
+    "boss": 11,
+    "hp": 301723338,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 752,
+    "boss": 11,
+    "hp": 337754819,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 753,
+    "boss": 11,
+    "hp": 340205354,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 754,
+    "boss": 11,
+    "hp": 308600453,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 755,
+    "boss": 11,
+    "hp": 345079491,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 756,
+    "boss": 11,
+    "hp": 347583855,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 757,
+    "boss": 11,
+    "hp": 2092923316,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 758,
+    "boss": 11,
+    "hp": 330320815,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 759,
+    "boss": 11,
+    "hp": 368782326,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 760,
+    "boss": 11,
+    "hp": 371459728,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 761,
+    "boss": 11,
+    "hp": 337835879,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 762,
+    "boss": 11,
+    "hp": 376783369,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 763,
+    "boss": 11,
+    "hp": 379519499,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 764,
+    "boss": 11,
+    "hp": 345516439,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 765,
+    "boss": 11,
+    "hp": 384959280,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 766,
+    "boss": 11,
+    "hp": 387755397,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 767,
+    "boss": 11,
+    "hp": 390572118,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 768,
+    "boss": 11,
+    "hp": 356107832,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 769,
+    "boss": 11,
+    "hp": 396171216,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 770,
+    "boss": 11,
+    "hp": 399049644,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 771,
+    "boss": 11,
+    "hp": 364189850,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 772,
+    "boss": 11,
+    "hp": 404770835,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 773,
+    "boss": 11,
+    "hp": 407712292,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 774,
+    "boss": 11,
+    "hp": 372449778,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 775,
+    "boss": 11,
+    "hp": 413558217,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 776,
+    "boss": 11,
+    "hp": 416564053,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 777,
+    "boss": 11,
+    "hp": 419591986,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 778,
+    "boss": 11,
+    "hp": 383836934,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 779,
+    "boss": 11,
+    "hp": 425609006,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 780,
+    "boss": 11,
+    "hp": 428703169,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 781,
+    "boss": 11,
+    "hp": 392528408,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 782,
+    "boss": 11,
+    "hp": 434851317,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 783,
+    "boss": 11,
+    "hp": 438013130,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 784,
+    "boss": 11,
+    "hp": 401411126,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 785,
+    "boss": 11,
+    "hp": 444295244,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 786,
+    "boss": 11,
+    "hp": 447526159,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 787,
+    "boss": 11,
+    "hp": 450780777,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 788,
+    "boss": 11,
+    "hp": 413653631,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 789,
+    "boss": 11,
+    "hp": 457246638,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 790,
+    "boss": 11,
+    "hp": 460572345,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 791,
+    "boss": 11,
+    "hp": 423000211,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 792,
+    "boss": 11,
+    "hp": 467179041,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 793,
+    "boss": 11,
+    "hp": 470577365,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 794,
+    "boss": 11,
+    "hp": 432552357,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 795,
+    "boss": 11,
+    "hp": 477327943,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 796,
+    "boss": 11,
+    "hp": 480800444,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 797,
+    "boss": 11,
+    "hp": 484298373,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 798,
+    "boss": 11,
+    "hp": 445714206,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 799,
+    "boss": 11,
+    "hp": 491246288,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 800,
+    "boss": 11,
+    "hp": 494820530,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 801,
+    "boss": 11,
+    "hp": 455764925,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 802,
+    "boss": 11,
+    "hp": 501919707,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 803,
+    "boss": 11,
+    "hp": 505571901,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 804,
+    "boss": 11,
+    "hp": 466036592,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 805,
+    "boss": 11,
+    "hp": 512825611,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 806,
+    "boss": 11,
+    "hp": 516557434,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 807,
+    "boss": 11,
+    "hp": 520316540,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 808,
+    "boss": 11,
+    "hp": 480186519,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 809,
+    "boss": 11,
+    "hp": 527782185,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 810,
+    "boss": 11,
+    "hp": 531623214,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 811,
+    "boss": 11,
+    "hp": 490994040,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 812,
+    "boss": 11,
+    "hp": 539251319,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 813,
+    "boss": 11,
+    "hp": 543176033,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 814,
+    "boss": 11,
+    "hp": 502039036,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 815,
+    "boss": 11,
+    "hp": 550970112,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 816,
+    "boss": 11,
+    "hp": 554980311,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 817,
+    "boss": 11,
+    "hp": 559019787,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 818,
+    "boss": 11,
+    "hp": 517250858,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 819,
+    "boss": 11,
+    "hp": 567041479,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 820,
+    "boss": 11,
+    "hp": 571168905,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 821,
+    "boss": 11,
+    "hp": 528871752,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 822,
+    "boss": 11,
+    "hp": 579365084,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 823,
+    "boss": 11,
+    "hp": 583582352,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 824,
+    "boss": 11,
+    "hp": 2081399046,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 825,
+    "boss": 11,
+    "hp": 591956793,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 826,
+    "boss": 11,
+    "hp": 596265837,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 827,
+    "boss": 11,
+    "hp": 600606301,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 828,
+    "boss": 11,
+    "hp": 604978406,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 829,
+    "boss": 11,
+    "hp": 561347657,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 830,
+    "boss": 11,
+    "hp": 613660079,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 831,
+    "boss": 11,
+    "hp": 618127286,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 832,
+    "boss": 11,
+    "hp": 622627043,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 833,
+    "boss": 11,
+    "hp": 627159582,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 834,
+    "boss": 11,
+    "hp": 582708149,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 835,
+    "boss": 11,
+    "hp": 636159676,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 836,
+    "boss": 11,
+    "hp": 640790763,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 837,
+    "boss": 11,
+    "hp": 645455573,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 838,
+    "boss": 11,
+    "hp": 650154346,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 839,
+    "boss": 11,
+    "hp": 604857287,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 840,
+    "boss": 11,
+    "hp": 659484458,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 841,
+    "boss": 11,
+    "hp": 664285352,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 842,
+    "boss": 11,
+    "hp": 669121185,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 843,
+    "boss": 11,
+    "hp": 673992206,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 844,
+    "boss": 11,
+    "hp": 627824026,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 845,
+    "boss": 11,
+    "hp": 683664352,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 846,
+    "boss": 11,
+    "hp": 688641196,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 847,
+    "boss": 11,
+    "hp": 693654239,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 848,
+    "boss": 11,
+    "hp": 698703740,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 849,
+    "boss": 11,
+    "hp": 651638377,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 850,
+    "boss": 11,
+    "hp": 708730375,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 851,
+    "boss": 11,
+    "hp": 713889537,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 852,
+    "boss": 11,
+    "hp": 719086204,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 853,
+    "boss": 11,
+    "hp": 724320645,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 854,
+    "boss": 11,
+    "hp": 676331441,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 855,
+    "boss": 11,
+    "hp": 734714676,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 856,
+    "boss": 11,
+    "hp": 740062755,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 857,
+    "boss": 11,
+    "hp": 745449692,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 858,
+    "boss": 11,
+    "hp": 750875767,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 859,
+    "boss": 11,
+    "hp": 701935450,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 860,
+    "boss": 11,
+    "hp": 761650571,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 861,
+    "boss": 11,
+    "hp": 767194406,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 862,
+    "boss": 11,
+    "hp": 772778504,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 863,
+    "boss": 11,
+    "hp": 778403151,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 864,
+    "boss": 11,
+    "hp": 728483808,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 865,
+    "boss": 11,
+    "hp": 789572591,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 866,
+    "boss": 11,
+    "hp": 795319270,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 867,
+    "boss": 11,
+    "hp": 801107667,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 868,
+    "boss": 11,
+    "hp": 806938079,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 869,
+    "boss": 11,
+    "hp": 756011133,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 870,
+    "boss": 11,
+    "hp": 818516520,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 871,
+    "boss": 11,
+    "hp": 824473390,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 872,
+    "boss": 11,
+    "hp": 830473484,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 873,
+    "boss": 11,
+    "hp": 836517113,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 874,
+    "boss": 11,
+    "hp": 784553302,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 875,
+    "boss": 11,
+    "hp": 848519444,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 876,
+    "boss": 11,
+    "hp": 854694118,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 877,
+    "boss": 11,
+    "hp": 860913579,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 878,
+    "boss": 11,
+    "hp": 867178146,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 879,
+    "boss": 11,
+    "hp": 814147497,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 880,
+    "boss": 11,
+    "hp": 879619796,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 881,
+    "boss": 11,
+    "hp": 886020164,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 882,
+    "boss": 11,
+    "hp": 892466938,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 883,
+    "boss": 11,
+    "hp": 898960449,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 884,
+    "boss": 11,
+    "hp": 844832250,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 885,
+    "boss": 11,
+    "hp": 911857407,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 886,
+    "boss": 11,
+    "hp": 918491645,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 887,
+    "boss": 11,
+    "hp": 925173967,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 888,
+    "boss": 11,
+    "hp": 931904717,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 889,
+    "boss": 11,
+    "hp": 876647498,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 890,
+    "boss": 11,
+    "hp": 945273552,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 891,
+    "boss": 11,
+    "hp": 952150134,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 892,
+    "boss": 11,
+    "hp": 959076538,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 893,
+    "boss": 11,
+    "hp": 966053122,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 894,
+    "boss": 11,
+    "hp": 909634625,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 895,
+    "boss": 11,
+    "hp": 979911005,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 896,
+    "boss": 11,
+    "hp": 987038712,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 897,
+    "boss": 11,
+    "hp": 994218043,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 898,
+    "boss": 11,
+    "hp": 1001449368,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 899,
+    "boss": 11,
+    "hp": 943836524,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 900,
+    "boss": 11,
+    "hp": 1015814093,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 901,
+    "boss": 11,
+    "hp": 1023202025,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 902,
+    "boss": 11,
+    "hp": 1030643447,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 903,
+    "boss": 11,
+    "hp": 1038138744,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 904,
+    "boss": 11,
+    "hp": 979297643,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 905,
+    "boss": 11,
+    "hp": 1053028752,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 906,
+    "boss": 11,
+    "hp": 1060686337,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 907,
+    "boss": 11,
+    "hp": 1068399349,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 908,
+    "boss": 11,
+    "hp": 1076168183,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 909,
+    "boss": 11,
+    "hp": 1016064049,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 910,
+    "boss": 11,
+    "hp": 1091602582,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 911,
+    "boss": 11,
+    "hp": 6579214194,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 912,
+    "boss": 11,
+    "hp": 1148553814,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 913,
+    "boss": 11,
+    "hp": 1156904332,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 914,
+    "boss": 11,
+    "hp": 1165315264,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 915,
+    "boss": 11,
+    "hp": 1101407516,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 916,
+    "boss": 11,
+    "hp": 1182026714,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 917,
+    "boss": 11,
+    "hp": 1190619677,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 918,
+    "boss": 11,
+    "hp": 1199274796,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 919,
+    "boss": 11,
+    "hp": 1207992515,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 920,
+    "boss": 11,
+    "hp": 1142692811,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 921,
+    "boss": 11,
+    "hp": 1225314704,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 922,
+    "boss": 11,
+    "hp": 1234221057,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 923,
+    "boss": 11,
+    "hp": 1243191815,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 924,
+    "boss": 11,
+    "hp": 4604795515,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 925,
+    "boss": 11,
+    "hp": 1185496660,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 926,
+    "boss": 11,
+    "hp": 1270182578,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 927,
+    "boss": 11,
+    "hp": 1279413678,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 928,
+    "boss": 11,
+    "hp": 1288711513,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 929,
+    "boss": 11,
+    "hp": 1298076560,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 930,
+    "boss": 11,
+    "hp": 1229874566,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 931,
+    "boss": 11,
+    "hp": 1316687666,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 932,
+    "boss": 11,
+    "hp": 1326255282,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 933,
+    "boss": 11,
+    "hp": 1335892047,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 934,
+    "boss": 11,
+    "hp": 1345598457,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 935,
+    "boss": 11,
+    "hp": 1355375011,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 936,
+    "boss": 11,
+    "hp": 1285398416,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 937,
+    "boss": 11,
+    "hp": 1374805704,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 938,
+    "boss": 11,
+    "hp": 1384793681,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 939,
+    "boss": 11,
+    "hp": 1394853824,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 940,
+    "boss": 11,
+    "hp": 1404986649,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 941,
+    "boss": 11,
+    "hp": 1333447342,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 942,
+    "boss": 11,
+    "hp": 1425126949,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 943,
+    "boss": 11,
+    "hp": 1435478865,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 944,
+    "boss": 11,
+    "hp": 1445905558,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 945,
+    "boss": 11,
+    "hp": 1456407564,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 946,
+    "boss": 11,
+    "hp": 1466985422,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 947,
+    "boss": 11,
+    "hp": 1393559770,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 948,
+    "boss": 11,
+    "hp": 1488012308,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 949,
+    "boss": 11,
+    "hp": 1498818835,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 950,
+    "boss": 11,
+    "hp": 1509703399,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 951,
+    "boss": 11,
+    "hp": 1520666560,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 952,
+    "boss": 11,
+    "hp": 1445581320,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 953,
+    "boss": 11,
+    "hp": 1542461066,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 954,
+    "boss": 11,
+    "hp": 1553661188,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 955,
+    "boss": 11,
+    "hp": 1564942172,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 956,
+    "boss": 11,
+    "hp": 1576304598,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 957,
+    "boss": 11,
+    "hp": 1587749049,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 958,
+    "boss": 11,
+    "hp": 1510659140,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 959,
+    "boss": 11,
+    "hp": 1610502600,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 960,
+    "boss": 11,
+    "hp": 1622194368,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 961,
+    "boss": 11,
+    "hp": 1633970525,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 962,
+    "boss": 11,
+    "hp": 1645831675,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 963,
+    "boss": 11,
+    "hp": 1566979555,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 964,
+    "boss": 11,
+    "hp": 1669415586,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 965,
+    "boss": 11,
+    "hp": 1681533022,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 966,
+    "boss": 11,
+    "hp": 1693737900,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 967,
+    "boss": 11,
+    "hp": 1706030846,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 968,
+    "boss": 11,
+    "hp": 1718412493,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 969,
+    "boss": 11,
+    "hp": 1637430347,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 970,
+    "boss": 11,
+    "hp": 1743033812,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 971,
+    "boss": 11,
+    "hp": 1755682944,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 972,
+    "boss": 11,
+    "hp": 1768423331,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 973,
+    "boss": 11,
+    "hp": 1781255628,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 974,
+    "boss": 11,
+    "hp": 1698402513,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 975,
+    "boss": 11,
+    "hp": 1806775159,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 976,
+    "boss": 11,
+    "hp": 1819884639,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 977,
+    "boss": 11,
+    "hp": 1833088677,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 978,
+    "boss": 11,
+    "hp": 1846387950,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 979,
+    "boss": 11,
+    "hp": 1859783142,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 980,
+    "boss": 11,
+    "hp": 1774667135,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 981,
+    "boss": 11,
+    "hp": 1886424825,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 982,
+    "boss": 11,
+    "hp": 1900109310,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 983,
+    "boss": 11,
+    "hp": 1913892477,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 984,
+    "boss": 11,
+    "hp": 1927775032,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 985,
+    "boss": 11,
+    "hp": 1941757688,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 986,
+    "boss": 11,
+    "hp": 1854303365,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 987,
+    "boss": 11,
+    "hp": 1969570641,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 988,
+    "boss": 11,
+    "hp": 1983855229,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 989,
+    "boss": 11,
+    "hp": 1998242802,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 990,
+    "boss": 11,
+    "hp": 2012734098,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 991,
+    "boss": 11,
+    "hp": 1923228044,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 992,
+    "boss": 11,
+    "hp": 2041561170,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 993,
+    "boss": 11,
+    "hp": 2056365342,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 994,
+    "boss": 11,
+    "hp": 2071276225,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 995,
+    "boss": 11,
+    "hp": 2086294584,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 996,
+    "boss": 11,
+    "hp": 2101421189,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 997,
+    "boss": 11,
+    "hp": 2009431373,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 998,
+    "boss": 11,
+    "hp": 2131515176,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 999,
+    "boss": 11,
+    "hp": 2146968324,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1000,
+    "boss": 11,
+    "hp": 2162532836,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1001,
+    "boss": 11,
+    "hp": 2178209509,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1002,
+    "boss": 11,
+    "hp": 2084041692,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1003,
+    "boss": 11,
+    "hp": 2209400433,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1004,
+    "boss": 11,
+    "hp": 2225415484,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1005,
+    "boss": 11,
+    "hp": 2241545929,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1006,
+    "boss": 11,
+    "hp": 2257792594,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1007,
+    "boss": 11,
+    "hp": 2274156311,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1008,
+    "boss": 11,
+    "hp": 2177350435,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1009,
+    "boss": 11,
+    "hp": 2306717582,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1010,
+    "boss": 11,
+    "hp": 2323434455,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1011,
+    "boss": 11,
+    "hp": 2340271753,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1012,
+    "boss": 11,
+    "hp": 2357230337,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1013,
+    "boss": 11,
+    "hp": 2258112476,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1014,
+    "boss": 11,
+    "hp": 2390978104,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1015,
+    "boss": 11,
+    "hp": 2408302641,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1016,
+    "boss": 11,
+    "hp": 2425751959,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1017,
+    "boss": 11,
+    "hp": 2443326952,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1018,
+    "boss": 11,
+    "hp": 2461028521,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1019,
+    "boss": 11,
+    "hp": 2359108865,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1020,
+    "boss": 11,
+    "hp": 2496258484,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1021,
+    "boss": 11,
+    "hp": 2514341985,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1022,
+    "boss": 11,
+    "hp": 2532555706,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1023,
+    "boss": 11,
+    "hp": 2550900582,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1024,
+    "boss": 11,
+    "hp": 9416955163,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1025,
+    "boss": 11,
+    "hp": 2587413891,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1026,
+    "boss": 11,
+    "hp": 2606154535,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1027,
+    "boss": 11,
+    "hp": 2625030112,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1028,
+    "boss": 11,
+    "hp": 2644041586,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1029,
+    "boss": 11,
+    "hp": 2663189932,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1030,
+    "boss": 11,
+    "hp": 2682476129,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1031,
+    "boss": 11,
+    "hp": 2701901165,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1032,
+    "boss": 11,
+    "hp": 2721466032,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1033,
+    "boss": 11,
+    "hp": 2741171733,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1034,
+    "boss": 11,
+    "hp": 2761019275,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1035,
+    "boss": 11,
+    "hp": 2781009675,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1036,
+    "boss": 11,
+    "hp": 2801143955,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1037,
+    "boss": 11,
+    "hp": 2821423145,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1038,
+    "boss": 11,
+    "hp": 2841848282,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1039,
+    "boss": 11,
+    "hp": 2862420412,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1040,
+    "boss": 11,
+    "hp": 2883140587,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1041,
+    "boss": 11,
+    "hp": 2904009866,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1042,
+    "boss": 11,
+    "hp": 2925029316,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1043,
+    "boss": 11,
+    "hp": 2946200014,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1044,
+    "boss": 11,
+    "hp": 2832237227,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1045,
+    "boss": 11,
+    "hp": 2988354256,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1046,
+    "boss": 11,
+    "hp": 3009981462,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1047,
+    "boss": 11,
+    "hp": 3031764272,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1048,
+    "boss": 11,
+    "hp": 3053703798,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1049,
+    "boss": 11,
+    "hp": 3075801163,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1050,
+    "boss": 11,
+    "hp": 3098057496,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1051,
+    "boss": 11,
+    "hp": 3120473935,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1052,
+    "boss": 11,
+    "hp": 3143051627,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1053,
+    "boss": 11,
+    "hp": 3165791725,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1054,
+    "boss": 11,
+    "hp": 3188695392,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1055,
+    "boss": 11,
+    "hp": 3211763799,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1056,
+    "boss": 11,
+    "hp": 3234998124,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1057,
+    "boss": 11,
+    "hp": 3258399556,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1058,
+    "boss": 11,
+    "hp": 3281969289,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1059,
+    "boss": 11,
+    "hp": 3305708530,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1060,
+    "boss": 11,
+    "hp": 3329618490,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1061,
+    "boss": 11,
+    "hp": 3353700392,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1062,
+    "boss": 11,
+    "hp": 3377955466,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1063,
+    "boss": 11,
+    "hp": 3402384951,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1064,
+    "boss": 11,
+    "hp": 3277740342,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1065,
+    "boss": 11,
+    "hp": 20367519338,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1066,
+    "boss": 11,
+    "hp": 3600145624,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1067,
+    "boss": 11,
+    "hp": 3626178777,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1068,
+    "boss": 11,
+    "hp": 3652399103,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1069,
+    "boss": 11,
+    "hp": 3678807939,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1070,
+    "boss": 11,
+    "hp": 3705406635,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1071,
+    "boss": 11,
+    "hp": 3732196550,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1072,
+    "boss": 11,
+    "hp": 3759179052,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1073,
+    "boss": 11,
+    "hp": 3786355518,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1074,
+    "boss": 11,
+    "hp": 3813727338,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1075,
+    "boss": 11,
+    "hp": 3841295908,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1076,
+    "boss": 11,
+    "hp": 3869062636,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1077,
+    "boss": 11,
+    "hp": 3897028940,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1078,
+    "boss": 11,
+    "hp": 3925196248,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1079,
+    "boss": 11,
+    "hp": 3953565999,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1080,
+    "boss": 11,
+    "hp": 3982139640,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1081,
+    "boss": 11,
+    "hp": 4010918630,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1082,
+    "boss": 11,
+    "hp": 4039904438,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1083,
+    "boss": 11,
+    "hp": 4069098545,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1084,
+    "boss": 11,
+    "hp": 3927682295,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1085,
+    "boss": 11,
+    "hp": 4127272826,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1086,
+    "boss": 11,
+    "hp": 4157095900,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1087,
+    "boss": 11,
+    "hp": 4187133269,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1088,
+    "boss": 11,
+    "hp": 4217386465,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1089,
+    "boss": 11,
+    "hp": 4247857032,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1090,
+    "boss": 11,
+    "hp": 4278546525,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1091,
+    "boss": 11,
+    "hp": 4309456511,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1092,
+    "boss": 11,
+    "hp": 4340588566,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1093,
+    "boss": 11,
+    "hp": 4371944279,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1094,
+    "boss": 11,
+    "hp": 4403525250,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1095,
+    "boss": 11,
+    "hp": 4435333090,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1096,
+    "boss": 11,
+    "hp": 4467369422,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1097,
+    "boss": 11,
+    "hp": 4499635879,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1098,
+    "boss": 11,
+    "hp": 4532134109,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1099,
+    "boss": 11,
+    "hp": 4564865769,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1100,
+    "boss": 11,
+    "hp": 4597832528,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1101,
+    "boss": 11,
+    "hp": 4631036067,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1102,
+    "boss": 11,
+    "hp": 4664478081,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1103,
+    "boss": 11,
+    "hp": 4698160275,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1104,
+    "boss": 11,
+    "hp": 4543027270,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1105,
+    "boss": 11,
+    "hp": 4765302327,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1106,
+    "boss": 11,
+    "hp": 4799709894,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1107,
+    "boss": 11,
+    "hp": 4834364553,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1108,
+    "boss": 11,
+    "hp": 4869268071,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1109,
+    "boss": 11,
+    "hp": 4904422228,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1110,
+    "boss": 11,
+    "hp": 4939828817,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1111,
+    "boss": 11,
+    "hp": 4975489641,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1112,
+    "boss": 11,
+    "hp": 5011406520,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1113,
+    "boss": 11,
+    "hp": 5047581285,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1114,
+    "boss": 11,
+    "hp": 5084015779,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1115,
+    "boss": 11,
+    "hp": 5120711859,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1116,
+    "boss": 11,
+    "hp": 5157671397,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1117,
+    "boss": 11,
+    "hp": 5194896276,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1118,
+    "boss": 11,
+    "hp": 5232388392,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1119,
+    "boss": 11,
+    "hp": 5270149658,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1120,
+    "boss": 11,
+    "hp": 5308181997,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1121,
+    "boss": 11,
+    "hp": 5346487347,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1122,
+    "boss": 11,
+    "hp": 5385067661,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1123,
+    "boss": 11,
+    "hp": 5423924904,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1124,
+    "boss": 11,
+    "hp": 20221392539,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1125,
+    "boss": 11,
+    "hp": 5712017540,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1126,
+    "boss": 11,
+    "hp": 5542178077,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1127,
+    "boss": 11,
+    "hp": 5582162977,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1128,
+    "boss": 11,
+    "hp": 5622434849,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1129,
+    "boss": 11,
+    "hp": 5662995742,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1130,
+    "boss": 11,
+    "hp": 5703847724,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1131,
+    "boss": 11,
+    "hp": 5744992876,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1132,
+    "boss": 11,
+    "hp": 5786433292,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1133,
+    "boss": 11,
+    "hp": 5828171084,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1134,
+    "boss": 11,
+    "hp": 5870208378,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1135,
+    "boss": 11,
+    "hp": 5912547314,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1136,
+    "boss": 11,
+    "hp": 5955190049,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1137,
+    "boss": 11,
+    "hp": 6221637998,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1138,
+    "boss": 11,
+    "hp": 6042545788,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1139,
+    "boss": 11,
+    "hp": 6086119709,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1140,
+    "boss": 11,
+    "hp": 6130006248,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1141,
+    "boss": 11,
+    "hp": 6174207639,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1142,
+    "boss": 11,
+    "hp": 6218726132,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1143,
+    "boss": 11,
+    "hp": 6263563994,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1144,
+    "boss": 11,
+    "hp": 6308723506,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1145,
+    "boss": 11,
+    "hp": 6354206968,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1146,
+    "boss": 11,
+    "hp": 6400016695,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1147,
+    "boss": 11,
+    "hp": 6446155019,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1148,
+    "boss": 11,
+    "hp": 6492624287,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1149,
+    "boss": 11,
+    "hp": 6776746594,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1150,
+    "boss": 11,
+    "hp": 6587796930,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1151,
+    "boss": 11,
+    "hp": 6635280476,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1152,
+    "boss": 11,
+    "hp": 6683104570,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1153,
+    "boss": 11,
+    "hp": 6731271647,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1154,
+    "boss": 11,
+    "hp": 6779784158,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1155,
+    "boss": 11,
+    "hp": 6828644570,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1156,
+    "boss": 11,
+    "hp": 6877855370,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1157,
+    "boss": 11,
+    "hp": 6927419061,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1158,
+    "boss": 11,
+    "hp": 6977338165,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1159,
+    "boss": 11,
+    "hp": 7027615220,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1160,
+    "boss": 11,
+    "hp": 7078252786,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1161,
+    "boss": 11,
+    "hp": 7129253436,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1162,
+    "boss": 11,
+    "hp": 7434075054,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1163,
+    "boss": 11,
+    "hp": 7233681434,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1164,
+    "boss": 11,
+    "hp": 7285794732,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1165,
+    "boss": 11,
+    "hp": 7338281648,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1166,
+    "boss": 11,
+    "hp": 7391144854,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1167,
+    "boss": 11,
+    "hp": 7444387036,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1168,
+    "boss": 11,
+    "hp": 7498010902,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1169,
+    "boss": 11,
+    "hp": 7552019179,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1170,
+    "boss": 11,
+    "hp": 7606414612,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1171,
+    "boss": 11,
+    "hp": 7661199968,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1172,
+    "boss": 11,
+    "hp": 7716378032,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1173,
+    "boss": 11,
+    "hp": 7771951608,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1174,
+    "boss": 11,
+    "hp": 8097357103,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1175,
+    "boss": 11,
+    "hp": 7885718146,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1176,
+    "boss": 11,
+    "hp": 7942503609,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1177,
+    "boss": 11,
+    "hp": 7999696058,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1178,
+    "boss": 11,
+    "hp": 8057298397,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1179,
+    "boss": 11,
+    "hp": 8115313557,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1180,
+    "boss": 11,
+    "hp": 8173744483,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1181,
+    "boss": 11,
+    "hp": 8232594147,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1182,
+    "boss": 11,
+    "hp": 8291865539,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1183,
+    "boss": 11,
+    "hp": 8351561671,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1184,
+    "boss": 11,
+    "hp": 8411685576,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1185,
+    "boss": 11,
+    "hp": 8472240309,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1186,
+    "boss": 11,
+    "hp": 8533228947,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1187,
+    "boss": 11,
+    "hp": 8882742389,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1188,
+    "boss": 11,
+    "hp": 8658052188,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1189,
+    "boss": 11,
+    "hp": 8720370200,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1190,
+    "boss": 11,
+    "hp": 8783134698,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1191,
+    "boss": 11,
+    "hp": 8846348871,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1192,
+    "boss": 11,
+    "hp": 8910015930,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1193,
+    "boss": 11,
+    "hp": 8974139110,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1194,
+    "boss": 11,
+    "hp": 9038721666,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1195,
+    "boss": 11,
+    "hp": 9103766880,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1196,
+    "boss": 11,
+    "hp": 9169278054,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1197,
+    "boss": 11,
+    "hp": 9235258516,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1198,
+    "boss": 11,
+    "hp": 9301711617,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1199,
+    "boss": 11,
+    "hp": 9675206211,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1200,
+    "boss": 11,
+    "hp": 9437690564,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1201,
+    "boss": 11,
+    "hp": 9505591560,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1202,
+    "boss": 11,
+    "hp": 9573978895,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1203,
+    "boss": 11,
+    "hp": 9642856043,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1204,
+    "boss": 11,
+    "hp": 9712226500,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1205,
+    "boss": 11,
+    "hp": 9782093787,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1206,
+    "boss": 11,
+    "hp": 9852461452,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1207,
+    "boss": 11,
+    "hp": 9923333068,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1208,
+    "boss": 11,
+    "hp": 9994712231,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1209,
+    "boss": 11,
+    "hp": 10066602564,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1210,
+    "boss": 11,
+    "hp": 10139007718,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1211,
+    "boss": 11,
+    "hp": 10211931367,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1212,
+    "boss": 11,
+    "hp": 10613515797,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1213,
+    "boss": 11,
+    "hp": 10361118161,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1214,
+    "boss": 11,
+    "hp": 10435630014,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1215,
+    "boss": 11,
+    "hp": 10510675388,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1216,
+    "boss": 11,
+    "hp": 10586258091,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1217,
+    "boss": 11,
+    "hp": 61750592380,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1218,
+    "boss": 11,
+    "hp": 11109362956,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1219,
+    "boss": 11,
+    "hp": 11189243453,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1220,
+    "boss": 11,
+    "hp": 11269695850,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1221,
+    "boss": 11,
+    "hp": 11350724228,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1222,
+    "boss": 11,
+    "hp": 11432332698,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1223,
+    "boss": 11,
+    "hp": 11514525400,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1224,
+    "boss": 11,
+    "hp": 43969116948,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1225,
+    "boss": 11,
+    "hp": 11682641736,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1226,
+    "boss": 11,
+    "hp": 11766623829,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1227,
+    "boss": 11,
+    "hp": 11851207081,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1228,
+    "boss": 11,
+    "hp": 11936395783,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1229,
+    "boss": 11,
+    "hp": 12022194255,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1230,
+    "boss": 11,
+    "hp": 12481531392,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1231,
+    "boss": 11,
+    "hp": 12197667613,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1232,
+    "boss": 11,
+    "hp": 12285333600,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1233,
+    "boss": 11,
+    "hp": 12373627023,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1234,
+    "boss": 11,
+    "hp": 12462552358,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1235,
+    "boss": 11,
+    "hp": 12552114115,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1236,
+    "boss": 11,
+    "hp": 13027002597,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1237,
+    "boss": 11,
+    "hp": 12735265348,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1238,
+    "boss": 11,
+    "hp": 12826776146,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1239,
+    "boss": 11,
+    "hp": 12918941800,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1240,
+    "boss": 11,
+    "hp": 13011766984,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1241,
+    "boss": 11,
+    "hp": 13105256401,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1242,
+    "boss": 11,
+    "hp": 13596279513,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1243,
+    "boss": 11,
+    "hp": 13296420322,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1244,
+    "boss": 11,
+    "hp": 13391943857,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1245,
+    "boss": 11,
+    "hp": 13488150865,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1246,
+    "boss": 11,
+    "hp": 13585046220,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1247,
+    "boss": 11,
+    "hp": 13682634835,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1248,
+    "boss": 11,
+    "hp": 14190398183,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1249,
+    "boss": 11,
+    "hp": 13882160825,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1250,
+    "boss": 11,
+    "hp": 13981872338,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1251,
+    "boss": 11,
+    "hp": 14082297185,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1252,
+    "boss": 11,
+    "hp": 14183440456,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1253,
+    "boss": 11,
+    "hp": 14285307275,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1254,
+    "boss": 11,
+    "hp": 14810439674,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1255,
+    "boss": 11,
+    "hp": 14493559919,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1256,
+    "boss": 11,
+    "hp": 14597642281,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1257,
+    "boss": 11,
+    "hp": 14702469142,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1258,
+    "boss": 11,
+    "hp": 14808045811,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1259,
+    "boss": 11,
+    "hp": 14914377637,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1260,
+    "boss": 11,
+    "hp": 15457532026,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1261,
+    "boss": 11,
+    "hp": 15131737380,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1262,
+    "boss": 11,
+    "hp": 15240381428,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1263,
+    "boss": 11,
+    "hp": 15349802496,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1264,
+    "boss": 11,
+    "hp": 15460006125,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1265,
+    "boss": 11,
+    "hp": 15570997897,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1266,
+    "boss": 11,
+    "hp": 16132852295,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1267,
+    "boss": 11,
+    "hp": 15797861731,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1268,
+    "boss": 11,
+    "hp": 15911266612,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1269,
+    "boss": 11,
+    "hp": 16025482450,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1270,
+    "boss": 11,
+    "hp": 16140515028,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1271,
+    "boss": 11,
+    "hp": 16256370171,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1272,
+    "boss": 11,
+    "hp": 16837628673,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1273,
+    "boss": 11,
+    "hp": 16493152360,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1274,
+    "boss": 11,
+    "hp": 16611525890,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1275,
+    "boss": 11,
+    "hp": 16730745794,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1276,
+    "boss": 11,
+    "hp": 16850818106,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1277,
+    "boss": 11,
+    "hp": 17448691851,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1278,
+    "boss": 11,
+    "hp": 17096199761,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1279,
+    "boss": 11,
+    "hp": 17218881728,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1280,
+    "boss": 11,
+    "hp": 17342440773,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1281,
+    "boss": 11,
+    "hp": 17466883149,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1282,
+    "boss": 11,
+    "hp": 17592215155,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1283,
+    "boss": 11,
+    "hp": 18210852572,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1284,
+    "boss": 11,
+    "hp": 17848322181,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1285,
+    "boss": 11,
+    "hp": 17976377673,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1286,
+    "boss": 11,
+    "hp": 18105348539,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1287,
+    "boss": 11,
+    "hp": 18235241304,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1288,
+    "boss": 11,
+    "hp": 18366062541,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1289,
+    "boss": 11,
+    "hp": 19006247268,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1290,
+    "boss": 11,
+    "hp": 18633362314,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1291,
+    "boss": 11,
+    "hp": 18767025821,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1292,
+    "boss": 11,
+    "hp": 18901644665,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1293,
+    "boss": 11,
+    "hp": 19037225655,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1294,
+    "boss": 11,
+    "hp": 19173775651,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1295,
+    "boss": 11,
+    "hp": 19836321584,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1296,
+    "boss": 11,
+    "hp": 19452755870,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1297,
+    "boss": 11,
+    "hp": 19592272089,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1298,
+    "boss": 11,
+    "hp": 19732785347,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1299,
+    "boss": 11,
+    "hp": 19874302751,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1300,
+    "boss": 11,
+    "hp": 20016831459,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1301,
+    "boss": 11,
+    "hp": 20702583955,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1302,
+    "boss": 11,
+    "hp": 20308001032,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1303,
+    "boss": 11,
+    "hp": 20453625309,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1304,
+    "boss": 11,
+    "hp": 20600290143,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1305,
+    "boss": 11,
+    "hp": 20748002951,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1306,
+    "boss": 11,
+    "hp": 20896771203,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1307,
+    "boss": 11,
+    "hp": 21606608325,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1308,
+    "boss": 11,
+    "hp": 21200661162,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1309,
+    "boss": 11,
+    "hp": 21352659955,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1310,
+    "boss": 11,
+    "hp": 21505744719,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1311,
+    "boss": 11,
+    "hp": 21659923193,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1312,
+    "boss": 11,
+    "hp": 21815203172,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1313,
+    "boss": 11,
+    "hp": 22550036988,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1314,
+    "boss": 11,
+    "hp": 22132367636,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1315,
+    "boss": 11,
+    "hp": 22291019001,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1316,
+    "boss": 11,
+    "hp": 22450803726,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1317,
+    "boss": 11,
+    "hp": 22611729888,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1318,
+    "boss": 11,
+    "hp": 22773805620,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1319,
+    "boss": 11,
+    "hp": 23534583551,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1320,
+    "boss": 11,
+    "hp": 23104822798,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1321,
+    "boss": 11,
+    "hp": 23270416888,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1322,
+    "boss": 11,
+    "hp": 23437193790,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1323,
+    "boss": 11,
+    "hp": 23605161932,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1324,
+    "boss": 11,
+    "hp": 89758794117,
+    "attack": 1000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1325,
+    "boss": 21,
+    "hp": 29200000,
+    "attack": 2920000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1326,
+    "boss": 22,
+    "hp": 189800000,
+    "attack": 18980000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1327,
+    "boss": 23,
+    "hp": 712000000,
+    "attack": 71200000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1328,
+    "boss": 24,
+    "hp": 212100000,
+    "attack": 20200000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1329,
+    "boss": 25,
+    "hp": 1412240000,
+    "attack": 101600000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1330,
+    "boss": 26,
+    "hp": 6440000000,
+    "attack": 368000000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1331,
+    "boss": 27,
+    "hp": 679800000,
+    "attack": 61800000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1332,
+    "boss": 28,
+    "hp": 8630400000,
+    "attack": 464000000,
+    "packA": 0,
+    "packB": 0
+  },
+  {
+    "tid": 1333,
+    "boss": 29,
+    "hp": 178000000000,
+    "attack": 7120000000,
+    "packA": 0,
+    "packB": 0
+  }
+]

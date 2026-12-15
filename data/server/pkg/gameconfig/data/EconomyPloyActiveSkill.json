@@ -1,0 +1,272 @@
+[
+  {
+    "tid": 1,
+    "ploy": 123099,
+    "skillLv": 1,
+    "effectSec": 27000,
+    "maxCount": 3,
+    "initialCount": 3,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 2,
+    "ploy": 123099,
+    "skillLv": 2,
+    "effectSec": 36000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 3,
+    "ploy": 123099,
+    "skillLv": 3,
+    "effectSec": 45000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 4,
+    "ploy": 123099,
+    "skillLv": 4,
+    "effectSec": 54000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 5,
+    "ploy": 123099,
+    "skillLv": 5,
+    "effectSec": 63000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 6,
+    "ploy": 123099,
+    "skillLv": 6,
+    "effectSec": 72000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 7,
+    "ploy": 123099,
+    "skillLv": 7,
+    "effectSec": 81000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 8,
+    "ploy": 123099,
+    "skillLv": 8,
+    "effectSec": 90000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 9,
+    "ploy": 123099,
+    "skillLv": 9,
+    "effectSec": 99000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 10,
+    "ploy": 123099,
+    "skillLv": 10,
+    "effectSec": 108000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 101,
+    "ploy": 123100,
+    "skillLv": 1,
+    "effectSec": 27000,
+    "maxCount": 3,
+    "initialCount": 3,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 102,
+    "ploy": 123100,
+    "skillLv": 2,
+    "effectSec": 36000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 103,
+    "ploy": 123100,
+    "skillLv": 3,
+    "effectSec": 45000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 104,
+    "ploy": 123100,
+    "skillLv": 4,
+    "effectSec": 54000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 105,
+    "ploy": 123100,
+    "skillLv": 5,
+    "effectSec": 63000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 106,
+    "ploy": 123100,
+    "skillLv": 6,
+    "effectSec": 72000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 107,
+    "ploy": 123100,
+    "skillLv": 7,
+    "effectSec": 81000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 108,
+    "ploy": 123100,
+    "skillLv": 8,
+    "effectSec": 90000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 109,
+    "ploy": 123100,
+    "skillLv": 9,
+    "effectSec": 99000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 110,
+    "ploy": 123100,
+    "skillLv": 10,
+    "effectSec": 108000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 201,
+    "ploy": 123101,
+    "skillLv": 1,
+    "effectSec": 14400,
+    "maxCount": 3,
+    "initialCount": 3,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 202,
+    "ploy": 123101,
+    "skillLv": 2,
+    "effectSec": 19200,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 203,
+    "ploy": 123101,
+    "skillLv": 3,
+    "effectSec": 24000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 204,
+    "ploy": 123101,
+    "skillLv": 4,
+    "effectSec": 28800,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 205,
+    "ploy": 123101,
+    "skillLv": 5,
+    "effectSec": 33600,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 206,
+    "ploy": 123101,
+    "skillLv": 6,
+    "effectSec": 38400,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 207,
+    "ploy": 123101,
+    "skillLv": 7,
+    "effectSec": 43200,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 208,
+    "ploy": 123101,
+    "skillLv": 8,
+    "effectSec": 48000,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 209,
+    "ploy": 123101,
+    "skillLv": 9,
+    "effectSec": 52800,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  },
+  {
+    "tid": 210,
+    "ploy": 123101,
+    "skillLv": 10,
+    "effectSec": 57600,
+    "maxCount": 3,
+    "initialCount": 0,
+    "recoverSec": 180000
+  }
+]

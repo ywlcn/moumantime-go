@@ -1,0 +1,37 @@
+[
+  {
+    "tid": 1,
+    "show_name": "炒",
+    "cook_anim": "cook1",
+    "down_anim": "down1",
+    "idle_anim": "enter1"
+  },
+  {
+    "tid": 2,
+    "show_name": "蒸",
+    "cook_anim": "cook2",
+    "down_anim": "down2",
+    "idle_anim": "enter2"
+  },
+  {
+    "tid": 3,
+    "show_name": "煮",
+    "cook_anim": "cook3",
+    "down_anim": "down3",
+    "idle_anim": "enter3"
+  },
+  {
+    "tid": 4,
+    "show_name": "烤",
+    "cook_anim": "cook4",
+    "down_anim": "down4",
+    "idle_anim": "enter4"
+  },
+  {
+    "tid": 5,
+    "show_name": "拌",
+    "cook_anim": "cook5",
+    "down_anim": "down5",
+    "idle_anim": "enter5"
+  }
+]

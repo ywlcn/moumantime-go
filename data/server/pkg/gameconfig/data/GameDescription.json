@@ -1,0 +1,424 @@
+[
+  {
+    "tid": 1,
+    "switchBtnType": 0,
+    "title": [
+      "10997",
+      "10997",
+      "10997",
+      "10997"
+    ],
+    "desc": [
+      "10998",
+      "10999",
+      "11000",
+      "11001"
+    ],
+    "icon": [
+      "gameTips/mobei/1",
+      "gameTips/mobei/2",
+      "gameTips/mobei/3",
+      "gameTips/mobei/4"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 2,
+    "switchBtnType": 0,
+    "title": [
+      "11002",
+      "11003",
+      "11004",
+      "11005",
+      "11006"
+    ],
+    "desc": [
+      "11007",
+      "11008",
+      "11009",
+      "11010",
+      "11011"
+    ],
+    "icon": [
+      "gameTips/fiveHill/banner1",
+      "gameTips/fiveHill/banner2",
+      "gameTips/fiveHill/banner3",
+      "gameTips/fiveHill/banner4",
+      "gameTips/fiveHill/banner5"
+    ],
+    "layout": []
+  },
+  {
+    "tid": 3,
+    "switchBtnType": 0,
+    "title": [],
+    "desc": [],
+    "icon": [],
+    "layout": []
+  },
+  {
+    "tid": 4,
+    "switchBtnType": 0,
+    "title": [
+      "11012",
+      "11013",
+      "11014",
+      "11015"
+    ],
+    "desc": [
+      "11016",
+      "11017",
+      "11018",
+      "11019"
+    ],
+    "icon": [
+      "gameTips/budo/1",
+      "gameTips/budo/2",
+      "gameTips/budo/3",
+      "gameTips/budo/4"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 5,
+    "switchBtnType": 0,
+    "title": [
+      "11020",
+      "11021",
+      "11015",
+      "11022"
+    ],
+    "desc": [
+      "11023",
+      "11024",
+      "11025",
+      "11026"
+    ],
+    "icon": [
+      "gameTips/budo/5",
+      "gameTips/budo/6",
+      "gameTips/budo/7",
+      "gameTips/budo/8"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 6,
+    "switchBtnType": 0,
+    "title": [
+      "11020",
+      "11004",
+      "11027",
+      "11022"
+    ],
+    "desc": [
+      "11028",
+      "11029",
+      "11030",
+      "11031"
+    ],
+    "icon": [
+      "gameTips/budo/9",
+      "gameTips/budo/10",
+      "gameTips/budo/11",
+      "gameTips/budo/12"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 7,
+    "switchBtnType": 0,
+    "title": [
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997"
+    ],
+    "desc": [
+      "11032",
+      "11033",
+      "11034",
+      "11035",
+      "11036",
+      "11037",
+      "11038",
+      "11039",
+      "11040"
+    ],
+    "icon": [
+      "gameTips/horse/1",
+      "gameTips/horse/2",
+      "gameTips/horse/3",
+      "gameTips/horse/4",
+      "gameTips/horse/5",
+      "gameTips/horse/6",
+      "gameTips/horse/7",
+      "gameTips/horse/8",
+      "gameTips/horse/9"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 8,
+    "switchBtnType": 0,
+    "title": [
+      "11020",
+      "11004",
+      "11027",
+      "11022"
+    ],
+    "desc": [
+      "11028",
+      "11029",
+      "11030",
+      "11031"
+    ],
+    "icon": [
+      "gameTips/budo/9",
+      "gameTips/budo/10",
+      "gameTips/budo/11",
+      "gameTips/budo/12"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 9,
+    "switchBtnType": 0,
+    "title": [
+      "10997",
+      "10997",
+      "10997",
+      "10997"
+    ],
+    "desc": [
+      "11041",
+      "11042",
+      "11043",
+      "11044"
+    ],
+    "icon": [
+      "gameTips/unionCelebration/1",
+      "gameTips/unionCelebration/2",
+      "gameTips/unionCelebration/3",
+      "gameTips/unionCelebration/4"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 10,
+    "switchBtnType": 1,
+    "title": [
+      "11045",
+      "11046",
+      "11047",
+      "11048",
+      "11049",
+      "11050",
+      "11051"
+    ],
+    "desc": [
+      "11052",
+      "11053",
+      "11054",
+      "11055",
+      "11056",
+      "11057",
+      "11058"
+    ],
+    "icon": [
+      "gameTips/lychee/1",
+      "gameTips/lychee/2",
+      "gameTips/lychee/3",
+      "gameTips/lychee/4",
+      "gameTips/lychee/5",
+      "gameTips/lychee/6",
+      "gameTips/lychee/7"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 11,
+    "switchBtnType": 0,
+    "title": [
+      "11059",
+      "11060",
+      "11061",
+      "11062",
+      "11063",
+      "11064",
+      "11065",
+      "11066",
+      "11067",
+      "11068",
+      "11069"
+    ],
+    "desc": [
+      "11070",
+      "11071",
+      "11072",
+      "11073",
+      "11074",
+      "11075",
+      "11076",
+      "11077",
+      "11078",
+      "11079",
+      "11080"
+    ],
+    "icon": [
+      "gameTips/war/1",
+      "gameTips/war/2",
+      "gameTips/war/3",
+      "gameTips/war/6",
+      "gameTips/war/7",
+      "gameTips/war/8",
+      "gameTips/war/9",
+      "gameTips/war/10",
+      "gameTips/war/12",
+      "gameTips/war/13",
+      "gameTips/war/11"
+    ],
+    "layout": []
+  },
+  {
+    "tid": 12,
+    "switchBtnType": 0,
+    "title": [
+      "11045",
+      "11046"
+    ],
+    "desc": [
+      "11081",
+      "11082"
+    ],
+    "icon": [
+      "gameTips/wonderland/1",
+      "gameTips/wonderland/1"
+    ],
+    "layout": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 13,
+    "switchBtnType": 0,
+    "title": [
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997"
+    ],
+    "desc": [
+      "11083",
+      "11084",
+      "11085",
+      "11086",
+      "11087"
+    ],
+    "icon": [
+      "gameTips/chaosJourneyFight/1",
+      "gameTips/chaosJourneyFight/1",
+      "gameTips/chaosJourneyFight/1",
+      "gameTips/chaosJourneyFight/1",
+      "gameTips/chaosJourneyFight/1"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 14,
+    "switchBtnType": 0,
+    "title": [
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997",
+      "10997"
+    ],
+    "desc": [
+      "11088",
+      "11089",
+      "11090",
+      "11091",
+      "11092",
+      "11093"
+    ],
+    "icon": [
+      "gameTips/skyBattle/1",
+      "gameTips/skyBattle/2",
+      "gameTips/skyBattle/3",
+      "gameTips/skyBattle/4",
+      "gameTips/skyBattle/5",
+      "gameTips/skyBattle/6"
+    ],
+    "layout": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+]

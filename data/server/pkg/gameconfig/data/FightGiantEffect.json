@@ -1,0 +1,62 @@
+[
+  {
+    "tid": 1,
+    "effect": "skels/fight/giant/beheaded",
+    "animation": "idle",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "loop": false,
+    "giant_anim": 1,
+    "promise_time": 0
+  },
+  {
+    "tid": 2,
+    "effect": "skels/fight/giant/escape",
+    "animation": "idle",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "loop": true,
+    "giant_anim": 3,
+    "promise_time": 0
+  },
+  {
+    "tid": 4,
+    "effect": "skels/fight/giant/beheadedYellow",
+    "animation": "idle",
+    "effect_offset": [
+      0,
+      50
+    ],
+    "loop": false,
+    "giant_anim": 1,
+    "promise_time": 400
+  },
+  {
+    "tid": 5,
+    "effect": "skels/fight/giant/beheadedRed",
+    "animation": "idle",
+    "effect_offset": [
+      0,
+      50
+    ],
+    "loop": false,
+    "giant_anim": 2,
+    "promise_time": 400
+  },
+  {
+    "tid": 3,
+    "effect": "skels/fight/giant/lock",
+    "animation": "idle",
+    "effect_offset": [
+      0,
+      0
+    ],
+    "loop": false,
+    "giant_anim": 0,
+    "promise_time": 0
+  }
+]

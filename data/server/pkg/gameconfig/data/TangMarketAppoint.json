@@ -1,0 +1,266 @@
+[
+  {
+    "tid": 9011,
+    "market": 901,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9012,
+    "market": 901,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        901
+      ]
+    ]
+  },
+  {
+    "tid": 9013,
+    "market": 901,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        901
+      ]
+    ]
+  },
+  {
+    "tid": 9021,
+    "market": 902,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9022,
+    "market": 902,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        902
+      ]
+    ]
+  },
+  {
+    "tid": 9023,
+    "market": 902,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        902
+      ]
+    ]
+  },
+  {
+    "tid": 9031,
+    "market": 903,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9032,
+    "market": 903,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        903
+      ]
+    ]
+  },
+  {
+    "tid": 9033,
+    "market": 903,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        903
+      ]
+    ]
+  },
+  {
+    "tid": 9041,
+    "market": 904,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9042,
+    "market": 904,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        904
+      ]
+    ]
+  },
+  {
+    "tid": 9043,
+    "market": 904,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        904
+      ]
+    ]
+  },
+  {
+    "tid": 9051,
+    "market": 905,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9052,
+    "market": 905,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        905
+      ]
+    ]
+  },
+  {
+    "tid": 9053,
+    "market": 905,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        905
+      ]
+    ]
+  },
+  {
+    "tid": 9061,
+    "market": 906,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9062,
+    "market": 906,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        906
+      ]
+    ]
+  },
+  {
+    "tid": 9063,
+    "market": 906,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        906
+      ]
+    ]
+  },
+  {
+    "tid": 9071,
+    "market": 907,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9072,
+    "market": 907,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        907
+      ]
+    ]
+  },
+  {
+    "tid": 9073,
+    "market": 907,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        907
+      ]
+    ]
+  },
+  {
+    "tid": 9081,
+    "market": 908,
+    "main": true,
+    "unlock_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 9082,
+    "market": 908,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        300,
+        908
+      ]
+    ]
+  },
+  {
+    "tid": 9083,
+    "market": 908,
+    "main": false,
+    "unlock_con": [
+      202,
+      [
+        9999,
+        908
+      ]
+    ]
+  }
+]

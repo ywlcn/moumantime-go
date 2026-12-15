@@ -1,0 +1,1466 @@
+[
+  {
+    "tid": 1,
+    "quality": 3,
+    "star": 0,
+    "debris_count": 25
+  },
+  {
+    "tid": 2,
+    "quality": 3,
+    "star": 1,
+    "debris_count": 25
+  },
+  {
+    "tid": 3,
+    "quality": 3,
+    "star": 2,
+    "debris_count": 25
+  },
+  {
+    "tid": 4,
+    "quality": 3,
+    "star": 3,
+    "debris_count": 25
+  },
+  {
+    "tid": 5,
+    "quality": 3,
+    "star": 4,
+    "debris_count": 50
+  },
+  {
+    "tid": 6,
+    "quality": 3,
+    "star": 5,
+    "debris_count": 50
+  },
+  {
+    "tid": 7,
+    "quality": 3,
+    "star": 6,
+    "debris_count": 50
+  },
+  {
+    "tid": 8,
+    "quality": 3,
+    "star": 7,
+    "debris_count": 100
+  },
+  {
+    "tid": 9,
+    "quality": 3,
+    "star": 8,
+    "debris_count": 100
+  },
+  {
+    "tid": 10,
+    "quality": 3,
+    "star": 9,
+    "debris_count": 100
+  },
+  {
+    "tid": 11,
+    "quality": 3,
+    "star": 10,
+    "debris_count": 100
+  },
+  {
+    "tid": 12,
+    "quality": 3,
+    "star": 11,
+    "debris_count": 100
+  },
+  {
+    "tid": 13,
+    "quality": 3,
+    "star": 12,
+    "debris_count": 100
+  },
+  {
+    "tid": 14,
+    "quality": 3,
+    "star": 13,
+    "debris_count": 100
+  },
+  {
+    "tid": 15,
+    "quality": 3,
+    "star": 14,
+    "debris_count": 100
+  },
+  {
+    "tid": 16,
+    "quality": 3,
+    "star": 15,
+    "debris_count": 100
+  },
+  {
+    "tid": 17,
+    "quality": 3,
+    "star": 16,
+    "debris_count": 200
+  },
+  {
+    "tid": 18,
+    "quality": 3,
+    "star": 17,
+    "debris_count": 200
+  },
+  {
+    "tid": 19,
+    "quality": 3,
+    "star": 18,
+    "debris_count": 200
+  },
+  {
+    "tid": 20,
+    "quality": 3,
+    "star": 19,
+    "debris_count": 200
+  },
+  {
+    "tid": 21,
+    "quality": 3,
+    "star": 20,
+    "debris_count": 200
+  },
+  {
+    "tid": 22,
+    "quality": 3,
+    "star": 21,
+    "debris_count": 200
+  },
+  {
+    "tid": 23,
+    "quality": 3,
+    "star": 22,
+    "debris_count": 300
+  },
+  {
+    "tid": 24,
+    "quality": 3,
+    "star": 23,
+    "debris_count": 300
+  },
+  {
+    "tid": 25,
+    "quality": 3,
+    "star": 24,
+    "debris_count": 300
+  },
+  {
+    "tid": 26,
+    "quality": 3,
+    "star": 25,
+    "debris_count": 300
+  },
+  {
+    "tid": 27,
+    "quality": 3,
+    "star": 26,
+    "debris_count": 300
+  },
+  {
+    "tid": 28,
+    "quality": 3,
+    "star": 27,
+    "debris_count": 300
+  },
+  {
+    "tid": 29,
+    "quality": 3,
+    "star": 28,
+    "debris_count": 400
+  },
+  {
+    "tid": 30,
+    "quality": 3,
+    "star": 29,
+    "debris_count": 400
+  },
+  {
+    "tid": 31,
+    "quality": 3,
+    "star": 30,
+    "debris_count": 400
+  },
+  {
+    "tid": 32,
+    "quality": 3,
+    "star": 31,
+    "debris_count": 400
+  },
+  {
+    "tid": 33,
+    "quality": 3,
+    "star": 32,
+    "debris_count": 400
+  },
+  {
+    "tid": 34,
+    "quality": 3,
+    "star": 33,
+    "debris_count": 400
+  },
+  {
+    "tid": 35,
+    "quality": 3,
+    "star": 34,
+    "debris_count": 500
+  },
+  {
+    "tid": 36,
+    "quality": 3,
+    "star": 35,
+    "debris_count": 500
+  },
+  {
+    "tid": 37,
+    "quality": 3,
+    "star": 36,
+    "debris_count": 500
+  },
+  {
+    "tid": 38,
+    "quality": 3,
+    "star": 37,
+    "debris_count": 500
+  },
+  {
+    "tid": 39,
+    "quality": 3,
+    "star": 38,
+    "debris_count": 500
+  },
+  {
+    "tid": 40,
+    "quality": 3,
+    "star": 39,
+    "debris_count": 600
+  },
+  {
+    "tid": 41,
+    "quality": 3,
+    "star": 40,
+    "debris_count": 600
+  },
+  {
+    "tid": 42,
+    "quality": 3,
+    "star": 41,
+    "debris_count": 600
+  },
+  {
+    "tid": 43,
+    "quality": 3,
+    "star": 42,
+    "debris_count": 600
+  },
+  {
+    "tid": 44,
+    "quality": 3,
+    "star": 43,
+    "debris_count": 600
+  },
+  {
+    "tid": 45,
+    "quality": 3,
+    "star": 44,
+    "debris_count": 700
+  },
+  {
+    "tid": 46,
+    "quality": 3,
+    "star": 45,
+    "debris_count": 700
+  },
+  {
+    "tid": 47,
+    "quality": 3,
+    "star": 46,
+    "debris_count": 700
+  },
+  {
+    "tid": 48,
+    "quality": 3,
+    "star": 47,
+    "debris_count": 700
+  },
+  {
+    "tid": 49,
+    "quality": 3,
+    "star": 48,
+    "debris_count": 800
+  },
+  {
+    "tid": 50,
+    "quality": 3,
+    "star": 49,
+    "debris_count": 800
+  },
+  {
+    "tid": 51,
+    "quality": 3,
+    "star": 50,
+    "debris_count": 800
+  },
+  {
+    "tid": 52,
+    "quality": 3,
+    "star": 51,
+    "debris_count": 800
+  },
+  {
+    "tid": 53,
+    "quality": 3,
+    "star": 52,
+    "debris_count": 800
+  },
+  {
+    "tid": 54,
+    "quality": 3,
+    "star": 53,
+    "debris_count": 900
+  },
+  {
+    "tid": 55,
+    "quality": 3,
+    "star": 54,
+    "debris_count": 900
+  },
+  {
+    "tid": 56,
+    "quality": 3,
+    "star": 55,
+    "debris_count": 900
+  },
+  {
+    "tid": 57,
+    "quality": 3,
+    "star": 56,
+    "debris_count": 900
+  },
+  {
+    "tid": 58,
+    "quality": 3,
+    "star": 57,
+    "debris_count": 1000
+  },
+  {
+    "tid": 59,
+    "quality": 3,
+    "star": 58,
+    "debris_count": 1000
+  },
+  {
+    "tid": 60,
+    "quality": 3,
+    "star": 59,
+    "debris_count": 1000
+  },
+  {
+    "tid": 61,
+    "quality": 3,
+    "star": 60,
+    "debris_count": 1000
+  },
+  {
+    "tid": 62,
+    "quality": 4,
+    "star": 0,
+    "debris_count": 25
+  },
+  {
+    "tid": 63,
+    "quality": 4,
+    "star": 1,
+    "debris_count": 25
+  },
+  {
+    "tid": 64,
+    "quality": 4,
+    "star": 2,
+    "debris_count": 25
+  },
+  {
+    "tid": 65,
+    "quality": 4,
+    "star": 3,
+    "debris_count": 25
+  },
+  {
+    "tid": 66,
+    "quality": 4,
+    "star": 4,
+    "debris_count": 50
+  },
+  {
+    "tid": 67,
+    "quality": 4,
+    "star": 5,
+    "debris_count": 50
+  },
+  {
+    "tid": 68,
+    "quality": 4,
+    "star": 6,
+    "debris_count": 50
+  },
+  {
+    "tid": 69,
+    "quality": 4,
+    "star": 7,
+    "debris_count": 100
+  },
+  {
+    "tid": 70,
+    "quality": 4,
+    "star": 8,
+    "debris_count": 100
+  },
+  {
+    "tid": 71,
+    "quality": 4,
+    "star": 9,
+    "debris_count": 100
+  },
+  {
+    "tid": 72,
+    "quality": 4,
+    "star": 10,
+    "debris_count": 100
+  },
+  {
+    "tid": 73,
+    "quality": 4,
+    "star": 11,
+    "debris_count": 100
+  },
+  {
+    "tid": 74,
+    "quality": 4,
+    "star": 12,
+    "debris_count": 100
+  },
+  {
+    "tid": 75,
+    "quality": 4,
+    "star": 13,
+    "debris_count": 100
+  },
+  {
+    "tid": 76,
+    "quality": 4,
+    "star": 14,
+    "debris_count": 100
+  },
+  {
+    "tid": 77,
+    "quality": 4,
+    "star": 15,
+    "debris_count": 100
+  },
+  {
+    "tid": 78,
+    "quality": 4,
+    "star": 16,
+    "debris_count": 200
+  },
+  {
+    "tid": 79,
+    "quality": 4,
+    "star": 17,
+    "debris_count": 200
+  },
+  {
+    "tid": 80,
+    "quality": 4,
+    "star": 18,
+    "debris_count": 200
+  },
+  {
+    "tid": 81,
+    "quality": 4,
+    "star": 19,
+    "debris_count": 200
+  },
+  {
+    "tid": 82,
+    "quality": 4,
+    "star": 20,
+    "debris_count": 200
+  },
+  {
+    "tid": 83,
+    "quality": 4,
+    "star": 21,
+    "debris_count": 200
+  },
+  {
+    "tid": 84,
+    "quality": 4,
+    "star": 22,
+    "debris_count": 300
+  },
+  {
+    "tid": 85,
+    "quality": 4,
+    "star": 23,
+    "debris_count": 300
+  },
+  {
+    "tid": 86,
+    "quality": 4,
+    "star": 24,
+    "debris_count": 300
+  },
+  {
+    "tid": 87,
+    "quality": 4,
+    "star": 25,
+    "debris_count": 300
+  },
+  {
+    "tid": 88,
+    "quality": 4,
+    "star": 26,
+    "debris_count": 300
+  },
+  {
+    "tid": 89,
+    "quality": 4,
+    "star": 27,
+    "debris_count": 300
+  },
+  {
+    "tid": 90,
+    "quality": 4,
+    "star": 28,
+    "debris_count": 400
+  },
+  {
+    "tid": 91,
+    "quality": 4,
+    "star": 29,
+    "debris_count": 400
+  },
+  {
+    "tid": 92,
+    "quality": 4,
+    "star": 30,
+    "debris_count": 400
+  },
+  {
+    "tid": 93,
+    "quality": 4,
+    "star": 31,
+    "debris_count": 400
+  },
+  {
+    "tid": 94,
+    "quality": 4,
+    "star": 32,
+    "debris_count": 400
+  },
+  {
+    "tid": 95,
+    "quality": 4,
+    "star": 33,
+    "debris_count": 400
+  },
+  {
+    "tid": 96,
+    "quality": 4,
+    "star": 34,
+    "debris_count": 500
+  },
+  {
+    "tid": 97,
+    "quality": 4,
+    "star": 35,
+    "debris_count": 500
+  },
+  {
+    "tid": 98,
+    "quality": 4,
+    "star": 36,
+    "debris_count": 500
+  },
+  {
+    "tid": 99,
+    "quality": 4,
+    "star": 37,
+    "debris_count": 500
+  },
+  {
+    "tid": 100,
+    "quality": 4,
+    "star": 38,
+    "debris_count": 500
+  },
+  {
+    "tid": 101,
+    "quality": 4,
+    "star": 39,
+    "debris_count": 600
+  },
+  {
+    "tid": 102,
+    "quality": 4,
+    "star": 40,
+    "debris_count": 600
+  },
+  {
+    "tid": 103,
+    "quality": 4,
+    "star": 41,
+    "debris_count": 600
+  },
+  {
+    "tid": 104,
+    "quality": 4,
+    "star": 42,
+    "debris_count": 600
+  },
+  {
+    "tid": 105,
+    "quality": 4,
+    "star": 43,
+    "debris_count": 600
+  },
+  {
+    "tid": 106,
+    "quality": 4,
+    "star": 44,
+    "debris_count": 700
+  },
+  {
+    "tid": 107,
+    "quality": 4,
+    "star": 45,
+    "debris_count": 700
+  },
+  {
+    "tid": 108,
+    "quality": 4,
+    "star": 46,
+    "debris_count": 700
+  },
+  {
+    "tid": 109,
+    "quality": 4,
+    "star": 47,
+    "debris_count": 700
+  },
+  {
+    "tid": 110,
+    "quality": 4,
+    "star": 48,
+    "debris_count": 800
+  },
+  {
+    "tid": 111,
+    "quality": 4,
+    "star": 49,
+    "debris_count": 800
+  },
+  {
+    "tid": 112,
+    "quality": 4,
+    "star": 50,
+    "debris_count": 800
+  },
+  {
+    "tid": 113,
+    "quality": 4,
+    "star": 51,
+    "debris_count": 800
+  },
+  {
+    "tid": 114,
+    "quality": 4,
+    "star": 52,
+    "debris_count": 800
+  },
+  {
+    "tid": 115,
+    "quality": 4,
+    "star": 53,
+    "debris_count": 900
+  },
+  {
+    "tid": 116,
+    "quality": 4,
+    "star": 54,
+    "debris_count": 900
+  },
+  {
+    "tid": 117,
+    "quality": 4,
+    "star": 55,
+    "debris_count": 900
+  },
+  {
+    "tid": 118,
+    "quality": 4,
+    "star": 56,
+    "debris_count": 900
+  },
+  {
+    "tid": 119,
+    "quality": 4,
+    "star": 57,
+    "debris_count": 1000
+  },
+  {
+    "tid": 120,
+    "quality": 4,
+    "star": 58,
+    "debris_count": 1000
+  },
+  {
+    "tid": 121,
+    "quality": 4,
+    "star": 59,
+    "debris_count": 1000
+  },
+  {
+    "tid": 122,
+    "quality": 4,
+    "star": 60,
+    "debris_count": 1000
+  },
+  {
+    "tid": 123,
+    "quality": 5,
+    "star": 0,
+    "debris_count": 25
+  },
+  {
+    "tid": 124,
+    "quality": 5,
+    "star": 1,
+    "debris_count": 25
+  },
+  {
+    "tid": 125,
+    "quality": 5,
+    "star": 2,
+    "debris_count": 25
+  },
+  {
+    "tid": 126,
+    "quality": 5,
+    "star": 3,
+    "debris_count": 25
+  },
+  {
+    "tid": 127,
+    "quality": 5,
+    "star": 4,
+    "debris_count": 50
+  },
+  {
+    "tid": 128,
+    "quality": 5,
+    "star": 5,
+    "debris_count": 50
+  },
+  {
+    "tid": 129,
+    "quality": 5,
+    "star": 6,
+    "debris_count": 50
+  },
+  {
+    "tid": 130,
+    "quality": 5,
+    "star": 7,
+    "debris_count": 100
+  },
+  {
+    "tid": 131,
+    "quality": 5,
+    "star": 8,
+    "debris_count": 100
+  },
+  {
+    "tid": 132,
+    "quality": 5,
+    "star": 9,
+    "debris_count": 100
+  },
+  {
+    "tid": 133,
+    "quality": 5,
+    "star": 10,
+    "debris_count": 100
+  },
+  {
+    "tid": 134,
+    "quality": 5,
+    "star": 11,
+    "debris_count": 100
+  },
+  {
+    "tid": 135,
+    "quality": 5,
+    "star": 12,
+    "debris_count": 100
+  },
+  {
+    "tid": 136,
+    "quality": 5,
+    "star": 13,
+    "debris_count": 100
+  },
+  {
+    "tid": 137,
+    "quality": 5,
+    "star": 14,
+    "debris_count": 100
+  },
+  {
+    "tid": 138,
+    "quality": 5,
+    "star": 15,
+    "debris_count": 100
+  },
+  {
+    "tid": 139,
+    "quality": 5,
+    "star": 16,
+    "debris_count": 200
+  },
+  {
+    "tid": 140,
+    "quality": 5,
+    "star": 17,
+    "debris_count": 200
+  },
+  {
+    "tid": 141,
+    "quality": 5,
+    "star": 18,
+    "debris_count": 200
+  },
+  {
+    "tid": 142,
+    "quality": 5,
+    "star": 19,
+    "debris_count": 200
+  },
+  {
+    "tid": 143,
+    "quality": 5,
+    "star": 20,
+    "debris_count": 200
+  },
+  {
+    "tid": 144,
+    "quality": 5,
+    "star": 21,
+    "debris_count": 200
+  },
+  {
+    "tid": 145,
+    "quality": 5,
+    "star": 22,
+    "debris_count": 300
+  },
+  {
+    "tid": 146,
+    "quality": 5,
+    "star": 23,
+    "debris_count": 300
+  },
+  {
+    "tid": 147,
+    "quality": 5,
+    "star": 24,
+    "debris_count": 300
+  },
+  {
+    "tid": 148,
+    "quality": 5,
+    "star": 25,
+    "debris_count": 300
+  },
+  {
+    "tid": 149,
+    "quality": 5,
+    "star": 26,
+    "debris_count": 300
+  },
+  {
+    "tid": 150,
+    "quality": 5,
+    "star": 27,
+    "debris_count": 300
+  },
+  {
+    "tid": 151,
+    "quality": 5,
+    "star": 28,
+    "debris_count": 400
+  },
+  {
+    "tid": 152,
+    "quality": 5,
+    "star": 29,
+    "debris_count": 400
+  },
+  {
+    "tid": 153,
+    "quality": 5,
+    "star": 30,
+    "debris_count": 400
+  },
+  {
+    "tid": 154,
+    "quality": 5,
+    "star": 31,
+    "debris_count": 400
+  },
+  {
+    "tid": 155,
+    "quality": 5,
+    "star": 32,
+    "debris_count": 400
+  },
+  {
+    "tid": 156,
+    "quality": 5,
+    "star": 33,
+    "debris_count": 400
+  },
+  {
+    "tid": 157,
+    "quality": 5,
+    "star": 34,
+    "debris_count": 500
+  },
+  {
+    "tid": 158,
+    "quality": 5,
+    "star": 35,
+    "debris_count": 500
+  },
+  {
+    "tid": 159,
+    "quality": 5,
+    "star": 36,
+    "debris_count": 500
+  },
+  {
+    "tid": 160,
+    "quality": 5,
+    "star": 37,
+    "debris_count": 500
+  },
+  {
+    "tid": 161,
+    "quality": 5,
+    "star": 38,
+    "debris_count": 500
+  },
+  {
+    "tid": 162,
+    "quality": 5,
+    "star": 39,
+    "debris_count": 600
+  },
+  {
+    "tid": 163,
+    "quality": 5,
+    "star": 40,
+    "debris_count": 600
+  },
+  {
+    "tid": 164,
+    "quality": 5,
+    "star": 41,
+    "debris_count": 600
+  },
+  {
+    "tid": 165,
+    "quality": 5,
+    "star": 42,
+    "debris_count": 600
+  },
+  {
+    "tid": 166,
+    "quality": 5,
+    "star": 43,
+    "debris_count": 600
+  },
+  {
+    "tid": 167,
+    "quality": 5,
+    "star": 44,
+    "debris_count": 700
+  },
+  {
+    "tid": 168,
+    "quality": 5,
+    "star": 45,
+    "debris_count": 700
+  },
+  {
+    "tid": 169,
+    "quality": 5,
+    "star": 46,
+    "debris_count": 700
+  },
+  {
+    "tid": 170,
+    "quality": 5,
+    "star": 47,
+    "debris_count": 700
+  },
+  {
+    "tid": 171,
+    "quality": 5,
+    "star": 48,
+    "debris_count": 800
+  },
+  {
+    "tid": 172,
+    "quality": 5,
+    "star": 49,
+    "debris_count": 800
+  },
+  {
+    "tid": 173,
+    "quality": 5,
+    "star": 50,
+    "debris_count": 800
+  },
+  {
+    "tid": 174,
+    "quality": 5,
+    "star": 51,
+    "debris_count": 800
+  },
+  {
+    "tid": 175,
+    "quality": 5,
+    "star": 52,
+    "debris_count": 800
+  },
+  {
+    "tid": 176,
+    "quality": 5,
+    "star": 53,
+    "debris_count": 900
+  },
+  {
+    "tid": 177,
+    "quality": 5,
+    "star": 54,
+    "debris_count": 900
+  },
+  {
+    "tid": 178,
+    "quality": 5,
+    "star": 55,
+    "debris_count": 900
+  },
+  {
+    "tid": 179,
+    "quality": 5,
+    "star": 56,
+    "debris_count": 900
+  },
+  {
+    "tid": 180,
+    "quality": 5,
+    "star": 57,
+    "debris_count": 1000
+  },
+  {
+    "tid": 181,
+    "quality": 5,
+    "star": 58,
+    "debris_count": 1000
+  },
+  {
+    "tid": 182,
+    "quality": 5,
+    "star": 59,
+    "debris_count": 1000
+  },
+  {
+    "tid": 183,
+    "quality": 5,
+    "star": 60,
+    "debris_count": 1000
+  },
+  {
+    "tid": 184,
+    "quality": 6,
+    "star": 0,
+    "debris_count": 25
+  },
+  {
+    "tid": 185,
+    "quality": 6,
+    "star": 1,
+    "debris_count": 25
+  },
+  {
+    "tid": 186,
+    "quality": 6,
+    "star": 2,
+    "debris_count": 25
+  },
+  {
+    "tid": 187,
+    "quality": 6,
+    "star": 3,
+    "debris_count": 25
+  },
+  {
+    "tid": 188,
+    "quality": 6,
+    "star": 4,
+    "debris_count": 50
+  },
+  {
+    "tid": 189,
+    "quality": 6,
+    "star": 5,
+    "debris_count": 50
+  },
+  {
+    "tid": 190,
+    "quality": 6,
+    "star": 6,
+    "debris_count": 50
+  },
+  {
+    "tid": 191,
+    "quality": 6,
+    "star": 7,
+    "debris_count": 100
+  },
+  {
+    "tid": 192,
+    "quality": 6,
+    "star": 8,
+    "debris_count": 100
+  },
+  {
+    "tid": 193,
+    "quality": 6,
+    "star": 9,
+    "debris_count": 100
+  },
+  {
+    "tid": 194,
+    "quality": 6,
+    "star": 10,
+    "debris_count": 100
+  },
+  {
+    "tid": 195,
+    "quality": 6,
+    "star": 11,
+    "debris_count": 100
+  },
+  {
+    "tid": 196,
+    "quality": 6,
+    "star": 12,
+    "debris_count": 100
+  },
+  {
+    "tid": 197,
+    "quality": 6,
+    "star": 13,
+    "debris_count": 100
+  },
+  {
+    "tid": 198,
+    "quality": 6,
+    "star": 14,
+    "debris_count": 100
+  },
+  {
+    "tid": 199,
+    "quality": 6,
+    "star": 15,
+    "debris_count": 100
+  },
+  {
+    "tid": 200,
+    "quality": 6,
+    "star": 16,
+    "debris_count": 200
+  },
+  {
+    "tid": 201,
+    "quality": 6,
+    "star": 17,
+    "debris_count": 200
+  },
+  {
+    "tid": 202,
+    "quality": 6,
+    "star": 18,
+    "debris_count": 200
+  },
+  {
+    "tid": 203,
+    "quality": 6,
+    "star": 19,
+    "debris_count": 200
+  },
+  {
+    "tid": 204,
+    "quality": 6,
+    "star": 20,
+    "debris_count": 200
+  },
+  {
+    "tid": 205,
+    "quality": 6,
+    "star": 21,
+    "debris_count": 200
+  },
+  {
+    "tid": 206,
+    "quality": 6,
+    "star": 22,
+    "debris_count": 300
+  },
+  {
+    "tid": 207,
+    "quality": 6,
+    "star": 23,
+    "debris_count": 300
+  },
+  {
+    "tid": 208,
+    "quality": 6,
+    "star": 24,
+    "debris_count": 300
+  },
+  {
+    "tid": 209,
+    "quality": 6,
+    "star": 25,
+    "debris_count": 300
+  },
+  {
+    "tid": 210,
+    "quality": 6,
+    "star": 26,
+    "debris_count": 300
+  },
+  {
+    "tid": 211,
+    "quality": 6,
+    "star": 27,
+    "debris_count": 300
+  },
+  {
+    "tid": 212,
+    "quality": 6,
+    "star": 28,
+    "debris_count": 400
+  },
+  {
+    "tid": 213,
+    "quality": 6,
+    "star": 29,
+    "debris_count": 400
+  },
+  {
+    "tid": 214,
+    "quality": 6,
+    "star": 30,
+    "debris_count": 400
+  },
+  {
+    "tid": 215,
+    "quality": 6,
+    "star": 31,
+    "debris_count": 400
+  },
+  {
+    "tid": 216,
+    "quality": 6,
+    "star": 32,
+    "debris_count": 400
+  },
+  {
+    "tid": 217,
+    "quality": 6,
+    "star": 33,
+    "debris_count": 400
+  },
+  {
+    "tid": 218,
+    "quality": 6,
+    "star": 34,
+    "debris_count": 500
+  },
+  {
+    "tid": 219,
+    "quality": 6,
+    "star": 35,
+    "debris_count": 500
+  },
+  {
+    "tid": 220,
+    "quality": 6,
+    "star": 36,
+    "debris_count": 500
+  },
+  {
+    "tid": 221,
+    "quality": 6,
+    "star": 37,
+    "debris_count": 500
+  },
+  {
+    "tid": 222,
+    "quality": 6,
+    "star": 38,
+    "debris_count": 500
+  },
+  {
+    "tid": 223,
+    "quality": 6,
+    "star": 39,
+    "debris_count": 600
+  },
+  {
+    "tid": 224,
+    "quality": 6,
+    "star": 40,
+    "debris_count": 600
+  },
+  {
+    "tid": 225,
+    "quality": 6,
+    "star": 41,
+    "debris_count": 600
+  },
+  {
+    "tid": 226,
+    "quality": 6,
+    "star": 42,
+    "debris_count": 600
+  },
+  {
+    "tid": 227,
+    "quality": 6,
+    "star": 43,
+    "debris_count": 600
+  },
+  {
+    "tid": 228,
+    "quality": 6,
+    "star": 44,
+    "debris_count": 700
+  },
+  {
+    "tid": 229,
+    "quality": 6,
+    "star": 45,
+    "debris_count": 700
+  },
+  {
+    "tid": 230,
+    "quality": 6,
+    "star": 46,
+    "debris_count": 700
+  },
+  {
+    "tid": 231,
+    "quality": 6,
+    "star": 47,
+    "debris_count": 700
+  },
+  {
+    "tid": 232,
+    "quality": 6,
+    "star": 48,
+    "debris_count": 800
+  },
+  {
+    "tid": 233,
+    "quality": 6,
+    "star": 49,
+    "debris_count": 800
+  },
+  {
+    "tid": 234,
+    "quality": 6,
+    "star": 50,
+    "debris_count": 800
+  },
+  {
+    "tid": 235,
+    "quality": 6,
+    "star": 51,
+    "debris_count": 800
+  },
+  {
+    "tid": 236,
+    "quality": 6,
+    "star": 52,
+    "debris_count": 800
+  },
+  {
+    "tid": 237,
+    "quality": 6,
+    "star": 53,
+    "debris_count": 900
+  },
+  {
+    "tid": 238,
+    "quality": 6,
+    "star": 54,
+    "debris_count": 900
+  },
+  {
+    "tid": 239,
+    "quality": 6,
+    "star": 55,
+    "debris_count": 900
+  },
+  {
+    "tid": 240,
+    "quality": 6,
+    "star": 56,
+    "debris_count": 900
+  },
+  {
+    "tid": 241,
+    "quality": 6,
+    "star": 57,
+    "debris_count": 1000
+  },
+  {
+    "tid": 242,
+    "quality": 6,
+    "star": 58,
+    "debris_count": 1000
+  },
+  {
+    "tid": 243,
+    "quality": 6,
+    "star": 59,
+    "debris_count": 1000
+  },
+  {
+    "tid": 244,
+    "quality": 6,
+    "star": 60,
+    "debris_count": 1000
+  }
+]

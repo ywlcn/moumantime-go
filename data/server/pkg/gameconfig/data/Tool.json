@@ -1,0 +1,1575 @@
+[
+  {
+    "tid": 10101,
+    "show_name": "33788",
+    "build": 401,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 403,
+    "lv": 20,
+    "skills": [
+      290001
+    ],
+    "power": 2400
+  },
+  {
+    "tid": 10102,
+    "show_name": "32828",
+    "build": 401,
+    "pre_tool": 10101,
+    "quality": 5,
+    "tech": 506,
+    "lv": 50,
+    "skills": [
+      290002
+    ],
+    "power": 7200
+  },
+  {
+    "tid": 10103,
+    "show_name": "34318",
+    "build": 401,
+    "pre_tool": 10102,
+    "quality": 6,
+    "tech": 643,
+    "lv": 130,
+    "skills": [
+      290004
+    ],
+    "power": 25000
+  },
+  {
+    "tid": 10104,
+    "show_name": "17400",
+    "build": 401,
+    "pre_tool": 10103,
+    "quality": 7,
+    "tech": 772,
+    "lv": 230,
+    "skills": [
+      290004
+    ],
+    "power": 61000
+  },
+  {
+    "tid": 10105,
+    "show_name": "34869",
+    "build": 401,
+    "pre_tool": 10104,
+    "quality": 8,
+    "tech": 846,
+    "lv": 320,
+    "skills": [
+      290002
+    ],
+    "power": 99000
+  },
+  {
+    "tid": 10106,
+    "show_name": "35047",
+    "build": 401,
+    "pre_tool": 10105,
+    "quality": 9,
+    "tech": 903,
+    "lv": 400,
+    "skills": [
+      290002
+    ],
+    "power": 140000
+  },
+  {
+    "tid": 10107,
+    "show_name": "35533",
+    "build": 401,
+    "pre_tool": 10106,
+    "quality": 10,
+    "tech": 1140,
+    "lv": 740,
+    "skills": [
+      290002
+    ],
+    "power": 360000
+  },
+  {
+    "tid": 10108,
+    "show_name": "35918",
+    "build": 401,
+    "pre_tool": 10107,
+    "quality": 11,
+    "tech": 1340,
+    "lv": 1060,
+    "skills": [
+      290002
+    ],
+    "power": 630000
+  },
+  {
+    "tid": 10109,
+    "show_name": "36352",
+    "build": 401,
+    "pre_tool": 10108,
+    "quality": 12,
+    "tech": 1549,
+    "lv": 1470,
+    "skills": [
+      290002
+    ],
+    "power": 1000000
+  },
+  {
+    "tid": 10110,
+    "show_name": "37169",
+    "build": 401,
+    "pre_tool": 10109,
+    "quality": 13,
+    "tech": 1710,
+    "lv": 1785,
+    "skills": [
+      290002
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10111,
+    "show_name": "37170",
+    "build": 401,
+    "pre_tool": 10110,
+    "quality": 14,
+    "tech": 1712,
+    "lv": 1794,
+    "skills": [
+      290002
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10201,
+    "show_name": "6887",
+    "build": 402,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 402,
+    "lv": 30,
+    "skills": [
+      290005
+    ],
+    "power": 2400
+  },
+  {
+    "tid": 10202,
+    "show_name": "33949",
+    "build": 402,
+    "pre_tool": 10201,
+    "quality": 5,
+    "tech": 504,
+    "lv": 60,
+    "skills": [
+      290006
+    ],
+    "power": 7000
+  },
+  {
+    "tid": 10203,
+    "show_name": "34171",
+    "build": 402,
+    "pre_tool": 10202,
+    "quality": 6,
+    "tech": 602,
+    "lv": 100,
+    "skills": [
+      290008
+    ],
+    "power": 16000
+  },
+  {
+    "tid": 10204,
+    "show_name": "34662",
+    "build": 402,
+    "pre_tool": 10203,
+    "quality": 7,
+    "tech": 764,
+    "lv": 230,
+    "skills": [
+      290006
+    ],
+    "power": 58000
+  },
+  {
+    "tid": 10205,
+    "show_name": "34734",
+    "build": 402,
+    "pre_tool": 10204,
+    "quality": 8,
+    "tech": 803,
+    "lv": 250,
+    "skills": [
+      290006
+    ],
+    "power": 68000
+  },
+  {
+    "tid": 10206,
+    "show_name": "35165",
+    "build": 402,
+    "pre_tool": 10205,
+    "quality": 9,
+    "tech": 937,
+    "lv": 480,
+    "skills": [
+      290006
+    ],
+    "power": 180000
+  },
+  {
+    "tid": 10207,
+    "show_name": "35681",
+    "build": 402,
+    "pre_tool": 10206,
+    "quality": 10,
+    "tech": 1181,
+    "lv": 860,
+    "skills": [
+      290007
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 10208,
+    "show_name": "36090",
+    "build": 402,
+    "pre_tool": 10207,
+    "quality": 11,
+    "tech": 1388,
+    "lv": 1210,
+    "skills": [
+      290007
+    ],
+    "power": 760000
+  },
+  {
+    "tid": 10209,
+    "show_name": "36348",
+    "build": 402,
+    "pre_tool": 10208,
+    "quality": 12,
+    "tech": 1548,
+    "lv": 1470,
+    "skills": [
+      290006
+    ],
+    "power": 1000000
+  },
+  {
+    "tid": 10210,
+    "show_name": "36653",
+    "build": 402,
+    "pre_tool": 10209,
+    "quality": 13,
+    "tech": 1704,
+    "lv": 1763,
+    "skills": [
+      290006
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10211,
+    "show_name": "37171",
+    "build": 402,
+    "pre_tool": 10210,
+    "quality": 14,
+    "tech": 1708,
+    "lv": 1781,
+    "skills": [
+      290006
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10301,
+    "show_name": "33792",
+    "build": 403,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 404,
+    "lv": 20,
+    "skills": [
+      290009
+    ],
+    "power": 2600
+  },
+  {
+    "tid": 10302,
+    "show_name": "33995",
+    "build": 403,
+    "pre_tool": 10301,
+    "quality": 5,
+    "tech": 517,
+    "lv": 60,
+    "skills": [
+      290010
+    ],
+    "power": 9100
+  },
+  {
+    "tid": 10303,
+    "show_name": "34303",
+    "build": 403,
+    "pre_tool": 10302,
+    "quality": 6,
+    "tech": 639,
+    "lv": 120,
+    "skills": [
+      290012
+    ],
+    "power": 24000
+  },
+  {
+    "tid": 10304,
+    "show_name": "34578",
+    "build": 403,
+    "pre_tool": 10303,
+    "quality": 7,
+    "tech": 739,
+    "lv": 190,
+    "skills": [
+      290012
+    ],
+    "power": 48000
+  },
+  {
+    "tid": 10305,
+    "show_name": "34738",
+    "build": 403,
+    "pre_tool": 10304,
+    "quality": 8,
+    "tech": 804,
+    "lv": 250,
+    "skills": [
+      290010
+    ],
+    "power": 69000
+  },
+  {
+    "tid": 10306,
+    "show_name": "35169",
+    "build": 403,
+    "pre_tool": 10305,
+    "quality": 9,
+    "tech": 938,
+    "lv": 480,
+    "skills": [
+      290010
+    ],
+    "power": 180000
+  },
+  {
+    "tid": 10307,
+    "show_name": "35543",
+    "build": 403,
+    "pre_tool": 10306,
+    "quality": 10,
+    "tech": 1143,
+    "lv": 740,
+    "skills": [
+      290010
+    ],
+    "power": 370000
+  },
+  {
+    "tid": 10308,
+    "show_name": "35928",
+    "build": 403,
+    "pre_tool": 10307,
+    "quality": 11,
+    "tech": 1343,
+    "lv": 1060,
+    "skills": [
+      290010
+    ],
+    "power": 630000
+  },
+  {
+    "tid": 10309,
+    "show_name": "36205",
+    "build": 403,
+    "pre_tool": 10308,
+    "quality": 12,
+    "tech": 1506,
+    "lv": 1310,
+    "skills": [
+      290010
+    ],
+    "power": 880000
+  },
+  {
+    "tid": 10310,
+    "show_name": "37172",
+    "build": 403,
+    "pre_tool": 10309,
+    "quality": 13,
+    "tech": 1719,
+    "lv": 1820,
+    "skills": [
+      290010
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10311,
+    "show_name": "37173",
+    "build": 403,
+    "pre_tool": 10310,
+    "quality": 14,
+    "tech": 1730,
+    "lv": 1867,
+    "skills": [
+      290010
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10401,
+    "show_name": "33796",
+    "build": 404,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 405,
+    "lv": 20,
+    "skills": [
+      290013
+    ],
+    "power": 2700
+  },
+  {
+    "tid": 10402,
+    "show_name": "34024",
+    "build": 404,
+    "pre_tool": 10401,
+    "quality": 5,
+    "tech": 525,
+    "lv": 60,
+    "skills": [
+      290014
+    ],
+    "power": 10000
+  },
+  {
+    "tid": 10403,
+    "show_name": "34350",
+    "build": 404,
+    "pre_tool": 10402,
+    "quality": 6,
+    "tech": 653,
+    "lv": 130,
+    "skills": [
+      290016
+    ],
+    "power": 27000
+  },
+  {
+    "tid": 10404,
+    "show_name": "34553",
+    "build": 404,
+    "pre_tool": 10403,
+    "quality": 7,
+    "tech": 732,
+    "lv": 180,
+    "skills": [
+      290015
+    ],
+    "power": 45000
+  },
+  {
+    "tid": 10405,
+    "show_name": "34742",
+    "build": 404,
+    "pre_tool": 10404,
+    "quality": 8,
+    "tech": 805,
+    "lv": 250,
+    "skills": [
+      290014
+    ],
+    "power": 69000
+  },
+  {
+    "tid": 10406,
+    "show_name": "35176",
+    "build": 404,
+    "pre_tool": 10405,
+    "quality": 9,
+    "tech": 940,
+    "lv": 480,
+    "skills": [
+      290014
+    ],
+    "power": 190000
+  },
+  {
+    "tid": 10407,
+    "show_name": "35692",
+    "build": 404,
+    "pre_tool": 10406,
+    "quality": 10,
+    "tech": 1184,
+    "lv": 850,
+    "skills": [
+      290015
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 10408,
+    "show_name": "35935",
+    "build": 404,
+    "pre_tool": 10407,
+    "quality": 11,
+    "tech": 1345,
+    "lv": 1070,
+    "skills": [
+      290014
+    ],
+    "power": 640000
+  },
+  {
+    "tid": 10409,
+    "show_name": "36230",
+    "build": 404,
+    "pre_tool": 10408,
+    "quality": 12,
+    "tech": 1513,
+    "lv": 1340,
+    "skills": [
+      290014
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 10410,
+    "show_name": "37174",
+    "build": 404,
+    "pre_tool": 10409,
+    "quality": 13,
+    "tech": 1733,
+    "lv": 1876,
+    "skills": [
+      290014
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10411,
+    "show_name": "37175",
+    "build": 404,
+    "pre_tool": 10410,
+    "quality": 14,
+    "tech": 1738,
+    "lv": 1897,
+    "skills": [
+      290014
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10501,
+    "show_name": "33844",
+    "build": 405,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 418,
+    "lv": 10,
+    "skills": [
+      290017
+    ],
+    "power": 4000
+  },
+  {
+    "tid": 10502,
+    "show_name": "34099",
+    "build": 405,
+    "pre_tool": 10501,
+    "quality": 5,
+    "tech": 546,
+    "lv": 60,
+    "skills": [
+      290018
+    ],
+    "power": 13000
+  },
+  {
+    "tid": 10503,
+    "show_name": "9272",
+    "build": 405,
+    "pre_tool": 10502,
+    "quality": 6,
+    "tech": 623,
+    "lv": 90,
+    "skills": [
+      290020
+    ],
+    "power": 21000
+  },
+  {
+    "tid": 10504,
+    "show_name": "34671",
+    "build": 405,
+    "pre_tool": 10503,
+    "quality": 7,
+    "tech": 767,
+    "lv": 210,
+    "skills": [
+      290018
+    ],
+    "power": 59000
+  },
+  {
+    "tid": 10505,
+    "show_name": "34911",
+    "build": 405,
+    "pre_tool": 10504,
+    "quality": 8,
+    "tech": 858,
+    "lv": 320,
+    "skills": [
+      290018
+    ],
+    "power": 110000
+  },
+  {
+    "tid": 10506,
+    "show_name": "35214",
+    "build": 405,
+    "pre_tool": 10505,
+    "quality": 9,
+    "tech": 951,
+    "lv": 490,
+    "skills": [
+      290018
+    ],
+    "power": 200000
+  },
+  {
+    "tid": 10507,
+    "show_name": "35591",
+    "build": 405,
+    "pre_tool": 10506,
+    "quality": 10,
+    "tech": 1156,
+    "lv": 770,
+    "skills": [
+      290018
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 10508,
+    "show_name": "36106",
+    "build": 405,
+    "pre_tool": 10507,
+    "quality": 11,
+    "tech": 1393,
+    "lv": 1200,
+    "skills": [
+      290019
+    ],
+    "power": 780000
+  },
+  {
+    "tid": 10509,
+    "show_name": "36505",
+    "build": 405,
+    "pre_tool": 10508,
+    "quality": 12,
+    "tech": 1591,
+    "lv": 1590,
+    "skills": [
+      290019
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 10510,
+    "show_name": "37176",
+    "build": 405,
+    "pre_tool": 10509,
+    "quality": 13,
+    "tech": 1750,
+    "lv": 1934,
+    "skills": [
+      290019
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10511,
+    "show_name": "37177",
+    "build": 405,
+    "pre_tool": 10510,
+    "quality": 14,
+    "tech": 1755,
+    "lv": 1955,
+    "skills": [
+      290019
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10601,
+    "show_name": "33804",
+    "build": 406,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 407,
+    "lv": 10,
+    "skills": [
+      290021
+    ],
+    "power": 3000
+  },
+  {
+    "tid": 10602,
+    "show_name": "34028",
+    "build": 406,
+    "pre_tool": 10601,
+    "quality": 5,
+    "tech": 526,
+    "lv": 60,
+    "skills": [
+      290022
+    ],
+    "power": 10000
+  },
+  {
+    "tid": 10603,
+    "show_name": "34235",
+    "build": 406,
+    "pre_tool": 10602,
+    "quality": 6,
+    "tech": 620,
+    "lv": 100,
+    "skills": [
+      290024
+    ],
+    "power": 20000
+  },
+  {
+    "tid": 10604,
+    "show_name": "34566",
+    "build": 406,
+    "pre_tool": 10603,
+    "quality": 7,
+    "tech": 736,
+    "lv": 180,
+    "skills": [
+      290022
+    ],
+    "power": 47000
+  },
+  {
+    "tid": 10605,
+    "show_name": "34990",
+    "build": 406,
+    "pre_tool": 10604,
+    "quality": 8,
+    "tech": 881,
+    "lv": 360,
+    "skills": [
+      290022
+    ],
+    "power": 130000
+  },
+  {
+    "tid": 10606,
+    "show_name": "35306",
+    "build": 406,
+    "pre_tool": 10605,
+    "quality": 9,
+    "tech": 978,
+    "lv": 550,
+    "skills": [
+      290023
+    ],
+    "power": 240000
+  },
+  {
+    "tid": 10607,
+    "show_name": "35554",
+    "build": 406,
+    "pre_tool": 10606,
+    "quality": 10,
+    "tech": 1146,
+    "lv": 740,
+    "skills": [
+      290022
+    ],
+    "power": 370000
+  },
+  {
+    "tid": 10608,
+    "show_name": "35939",
+    "build": 406,
+    "pre_tool": 10607,
+    "quality": 11,
+    "tech": 1346,
+    "lv": 1060,
+    "skills": [
+      290022
+    ],
+    "power": 640000
+  },
+  {
+    "tid": 10609,
+    "show_name": "36217",
+    "build": 406,
+    "pre_tool": 10608,
+    "quality": 12,
+    "tech": 1509,
+    "lv": 1310,
+    "skills": [
+      290022
+    ],
+    "power": 890000
+  },
+  {
+    "tid": 10610,
+    "show_name": "37178",
+    "build": 406,
+    "pre_tool": 10609,
+    "quality": 13,
+    "tech": 1762,
+    "lv": 1991,
+    "skills": [
+      290022
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10611,
+    "show_name": "37179",
+    "build": 406,
+    "pre_tool": 10610,
+    "quality": 14,
+    "tech": 1768,
+    "lv": 2016,
+    "skills": [
+      290022
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10701,
+    "show_name": "53",
+    "build": 407,
+    "pre_tool": 0,
+    "quality": 4,
+    "tech": 420,
+    "lv": 10,
+    "skills": [
+      290025
+    ],
+    "power": 4100
+  },
+  {
+    "tid": 10702,
+    "show_name": "34072",
+    "build": 407,
+    "pre_tool": 10701,
+    "quality": 5,
+    "tech": 539,
+    "lv": 50,
+    "skills": [
+      290026
+    ],
+    "power": 12000
+  },
+  {
+    "tid": 10703,
+    "show_name": "34391",
+    "build": 407,
+    "pre_tool": 10702,
+    "quality": 6,
+    "tech": 666,
+    "lv": 120,
+    "skills": [
+      290028
+    ],
+    "power": 30000
+  },
+  {
+    "tid": 10704,
+    "show_name": "34589",
+    "build": 407,
+    "pre_tool": 10703,
+    "quality": 7,
+    "tech": 742,
+    "lv": 180,
+    "skills": [
+      290026
+    ],
+    "power": 49000
+  },
+  {
+    "tid": 10705,
+    "show_name": "34928",
+    "build": 407,
+    "pre_tool": 10704,
+    "quality": 8,
+    "tech": 863,
+    "lv": 320,
+    "skills": [
+      290026
+    ],
+    "power": 110000
+  },
+  {
+    "tid": 10706,
+    "show_name": "35186",
+    "build": 407,
+    "pre_tool": 10705,
+    "quality": 9,
+    "tech": 943,
+    "lv": 470,
+    "skills": [
+      290026
+    ],
+    "power": 190000
+  },
+  {
+    "tid": 10707,
+    "show_name": "35462",
+    "build": 407,
+    "pre_tool": 10706,
+    "quality": 10,
+    "tech": 1121,
+    "lv": 660,
+    "skills": [
+      290026
+    ],
+    "power": 320000
+  },
+  {
+    "tid": 10708,
+    "show_name": "35849",
+    "build": 407,
+    "pre_tool": 10707,
+    "quality": 11,
+    "tech": 1321,
+    "lv": 970,
+    "skills": [
+      290026
+    ],
+    "power": 570000
+  },
+  {
+    "tid": 10709,
+    "show_name": "36410",
+    "build": 407,
+    "pre_tool": 10708,
+    "quality": 12,
+    "tech": 1564,
+    "lv": 1500,
+    "skills": [
+      290027
+    ],
+    "power": 1100000
+  },
+  {
+    "tid": 10710,
+    "show_name": "37180",
+    "build": 407,
+    "pre_tool": 10709,
+    "quality": 13,
+    "tech": 1775,
+    "lv": 2034,
+    "skills": [
+      290027
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10711,
+    "show_name": "37181",
+    "build": 407,
+    "pre_tool": 10710,
+    "quality": 14,
+    "tech": 1777,
+    "lv": 2043,
+    "skills": [
+      290027
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10801,
+    "show_name": "34406",
+    "build": 408,
+    "pre_tool": 0,
+    "quality": 6,
+    "tech": 670,
+    "lv": 100,
+    "skills": [
+      290032
+    ],
+    "power": 31000
+  },
+  {
+    "tid": 10802,
+    "show_name": "34704",
+    "build": 408,
+    "pre_tool": 10801,
+    "quality": 7,
+    "tech": 776,
+    "lv": 190,
+    "skills": [
+      290032
+    ],
+    "power": 63000
+  },
+  {
+    "tid": 10803,
+    "show_name": "35000",
+    "build": 408,
+    "pre_tool": 10802,
+    "quality": 8,
+    "tech": 884,
+    "lv": 330,
+    "skills": [
+      290032
+    ],
+    "power": 130000
+  },
+  {
+    "tid": 10804,
+    "show_name": "35326",
+    "build": 408,
+    "pre_tool": 10803,
+    "quality": 9,
+    "tech": 984,
+    "lv": 530,
+    "skills": [
+      290031
+    ],
+    "power": 250000
+  },
+  {
+    "tid": 10805,
+    "show_name": "35715",
+    "build": 408,
+    "pre_tool": 10804,
+    "quality": 10,
+    "tech": 1191,
+    "lv": 830,
+    "skills": [
+      290031
+    ],
+    "power": 470000
+  },
+  {
+    "tid": 10806,
+    "show_name": "36121",
+    "build": 408,
+    "pre_tool": 10805,
+    "quality": 11,
+    "tech": 1397,
+    "lv": 1180,
+    "skills": [
+      290031
+    ],
+    "power": 790000
+  },
+  {
+    "tid": 10807,
+    "show_name": "36403",
+    "build": 408,
+    "pre_tool": 10806,
+    "quality": 12,
+    "tech": 1562,
+    "lv": 1460,
+    "skills": [
+      290031
+    ],
+    "power": 1100000
+  },
+  {
+    "tid": 10808,
+    "show_name": "37182",
+    "build": 408,
+    "pre_tool": 10807,
+    "quality": 13,
+    "tech": 1797,
+    "lv": 2101,
+    "skills": [
+      290031
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10809,
+    "show_name": "37183",
+    "build": 408,
+    "pre_tool": 10808,
+    "quality": 14,
+    "tech": 1803,
+    "lv": 2125,
+    "skills": [
+      290031
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 10901,
+    "show_name": "34111",
+    "build": 409,
+    "pre_tool": 0,
+    "quality": 5,
+    "tech": 549,
+    "lv": 40,
+    "skills": [
+      290034
+    ],
+    "power": 14000
+  },
+  {
+    "tid": 10902,
+    "show_name": "34211",
+    "build": 409,
+    "pre_tool": 10901,
+    "quality": 6,
+    "tech": 613,
+    "lv": 60,
+    "skills": [
+      290036
+    ],
+    "power": 19000
+  },
+  {
+    "tid": 10903,
+    "show_name": "34598",
+    "build": 409,
+    "pre_tool": 10902,
+    "quality": 7,
+    "tech": 745,
+    "lv": 130,
+    "skills": [
+      290035
+    ],
+    "power": 38000
+  },
+  {
+    "tid": 10904,
+    "show_name": "34907",
+    "build": 409,
+    "pre_tool": 10903,
+    "quality": 8,
+    "tech": 857,
+    "lv": 300,
+    "skills": [
+      290034
+    ],
+    "power": 110000
+  },
+  {
+    "tid": 10905,
+    "show_name": "35322",
+    "build": 409,
+    "pre_tool": 10904,
+    "quality": 9,
+    "tech": 983,
+    "lv": 540,
+    "skills": [
+      290035
+    ],
+    "power": 250000
+  },
+  {
+    "tid": 10906,
+    "show_name": "35570",
+    "build": 409,
+    "pre_tool": 10905,
+    "quality": 10,
+    "tech": 1150,
+    "lv": 730,
+    "skills": [
+      290034
+    ],
+    "power": 380000
+  },
+  {
+    "tid": 10907,
+    "show_name": "36117",
+    "build": 409,
+    "pre_tool": 10906,
+    "quality": 11,
+    "tech": 1396,
+    "lv": 1190,
+    "skills": [
+      290035
+    ],
+    "power": 790000
+  },
+  {
+    "tid": 10908,
+    "show_name": "36558",
+    "build": 409,
+    "pre_tool": 10907,
+    "quality": 12,
+    "tech": 1607,
+    "lv": 1630,
+    "skills": [
+      290035
+    ],
+    "power": 1300000
+  },
+  {
+    "tid": 10909,
+    "show_name": "37184",
+    "build": 409,
+    "pre_tool": 10908,
+    "quality": 13,
+    "tech": 1782,
+    "lv": 2047,
+    "skills": [
+      290035
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 10910,
+    "show_name": "37185",
+    "build": 409,
+    "pre_tool": 10909,
+    "quality": 14,
+    "tech": 1786,
+    "lv": 2064,
+    "skills": [
+      290035
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 11001,
+    "show_name": "34175",
+    "build": 410,
+    "pre_tool": 0,
+    "quality": 6,
+    "tech": 603,
+    "lv": 30,
+    "skills": [
+      290040
+    ],
+    "power": 17000
+  },
+  {
+    "tid": 11002,
+    "show_name": "34602",
+    "build": 410,
+    "pre_tool": 11001,
+    "quality": 7,
+    "tech": 746,
+    "lv": 140,
+    "skills": [
+      290040
+    ],
+    "power": 51000
+  },
+  {
+    "tid": 11003,
+    "show_name": "34932",
+    "build": 410,
+    "pre_tool": 11002,
+    "quality": 8,
+    "tech": 864,
+    "lv": 210,
+    "skills": [
+      290040
+    ],
+    "power": 80000
+  },
+  {
+    "tid": 11004,
+    "show_name": "35231",
+    "build": 410,
+    "pre_tool": 11003,
+    "quality": 9,
+    "tech": 956,
+    "lv": 370,
+    "skills": [
+      290038
+    ],
+    "power": 160000
+  },
+  {
+    "tid": 11005,
+    "show_name": "35745",
+    "build": 410,
+    "pre_tool": 11004,
+    "quality": 10,
+    "tech": 1199,
+    "lv": 830,
+    "skills": [
+      290039
+    ],
+    "power": 480000
+  },
+  {
+    "tid": 11006,
+    "show_name": "36009",
+    "build": 410,
+    "pre_tool": 11005,
+    "quality": 11,
+    "tech": 1365,
+    "lv": 1070,
+    "skills": [
+      290038
+    ],
+    "power": 700000
+  },
+  {
+    "tid": 11007,
+    "show_name": "36302",
+    "build": 410,
+    "pre_tool": 11006,
+    "quality": 12,
+    "tech": 1535,
+    "lv": 1350,
+    "skills": [
+      290038
+    ],
+    "power": 990000
+  },
+  {
+    "tid": 11008,
+    "show_name": "37186",
+    "build": 410,
+    "pre_tool": 11007,
+    "quality": 13,
+    "tech": 1808,
+    "lv": 2126,
+    "skills": [
+      290038
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 11009,
+    "show_name": "37187",
+    "build": 410,
+    "pre_tool": 11008,
+    "quality": 14,
+    "tech": 1812,
+    "lv": 2142,
+    "skills": [
+      290038
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 11101,
+    "show_name": "9226",
+    "build": 411,
+    "pre_tool": 0,
+    "quality": 7,
+    "tech": 749,
+    "lv": 120,
+    "skills": [
+      290044
+    ],
+    "power": 52000
+  },
+  {
+    "tid": 11102,
+    "show_name": "37188",
+    "build": 411,
+    "pre_tool": 11101,
+    "quality": 8,
+    "tech": 859,
+    "lv": 250,
+    "skills": [
+      290044
+    ],
+    "power": 110000
+  },
+  {
+    "tid": 11103,
+    "show_name": "35210",
+    "build": 411,
+    "pre_tool": 11102,
+    "quality": 9,
+    "tech": 950,
+    "lv": 410,
+    "skills": [
+      290042
+    ],
+    "power": 200000
+  },
+  {
+    "tid": 11104,
+    "show_name": "35429",
+    "build": 411,
+    "pre_tool": 11103,
+    "quality": 10,
+    "tech": 1155,
+    "lv": 690,
+    "skills": [
+      290042
+    ],
+    "power": 390000
+  },
+  {
+    "tid": 11105,
+    "show_name": "35988",
+    "build": 411,
+    "pre_tool": 11104,
+    "quality": 11,
+    "tech": 1359,
+    "lv": 1020,
+    "skills": [
+      290042
+    ],
+    "power": 680000
+  },
+  {
+    "tid": 11106,
+    "show_name": "36569",
+    "build": 411,
+    "pre_tool": 11105,
+    "quality": 12,
+    "tech": 1610,
+    "lv": 1580,
+    "skills": [
+      290043
+    ],
+    "power": 1300000
+  },
+  {
+    "tid": 11107,
+    "show_name": "37189",
+    "build": 411,
+    "pre_tool": 11106,
+    "quality": 13,
+    "tech": 1817,
+    "lv": 2138,
+    "skills": [
+      290043
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 11108,
+    "show_name": "37190",
+    "build": 411,
+    "pre_tool": 11107,
+    "quality": 14,
+    "tech": 1821,
+    "lv": 2154,
+    "skills": [
+      290043
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 11201,
+    "show_name": "34609",
+    "build": 412,
+    "pre_tool": 0,
+    "quality": 7,
+    "tech": 748,
+    "lv": 90,
+    "skills": [
+      290048
+    ],
+    "power": 52000
+  },
+  {
+    "tid": 11202,
+    "show_name": "35028",
+    "build": 412,
+    "pre_tool": 11201,
+    "quality": 8,
+    "tech": 893,
+    "lv": 270,
+    "skills": [
+      290048
+    ],
+    "power": 130000
+  },
+  {
+    "tid": 11203,
+    "show_name": "35356",
+    "build": 412,
+    "pre_tool": 11202,
+    "quality": 9,
+    "tech": 993,
+    "lv": 480,
+    "skills": [
+      290047
+    ],
+    "power": 260000
+  },
+  {
+    "tid": 11204,
+    "show_name": "35749",
+    "build": 412,
+    "pre_tool": 11203,
+    "quality": 10,
+    "tech": 1200,
+    "lv": 780,
+    "skills": [
+      290047
+    ],
+    "power": 490000
+  },
+  {
+    "tid": 11205,
+    "show_name": "35995",
+    "build": 412,
+    "pre_tool": 11204,
+    "quality": 11,
+    "tech": 1361,
+    "lv": 1010,
+    "skills": [
+      290046
+    ],
+    "power": 680000
+  },
+  {
+    "tid": 11206,
+    "show_name": "36383",
+    "build": 412,
+    "pre_tool": 11205,
+    "quality": 12,
+    "tech": 1557,
+    "lv": 1380,
+    "skills": [
+      290047
+    ],
+    "power": 1100000
+  },
+  {
+    "tid": 11207,
+    "show_name": "37191",
+    "build": 412,
+    "pre_tool": 11206,
+    "quality": 13,
+    "tech": 1831,
+    "lv": 2170,
+    "skills": [
+      290047
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 11208,
+    "show_name": "37192",
+    "build": 412,
+    "pre_tool": 11207,
+    "quality": 14,
+    "tech": 1839,
+    "lv": 2202,
+    "skills": [
+      290047
+    ],
+    "power": 1800000
+  }
+]

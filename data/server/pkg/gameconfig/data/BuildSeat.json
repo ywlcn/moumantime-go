@@ -1,0 +1,1302 @@
+[
+  {
+    "tid": 101,
+    "build": 401,
+    "unlock_con": [
+      41,
+      [
+        50,
+        401
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3917"
+  },
+  {
+    "tid": 102,
+    "build": 401,
+    "unlock_con": [
+      41,
+      [
+        3700,
+        401
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3918"
+  },
+  {
+    "tid": 103,
+    "build": 401,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        401
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3919"
+  },
+  {
+    "tid": 104,
+    "build": 401,
+    "unlock_con": [
+      41,
+      [
+        42000,
+        401
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3920"
+  },
+  {
+    "tid": 201,
+    "build": 402,
+    "unlock_con": [
+      41,
+      [
+        50,
+        402
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3921"
+  },
+  {
+    "tid": 202,
+    "build": 402,
+    "unlock_con": [
+      41,
+      [
+        3700,
+        402
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3922"
+  },
+  {
+    "tid": 203,
+    "build": 402,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        402
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3923"
+  },
+  {
+    "tid": 204,
+    "build": 402,
+    "unlock_con": [
+      41,
+      [
+        42000,
+        402
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3924"
+  },
+  {
+    "tid": 301,
+    "build": 403,
+    "unlock_con": [
+      41,
+      [
+        50,
+        403
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3925"
+  },
+  {
+    "tid": 302,
+    "build": 403,
+    "unlock_con": [
+      41,
+      [
+        3700,
+        403
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3926"
+  },
+  {
+    "tid": 303,
+    "build": 403,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        403
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3927"
+  },
+  {
+    "tid": 304,
+    "build": 403,
+    "unlock_con": [
+      41,
+      [
+        42000,
+        403
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3923"
+  },
+  {
+    "tid": 401,
+    "build": 404,
+    "unlock_con": [
+      41,
+      [
+        500,
+        404
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3926"
+  },
+  {
+    "tid": 402,
+    "build": 404,
+    "unlock_con": [
+      41,
+      [
+        3700,
+        404
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3928"
+  },
+  {
+    "tid": 403,
+    "build": 404,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        404
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3929"
+  },
+  {
+    "tid": 404,
+    "build": 404,
+    "unlock_con": [
+      41,
+      [
+        42000,
+        404
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3930"
+  },
+  {
+    "tid": 501,
+    "build": 405,
+    "unlock_con": [
+      41,
+      [
+        800,
+        405
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3927"
+  },
+  {
+    "tid": 502,
+    "build": 405,
+    "unlock_con": [
+      41,
+      [
+        3700,
+        405
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3931"
+  },
+  {
+    "tid": 503,
+    "build": 405,
+    "unlock_con": [
+      41,
+      [
+        20000,
+        405
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3932"
+  },
+  {
+    "tid": 504,
+    "build": 405,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        405
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3933"
+  },
+  {
+    "tid": 601,
+    "build": 406,
+    "unlock_con": [
+      41,
+      [
+        500,
+        406
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3934"
+  },
+  {
+    "tid": 602,
+    "build": 406,
+    "unlock_con": [
+      41,
+      [
+        3700,
+        406
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3935"
+  },
+  {
+    "tid": 603,
+    "build": 406,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        406
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3936"
+  },
+  {
+    "tid": 604,
+    "build": 406,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        406
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3937"
+  },
+  {
+    "tid": 701,
+    "build": 407,
+    "unlock_con": [
+      41,
+      [
+        500,
+        407
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3938"
+  },
+  {
+    "tid": 702,
+    "build": 407,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        407
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3939"
+  },
+  {
+    "tid": 703,
+    "build": 407,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        407
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3940"
+  },
+  {
+    "tid": 704,
+    "build": 407,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        407
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3941"
+  },
+  {
+    "tid": 801,
+    "build": 408,
+    "unlock_con": [
+      41,
+      [
+        800,
+        408
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3942"
+  },
+  {
+    "tid": 802,
+    "build": 408,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        408
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3943"
+  },
+  {
+    "tid": 803,
+    "build": 408,
+    "unlock_con": [
+      41,
+      [
+        20000,
+        408
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3944"
+  },
+  {
+    "tid": 804,
+    "build": 408,
+    "unlock_con": [
+      41,
+      [
+        44000,
+        408
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3945"
+  },
+  {
+    "tid": 901,
+    "build": 409,
+    "unlock_con": [
+      41,
+      [
+        500,
+        409
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3946"
+  },
+  {
+    "tid": 902,
+    "build": 409,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        409
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3947"
+  },
+  {
+    "tid": 903,
+    "build": 409,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        409
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3948"
+  },
+  {
+    "tid": 904,
+    "build": 409,
+    "unlock_con": [
+      41,
+      [
+        42000,
+        409
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3949"
+  },
+  {
+    "tid": 1001,
+    "build": 410,
+    "unlock_con": [
+      41,
+      [
+        800,
+        410
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3950"
+  },
+  {
+    "tid": 1002,
+    "build": 410,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        410
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3951"
+  },
+  {
+    "tid": 1003,
+    "build": 410,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        410
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3952"
+  },
+  {
+    "tid": 1004,
+    "build": 410,
+    "unlock_con": [
+      41,
+      [
+        38000,
+        410
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3953"
+  },
+  {
+    "tid": 1101,
+    "build": 411,
+    "unlock_con": [
+      41,
+      [
+        500,
+        411
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3954"
+  },
+  {
+    "tid": 1102,
+    "build": 411,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        411
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3955"
+  },
+  {
+    "tid": 1103,
+    "build": 411,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        411
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3956"
+  },
+  {
+    "tid": 1104,
+    "build": 411,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        411
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3957"
+  },
+  {
+    "tid": 1201,
+    "build": 412,
+    "unlock_con": [
+      41,
+      [
+        500,
+        412
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3958"
+  },
+  {
+    "tid": 1202,
+    "build": 412,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        412
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3959"
+  },
+  {
+    "tid": 1203,
+    "build": 412,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        412
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3960"
+  },
+  {
+    "tid": 1204,
+    "build": 412,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        412
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3961"
+  },
+  {
+    "tid": 1301,
+    "build": 414,
+    "unlock_con": [
+      41,
+      [
+        500,
+        414
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3962"
+  },
+  {
+    "tid": 1302,
+    "build": 414,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        414
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3963"
+  },
+  {
+    "tid": 1303,
+    "build": 414,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        414
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3964"
+  },
+  {
+    "tid": 1304,
+    "build": 414,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        414
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3965"
+  },
+  {
+    "tid": 1401,
+    "build": 413,
+    "unlock_con": [
+      41,
+      [
+        500,
+        413
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3966"
+  },
+  {
+    "tid": 1402,
+    "build": 413,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        413
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3967"
+  },
+  {
+    "tid": 1403,
+    "build": 413,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        413
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3968"
+  },
+  {
+    "tid": 1404,
+    "build": 413,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        413
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3964"
+  },
+  {
+    "tid": 1501,
+    "build": 415,
+    "unlock_con": [
+      41,
+      [
+        500,
+        415
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3969"
+  },
+  {
+    "tid": 1502,
+    "build": 415,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        415
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3970"
+  },
+  {
+    "tid": 1503,
+    "build": 415,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        415
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3971"
+  },
+  {
+    "tid": 1504,
+    "build": 415,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        415
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3972"
+  },
+  {
+    "tid": 1601,
+    "build": 416,
+    "unlock_con": [
+      41,
+      [
+        500,
+        416
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3973"
+  },
+  {
+    "tid": 1602,
+    "build": 416,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        416
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3974"
+  },
+  {
+    "tid": 1603,
+    "build": 416,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        416
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3975"
+  },
+  {
+    "tid": 1604,
+    "build": 416,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        416
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3976"
+  },
+  {
+    "tid": 1701,
+    "build": 417,
+    "unlock_con": [
+      41,
+      [
+        500,
+        417
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3977"
+  },
+  {
+    "tid": 1702,
+    "build": 417,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        417
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3978"
+  },
+  {
+    "tid": 1703,
+    "build": 417,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        417
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3971"
+  },
+  {
+    "tid": 1704,
+    "build": 417,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        417
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3979"
+  },
+  {
+    "tid": 1801,
+    "build": 418,
+    "unlock_con": [
+      41,
+      [
+        500,
+        418
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3980"
+  },
+  {
+    "tid": 1802,
+    "build": 418,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        418
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3981"
+  },
+  {
+    "tid": 1803,
+    "build": 418,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        418
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3982"
+  },
+  {
+    "tid": 1804,
+    "build": 418,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        418
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3983"
+  },
+  {
+    "tid": 1901,
+    "build": 419,
+    "unlock_con": [
+      41,
+      [
+        500,
+        419
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3930"
+  },
+  {
+    "tid": 1902,
+    "build": 419,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        419
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3984"
+  },
+  {
+    "tid": 1903,
+    "build": 419,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        419
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3985"
+  },
+  {
+    "tid": 1904,
+    "build": 419,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        419
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3986"
+  },
+  {
+    "tid": 2001,
+    "build": 420,
+    "unlock_con": [
+      41,
+      [
+        500,
+        420
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3987"
+  },
+  {
+    "tid": 2002,
+    "build": 420,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        420
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3988"
+  },
+  {
+    "tid": 2003,
+    "build": 420,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        420
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3989"
+  },
+  {
+    "tid": 2004,
+    "build": 420,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        420
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3990"
+  },
+  {
+    "tid": 2101,
+    "build": 425,
+    "unlock_con": [
+      41,
+      [
+        500,
+        425
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3991"
+  },
+  {
+    "tid": 2102,
+    "build": 425,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        425
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3931"
+  },
+  {
+    "tid": 2103,
+    "build": 425,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        425
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3992"
+  },
+  {
+    "tid": 2104,
+    "build": 425,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        425
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3964"
+  },
+  {
+    "tid": 2201,
+    "build": 426,
+    "unlock_con": [
+      41,
+      [
+        500,
+        426
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3966"
+  },
+  {
+    "tid": 2202,
+    "build": 426,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        426
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3989"
+  },
+  {
+    "tid": 2203,
+    "build": 426,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        426
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3993"
+  },
+  {
+    "tid": 2204,
+    "build": 426,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        426
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3994"
+  },
+  {
+    "tid": 2301,
+    "build": 427,
+    "unlock_con": [
+      41,
+      [
+        500,
+        427
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3995"
+  },
+  {
+    "tid": 2302,
+    "build": 427,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        427
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3996"
+  },
+  {
+    "tid": 2303,
+    "build": 427,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        427
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3984"
+  },
+  {
+    "tid": 2304,
+    "build": 427,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        427
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3997"
+  },
+  {
+    "tid": 2401,
+    "build": 428,
+    "unlock_con": [
+      41,
+      [
+        500,
+        428
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3998"
+  },
+  {
+    "tid": 2402,
+    "build": 428,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        428
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "3999"
+  },
+  {
+    "tid": 2403,
+    "build": 428,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        428
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "4000"
+  },
+  {
+    "tid": 2404,
+    "build": 428,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        428
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "4001"
+  },
+  {
+    "tid": 2501,
+    "build": 429,
+    "unlock_con": [
+      41,
+      [
+        500,
+        429
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "4002"
+  },
+  {
+    "tid": 2502,
+    "build": 429,
+    "unlock_con": [
+      41,
+      [
+        4500,
+        429
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "4003"
+  },
+  {
+    "tid": 2503,
+    "build": 429,
+    "unlock_con": [
+      41,
+      [
+        19000,
+        429
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "4001"
+  },
+  {
+    "tid": 2504,
+    "build": 429,
+    "unlock_con": [
+      41,
+      [
+        40000,
+        429
+      ]
+    ],
+    "unlock_text": "3916",
+    "show_name": "4004"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "tid": 160002,
+    "type": 1,
+    "act": 147,
+    "show_icon": "union/trophy/101",
+    "act_name": "516",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160003,
+    "type": 2,
+    "act": 147,
+    "show_icon": "union/trophy/102",
+    "act_name": "516",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160004,
+    "type": 3,
+    "act": 147,
+    "show_icon": "union/trophy/103",
+    "act_name": "516",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160005,
+    "type": 1,
+    "act": 188,
+    "show_icon": "union/trophy/201",
+    "act_name": "661",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160006,
+    "type": 2,
+    "act": 188,
+    "show_icon": "union/trophy/202",
+    "act_name": "661",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160007,
+    "type": 3,
+    "act": 188,
+    "show_icon": "union/trophy/203",
+    "act_name": "661",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160008,
+    "type": 1,
+    "act": 129,
+    "show_icon": "union/trophy/301",
+    "act_name": "498",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160009,
+    "type": 2,
+    "act": 129,
+    "show_icon": "union/trophy/302",
+    "act_name": "498",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160010,
+    "type": 3,
+    "act": 129,
+    "show_icon": "union/trophy/303",
+    "act_name": "498",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160011,
+    "type": 1,
+    "act": 161,
+    "show_icon": "union/trophy/401",
+    "act_name": "531",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160012,
+    "type": 2,
+    "act": 161,
+    "show_icon": "union/trophy/402",
+    "act_name": "531",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160013,
+    "type": 3,
+    "act": 161,
+    "show_icon": "union/trophy/403",
+    "act_name": "531",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160014,
+    "type": 1,
+    "act": 223,
+    "show_icon": "union/trophy/501",
+    "act_name": "551",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160015,
+    "type": 2,
+    "act": 223,
+    "show_icon": "union/trophy/502",
+    "act_name": "551",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160016,
+    "type": 3,
+    "act": 223,
+    "show_icon": "union/trophy/503",
+    "act_name": "551",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160017,
+    "type": 1,
+    "act": 227,
+    "show_icon": "union/trophy/601",
+    "act_name": "557",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160018,
+    "type": 2,
+    "act": 227,
+    "show_icon": "union/trophy/602",
+    "act_name": "557",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160019,
+    "type": 3,
+    "act": 227,
+    "show_icon": "union/trophy/603",
+    "act_name": "557",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160020,
+    "type": 1,
+    "act": 229,
+    "show_icon": "union/trophy/701",
+    "act_name": "559",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160021,
+    "type": 2,
+    "act": 229,
+    "show_icon": "union/trophy/702",
+    "act_name": "559",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160022,
+    "type": 3,
+    "act": 229,
+    "show_icon": "union/trophy/703",
+    "act_name": "559",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160023,
+    "type": 1,
+    "act": 230,
+    "show_icon": "union/trophy/801",
+    "act_name": "563",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160024,
+    "type": 2,
+    "act": 230,
+    "show_icon": "union/trophy/802",
+    "act_name": "563",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160025,
+    "type": 3,
+    "act": 230,
+    "show_icon": "union/trophy/803",
+    "act_name": "563",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160026,
+    "type": 1,
+    "act": 251,
+    "show_icon": "union/trophy/901",
+    "act_name": "578",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160027,
+    "type": 2,
+    "act": 251,
+    "show_icon": "union/trophy/902",
+    "act_name": "578",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160028,
+    "type": 3,
+    "act": 251,
+    "show_icon": "union/trophy/903",
+    "act_name": "578",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160029,
+    "type": 1,
+    "act": 260,
+    "show_icon": "union/trophy/1001",
+    "act_name": "581",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160030,
+    "type": 2,
+    "act": 260,
+    "show_icon": "union/trophy/1002",
+    "act_name": "581",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160031,
+    "type": 3,
+    "act": 260,
+    "show_icon": "union/trophy/1003",
+    "act_name": "581",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160032,
+    "type": 1,
+    "act": 264,
+    "show_icon": "union/trophy/1101",
+    "act_name": "587",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160033,
+    "type": 2,
+    "act": 264,
+    "show_icon": "union/trophy/1102",
+    "act_name": "587",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160034,
+    "type": 3,
+    "act": 264,
+    "show_icon": "union/trophy/1103",
+    "act_name": "587",
+    "light_y": 181,
+    "scale": 700
+  },
+  {
+    "tid": 160035,
+    "type": 1,
+    "act": 270,
+    "show_icon": "union/trophy/1201",
+    "act_name": "607",
+    "light_y": 181,
+    "scale": 800
+  },
+  {
+    "tid": 160036,
+    "type": 2,
+    "act": 270,
+    "show_icon": "union/trophy/1202",
+    "act_name": "607",
+    "light_y": 181,
+    "scale": 750
+  },
+  {
+    "tid": 160037,
+    "type": 3,
+    "act": 270,
+    "show_icon": "union/trophy/1203",
+    "act_name": "607",
+    "light_y": 181,
+    "scale": 700
+  }
+]

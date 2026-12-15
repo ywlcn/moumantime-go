@@ -1,0 +1,417 @@
+[
+  {
+    "tid": 1,
+    "path": "audio/bgm/box",
+    "volume": 60
+  },
+  {
+    "tid": 2,
+    "path": "audio/bgm/bgm_mission",
+    "volume": 80
+  },
+  {
+    "tid": 3,
+    "path": "audio/bgm/bgm_union",
+    "volume": 70
+  },
+  {
+    "tid": 4,
+    "path": "audio/bgm/bgm_climb",
+    "volume": 80
+  },
+  {
+    "tid": 5,
+    "path": "audio/bgm/bgm_fight",
+    "volume": 80
+  },
+  {
+    "tid": 6,
+    "path": "audio/bgm/age_animation",
+    "volume": 100
+  },
+  {
+    "tid": 7,
+    "path": "audio/bgm/age_bc",
+    "volume": 80
+  },
+  {
+    "tid": 8,
+    "path": "audio/bgm/age_sq",
+    "volume": 80
+  },
+  {
+    "tid": 9,
+    "path": "audio/bgm/age_qt",
+    "volume": 80
+  },
+  {
+    "tid": 10,
+    "path": "audio/bgm/age_ss",
+    "volume": 80
+  },
+  {
+    "tid": 11,
+    "path": "audio/bgm/age_hq",
+    "volume": 80
+  },
+  {
+    "tid": 12,
+    "path": "audio/bgm/snowstorm",
+    "volume": 80
+  },
+  {
+    "tid": 13,
+    "path": "audio/bgm/temple",
+    "volume": 80
+  },
+  {
+    "tid": 14,
+    "path": "audio/bgm/lion_treasure",
+    "volume": 80
+  },
+  {
+    "tid": 15,
+    "path": "audio/bgm/egypt",
+    "volume": 80
+  },
+  {
+    "tid": 16,
+    "path": "audio/bgm/miniGame_day",
+    "volume": 80
+  },
+  {
+    "tid": 17,
+    "path": "audio/bgm/miniGame_shenn",
+    "volume": 80
+  },
+  {
+    "tid": 18,
+    "path": "audio/bgm/union_boss",
+    "volume": 60
+  },
+  {
+    "tid": 19,
+    "path": "audio/bgm/monster",
+    "volume": 60
+  },
+  {
+    "tid": 20,
+    "path": "audio/bgm/market",
+    "volume": 60
+  },
+  {
+    "tid": 21,
+    "path": "audio/bgm/market_trade",
+    "volume": 60
+  },
+  {
+    "tid": 22,
+    "path": "audio/bgm/tower",
+    "volume": 60
+  },
+  {
+    "tid": 23,
+    "path": "audio/bgm/Ceremony",
+    "volume": 80
+  },
+  {
+    "tid": 24,
+    "path": "audio/bgm/school",
+    "volume": 80
+  },
+  {
+    "tid": 25,
+    "path": "audio/bgm/warState",
+    "volume": 60
+  },
+  {
+    "tid": 26,
+    "path": "audio/bgm/fourSea",
+    "volume": 80
+  },
+  {
+    "tid": 27,
+    "path": "audio/bgm/bgm_fight",
+    "volume": 80
+  },
+  {
+    "tid": 28,
+    "path": "audio/bgm/petFight",
+    "volume": 60
+  },
+  {
+    "tid": 29,
+    "path": "audio/bgm/fourSea",
+    "volume": 80
+  },
+  {
+    "tid": 30,
+    "path": "audio/bgm/expedition",
+    "volume": 80
+  },
+  {
+    "tid": 31,
+    "path": "audio/bgm/shengtang",
+    "volume": 60
+  },
+  {
+    "tid": 32,
+    "path": "audio/bgm/spring",
+    "volume": 50
+  },
+  {
+    "tid": 33,
+    "path": "audio/bgm/snake8bit",
+    "volume": 80
+  },
+  {
+    "tid": 34,
+    "path": "audio/bgm/sixcamp_main",
+    "volume": 50
+  },
+  {
+    "tid": 35,
+    "path": "audio/bgm/sixcamp_fight",
+    "volume": 50
+  },
+  {
+    "tid": 36,
+    "path": "audio/bgm/muster_army",
+    "volume": 60
+  },
+  {
+    "tid": 37,
+    "path": "audio/bgm/five_hill_main",
+    "volume": 60
+  },
+  {
+    "tid": 38,
+    "path": "audio/bgm/five_hill_songshan",
+    "volume": 60
+  },
+  {
+    "tid": 39,
+    "path": "audio/bgm/dragon_boat",
+    "volume": 60
+  },
+  {
+    "tid": 40,
+    "path": "audio/bgm/union_boss",
+    "volume": 60
+  },
+  {
+    "tid": 41,
+    "path": "audio/bgm/five_hill_songshan",
+    "volume": 60
+  },
+  {
+    "tid": 42,
+    "path": "audio/bgm/major_powers",
+    "volume": 60
+  },
+  {
+    "tid": 43,
+    "path": "audio/bgm/song_bgm",
+    "volume": 80
+  },
+  {
+    "tid": 44,
+    "path": "audio/bgm/season_war",
+    "volume": 80
+  },
+  {
+    "tid": 45,
+    "path": "audio/bgm/chinese_chess",
+    "volume": 40
+  },
+  {
+    "tid": 46,
+    "path": "audio/bgm/bgm_qingyunian_1",
+    "volume": 50
+  },
+  {
+    "tid": 47,
+    "path": "audio/bgm/bgm_qingyunian_2",
+    "volume": 50
+  },
+  {
+    "tid": 48,
+    "path": "audio/bgm/bgm_qingyunian_4",
+    "volume": 50
+  },
+  {
+    "tid": 49,
+    "path": "audio/bgm/bgm_qingyunian_3",
+    "volume": 50
+  },
+  {
+    "tid": 50,
+    "path": "audio/bgm/house",
+    "volume": 50
+  },
+  {
+    "tid": 51,
+    "path": "audio/bgm/qixi",
+    "volume": 80
+  },
+  {
+    "tid": 52,
+    "path": "audio/bgm/bgm_fenghuo",
+    "volume": 40
+  },
+  {
+    "tid": 53,
+    "path": "audio/bgm/bgm_zhuolu1",
+    "volume": 40
+  },
+  {
+    "tid": 54,
+    "path": "audio/bgm/monster",
+    "volume": 80
+  },
+  {
+    "tid": 55,
+    "path": "audio/bgm/season_war",
+    "volume": 80
+  },
+  {
+    "tid": 56,
+    "path": "audio/bgm/bgm_teamPve",
+    "volume": 80
+  },
+  {
+    "tid": 57,
+    "path": "audio/bgm/bgm_lychee",
+    "volume": 80
+  },
+  {
+    "tid": 58,
+    "path": "audio/bgm/seaTrade",
+    "volume": 80
+  },
+  {
+    "tid": 59,
+    "path": "audio/bgm/zhounian1",
+    "volume": 80
+  },
+  {
+    "tid": 60,
+    "path": "audio/bgm/bgm_dragonLight",
+    "volume": 80
+  },
+  {
+    "tid": 61,
+    "path": "audio/bgm/wonderland",
+    "volume": 80
+  },
+  {
+    "tid": 62,
+    "path": "audio/bgm/wonderland_fight",
+    "volume": 60
+  },
+  {
+    "tid": 63,
+    "path": "audio/bgm/yuegui",
+    "volume": 80
+  },
+  {
+    "tid": 64,
+    "path": "audio/bgm/jiuzhou1",
+    "volume": 80
+  },
+  {
+    "tid": 65,
+    "path": "audio/bgm/jiuzhou2",
+    "volume": 80
+  },
+  {
+    "tid": 66,
+    "path": "audio/bgm/bgm_fightdong",
+    "volume": 50
+  },
+  {
+    "tid": 67,
+    "path": "audio/bgm/bgm_guandu",
+    "volume": 50
+  },
+  {
+    "tid": 68,
+    "path": "audio/bgm/xunwei1",
+    "volume": 50
+  },
+  {
+    "tid": 69,
+    "path": "audio/bgm/xunwei2",
+    "volume": 50
+  },
+  {
+    "tid": 70,
+    "path": "audio/bgm/fumo_main",
+    "volume": 50
+  },
+  {
+    "tid": 71,
+    "path": "audio/bgm/fumo_equip",
+    "volume": 50
+  },
+  {
+    "tid": 72,
+    "path": "audio/bgm/fumo_fight",
+    "volume": 50
+  },
+  {
+    "tid": 73,
+    "path": "audio/bgm/fumo_pvp",
+    "volume": 50
+  },
+  {
+    "tid": 74,
+    "path": "audio/bgm/move_wood",
+    "volume": 50
+  },
+  {
+    "tid": 75,
+    "path": "audio/bgm/bgm_nvwa1",
+    "volume": 50
+  },
+  {
+    "tid": 76,
+    "path": "audio/bgm/bgm_nvwa2",
+    "volume": 50
+  },
+  {
+    "tid": 77,
+    "path": "audio/bgm/fumo_pvp",
+    "volume": 50
+  },
+  {
+    "tid": 78,
+    "path": "audio/bgm/bgm_qixi",
+    "volume": 50
+  },
+  {
+    "tid": 79,
+    "path": "audio/bgm/bgm_zaokong",
+    "volume": 50
+  },
+  {
+    "tid": 80,
+    "path": "audio/bgm/warState",
+    "volume": 60
+  },
+  {
+    "tid": 81,
+    "path": "audio/bgm/bgm_kuafu1",
+    "volume": 60
+  },
+  {
+    "tid": 82,
+    "path": "audio/bgm/bgm_kuafu2",
+    "volume": 60
+  },
+  {
+    "tid": 83,
+    "path": "audio/bgm/bgm_qiuxiao",
+    "volume": 60
+  }
+]

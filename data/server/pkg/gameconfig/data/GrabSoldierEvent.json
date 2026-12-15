@@ -1,0 +1,5302 @@
+[
+  {
+    "tid": 1,
+    "lv": 1,
+    "quality": 2,
+    "npc": 31,
+    "mess_npc": 146,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      200,
+      120
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      100
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      60
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 0
+  },
+  {
+    "tid": 2,
+    "lv": 2,
+    "quality": 2,
+    "npc": 32,
+    "mess_npc": 147,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      210,
+      120
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      105
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      60
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 0
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "quality": 2,
+    "npc": 33,
+    "mess_npc": 148,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      220,
+      130
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      110
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      65
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 0
+  },
+  {
+    "tid": 4,
+    "lv": 4,
+    "quality": 2,
+    "npc": 34,
+    "mess_npc": 149,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      230,
+      130
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      115
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      65
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 86400
+  },
+  {
+    "tid": 5,
+    "lv": 5,
+    "quality": 2,
+    "npc": 35,
+    "mess_npc": 150,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      240,
+      150
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      120
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      75
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 86400
+  },
+  {
+    "tid": 6,
+    "lv": 6,
+    "quality": 3,
+    "npc": 36,
+    "mess_npc": 151,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      250,
+      150
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      125
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      75
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 172800
+  },
+  {
+    "tid": 7,
+    "lv": 7,
+    "quality": 3,
+    "npc": 37,
+    "mess_npc": 152,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      260,
+      160
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      130
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      80
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 172800
+  },
+  {
+    "tid": 8,
+    "lv": 8,
+    "quality": 3,
+    "npc": 38,
+    "mess_npc": 153,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      270,
+      170
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      135
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      85
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 259200
+  },
+  {
+    "tid": 9,
+    "lv": 9,
+    "quality": 3,
+    "npc": 39,
+    "mess_npc": 154,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      280,
+      170
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      140
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      85
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 259200
+  },
+  {
+    "tid": 10,
+    "lv": 10,
+    "quality": 3,
+    "npc": 40,
+    "mess_npc": 155,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      290,
+      180
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      145
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      90
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 345600
+  },
+  {
+    "tid": 11,
+    "lv": 11,
+    "quality": 4,
+    "npc": 41,
+    "mess_npc": 156,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      300,
+      180
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      150
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      90
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 345600
+  },
+  {
+    "tid": 12,
+    "lv": 12,
+    "quality": 4,
+    "npc": 42,
+    "mess_npc": 157,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      310,
+      190
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      155
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      95
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 432000
+  },
+  {
+    "tid": 13,
+    "lv": 13,
+    "quality": 4,
+    "npc": 43,
+    "mess_npc": 158,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      320,
+      200
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      160
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      100
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 432000
+  },
+  {
+    "tid": 14,
+    "lv": 14,
+    "quality": 4,
+    "npc": 44,
+    "mess_npc": 159,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      330,
+      200
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      165
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      100
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 518400
+  },
+  {
+    "tid": 15,
+    "lv": 15,
+    "quality": 4,
+    "npc": 45,
+    "mess_npc": 160,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      340,
+      220
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      170
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      110
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 518400
+  },
+  {
+    "tid": 16,
+    "lv": 16,
+    "quality": 5,
+    "npc": 46,
+    "mess_npc": 161,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      350,
+      220
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      175
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      110
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 518400
+  },
+  {
+    "tid": 17,
+    "lv": 17,
+    "quality": 5,
+    "npc": 47,
+    "mess_npc": 162,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      360,
+      230
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      180
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      115
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 604800
+  },
+  {
+    "tid": 18,
+    "lv": 18,
+    "quality": 5,
+    "npc": 48,
+    "mess_npc": 163,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      370,
+      240
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      185
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      120
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 604800
+  },
+  {
+    "tid": 19,
+    "lv": 19,
+    "quality": 5,
+    "npc": 49,
+    "mess_npc": 164,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      380,
+      240
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      190
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      120
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 691200
+  },
+  {
+    "tid": 20,
+    "lv": 20,
+    "quality": 5,
+    "npc": 50,
+    "mess_npc": 165,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      390,
+      250
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      195
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      3,
+      30,
+      1,
+      1,
+      125
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 691200
+  },
+  {
+    "tid": 21,
+    "lv": 21,
+    "quality": 6,
+    "npc": 51,
+    "mess_npc": 166,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      400,
+      250
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      200
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      3,
+      30,
+      1,
+      1,
+      125
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 691200
+  },
+  {
+    "tid": 22,
+    "lv": 22,
+    "quality": 6,
+    "npc": 52,
+    "mess_npc": 167,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      410,
+      260
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      205
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      3,
+      30,
+      1,
+      1,
+      130
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 777600
+  },
+  {
+    "tid": 23,
+    "lv": 23,
+    "quality": 6,
+    "npc": 53,
+    "mess_npc": 168,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      420,
+      270
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      210
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      135
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 777600
+  },
+  {
+    "tid": 24,
+    "lv": 24,
+    "quality": 6,
+    "npc": 54,
+    "mess_npc": 169,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      430,
+      270
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      215
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      135
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 864000
+  },
+  {
+    "tid": 25,
+    "lv": 25,
+    "quality": 6,
+    "npc": 55,
+    "mess_npc": 170,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      440,
+      290
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      220
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      145
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 864000
+  },
+  {
+    "tid": 26,
+    "lv": 26,
+    "quality": 6,
+    "npc": 56,
+    "mess_npc": 171,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      450,
+      290
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      225
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      145
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 864000
+  },
+  {
+    "tid": 27,
+    "lv": 27,
+    "quality": 6,
+    "npc": 57,
+    "mess_npc": 172,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      460,
+      300
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      230
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      150
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 950400
+  },
+  {
+    "tid": 28,
+    "lv": 28,
+    "quality": 6,
+    "npc": 58,
+    "mess_npc": 173,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      470,
+      300
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      235
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      150
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 950400
+  },
+  {
+    "tid": 29,
+    "lv": 29,
+    "quality": 6,
+    "npc": 59,
+    "mess_npc": 174,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      480,
+      310
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      240
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      2,
+      2,
+      155
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1036800
+  },
+  {
+    "tid": 30,
+    "lv": 30,
+    "quality": 6,
+    "npc": 60,
+    "mess_npc": 175,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      490,
+      320
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      245
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      2,
+      2,
+      160
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1036800
+  },
+  {
+    "tid": 31,
+    "lv": 31,
+    "quality": 6,
+    "npc": 61,
+    "mess_npc": 176,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      500,
+      320
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      250
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      2,
+      2,
+      160
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1036800
+  },
+  {
+    "tid": 32,
+    "lv": 32,
+    "quality": 6,
+    "npc": 62,
+    "mess_npc": 177,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      510,
+      330
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      255
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      3,
+      30,
+      2,
+      2,
+      165
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1123200
+  },
+  {
+    "tid": 33,
+    "lv": 33,
+    "quality": 6,
+    "npc": 63,
+    "mess_npc": 178,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      520,
+      330
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      260
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      3,
+      30,
+      2,
+      2,
+      165
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1123200
+  },
+  {
+    "tid": 34,
+    "lv": 34,
+    "quality": 6,
+    "npc": 64,
+    "mess_npc": 179,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      530,
+      340
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      265
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      3,
+      30,
+      2,
+      2,
+      170
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1209600
+  },
+  {
+    "tid": 35,
+    "lv": 35,
+    "quality": 6,
+    "npc": 65,
+    "mess_npc": 180,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      540,
+      360
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      270
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      180
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1209600
+  },
+  {
+    "tid": 36,
+    "lv": 36,
+    "quality": 6,
+    "npc": 66,
+    "mess_npc": 181,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      550,
+      360
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      275
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      180
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1209600
+  },
+  {
+    "tid": 37,
+    "lv": 37,
+    "quality": 6,
+    "npc": 67,
+    "mess_npc": 182,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      560,
+      370
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      280
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      185
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1296000
+  },
+  {
+    "tid": 38,
+    "lv": 38,
+    "quality": 6,
+    "npc": 68,
+    "mess_npc": 183,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      570,
+      370
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      285
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      185
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1296000
+  },
+  {
+    "tid": 39,
+    "lv": 39,
+    "quality": 6,
+    "npc": 69,
+    "mess_npc": 184,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      580,
+      380
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      290
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      190
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1382400
+  },
+  {
+    "tid": 40,
+    "lv": 40,
+    "quality": 6,
+    "npc": 70,
+    "mess_npc": 185,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      590,
+      390
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      295
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      195
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1382400
+  },
+  {
+    "tid": 41,
+    "lv": 41,
+    "quality": 6,
+    "npc": 71,
+    "mess_npc": 186,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      600,
+      390
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      300
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      195
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1382400
+  },
+  {
+    "tid": 42,
+    "lv": 42,
+    "quality": 6,
+    "npc": 72,
+    "mess_npc": 187,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      610,
+      400
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      305
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      200
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1468800
+  },
+  {
+    "tid": 43,
+    "lv": 43,
+    "quality": 6,
+    "npc": 73,
+    "mess_npc": 188,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      620,
+      400
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      310
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      200
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1468800
+  },
+  {
+    "tid": 44,
+    "lv": 44,
+    "quality": 6,
+    "npc": 74,
+    "mess_npc": 189,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      630,
+      410
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      315
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      205
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1555200
+  },
+  {
+    "tid": 45,
+    "lv": 45,
+    "quality": 6,
+    "npc": 75,
+    "mess_npc": 190,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      640,
+      430
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      320
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      215
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1555200
+  },
+  {
+    "tid": 46,
+    "lv": 46,
+    "quality": 6,
+    "npc": 76,
+    "mess_npc": 191,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      650,
+      430
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      325
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      215
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1555200
+  },
+  {
+    "tid": 47,
+    "lv": 47,
+    "quality": 6,
+    "npc": 77,
+    "mess_npc": 192,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      660,
+      440
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      330
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      220
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1641600
+  },
+  {
+    "tid": 48,
+    "lv": 48,
+    "quality": 6,
+    "npc": 78,
+    "mess_npc": 193,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      670,
+      440
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      335
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      220
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1641600
+  },
+  {
+    "tid": 49,
+    "lv": 49,
+    "quality": 6,
+    "npc": 79,
+    "mess_npc": 194,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      680,
+      450
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      340
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      225
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1728000
+  },
+  {
+    "tid": 50,
+    "lv": 50,
+    "quality": 6,
+    "npc": 80,
+    "mess_npc": 195,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      700,
+      450
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      350
+    ],
+    "other_items": [
+      122207,
+      116002,
+      116001,
+      110130,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      225
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 1,
+    "open_time": 1728000
+  },
+  {
+    "tid": 51,
+    "lv": 1,
+    "quality": 2,
+    "npc": 31,
+    "mess_npc": 146,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      200,
+      120
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      100
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      60
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 0
+  },
+  {
+    "tid": 52,
+    "lv": 2,
+    "quality": 2,
+    "npc": 32,
+    "mess_npc": 147,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      210,
+      120
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      105
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      60
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 0
+  },
+  {
+    "tid": 53,
+    "lv": 3,
+    "quality": 2,
+    "npc": 33,
+    "mess_npc": 148,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      220,
+      130
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      110
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      65
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 0
+  },
+  {
+    "tid": 54,
+    "lv": 4,
+    "quality": 2,
+    "npc": 34,
+    "mess_npc": 149,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      230,
+      130
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      115
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      65
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 86400
+  },
+  {
+    "tid": 55,
+    "lv": 5,
+    "quality": 2,
+    "npc": 35,
+    "mess_npc": 150,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      240,
+      150
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      120
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      75
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 86400
+  },
+  {
+    "tid": 56,
+    "lv": 6,
+    "quality": 3,
+    "npc": 36,
+    "mess_npc": 151,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      250,
+      150
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      125
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      2,
+      1,
+      10,
+      1,
+      1,
+      75
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 172800
+  },
+  {
+    "tid": 57,
+    "lv": 7,
+    "quality": 3,
+    "npc": 37,
+    "mess_npc": 152,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      260,
+      160
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      130
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      80
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 172800
+  },
+  {
+    "tid": 58,
+    "lv": 8,
+    "quality": 3,
+    "npc": 38,
+    "mess_npc": 153,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      270,
+      170
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      135
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      85
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 259200
+  },
+  {
+    "tid": 59,
+    "lv": 9,
+    "quality": 3,
+    "npc": 39,
+    "mess_npc": 154,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      280,
+      170
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      140
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      85
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 259200
+  },
+  {
+    "tid": 60,
+    "lv": 10,
+    "quality": 3,
+    "npc": 40,
+    "mess_npc": 155,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      290,
+      180
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      145
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      90
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 345600
+  },
+  {
+    "tid": 61,
+    "lv": 11,
+    "quality": 4,
+    "npc": 41,
+    "mess_npc": 156,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      300,
+      180
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      150
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      90
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 345600
+  },
+  {
+    "tid": 62,
+    "lv": 12,
+    "quality": 4,
+    "npc": 42,
+    "mess_npc": 157,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      310,
+      190
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      155
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      95
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 432000
+  },
+  {
+    "tid": 63,
+    "lv": 13,
+    "quality": 4,
+    "npc": 43,
+    "mess_npc": 158,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      320,
+      200
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      160
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      100
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 432000
+  },
+  {
+    "tid": 64,
+    "lv": 14,
+    "quality": 4,
+    "npc": 44,
+    "mess_npc": 159,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      330,
+      200
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      165
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      3,
+      2,
+      20,
+      1,
+      1,
+      100
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 518400
+  },
+  {
+    "tid": 65,
+    "lv": 15,
+    "quality": 4,
+    "npc": 45,
+    "mess_npc": 160,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      340,
+      220
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      170
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      110
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 518400
+  },
+  {
+    "tid": 66,
+    "lv": 16,
+    "quality": 5,
+    "npc": 46,
+    "mess_npc": 161,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      350,
+      220
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      175
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      110
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 518400
+  },
+  {
+    "tid": 67,
+    "lv": 17,
+    "quality": 5,
+    "npc": 47,
+    "mess_npc": 162,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      360,
+      230
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      180
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      115
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 604800
+  },
+  {
+    "tid": 68,
+    "lv": 18,
+    "quality": 5,
+    "npc": 48,
+    "mess_npc": 163,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      370,
+      240
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      185
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      120
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 604800
+  },
+  {
+    "tid": 69,
+    "lv": 19,
+    "quality": 5,
+    "npc": 49,
+    "mess_npc": 164,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      380,
+      240
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      190
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      2,
+      20,
+      1,
+      1,
+      120
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 691200
+  },
+  {
+    "tid": 70,
+    "lv": 20,
+    "quality": 5,
+    "npc": 50,
+    "mess_npc": 165,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      390,
+      250
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      195
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      3,
+      30,
+      1,
+      1,
+      125
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 691200
+  },
+  {
+    "tid": 71,
+    "lv": 21,
+    "quality": 6,
+    "npc": 51,
+    "mess_npc": 166,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      400,
+      250
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      200
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      3,
+      30,
+      1,
+      1,
+      125
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 691200
+  },
+  {
+    "tid": 72,
+    "lv": 22,
+    "quality": 6,
+    "npc": 52,
+    "mess_npc": 167,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      410,
+      260
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      205
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      4,
+      3,
+      30,
+      1,
+      1,
+      130
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 777600
+  },
+  {
+    "tid": 73,
+    "lv": 23,
+    "quality": 6,
+    "npc": 53,
+    "mess_npc": 168,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      420,
+      270
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      210
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      135
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 777600
+  },
+  {
+    "tid": 74,
+    "lv": 24,
+    "quality": 6,
+    "npc": 54,
+    "mess_npc": 169,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      430,
+      270
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      215
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      135
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 864000
+  },
+  {
+    "tid": 75,
+    "lv": 25,
+    "quality": 6,
+    "npc": 55,
+    "mess_npc": 170,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      440,
+      290
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      220
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      145
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 864000
+  },
+  {
+    "tid": 76,
+    "lv": 26,
+    "quality": 6,
+    "npc": 56,
+    "mess_npc": 171,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      450,
+      290
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      225
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      145
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 864000
+  },
+  {
+    "tid": 77,
+    "lv": 27,
+    "quality": 6,
+    "npc": 57,
+    "mess_npc": 172,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      460,
+      300
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      230
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      150
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 950400
+  },
+  {
+    "tid": 78,
+    "lv": 28,
+    "quality": 6,
+    "npc": 58,
+    "mess_npc": 173,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      1,
+      470,
+      300
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      235
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      1,
+      1,
+      150
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 950400
+  },
+  {
+    "tid": 79,
+    "lv": 29,
+    "quality": 6,
+    "npc": 59,
+    "mess_npc": 174,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      480,
+      310
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      240
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      2,
+      2,
+      155
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1036800
+  },
+  {
+    "tid": 80,
+    "lv": 30,
+    "quality": 6,
+    "npc": 60,
+    "mess_npc": 175,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      490,
+      320
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      245
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      2,
+      2,
+      160
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1036800
+  },
+  {
+    "tid": 81,
+    "lv": 31,
+    "quality": 6,
+    "npc": 61,
+    "mess_npc": 176,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      500,
+      320
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      250
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      5,
+      3,
+      30,
+      2,
+      2,
+      160
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1036800
+  },
+  {
+    "tid": 82,
+    "lv": 32,
+    "quality": 6,
+    "npc": 62,
+    "mess_npc": 177,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      510,
+      330
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      255
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      3,
+      30,
+      2,
+      2,
+      165
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1123200
+  },
+  {
+    "tid": 83,
+    "lv": 33,
+    "quality": 6,
+    "npc": 63,
+    "mess_npc": 178,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      520,
+      330
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      260
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      3,
+      30,
+      2,
+      2,
+      165
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1123200
+  },
+  {
+    "tid": 84,
+    "lv": 34,
+    "quality": 6,
+    "npc": 64,
+    "mess_npc": 179,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      530,
+      340
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      265
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      3,
+      30,
+      2,
+      2,
+      170
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1209600
+  },
+  {
+    "tid": 85,
+    "lv": 35,
+    "quality": 6,
+    "npc": 65,
+    "mess_npc": 180,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      540,
+      360
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      270
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      180
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1209600
+  },
+  {
+    "tid": 86,
+    "lv": 36,
+    "quality": 6,
+    "npc": 66,
+    "mess_npc": 181,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      550,
+      360
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      275
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      180
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1209600
+  },
+  {
+    "tid": 87,
+    "lv": 37,
+    "quality": 6,
+    "npc": 67,
+    "mess_npc": 182,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      560,
+      370
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      280
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      185
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1296000
+  },
+  {
+    "tid": 88,
+    "lv": 38,
+    "quality": 6,
+    "npc": 68,
+    "mess_npc": 183,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      570,
+      370
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      285
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      185
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1296000
+  },
+  {
+    "tid": 89,
+    "lv": 39,
+    "quality": 6,
+    "npc": 69,
+    "mess_npc": 184,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      580,
+      380
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      290
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      6,
+      4,
+      40,
+      2,
+      2,
+      190
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1382400
+  },
+  {
+    "tid": 90,
+    "lv": 40,
+    "quality": 6,
+    "npc": 70,
+    "mess_npc": 185,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      590,
+      390
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      295
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      195
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1382400
+  },
+  {
+    "tid": 91,
+    "lv": 41,
+    "quality": 6,
+    "npc": 71,
+    "mess_npc": 186,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      600,
+      390
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      300
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      195
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1382400
+  },
+  {
+    "tid": 92,
+    "lv": 42,
+    "quality": 6,
+    "npc": 72,
+    "mess_npc": 187,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      610,
+      400
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      305
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      200
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1468800
+  },
+  {
+    "tid": 93,
+    "lv": 43,
+    "quality": 6,
+    "npc": 73,
+    "mess_npc": 188,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      620,
+      400
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      310
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      200
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1468800
+  },
+  {
+    "tid": 94,
+    "lv": 44,
+    "quality": 6,
+    "npc": 74,
+    "mess_npc": 189,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      630,
+      410
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      315
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      205
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1555200
+  },
+  {
+    "tid": 95,
+    "lv": 45,
+    "quality": 6,
+    "npc": 75,
+    "mess_npc": 190,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      640,
+      430
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      320
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      215
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1555200
+  },
+  {
+    "tid": 96,
+    "lv": 46,
+    "quality": 6,
+    "npc": 76,
+    "mess_npc": 191,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      650,
+      430
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      325
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      215
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1555200
+  },
+  {
+    "tid": 97,
+    "lv": 47,
+    "quality": 6,
+    "npc": 77,
+    "mess_npc": 192,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      660,
+      440
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      330
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      220
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1641600
+  },
+  {
+    "tid": 98,
+    "lv": 48,
+    "quality": 6,
+    "npc": 78,
+    "mess_npc": 193,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      670,
+      440
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      335
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      220
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1641600
+  },
+  {
+    "tid": 99,
+    "lv": 49,
+    "quality": 6,
+    "npc": 79,
+    "mess_npc": 194,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      680,
+      450
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      340
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      225
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1728000
+  },
+  {
+    "tid": 100,
+    "lv": 50,
+    "quality": 6,
+    "npc": 80,
+    "mess_npc": 195,
+    "first_items": [
+      101000,
+      116002,
+      110130,
+      110022,
+      110193
+    ],
+    "first_item_counts": [
+      100,
+      1,
+      2,
+      700,
+      450
+    ],
+    "base_items": [
+      110022
+    ],
+    "base_item_counts": [
+      350
+    ],
+    "other_items": [
+      122211,
+      116002,
+      116001,
+      110133,
+      110240,
+      110193
+    ],
+    "other_item_counts": [
+      7,
+      4,
+      40,
+      2,
+      2,
+      225
+    ],
+    "other_item_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round": 9,
+    "open_time": 1728000
+  }
+]

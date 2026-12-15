@@ -1,0 +1,1172 @@
+[
+  {
+    "tid": 101,
+    "show_name": "25196",
+    "age": 1,
+    "skill": [
+      180001,
+      71200
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 102,
+    "show_name": "25197",
+    "age": 1,
+    "skill": [
+      180002,
+      71201
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 103,
+    "show_name": "25198",
+    "age": 1,
+    "skill": [
+      180003,
+      71200
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 104,
+    "show_name": "25199",
+    "age": 1,
+    "skill": [
+      180004,
+      71201
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 105,
+    "show_name": "25200",
+    "age": 1,
+    "skill": [
+      180004,
+      71200
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 106,
+    "show_name": "25201",
+    "age": 1,
+    "skill": [
+      180001,
+      71201
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 107,
+    "show_name": "25202",
+    "age": 1,
+    "skill": [
+      180002,
+      71200
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 108,
+    "show_name": "25203",
+    "age": 1,
+    "skill": [
+      180003,
+      71201
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 109,
+    "show_name": "25204",
+    "age": 1,
+    "skill": [
+      180005,
+      71202
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 201,
+    "show_name": "25205",
+    "age": 2,
+    "skill": [
+      180006,
+      71203
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 202,
+    "show_name": "25206",
+    "age": 2,
+    "skill": [
+      180007,
+      71204
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 203,
+    "show_name": "25207",
+    "age": 2,
+    "skill": [
+      180008,
+      71203
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 204,
+    "show_name": "25208",
+    "age": 2,
+    "skill": [
+      180009,
+      71204
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 205,
+    "show_name": "25209",
+    "age": 2,
+    "skill": [
+      180009,
+      71203
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 206,
+    "show_name": "25210",
+    "age": 2,
+    "skill": [
+      180006,
+      71204
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 207,
+    "show_name": "25211",
+    "age": 2,
+    "skill": [
+      180007,
+      71203
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 208,
+    "show_name": "25212",
+    "age": 2,
+    "skill": [
+      180008,
+      71204
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 209,
+    "show_name": "25213",
+    "age": 2,
+    "skill": [
+      180010,
+      71205
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 301,
+    "show_name": "25214",
+    "age": 3,
+    "skill": [
+      180011,
+      71206
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 302,
+    "show_name": "25215",
+    "age": 3,
+    "skill": [
+      180012,
+      71207
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 303,
+    "show_name": "25216",
+    "age": 3,
+    "skill": [
+      180013,
+      71206
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 304,
+    "show_name": "25217",
+    "age": 3,
+    "skill": [
+      180014,
+      71207
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 305,
+    "show_name": "25218",
+    "age": 3,
+    "skill": [
+      180014,
+      71206
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 306,
+    "show_name": "25219",
+    "age": 3,
+    "skill": [
+      180011,
+      71207
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 307,
+    "show_name": "25220",
+    "age": 3,
+    "skill": [
+      180012,
+      71206
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 308,
+    "show_name": "25221",
+    "age": 3,
+    "skill": [
+      180013,
+      71207
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 309,
+    "show_name": "25222",
+    "age": 3,
+    "skill": [
+      180015,
+      71208
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 401,
+    "show_name": "25223",
+    "age": 4,
+    "skill": [
+      180016,
+      71209
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 402,
+    "show_name": "25224",
+    "age": 4,
+    "skill": [
+      180017,
+      71210
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 403,
+    "show_name": "25225",
+    "age": 4,
+    "skill": [
+      180018,
+      71209
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 404,
+    "show_name": "25226",
+    "age": 4,
+    "skill": [
+      180019,
+      71210
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 405,
+    "show_name": "25227",
+    "age": 4,
+    "skill": [
+      180019,
+      71209
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 406,
+    "show_name": "25228",
+    "age": 4,
+    "skill": [
+      180016,
+      71210
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 407,
+    "show_name": "25229",
+    "age": 4,
+    "skill": [
+      180017,
+      71209
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 408,
+    "show_name": "25230",
+    "age": 4,
+    "skill": [
+      180018,
+      71210
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 409,
+    "show_name": "25231",
+    "age": 4,
+    "skill": [
+      180020,
+      71211
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 501,
+    "show_name": "25232",
+    "age": 5,
+    "skill": [
+      180021,
+      71212
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 502,
+    "show_name": "25233",
+    "age": 5,
+    "skill": [
+      180022,
+      71213
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 503,
+    "show_name": "25234",
+    "age": 5,
+    "skill": [
+      180023,
+      71212
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 504,
+    "show_name": "25235",
+    "age": 5,
+    "skill": [
+      180024,
+      71213
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 505,
+    "show_name": "25236",
+    "age": 5,
+    "skill": [
+      180024,
+      71212
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 506,
+    "show_name": "25237",
+    "age": 5,
+    "skill": [
+      180021,
+      71213
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 507,
+    "show_name": "25238",
+    "age": 5,
+    "skill": [
+      180022,
+      71212
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 508,
+    "show_name": "25239",
+    "age": 5,
+    "skill": [
+      180023,
+      71213
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 509,
+    "show_name": "25240",
+    "age": 5,
+    "skill": [
+      180025,
+      71214
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 601,
+    "show_name": "25241",
+    "age": 6,
+    "skill": [
+      180026,
+      71215
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 602,
+    "show_name": "25242",
+    "age": 6,
+    "skill": [
+      180027,
+      71216
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 603,
+    "show_name": "25243",
+    "age": 6,
+    "skill": [
+      180028,
+      71215
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 604,
+    "show_name": "25244",
+    "age": 6,
+    "skill": [
+      180029,
+      71216
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 605,
+    "show_name": "25245",
+    "age": 6,
+    "skill": [
+      180029,
+      71215
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 606,
+    "show_name": "25246",
+    "age": 6,
+    "skill": [
+      180026,
+      71216
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 607,
+    "show_name": "25247",
+    "age": 6,
+    "skill": [
+      180027,
+      71215
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 608,
+    "show_name": "25248",
+    "age": 6,
+    "skill": [
+      180028,
+      71216
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 609,
+    "show_name": "25249",
+    "age": 6,
+    "skill": [
+      180030,
+      71217
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 701,
+    "show_name": "25250",
+    "age": 7,
+    "skill": [
+      180031,
+      71218
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 702,
+    "show_name": "25251",
+    "age": 7,
+    "skill": [
+      180032,
+      71219
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 703,
+    "show_name": "25252",
+    "age": 7,
+    "skill": [
+      180033,
+      71218
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 704,
+    "show_name": "25253",
+    "age": 7,
+    "skill": [
+      180034,
+      71219
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 705,
+    "show_name": "25254",
+    "age": 7,
+    "skill": [
+      180034,
+      71218
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 706,
+    "show_name": "25255",
+    "age": 7,
+    "skill": [
+      180031,
+      71219
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 707,
+    "show_name": "25256",
+    "age": 7,
+    "skill": [
+      180032,
+      71218
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 708,
+    "show_name": "25257",
+    "age": 7,
+    "skill": [
+      180033,
+      71219
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 709,
+    "show_name": "25258",
+    "age": 7,
+    "skill": [
+      180035,
+      71220
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 801,
+    "show_name": "25259",
+    "age": 8,
+    "skill": [
+      180036,
+      71221
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 802,
+    "show_name": "25260",
+    "age": 8,
+    "skill": [
+      180037,
+      71222
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 803,
+    "show_name": "25261",
+    "age": 8,
+    "skill": [
+      180038,
+      71221
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 804,
+    "show_name": "25262",
+    "age": 8,
+    "skill": [
+      180039,
+      71222
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 805,
+    "show_name": "25263",
+    "age": 8,
+    "skill": [
+      180039,
+      71221
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 806,
+    "show_name": "25264",
+    "age": 8,
+    "skill": [
+      180036,
+      71222
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 807,
+    "show_name": "25265",
+    "age": 8,
+    "skill": [
+      180037,
+      71221
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 808,
+    "show_name": "25266",
+    "age": 8,
+    "skill": [
+      180038,
+      71222
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 809,
+    "show_name": "25267",
+    "age": 8,
+    "skill": [
+      180040,
+      71223
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 901,
+    "show_name": "25268",
+    "age": 9,
+    "skill": [
+      180041,
+      71224
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 902,
+    "show_name": "25269",
+    "age": 9,
+    "skill": [
+      180042,
+      71225
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 903,
+    "show_name": "25270",
+    "age": 9,
+    "skill": [
+      180043,
+      71224
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 904,
+    "show_name": "25271",
+    "age": 9,
+    "skill": [
+      180044,
+      71225
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 905,
+    "show_name": "25272",
+    "age": 9,
+    "skill": [
+      180044,
+      71224
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 906,
+    "show_name": "25273",
+    "age": 9,
+    "skill": [
+      180041,
+      71225
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 907,
+    "show_name": "25274",
+    "age": 9,
+    "skill": [
+      180042,
+      71224
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 908,
+    "show_name": "25275",
+    "age": 9,
+    "skill": [
+      180043,
+      71225
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 909,
+    "show_name": "25276",
+    "age": 9,
+    "skill": [
+      180045,
+      71226
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 1001,
+    "show_name": "25277",
+    "age": 10,
+    "skill": [
+      180046,
+      71227
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1002,
+    "show_name": "25278",
+    "age": 10,
+    "skill": [
+      180047,
+      71228
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1003,
+    "show_name": "25279",
+    "age": 10,
+    "skill": [
+      180048,
+      71227
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1004,
+    "show_name": "25280",
+    "age": 10,
+    "skill": [
+      180049,
+      71228
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1005,
+    "show_name": "25281",
+    "age": 10,
+    "skill": [
+      180049,
+      71227
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1006,
+    "show_name": "25282",
+    "age": 10,
+    "skill": [
+      180046,
+      71228
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1007,
+    "show_name": "25283",
+    "age": 10,
+    "skill": [
+      180047,
+      71227
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1008,
+    "show_name": "25284",
+    "age": 10,
+    "skill": [
+      180048,
+      71228
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1009,
+    "show_name": "25285",
+    "age": 10,
+    "skill": [
+      180050,
+      71229
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 1101,
+    "show_name": "25286",
+    "age": 11,
+    "skill": [
+      180051,
+      71230
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1102,
+    "show_name": "25287",
+    "age": 11,
+    "skill": [
+      180052,
+      71231
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1103,
+    "show_name": "25288",
+    "age": 11,
+    "skill": [
+      180053,
+      71230
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1104,
+    "show_name": "25289",
+    "age": 11,
+    "skill": [
+      180054,
+      71231
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1105,
+    "show_name": "25290",
+    "age": 11,
+    "skill": [
+      180054,
+      71230
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1106,
+    "show_name": "25291",
+    "age": 11,
+    "skill": [
+      180051,
+      71231
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1107,
+    "show_name": "25292",
+    "age": 11,
+    "skill": [
+      180052,
+      71230
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1108,
+    "show_name": "25293",
+    "age": 11,
+    "skill": [
+      180053,
+      71231
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1109,
+    "show_name": "25294",
+    "age": 11,
+    "skill": [
+      180055,
+      71232
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 1201,
+    "show_name": "25295",
+    "age": 12,
+    "skill": [
+      180056,
+      71233
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1202,
+    "show_name": "25296",
+    "age": 12,
+    "skill": [
+      180057,
+      71234
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1203,
+    "show_name": "25297",
+    "age": 12,
+    "skill": [
+      180058,
+      71233
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1204,
+    "show_name": "25298",
+    "age": 12,
+    "skill": [
+      180059,
+      71234
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1205,
+    "show_name": "25299",
+    "age": 12,
+    "skill": [
+      180059,
+      71233
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1206,
+    "show_name": "25300",
+    "age": 12,
+    "skill": [
+      180056,
+      71234
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1207,
+    "show_name": "25301",
+    "age": 12,
+    "skill": [
+      180057,
+      71233
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1208,
+    "show_name": "25302",
+    "age": 12,
+    "skill": [
+      180058,
+      71234
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1209,
+    "show_name": "25303",
+    "age": 12,
+    "skill": [
+      180060,
+      71235
+    ],
+    "is_advanced": true
+  },
+  {
+    "tid": 1301,
+    "show_name": "25304",
+    "age": 13,
+    "skill": [
+      180061,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1302,
+    "show_name": "25305",
+    "age": 13,
+    "skill": [
+      180062,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1303,
+    "show_name": "25306",
+    "age": 13,
+    "skill": [
+      180063,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1304,
+    "show_name": "25307",
+    "age": 13,
+    "skill": [
+      180064,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1305,
+    "show_name": "25308",
+    "age": 13,
+    "skill": [
+      180064,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1306,
+    "show_name": "25309",
+    "age": 13,
+    "skill": [
+      180061,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1307,
+    "show_name": "25310",
+    "age": 13,
+    "skill": [
+      180062,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1308,
+    "show_name": "25311",
+    "age": 13,
+    "skill": [
+      180063,
+      71236
+    ],
+    "is_advanced": false
+  },
+  {
+    "tid": 1309,
+    "show_name": "25312",
+    "age": 13,
+    "skill": [
+      180065,
+      71237
+    ],
+    "is_advanced": true
+  }
+]

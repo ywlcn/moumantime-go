@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "Activity": 848,
+  "Conditions": [
+    {
+      "ID": 701,
+      "Type": 1,
+      "Target": 1,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 142102,
+            "Count": 1
+          }
+        ]
+      ],
+      "Label": "每日破阵1次"
+    },
+    {
+      "ID": 702,
+      "Type": 1,
+      "Target": 3,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 142102,
+            "Count": 2
+          }
+        ]
+      ],
+      "Label": "每日破阵3次"
+    },
+    {
+      "ID": 703,
+      "Type": 1,
+      "Target": 5,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 142102,
+            "Count": 2
+          }
+        ]
+      ],
+      "Label": "每日破阵5次"
+    },
+    {
+      "ID": 704,
+      "Type": 1,
+      "Target": 10,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 142102,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "每日破阵10次"
+    },
+    {
+      "ID": 705,
+      "Type": 1,
+      "Target": 20,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 142102,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "每日破阵20次"
+    },
+    {
+      "ID": 706,
+      "Type": 1,
+      "Target": 30,
+      "Client": true,
+      "Daily": true,
+      "Normal": [
+        [
+          {
+            "Item": 142102,
+            "Count": 4
+          }
+        ]
+      ],
+      "Label": "每日破阵30次"
+    }
+  ],
+  "Mall": [
+    {
+      "ID": 848700,
+      "CostItem": 101000,
+      "Cost": 10,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 142102,
+            "Count": 5
+          }
+        ]
+      ],
+      "Label": "百宝商店·1",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848701,
+      "CostItem": 101000,
+      "Cost": 20,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 110065,
+            "Count": 6
+          }
+        ]
+      ],
+      "Label": "百宝商店·2",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848702,
+      "CostItem": 101000,
+      "Cost": 30,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 110066,
+            "Count": 7
+          }
+        ]
+      ],
+      "Label": "百宝商店·3",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848703,
+      "CostItem": 101000,
+      "Cost": 40,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 110130,
+            "Count": 8
+          }
+        ]
+      ],
+      "Label": "百宝商店·4",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848704,
+      "CostItem": 101000,
+      "Cost": 50,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 100000,
+            "Count": 100000
+          }
+        ]
+      ],
+      "Label": "百宝商店·5",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848705,
+      "CostItem": 101000,
+      "Cost": 60,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 137014,
+            "Count": 10
+          }
+        ]
+      ],
+      "Label": "百宝商店·6",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848706,
+      "CostItem": 101000,
+      "Cost": 70,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 110065,
+            "Count": 11
+          }
+        ]
+      ],
+      "Label": "百宝商店·7",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848707,
+      "CostItem": 101000,
+      "Cost": 80,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 110066,
+            "Count": 12
+          }
+        ]
+      ],
+      "Label": "百宝商店·8",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848708,
+      "CostItem": 101000,
+      "Cost": 90,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 110130,
+            "Count": 13
+          }
+        ]
+      ],
+      "Label": "百宝商店·9",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848709,
+      "CostItem": 101000,
+      "Cost": 100,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 142102,
+            "Count": 14
+          }
+        ]
+      ],
+      "Label": "百宝商店·10",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848710,
+      "CostItem": 101000,
+      "Cost": 110,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 100000,
+            "Count": 100000
+          }
+        ]
+      ],
+      "Label": "百宝商店·11",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    },
+    {
+      "ID": 848711,
+      "CostItem": 101000,
+      "Cost": 120,
+      "Limit": 10,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 137015,
+            "Count": 16
+          }
+        ]
+      ],
+      "Label": "百宝商店·12",
+      "ShopType": 243,
+      "Param": "4|0|0|0"
+    }
+  ]
+}

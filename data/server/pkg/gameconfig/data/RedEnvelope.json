@@ -1,0 +1,168 @@
+[
+  {
+    "tid": 127010,
+    "trophyRoadTid": 13,
+    "type": 1,
+    "redLibId": [
+      0
+    ],
+    "price": [
+      288
+    ],
+    "redPacketLimt": [
+      20,
+      20
+    ],
+    "personLimit": [
+      10,
+      10
+    ],
+    "message": [
+      "27654",
+      "27655",
+      "27656"
+    ],
+    "short_name": "27657",
+    "show_icon": "union/redpackage/baozha",
+    "show_style": 0,
+    "reward": "110124=50|110021=30"
+  },
+  {
+    "tid": 127011,
+    "trophyRoadTid": 13,
+    "type": 2,
+    "redLibId": [
+      140003740
+    ],
+    "price": [
+      0
+    ],
+    "redPacketLimt": [
+      30,
+      30
+    ],
+    "personLimit": [
+      5,
+      5
+    ],
+    "message": [
+      "27658",
+      "27659"
+    ],
+    "short_name": "27660",
+    "show_icon": "union/redpackage/shiguang",
+    "show_style": 1,
+    "reward": ""
+  },
+  {
+    "tid": 127012,
+    "trophyRoadTid": 13,
+    "type": 2,
+    "redLibId": [
+      140003741,
+      140003741,
+      140003741
+    ],
+    "price": [
+      0
+    ],
+    "redPacketLimt": [
+      50,
+      50
+    ],
+    "personLimit": [
+      5,
+      5
+    ],
+    "message": [
+      "27661"
+    ],
+    "short_name": "27662",
+    "show_icon": "union/redpackage/jiyuan",
+    "show_style": 2,
+    "reward": ""
+  },
+  {
+    "tid": 127013,
+    "trophyRoadTid": 16,
+    "type": 1,
+    "redLibId": [
+      0
+    ],
+    "price": [
+      288
+    ],
+    "redPacketLimt": [
+      20,
+      20
+    ],
+    "personLimit": [
+      10,
+      10
+    ],
+    "message": [
+      "27654",
+      "27655",
+      "27656"
+    ],
+    "short_name": "27657",
+    "show_icon": "union/redpackage/baozha",
+    "show_style": 0,
+    "reward": "110124=50|110021=30"
+  },
+  {
+    "tid": 127014,
+    "trophyRoadTid": 16,
+    "type": 2,
+    "redLibId": [
+      140003742
+    ],
+    "price": [
+      0
+    ],
+    "redPacketLimt": [
+      30,
+      30
+    ],
+    "personLimit": [
+      5,
+      5
+    ],
+    "message": [
+      "27658",
+      "27659"
+    ],
+    "short_name": "27660",
+    "show_icon": "union/redpackage/shiguang",
+    "show_style": 1,
+    "reward": ""
+  },
+  {
+    "tid": 127015,
+    "trophyRoadTid": 16,
+    "type": 2,
+    "redLibId": [
+      140003743,
+      140003743,
+      140003743
+    ],
+    "price": [
+      0
+    ],
+    "redPacketLimt": [
+      50,
+      50
+    ],
+    "personLimit": [
+      5,
+      5
+    ],
+    "message": [
+      "27661"
+    ],
+    "short_name": "27662",
+    "show_icon": "union/redpackage/jiyuan",
+    "show_style": 2,
+    "reward": ""
+  }
+]

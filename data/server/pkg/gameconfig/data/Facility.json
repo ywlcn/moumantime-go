@@ -1,0 +1,1406 @@
+[
+  {
+    "tid": 10101,
+    "show_name": "9045",
+    "desc": "9046",
+    "need_factory": 101,
+    "need_factory_lv": 230,
+    "build": 401,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291001
+    ],
+    "power": 1100
+  },
+  {
+    "tid": 10102,
+    "show_name": "9047",
+    "desc": "9048",
+    "need_factory": 101,
+    "need_factory_lv": 930,
+    "build": 401,
+    "pre_facility": 10101,
+    "unlock_skills": [
+      291002
+    ],
+    "power": 2200
+  },
+  {
+    "tid": 10103,
+    "show_name": "9049",
+    "desc": "9050",
+    "need_factory": 101,
+    "need_factory_lv": 2030,
+    "build": 401,
+    "pre_facility": 10102,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 3500
+  },
+  {
+    "tid": 10104,
+    "show_name": "9051",
+    "desc": "9052",
+    "need_factory": 101,
+    "need_factory_lv": 3830,
+    "build": 401,
+    "pre_facility": 10103,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 5100
+  },
+  {
+    "tid": 10105,
+    "show_name": "9053",
+    "desc": "9054",
+    "need_factory": 101,
+    "need_factory_lv": 8330,
+    "build": 401,
+    "pre_facility": 10104,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 8700
+  },
+  {
+    "tid": 10106,
+    "show_name": "9055",
+    "desc": "9056",
+    "need_factory": 101,
+    "need_factory_lv": 14930,
+    "build": 401,
+    "pre_facility": 10105,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 13000
+  },
+  {
+    "tid": 10107,
+    "show_name": "9057",
+    "desc": "9058",
+    "need_factory": 101,
+    "need_factory_lv": 21730,
+    "build": 401,
+    "pre_facility": 10106,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 18000
+  },
+  {
+    "tid": 10108,
+    "show_name": "9059",
+    "desc": "9060",
+    "need_factory": 101,
+    "need_factory_lv": 32330,
+    "build": 401,
+    "pre_facility": 10107,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 23000
+  },
+  {
+    "tid": 10109,
+    "show_name": "9061",
+    "desc": "9062",
+    "need_factory": 101,
+    "need_factory_lv": 53780,
+    "build": 401,
+    "pre_facility": 10108,
+    "unlock_skills": [
+      291003
+    ],
+    "power": 35000
+  },
+  {
+    "tid": 10201,
+    "show_name": "9063",
+    "desc": "9064",
+    "need_factory": 102,
+    "need_factory_lv": 230,
+    "build": 402,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291004
+    ],
+    "power": 830
+  },
+  {
+    "tid": 10202,
+    "show_name": "9065",
+    "desc": "9066",
+    "need_factory": 102,
+    "need_factory_lv": 930,
+    "build": 402,
+    "pre_facility": 10201,
+    "unlock_skills": [
+      291005
+    ],
+    "power": 1800
+  },
+  {
+    "tid": 10203,
+    "show_name": "9067",
+    "desc": "9068",
+    "need_factory": 102,
+    "need_factory_lv": 2030,
+    "build": 402,
+    "pre_facility": 10202,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 3100
+  },
+  {
+    "tid": 10204,
+    "show_name": "9069",
+    "desc": "9070",
+    "need_factory": 102,
+    "need_factory_lv": 3830,
+    "build": 402,
+    "pre_facility": 10203,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 4600
+  },
+  {
+    "tid": 10205,
+    "show_name": "9071",
+    "desc": "9072",
+    "need_factory": 102,
+    "need_factory_lv": 8330,
+    "build": 402,
+    "pre_facility": 10204,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 8100
+  },
+  {
+    "tid": 10206,
+    "show_name": "9073",
+    "desc": "9074",
+    "need_factory": 102,
+    "need_factory_lv": 14930,
+    "build": 402,
+    "pre_facility": 10205,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 12000
+  },
+  {
+    "tid": 10207,
+    "show_name": "9075",
+    "desc": "9076",
+    "need_factory": 102,
+    "need_factory_lv": 21730,
+    "build": 402,
+    "pre_facility": 10206,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 17000
+  },
+  {
+    "tid": 10208,
+    "show_name": "9077",
+    "desc": "9078",
+    "need_factory": 102,
+    "need_factory_lv": 32330,
+    "build": 402,
+    "pre_facility": 10207,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 22000
+  },
+  {
+    "tid": 10209,
+    "show_name": "9079",
+    "desc": "9080",
+    "need_factory": 102,
+    "need_factory_lv": 53780,
+    "build": 402,
+    "pre_facility": 10208,
+    "unlock_skills": [
+      291006
+    ],
+    "power": 35000
+  },
+  {
+    "tid": 10301,
+    "show_name": "9081",
+    "desc": "9082",
+    "need_factory": 103,
+    "need_factory_lv": 230,
+    "build": 403,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291007
+    ],
+    "power": 1400
+  },
+  {
+    "tid": 10302,
+    "show_name": "9083",
+    "desc": "9084",
+    "need_factory": 103,
+    "need_factory_lv": 930,
+    "build": 403,
+    "pre_facility": 10301,
+    "unlock_skills": [
+      291008
+    ],
+    "power": 2600
+  },
+  {
+    "tid": 10303,
+    "show_name": "9085",
+    "desc": "9086",
+    "need_factory": 103,
+    "need_factory_lv": 2030,
+    "build": 403,
+    "pre_facility": 10302,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 4000
+  },
+  {
+    "tid": 10304,
+    "show_name": "9087",
+    "desc": "9088",
+    "need_factory": 103,
+    "need_factory_lv": 3830,
+    "build": 403,
+    "pre_facility": 10303,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 5600
+  },
+  {
+    "tid": 10305,
+    "show_name": "9089",
+    "desc": "9090",
+    "need_factory": 103,
+    "need_factory_lv": 8330,
+    "build": 403,
+    "pre_facility": 10304,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 9300
+  },
+  {
+    "tid": 10306,
+    "show_name": "9091",
+    "desc": "9092",
+    "need_factory": 103,
+    "need_factory_lv": 14930,
+    "build": 403,
+    "pre_facility": 10305,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 14000
+  },
+  {
+    "tid": 10307,
+    "show_name": "9093",
+    "desc": "9094",
+    "need_factory": 103,
+    "need_factory_lv": 21730,
+    "build": 403,
+    "pre_facility": 10306,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 19000
+  },
+  {
+    "tid": 10308,
+    "show_name": "9095",
+    "desc": "9096",
+    "need_factory": 103,
+    "need_factory_lv": 32330,
+    "build": 403,
+    "pre_facility": 10307,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 24000
+  },
+  {
+    "tid": 10309,
+    "show_name": "9097",
+    "desc": "9098",
+    "need_factory": 103,
+    "need_factory_lv": 53780,
+    "build": 403,
+    "pre_facility": 10308,
+    "unlock_skills": [
+      291009
+    ],
+    "power": 36000
+  },
+  {
+    "tid": 10401,
+    "show_name": "9099",
+    "desc": "9100",
+    "need_factory": 104,
+    "need_factory_lv": 230,
+    "build": 404,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291010
+    ],
+    "power": 1700
+  },
+  {
+    "tid": 10402,
+    "show_name": "9101",
+    "desc": "9102",
+    "need_factory": 104,
+    "need_factory_lv": 930,
+    "build": 404,
+    "pre_facility": 10401,
+    "unlock_skills": [
+      291011
+    ],
+    "power": 3000
+  },
+  {
+    "tid": 10403,
+    "show_name": "9103",
+    "desc": "9104",
+    "need_factory": 104,
+    "need_factory_lv": 2030,
+    "build": 404,
+    "pre_facility": 10402,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 4400
+  },
+  {
+    "tid": 10404,
+    "show_name": "9105",
+    "desc": "9106",
+    "need_factory": 104,
+    "need_factory_lv": 3830,
+    "build": 404,
+    "pre_facility": 10403,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 6100
+  },
+  {
+    "tid": 10405,
+    "show_name": "9107",
+    "desc": "9108",
+    "need_factory": 104,
+    "need_factory_lv": 8330,
+    "build": 404,
+    "pre_facility": 10404,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 9900
+  },
+  {
+    "tid": 10406,
+    "show_name": "9109",
+    "desc": "9110",
+    "need_factory": 104,
+    "need_factory_lv": 14930,
+    "build": 404,
+    "pre_facility": 10405,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 14000
+  },
+  {
+    "tid": 10407,
+    "show_name": "9111",
+    "desc": "9112",
+    "need_factory": 104,
+    "need_factory_lv": 21730,
+    "build": 404,
+    "pre_facility": 10406,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 19000
+  },
+  {
+    "tid": 10408,
+    "show_name": "9113",
+    "desc": "9114",
+    "need_factory": 104,
+    "need_factory_lv": 32330,
+    "build": 404,
+    "pre_facility": 10407,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 25000
+  },
+  {
+    "tid": 10409,
+    "show_name": "9115",
+    "desc": "9116",
+    "need_factory": 104,
+    "need_factory_lv": 53780,
+    "build": 404,
+    "pre_facility": 10408,
+    "unlock_skills": [
+      291012
+    ],
+    "power": 37000
+  },
+  {
+    "tid": 10501,
+    "show_name": "9117",
+    "desc": "9118",
+    "need_factory": 105,
+    "need_factory_lv": 230,
+    "build": 405,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291013
+    ],
+    "power": 3700
+  },
+  {
+    "tid": 10502,
+    "show_name": "9119",
+    "desc": "9120",
+    "need_factory": 105,
+    "need_factory_lv": 930,
+    "build": 405,
+    "pre_facility": 10501,
+    "unlock_skills": [
+      291014
+    ],
+    "power": 5200
+  },
+  {
+    "tid": 10503,
+    "show_name": "9121",
+    "desc": "9122",
+    "need_factory": 105,
+    "need_factory_lv": 2030,
+    "build": 405,
+    "pre_facility": 10502,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 7000
+  },
+  {
+    "tid": 10504,
+    "show_name": "9123",
+    "desc": "9124",
+    "need_factory": 105,
+    "need_factory_lv": 3830,
+    "build": 405,
+    "pre_facility": 10503,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 8900
+  },
+  {
+    "tid": 10505,
+    "show_name": "9125",
+    "desc": "9126",
+    "need_factory": 105,
+    "need_factory_lv": 8330,
+    "build": 405,
+    "pre_facility": 10504,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 13000
+  },
+  {
+    "tid": 10506,
+    "show_name": "9127",
+    "desc": "9128",
+    "need_factory": 105,
+    "need_factory_lv": 14930,
+    "build": 405,
+    "pre_facility": 10505,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 18000
+  },
+  {
+    "tid": 10507,
+    "show_name": "9129",
+    "desc": "9130",
+    "need_factory": 105,
+    "need_factory_lv": 21730,
+    "build": 405,
+    "pre_facility": 10506,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 24000
+  },
+  {
+    "tid": 10508,
+    "show_name": "9131",
+    "desc": "9132",
+    "need_factory": 105,
+    "need_factory_lv": 32330,
+    "build": 405,
+    "pre_facility": 10507,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 29000
+  },
+  {
+    "tid": 10509,
+    "show_name": "9133",
+    "desc": "9134",
+    "need_factory": 105,
+    "need_factory_lv": 53780,
+    "build": 405,
+    "pre_facility": 10508,
+    "unlock_skills": [
+      291015
+    ],
+    "power": 43000
+  },
+  {
+    "tid": 10601,
+    "show_name": "9135",
+    "desc": "9136",
+    "need_factory": 106,
+    "need_factory_lv": 230,
+    "build": 406,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291016
+    ],
+    "power": 2700
+  },
+  {
+    "tid": 10602,
+    "show_name": "9137",
+    "desc": "9138",
+    "need_factory": 106,
+    "need_factory_lv": 930,
+    "build": 406,
+    "pre_facility": 10601,
+    "unlock_skills": [
+      291017
+    ],
+    "power": 4100
+  },
+  {
+    "tid": 10603,
+    "show_name": "9139",
+    "desc": "9140",
+    "need_factory": 106,
+    "need_factory_lv": 2030,
+    "build": 406,
+    "pre_facility": 10602,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 5700
+  },
+  {
+    "tid": 10604,
+    "show_name": "9141",
+    "desc": "9142",
+    "need_factory": 106,
+    "need_factory_lv": 3830,
+    "build": 406,
+    "pre_facility": 10603,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 7500
+  },
+  {
+    "tid": 10605,
+    "show_name": "9143",
+    "desc": "9144",
+    "need_factory": 106,
+    "need_factory_lv": 8330,
+    "build": 406,
+    "pre_facility": 10604,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 12000
+  },
+  {
+    "tid": 10606,
+    "show_name": "9145",
+    "desc": "9146",
+    "need_factory": 106,
+    "need_factory_lv": 14930,
+    "build": 406,
+    "pre_facility": 10605,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 16000
+  },
+  {
+    "tid": 10607,
+    "show_name": "9147",
+    "desc": "9148",
+    "need_factory": 106,
+    "need_factory_lv": 21730,
+    "build": 406,
+    "pre_facility": 10606,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 22000
+  },
+  {
+    "tid": 10608,
+    "show_name": "9149",
+    "desc": "9150",
+    "need_factory": 106,
+    "need_factory_lv": 32330,
+    "build": 406,
+    "pre_facility": 10607,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 27000
+  },
+  {
+    "tid": 10609,
+    "show_name": "9151",
+    "desc": "9152",
+    "need_factory": 106,
+    "need_factory_lv": 53780,
+    "build": 406,
+    "pre_facility": 10608,
+    "unlock_skills": [
+      291018
+    ],
+    "power": 40000
+  },
+  {
+    "tid": 10701,
+    "show_name": "921",
+    "desc": "9153",
+    "need_factory": 107,
+    "need_factory_lv": 230,
+    "build": 407,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291019
+    ],
+    "power": 4300
+  },
+  {
+    "tid": 10702,
+    "show_name": "9154",
+    "desc": "9155",
+    "need_factory": 107,
+    "need_factory_lv": 930,
+    "build": 407,
+    "pre_facility": 10701,
+    "unlock_skills": [
+      291020
+    ],
+    "power": 5900
+  },
+  {
+    "tid": 10703,
+    "show_name": "9156",
+    "desc": "9157",
+    "need_factory": 107,
+    "need_factory_lv": 2030,
+    "build": 407,
+    "pre_facility": 10702,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 7700
+  },
+  {
+    "tid": 10704,
+    "show_name": "9158",
+    "desc": "9159",
+    "need_factory": 107,
+    "need_factory_lv": 3830,
+    "build": 407,
+    "pre_facility": 10703,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 9700
+  },
+  {
+    "tid": 10705,
+    "show_name": "9160",
+    "desc": "9161",
+    "need_factory": 107,
+    "need_factory_lv": 8330,
+    "build": 407,
+    "pre_facility": 10704,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 14000
+  },
+  {
+    "tid": 10706,
+    "show_name": "9162",
+    "desc": "9163",
+    "need_factory": 107,
+    "need_factory_lv": 14930,
+    "build": 407,
+    "pre_facility": 10705,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 19000
+  },
+  {
+    "tid": 10707,
+    "show_name": "9164",
+    "desc": "9165",
+    "need_factory": 107,
+    "need_factory_lv": 21730,
+    "build": 407,
+    "pre_facility": 10706,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 25000
+  },
+  {
+    "tid": 10708,
+    "show_name": "9166",
+    "desc": "9167",
+    "need_factory": 107,
+    "need_factory_lv": 32330,
+    "build": 407,
+    "pre_facility": 10707,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 31000
+  },
+  {
+    "tid": 10709,
+    "show_name": "9168",
+    "desc": "9169",
+    "need_factory": 107,
+    "need_factory_lv": 53780,
+    "build": 407,
+    "pre_facility": 10708,
+    "unlock_skills": [
+      291021
+    ],
+    "power": 44000
+  },
+  {
+    "tid": 10801,
+    "show_name": "9170",
+    "desc": "9171",
+    "need_factory": 108,
+    "need_factory_lv": 230,
+    "build": 408,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291022
+    ],
+    "power": 8700
+  },
+  {
+    "tid": 10802,
+    "show_name": "9172",
+    "desc": "9173",
+    "need_factory": 108,
+    "need_factory_lv": 930,
+    "build": 408,
+    "pre_facility": 10801,
+    "unlock_skills": [
+      291023
+    ],
+    "power": 11000
+  },
+  {
+    "tid": 10803,
+    "show_name": "9174",
+    "desc": "9175",
+    "need_factory": 108,
+    "need_factory_lv": 2030,
+    "build": 408,
+    "pre_facility": 10802,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 13000
+  },
+  {
+    "tid": 10804,
+    "show_name": "9176",
+    "desc": "9177",
+    "need_factory": 108,
+    "need_factory_lv": 3830,
+    "build": 408,
+    "pre_facility": 10803,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 15000
+  },
+  {
+    "tid": 10805,
+    "show_name": "9178",
+    "desc": "9179",
+    "need_factory": 108,
+    "need_factory_lv": 8330,
+    "build": 408,
+    "pre_facility": 10804,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 20000
+  },
+  {
+    "tid": 10806,
+    "show_name": "9180",
+    "desc": "9181",
+    "need_factory": 108,
+    "need_factory_lv": 14930,
+    "build": 408,
+    "pre_facility": 10805,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 26000
+  },
+  {
+    "tid": 10807,
+    "show_name": "9182",
+    "desc": "9183",
+    "need_factory": 108,
+    "need_factory_lv": 21730,
+    "build": 408,
+    "pre_facility": 10806,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 32000
+  },
+  {
+    "tid": 10808,
+    "show_name": "9184",
+    "desc": "9185",
+    "need_factory": 108,
+    "need_factory_lv": 32330,
+    "build": 408,
+    "pre_facility": 10807,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 39000
+  },
+  {
+    "tid": 10809,
+    "show_name": "9186",
+    "desc": "9187",
+    "need_factory": 108,
+    "need_factory_lv": 53780,
+    "build": 408,
+    "pre_facility": 10808,
+    "unlock_skills": [
+      291024
+    ],
+    "power": 53000
+  },
+  {
+    "tid": 10901,
+    "show_name": "9188",
+    "desc": "9189",
+    "need_factory": 109,
+    "need_factory_lv": 230,
+    "build": 409,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291025
+    ],
+    "power": 6800
+  },
+  {
+    "tid": 10902,
+    "show_name": "9190",
+    "desc": "9191",
+    "need_factory": 109,
+    "need_factory_lv": 930,
+    "build": 409,
+    "pre_facility": 10901,
+    "unlock_skills": [
+      291026
+    ],
+    "power": 8700
+  },
+  {
+    "tid": 10903,
+    "show_name": "9192",
+    "desc": "9193",
+    "need_factory": 109,
+    "need_factory_lv": 2030,
+    "build": 409,
+    "pre_facility": 10902,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 11000
+  },
+  {
+    "tid": 10904,
+    "show_name": "9194",
+    "desc": "9195",
+    "need_factory": 109,
+    "need_factory_lv": 3830,
+    "build": 409,
+    "pre_facility": 10903,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 13000
+  },
+  {
+    "tid": 10905,
+    "show_name": "9196",
+    "desc": "9197",
+    "need_factory": 109,
+    "need_factory_lv": 8330,
+    "build": 409,
+    "pre_facility": 10904,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 18000
+  },
+  {
+    "tid": 10906,
+    "show_name": "9198",
+    "desc": "9199",
+    "need_factory": 109,
+    "need_factory_lv": 14930,
+    "build": 409,
+    "pre_facility": 10905,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 23000
+  },
+  {
+    "tid": 10907,
+    "show_name": "9200",
+    "desc": "9201",
+    "need_factory": 109,
+    "need_factory_lv": 21730,
+    "build": 409,
+    "pre_facility": 10906,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 29000
+  },
+  {
+    "tid": 10908,
+    "show_name": "9202",
+    "desc": "9203",
+    "need_factory": 109,
+    "need_factory_lv": 32330,
+    "build": 409,
+    "pre_facility": 10907,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 35000
+  },
+  {
+    "tid": 10909,
+    "show_name": "9204",
+    "desc": "9205",
+    "need_factory": 109,
+    "need_factory_lv": 53780,
+    "build": 409,
+    "pre_facility": 10908,
+    "unlock_skills": [
+      291027
+    ],
+    "power": 49000
+  },
+  {
+    "tid": 11001,
+    "show_name": "9206",
+    "desc": "9207",
+    "need_factory": 110,
+    "need_factory_lv": 230,
+    "build": 410,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291028
+    ],
+    "power": 13000
+  },
+  {
+    "tid": 11002,
+    "show_name": "9208",
+    "desc": "9209",
+    "need_factory": 110,
+    "need_factory_lv": 930,
+    "build": 410,
+    "pre_facility": 11001,
+    "unlock_skills": [
+      291029
+    ],
+    "power": 15000
+  },
+  {
+    "tid": 11003,
+    "show_name": "9210",
+    "desc": "9211",
+    "need_factory": 110,
+    "need_factory_lv": 2030,
+    "build": 410,
+    "pre_facility": 11002,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 18000
+  },
+  {
+    "tid": 11004,
+    "show_name": "9212",
+    "desc": "9213",
+    "need_factory": 110,
+    "need_factory_lv": 3830,
+    "build": 410,
+    "pre_facility": 11003,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 20000
+  },
+  {
+    "tid": 11005,
+    "show_name": "9214",
+    "desc": "9215",
+    "need_factory": 110,
+    "need_factory_lv": 8330,
+    "build": 410,
+    "pre_facility": 11004,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 26000
+  },
+  {
+    "tid": 11006,
+    "show_name": "9216",
+    "desc": "9217",
+    "need_factory": 110,
+    "need_factory_lv": 14930,
+    "build": 410,
+    "pre_facility": 11005,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 32000
+  },
+  {
+    "tid": 11007,
+    "show_name": "9218",
+    "desc": "9219",
+    "need_factory": 110,
+    "need_factory_lv": 21730,
+    "build": 410,
+    "pre_facility": 11006,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 38000
+  },
+  {
+    "tid": 11008,
+    "show_name": "9220",
+    "desc": "9221",
+    "need_factory": 110,
+    "need_factory_lv": 32330,
+    "build": 410,
+    "pre_facility": 11007,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 45000
+  },
+  {
+    "tid": 11009,
+    "show_name": "9222",
+    "desc": "9223",
+    "need_factory": 110,
+    "need_factory_lv": 53780,
+    "build": 410,
+    "pre_facility": 11008,
+    "unlock_skills": [
+      291030
+    ],
+    "power": 61000
+  },
+  {
+    "tid": 11101,
+    "show_name": "9224",
+    "desc": "9225",
+    "need_factory": 111,
+    "need_factory_lv": 230,
+    "build": 411,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291031
+    ],
+    "power": 19000
+  },
+  {
+    "tid": 11102,
+    "show_name": "9226",
+    "desc": "9227",
+    "need_factory": 111,
+    "need_factory_lv": 930,
+    "build": 411,
+    "pre_facility": 11101,
+    "unlock_skills": [
+      291032
+    ],
+    "power": 21000
+  },
+  {
+    "tid": 11103,
+    "show_name": "9228",
+    "desc": "9229",
+    "need_factory": 111,
+    "need_factory_lv": 2030,
+    "build": 411,
+    "pre_facility": 11102,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 24000
+  },
+  {
+    "tid": 11104,
+    "show_name": "9230",
+    "desc": "9231",
+    "need_factory": 111,
+    "need_factory_lv": 3830,
+    "build": 411,
+    "pre_facility": 11103,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 27000
+  },
+  {
+    "tid": 11105,
+    "show_name": "9232",
+    "desc": "9233",
+    "need_factory": 111,
+    "need_factory_lv": 8330,
+    "build": 411,
+    "pre_facility": 11104,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 33000
+  },
+  {
+    "tid": 11106,
+    "show_name": "9234",
+    "desc": "9235",
+    "need_factory": 111,
+    "need_factory_lv": 14930,
+    "build": 411,
+    "pre_facility": 11105,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 40000
+  },
+  {
+    "tid": 11107,
+    "show_name": "9236",
+    "desc": "9237",
+    "need_factory": 111,
+    "need_factory_lv": 21730,
+    "build": 411,
+    "pre_facility": 11106,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 47000
+  },
+  {
+    "tid": 11108,
+    "show_name": "9238",
+    "desc": "9239",
+    "need_factory": 111,
+    "need_factory_lv": 32330,
+    "build": 411,
+    "pre_facility": 11107,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 54000
+  },
+  {
+    "tid": 11109,
+    "show_name": "9240",
+    "desc": "9241",
+    "need_factory": 111,
+    "need_factory_lv": 53780,
+    "build": 411,
+    "pre_facility": 11108,
+    "unlock_skills": [
+      291033
+    ],
+    "power": 70000
+  },
+  {
+    "tid": 11201,
+    "show_name": "9242",
+    "desc": "9243",
+    "need_factory": 112,
+    "need_factory_lv": 230,
+    "build": 412,
+    "pre_facility": 0,
+    "unlock_skills": [
+      291034
+    ],
+    "power": 25000
+  },
+  {
+    "tid": 11202,
+    "show_name": "9244",
+    "desc": "9245",
+    "need_factory": 112,
+    "need_factory_lv": 930,
+    "build": 412,
+    "pre_facility": 11201,
+    "unlock_skills": [
+      291035
+    ],
+    "power": 28000
+  },
+  {
+    "tid": 11203,
+    "show_name": "9246",
+    "desc": "9247",
+    "need_factory": 112,
+    "need_factory_lv": 2030,
+    "build": 412,
+    "pre_facility": 11202,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 31000
+  },
+  {
+    "tid": 11204,
+    "show_name": "9248",
+    "desc": "9249",
+    "need_factory": 112,
+    "need_factory_lv": 3830,
+    "build": 412,
+    "pre_facility": 11203,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 35000
+  },
+  {
+    "tid": 11205,
+    "show_name": "9250",
+    "desc": "9251",
+    "need_factory": 112,
+    "need_factory_lv": 8330,
+    "build": 412,
+    "pre_facility": 11204,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 41000
+  },
+  {
+    "tid": 11206,
+    "show_name": "9252",
+    "desc": "9253",
+    "need_factory": 112,
+    "need_factory_lv": 14930,
+    "build": 412,
+    "pre_facility": 11205,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 48000
+  },
+  {
+    "tid": 11207,
+    "show_name": "9254",
+    "desc": "9255",
+    "need_factory": 112,
+    "need_factory_lv": 21730,
+    "build": 412,
+    "pre_facility": 11206,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 56000
+  },
+  {
+    "tid": 11208,
+    "show_name": "9256",
+    "desc": "9257",
+    "need_factory": 112,
+    "need_factory_lv": 32330,
+    "build": 412,
+    "pre_facility": 11207,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 64000
+  },
+  {
+    "tid": 11209,
+    "show_name": "9258",
+    "desc": "9259",
+    "need_factory": 112,
+    "need_factory_lv": 53780,
+    "build": 412,
+    "pre_facility": 11208,
+    "unlock_skills": [
+      291036
+    ],
+    "power": 81000
+  }
+]

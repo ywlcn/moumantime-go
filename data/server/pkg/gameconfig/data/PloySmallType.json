@@ -1,0 +1,62 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "show_name": "27202",
+    "desc": "27203",
+    "skill": [
+      225001
+    ],
+    "level_power": 1122
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "show_name": "27204",
+    "desc": "27205",
+    "skill": [
+      225001
+    ],
+    "level_power": 1122
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "show_name": "27206",
+    "desc": "27207",
+    "skill": [
+      225001
+    ],
+    "level_power": 1122
+  },
+  {
+    "tid": 4,
+    "type": 2,
+    "show_name": "27208",
+    "desc": "27209",
+    "skill": [
+      225002
+    ],
+    "level_power": 1122
+  },
+  {
+    "tid": 5,
+    "type": 2,
+    "show_name": "27210",
+    "desc": "27211",
+    "skill": [
+      225002
+    ],
+    "level_power": 1122
+  },
+  {
+    "tid": 6,
+    "type": 2,
+    "show_name": "27212",
+    "desc": "27213",
+    "skill": [
+      225002
+    ],
+    "level_power": 1122
+  }
+]

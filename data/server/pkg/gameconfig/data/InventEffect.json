@@ -1,0 +1,562 @@
+[
+  {
+    "tid": 11,
+    "show_name": "17714",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 6008,
+    "effect_param": 103,
+    "effect_value": 10,
+    "effect_desc": "10724"
+  },
+  {
+    "tid": 12,
+    "show_name": "17715",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 6008,
+    "effect_param": 103,
+    "effect_value": 20,
+    "effect_desc": "10724"
+  },
+  {
+    "tid": 13,
+    "show_name": "17716",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 6008,
+    "effect_param": 103,
+    "effect_value": 50,
+    "effect_desc": "10724"
+  },
+  {
+    "tid": 14,
+    "show_name": "17717",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 6008,
+    "effect_param": 103,
+    "effect_value": 100,
+    "effect_desc": "10724"
+  },
+  {
+    "tid": 21,
+    "show_name": "17718",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 6008,
+    "effect_param": 104,
+    "effect_value": 10,
+    "effect_desc": "10725"
+  },
+  {
+    "tid": 22,
+    "show_name": "17719",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 6008,
+    "effect_param": 104,
+    "effect_value": 20,
+    "effect_desc": "10725"
+  },
+  {
+    "tid": 23,
+    "show_name": "17720",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 6008,
+    "effect_param": 104,
+    "effect_value": 50,
+    "effect_desc": "10725"
+  },
+  {
+    "tid": 24,
+    "show_name": "17721",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 6008,
+    "effect_param": 104,
+    "effect_value": 100,
+    "effect_desc": "10725"
+  },
+  {
+    "tid": 31,
+    "show_name": "17722",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 6008,
+    "effect_param": 159,
+    "effect_value": 10,
+    "effect_desc": "17723"
+  },
+  {
+    "tid": 32,
+    "show_name": "17724",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 6008,
+    "effect_param": 159,
+    "effect_value": 20,
+    "effect_desc": "17723"
+  },
+  {
+    "tid": 33,
+    "show_name": "17725",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 6008,
+    "effect_param": 159,
+    "effect_value": 50,
+    "effect_desc": "17723"
+  },
+  {
+    "tid": 34,
+    "show_name": "17726",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 6008,
+    "effect_param": 159,
+    "effect_value": 100,
+    "effect_desc": "17723"
+  },
+  {
+    "tid": 41,
+    "show_name": "17727",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 6008,
+    "effect_param": 147,
+    "effect_value": 10,
+    "effect_desc": "17728"
+  },
+  {
+    "tid": 42,
+    "show_name": "17729",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 6008,
+    "effect_param": 147,
+    "effect_value": 20,
+    "effect_desc": "17728"
+  },
+  {
+    "tid": 43,
+    "show_name": "17730",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 6008,
+    "effect_param": 147,
+    "effect_value": 50,
+    "effect_desc": "17728"
+  },
+  {
+    "tid": 44,
+    "show_name": "17731",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 6008,
+    "effect_param": 147,
+    "effect_value": 100,
+    "effect_desc": "17728"
+  },
+  {
+    "tid": 51,
+    "show_name": "17732",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 6008,
+    "effect_param": 116,
+    "effect_value": 10,
+    "effect_desc": "17733"
+  },
+  {
+    "tid": 52,
+    "show_name": "17734",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 6008,
+    "effect_param": 116,
+    "effect_value": 20,
+    "effect_desc": "17733"
+  },
+  {
+    "tid": 53,
+    "show_name": "17735",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 6008,
+    "effect_param": 116,
+    "effect_value": 50,
+    "effect_desc": "17733"
+  },
+  {
+    "tid": 54,
+    "show_name": "17736",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 6008,
+    "effect_param": 116,
+    "effect_value": 100,
+    "effect_desc": "17733"
+  },
+  {
+    "tid": 61,
+    "show_name": "17737",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 6010,
+    "effect_param": 116,
+    "effect_value": 10,
+    "effect_desc": "17738"
+  },
+  {
+    "tid": 62,
+    "show_name": "17739",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 6010,
+    "effect_param": 116,
+    "effect_value": 20,
+    "effect_desc": "17738"
+  },
+  {
+    "tid": 63,
+    "show_name": "17740",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 6010,
+    "effect_param": 116,
+    "effect_value": 50,
+    "effect_desc": "17738"
+  },
+  {
+    "tid": 64,
+    "show_name": "17741",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 6010,
+    "effect_param": 116,
+    "effect_value": 100,
+    "effect_desc": "17738"
+  },
+  {
+    "tid": 71,
+    "show_name": "17742",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1514,
+    "effect_param": 1,
+    "effect_value": 4,
+    "effect_desc": "17743"
+  },
+  {
+    "tid": 72,
+    "show_name": "17744",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1514,
+    "effect_param": 1,
+    "effect_value": 8,
+    "effect_desc": "17743"
+  },
+  {
+    "tid": 73,
+    "show_name": "17745",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1514,
+    "effect_param": 1,
+    "effect_value": 20,
+    "effect_desc": "17743"
+  },
+  {
+    "tid": 74,
+    "show_name": "17746",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1514,
+    "effect_param": 1,
+    "effect_value": 40,
+    "effect_desc": "17743"
+  },
+  {
+    "tid": 81,
+    "show_name": "17742",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1514,
+    "effect_param": 2,
+    "effect_value": 4,
+    "effect_desc": "17747"
+  },
+  {
+    "tid": 82,
+    "show_name": "17744",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1514,
+    "effect_param": 2,
+    "effect_value": 8,
+    "effect_desc": "17747"
+  },
+  {
+    "tid": 83,
+    "show_name": "17745",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1514,
+    "effect_param": 2,
+    "effect_value": 20,
+    "effect_desc": "17747"
+  },
+  {
+    "tid": 84,
+    "show_name": "17746",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1514,
+    "effect_param": 2,
+    "effect_value": 40,
+    "effect_desc": "17747"
+  },
+  {
+    "tid": 91,
+    "show_name": "17742",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1514,
+    "effect_param": 3,
+    "effect_value": 4,
+    "effect_desc": "17748"
+  },
+  {
+    "tid": 92,
+    "show_name": "17744",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1514,
+    "effect_param": 3,
+    "effect_value": 8,
+    "effect_desc": "17748"
+  },
+  {
+    "tid": 93,
+    "show_name": "17745",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1514,
+    "effect_param": 3,
+    "effect_value": 20,
+    "effect_desc": "17748"
+  },
+  {
+    "tid": 94,
+    "show_name": "17746",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1514,
+    "effect_param": 3,
+    "effect_value": 40,
+    "effect_desc": "17748"
+  },
+  {
+    "tid": 101,
+    "show_name": "17742",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1514,
+    "effect_param": 4,
+    "effect_value": 4,
+    "effect_desc": "17749"
+  },
+  {
+    "tid": 102,
+    "show_name": "17744",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1514,
+    "effect_param": 4,
+    "effect_value": 8,
+    "effect_desc": "17749"
+  },
+  {
+    "tid": 103,
+    "show_name": "17745",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1514,
+    "effect_param": 4,
+    "effect_value": 20,
+    "effect_desc": "17749"
+  },
+  {
+    "tid": 104,
+    "show_name": "17746",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1514,
+    "effect_param": 4,
+    "effect_value": 40,
+    "effect_desc": "17749"
+  },
+  {
+    "tid": 111,
+    "show_name": "17750",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1617,
+    "effect_param": 1,
+    "effect_value": 4,
+    "effect_desc": "17751"
+  },
+  {
+    "tid": 112,
+    "show_name": "17752",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1617,
+    "effect_param": 1,
+    "effect_value": 8,
+    "effect_desc": "17751"
+  },
+  {
+    "tid": 113,
+    "show_name": "17753",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1617,
+    "effect_param": 1,
+    "effect_value": 20,
+    "effect_desc": "17751"
+  },
+  {
+    "tid": 114,
+    "show_name": "17754",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1617,
+    "effect_param": 1,
+    "effect_value": 40,
+    "effect_desc": "17751"
+  },
+  {
+    "tid": 121,
+    "show_name": "17750",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1617,
+    "effect_param": 2,
+    "effect_value": 4,
+    "effect_desc": "17755"
+  },
+  {
+    "tid": 122,
+    "show_name": "17752",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1617,
+    "effect_param": 2,
+    "effect_value": 8,
+    "effect_desc": "17755"
+  },
+  {
+    "tid": 123,
+    "show_name": "17753",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1617,
+    "effect_param": 2,
+    "effect_value": 20,
+    "effect_desc": "17755"
+  },
+  {
+    "tid": 124,
+    "show_name": "17754",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1617,
+    "effect_param": 2,
+    "effect_value": 40,
+    "effect_desc": "17755"
+  },
+  {
+    "tid": 131,
+    "show_name": "17750",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1617,
+    "effect_param": 3,
+    "effect_value": 4,
+    "effect_desc": "17756"
+  },
+  {
+    "tid": 132,
+    "show_name": "17752",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1617,
+    "effect_param": 3,
+    "effect_value": 8,
+    "effect_desc": "17756"
+  },
+  {
+    "tid": 133,
+    "show_name": "17753",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1617,
+    "effect_param": 3,
+    "effect_value": 20,
+    "effect_desc": "17756"
+  },
+  {
+    "tid": 134,
+    "show_name": "17754",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1617,
+    "effect_param": 3,
+    "effect_value": 40,
+    "effect_desc": "17756"
+  },
+  {
+    "tid": 141,
+    "show_name": "17750",
+    "quality": 3,
+    "power": 3600000,
+    "effect": 1617,
+    "effect_param": 4,
+    "effect_value": 4,
+    "effect_desc": "17757"
+  },
+  {
+    "tid": 142,
+    "show_name": "17752",
+    "quality": 4,
+    "power": 7200000,
+    "effect": 1617,
+    "effect_param": 4,
+    "effect_value": 8,
+    "effect_desc": "17757"
+  },
+  {
+    "tid": 143,
+    "show_name": "17753",
+    "quality": 5,
+    "power": 12000000,
+    "effect": 1617,
+    "effect_param": 4,
+    "effect_value": 20,
+    "effect_desc": "17757"
+  },
+  {
+    "tid": 144,
+    "show_name": "17754",
+    "quality": 6,
+    "power": 24000000,
+    "effect": 1617,
+    "effect_param": 4,
+    "effect_value": 40,
+    "effect_desc": "17757"
+  }
+]

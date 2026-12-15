@@ -1,0 +1,162 @@
+[
+  {
+    "tid": 10001,
+    "quality": 2,
+    "invest_cost": 500000,
+    "blueprint_item": 177001,
+    "fixed_awards": [
+      110065,
+      110022
+    ],
+    "fixed_awards_counts": [
+      1,
+      30
+    ],
+    "bp_weight": [
+      0,
+      0,
+      100,
+      0,
+      0,
+      0
+    ],
+    "duration_hour": 7200,
+    "invest_score": 10,
+    "upgrade_costs": [
+      177008
+    ],
+    "upgrade_costs_counts": [
+      5
+    ],
+    "success_rate": 500,
+    "success_rate_add": 200
+  },
+  {
+    "tid": 10002,
+    "quality": 3,
+    "invest_cost": 1000000,
+    "blueprint_item": 177002,
+    "fixed_awards": [
+      110193,
+      110121
+    ],
+    "fixed_awards_counts": [
+      10,
+      15
+    ],
+    "bp_weight": [
+      0,
+      0,
+      85,
+      15,
+      0,
+      0
+    ],
+    "duration_hour": 7200,
+    "invest_score": 20,
+    "upgrade_costs": [
+      177008
+    ],
+    "upgrade_costs_counts": [
+      10
+    ],
+    "success_rate": 300,
+    "success_rate_add": 90
+  },
+  {
+    "tid": 10003,
+    "quality": 4,
+    "invest_cost": 2000000,
+    "blueprint_item": 177003,
+    "fixed_awards": [
+      110015,
+      110135
+    ],
+    "fixed_awards_counts": [
+      5,
+      5
+    ],
+    "bp_weight": [
+      0,
+      0,
+      40,
+      55,
+      5,
+      0
+    ],
+    "duration_hour": 7200,
+    "invest_score": 50,
+    "upgrade_costs": [
+      177008
+    ],
+    "upgrade_costs_counts": [
+      20
+    ],
+    "success_rate": 200,
+    "success_rate_add": 60
+  },
+  {
+    "tid": 10004,
+    "quality": 5,
+    "invest_cost": 5000000,
+    "blueprint_item": 177004,
+    "fixed_awards": [
+      116001,
+      110427,
+      177006
+    ],
+    "fixed_awards_counts": [
+      8,
+      10,
+      5
+    ],
+    "bp_weight": [
+      0,
+      0,
+      20,
+      35,
+      40,
+      5
+    ],
+    "duration_hour": 7200,
+    "invest_score": 100,
+    "upgrade_costs": [
+      177008
+    ],
+    "upgrade_costs_counts": [
+      25
+    ],
+    "success_rate": 200,
+    "success_rate_add": 60
+  },
+  {
+    "tid": 10005,
+    "quality": 6,
+    "invest_cost": 10000000,
+    "blueprint_item": 177005,
+    "fixed_awards": [
+      110234,
+      116002,
+      177006
+    ],
+    "fixed_awards_counts": [
+      5,
+      2,
+      10
+    ],
+    "bp_weight": [
+      0,
+      0,
+      0,
+      30,
+      50,
+      20
+    ],
+    "duration_hour": 7200,
+    "invest_score": 200,
+    "upgrade_costs": [],
+    "upgrade_costs_counts": [],
+    "success_rate": 0,
+    "success_rate_add": 0
+  }
+]

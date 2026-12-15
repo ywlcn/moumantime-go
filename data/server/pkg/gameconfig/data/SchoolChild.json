@@ -1,0 +1,891 @@
+[
+  {
+    "tid": 1001,
+    "school": 701,
+    "skills": [
+      190007,
+      190008
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 0,
+    "show_desc": "29223",
+    "lv_cfg": 1
+  },
+  {
+    "tid": 1011,
+    "school": 702,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1012,
+    "school": 702,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1013,
+    "school": 702,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 3,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1014,
+    "school": 702,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 14,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1015,
+    "school": 702,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1016,
+    "school": 702,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 26,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1021,
+    "school": 703,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1022,
+    "school": 703,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1023,
+    "school": 703,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 4,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1024,
+    "school": 703,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 15,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1025,
+    "school": 703,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1026,
+    "school": 703,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 27,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1031,
+    "school": 704,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1032,
+    "school": 704,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1033,
+    "school": 704,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 5,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1034,
+    "school": 704,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 16,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1035,
+    "school": 704,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1036,
+    "school": 704,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 28,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1041,
+    "school": 705,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1042,
+    "school": 705,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1043,
+    "school": 705,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 6,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1044,
+    "school": 705,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 17,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1045,
+    "school": 705,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1046,
+    "school": 705,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 29,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1051,
+    "school": 706,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1052,
+    "school": 706,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1053,
+    "school": 706,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 7,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1054,
+    "school": 706,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 18,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1055,
+    "school": 706,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1056,
+    "school": 706,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 30,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1061,
+    "school": 707,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1062,
+    "school": 707,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1063,
+    "school": 707,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 9,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1064,
+    "school": 707,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 20,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1065,
+    "school": 707,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1066,
+    "school": 707,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 32,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1071,
+    "school": 708,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1072,
+    "school": 708,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1073,
+    "school": 708,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 8,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1074,
+    "school": 708,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 19,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1075,
+    "school": 708,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1076,
+    "school": 708,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 31,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1081,
+    "school": 709,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1082,
+    "school": 709,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1083,
+    "school": 709,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 10,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1084,
+    "school": 709,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 21,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1085,
+    "school": 709,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1086,
+    "school": 709,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 26,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1091,
+    "school": 710,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1092,
+    "school": 710,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1093,
+    "school": 710,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 3,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1094,
+    "school": 710,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 22,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1095,
+    "school": 710,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1096,
+    "school": 710,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 29,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1101,
+    "school": 711,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1102,
+    "school": 711,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1103,
+    "school": 711,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 13,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1104,
+    "school": 711,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 24,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1105,
+    "school": 711,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1106,
+    "school": 711,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 34,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1111,
+    "school": 712,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1112,
+    "school": 712,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1113,
+    "school": 712,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 11,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1114,
+    "school": 712,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 23,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1115,
+    "school": 712,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1116,
+    "school": 712,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 33,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1121,
+    "school": 713,
+    "skills": [
+      190001,
+      190006
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 1,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1122,
+    "school": 713,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 2,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1123,
+    "school": 713,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 1,
+    "show_item": 12,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  },
+  {
+    "tid": 1124,
+    "school": 713,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 3,
+    "show_item": 22,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1125,
+    "school": 713,
+    "skills": [
+      190001
+    ],
+    "cost": 110198,
+    "unlock_step": 6,
+    "show_item": 25,
+    "show_desc": "29224",
+    "lv_cfg": 2
+  },
+  {
+    "tid": 1126,
+    "school": 713,
+    "skills": [
+      190005
+    ],
+    "cost": 110198,
+    "unlock_step": 8,
+    "show_item": 10,
+    "show_desc": "29225",
+    "lv_cfg": 3
+  }
+]

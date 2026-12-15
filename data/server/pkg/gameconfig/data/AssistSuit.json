@@ -1,0 +1,7887 @@
+[
+  {
+    "tid": 3001,
+    "type": 1,
+    "age": 3,
+    "show_name": "2204",
+    "assists": [
+      103001,
+      403001,
+      303001
+    ],
+    "skills": [
+      212001
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 4,
+    "show_desc": "2205"
+  },
+  {
+    "tid": 3002,
+    "type": 1,
+    "age": 3,
+    "show_name": "2206",
+    "assists": [
+      203001,
+      503001
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 6,
+    "show_desc": "2207"
+  },
+  {
+    "tid": 3003,
+    "type": 1,
+    "age": 3,
+    "show_name": "2208",
+    "assists": [
+      603001,
+      703001,
+      803001,
+      903001
+    ],
+    "skills": [
+      212001
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 1,
+    "show_desc": "2209"
+  },
+  {
+    "tid": 3004,
+    "type": 1,
+    "age": 3,
+    "show_name": "2210",
+    "assists": [
+      1003001,
+      1103001,
+      1203001
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 5,
+    "show_desc": "2211"
+  },
+  {
+    "tid": 3005,
+    "type": 1,
+    "age": 3,
+    "show_name": "2212",
+    "assists": [
+      103002,
+      203002,
+      303002,
+      403002
+    ],
+    "skills": [
+      212001
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 3,
+    "show_desc": "2213"
+  },
+  {
+    "tid": 3006,
+    "type": 1,
+    "age": 3,
+    "show_name": "2214",
+    "assists": [
+      503002,
+      603002
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 7,
+    "show_desc": "2215"
+  },
+  {
+    "tid": 3007,
+    "type": 1,
+    "age": 3,
+    "show_name": "2216",
+    "assists": [
+      703002,
+      803002,
+      903002,
+      1003002
+    ],
+    "skills": [
+      212001
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 2,
+    "show_desc": "2217"
+  },
+  {
+    "tid": 3008,
+    "type": 1,
+    "age": 3,
+    "show_name": "2218",
+    "assists": [
+      1103002,
+      1203002
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 8,
+    "show_desc": "2219"
+  },
+  {
+    "tid": 4001,
+    "type": 2,
+    "age": 4,
+    "show_name": "2220",
+    "assists": [
+      104001,
+      204001,
+      304001
+    ],
+    "skills": [
+      212002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 6,
+    "show_desc": "2221"
+  },
+  {
+    "tid": 4002,
+    "type": 2,
+    "age": 4,
+    "show_name": "2222",
+    "assists": [
+      404001,
+      504001,
+      604001,
+      704001
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 3,
+    "show_desc": "2223"
+  },
+  {
+    "tid": 4003,
+    "type": 2,
+    "age": 4,
+    "show_name": "2224",
+    "assists": [
+      804001,
+      904001
+    ],
+    "skills": [
+      212002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 7,
+    "show_desc": "2225"
+  },
+  {
+    "tid": 4004,
+    "type": 2,
+    "age": 4,
+    "show_name": "2226",
+    "assists": [
+      1004001,
+      1104001,
+      1204001,
+      104002
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 4,
+    "show_desc": "2227"
+  },
+  {
+    "tid": 4005,
+    "type": 2,
+    "age": 4,
+    "show_name": "2228",
+    "assists": [
+      204002,
+      304002,
+      404002
+    ],
+    "skills": [
+      212002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 5,
+    "show_desc": "2229"
+  },
+  {
+    "tid": 4006,
+    "type": 2,
+    "age": 4,
+    "show_name": "2230",
+    "assists": [
+      504002,
+      604002,
+      704002,
+      804002
+    ],
+    "skills": [
+      212201,
+      212208
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 2,
+    "show_desc": "2231"
+  },
+  {
+    "tid": 4007,
+    "type": 2,
+    "age": 4,
+    "show_name": "2232",
+    "assists": [
+      904002,
+      1004002,
+      1104002,
+      1204002
+    ],
+    "skills": [
+      212002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2233"
+  },
+  {
+    "tid": 5001,
+    "type": 3,
+    "age": 5,
+    "show_name": "2234",
+    "assists": [
+      105001,
+      205001,
+      305001,
+      405001,
+      505001,
+      605001,
+      705001
+    ],
+    "skills": [
+      212003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2235"
+  },
+  {
+    "tid": 5002,
+    "type": 3,
+    "age": 5,
+    "show_name": "2236",
+    "assists": [
+      805001,
+      905001,
+      1005001,
+      1105001,
+      1205001
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2237"
+  },
+  {
+    "tid": 5003,
+    "type": 3,
+    "age": 5,
+    "show_name": "2238",
+    "assists": [
+      105002,
+      205002,
+      305002,
+      405002
+    ],
+    "skills": [
+      212003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 7,
+    "show_desc": "2239"
+  },
+  {
+    "tid": 5004,
+    "type": 3,
+    "age": 5,
+    "show_name": "2240",
+    "assists": [
+      505002,
+      605002,
+      705002
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 10,
+    "show_desc": "2241"
+  },
+  {
+    "tid": 5005,
+    "type": 3,
+    "age": 5,
+    "show_name": "2242",
+    "assists": [
+      805002,
+      905002,
+      1005002,
+      1105002
+    ],
+    "skills": [
+      212003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 3,
+    "show_desc": "2243"
+  },
+  {
+    "tid": 5006,
+    "type": 3,
+    "age": 5,
+    "show_name": "2244",
+    "assists": [
+      1205002,
+      105003,
+      205003
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 11,
+    "show_desc": "2245"
+  },
+  {
+    "tid": 5007,
+    "type": 3,
+    "age": 5,
+    "show_name": "2246",
+    "assists": [
+      305003,
+      405003,
+      505003,
+      605003
+    ],
+    "skills": [
+      212003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 4,
+    "show_desc": "2247"
+  },
+  {
+    "tid": 5008,
+    "type": 3,
+    "age": 5,
+    "show_name": "2248",
+    "assists": [
+      705003,
+      805003,
+      905003
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 12,
+    "show_desc": "2249"
+  },
+  {
+    "tid": 5009,
+    "type": 3,
+    "age": 5,
+    "show_name": "2250",
+    "assists": [
+      1005003,
+      1105003,
+      1205003,
+      105004
+    ],
+    "skills": [
+      212003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 5,
+    "show_desc": "2251"
+  },
+  {
+    "tid": 5010,
+    "type": 3,
+    "age": 5,
+    "show_name": "2252",
+    "assists": [
+      205004,
+      305004,
+      405004,
+      505004
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 6,
+    "show_desc": "2253"
+  },
+  {
+    "tid": 5011,
+    "type": 3,
+    "age": 5,
+    "show_name": "2254",
+    "assists": [
+      605004,
+      705004,
+      805004
+    ],
+    "skills": [
+      212003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 9,
+    "show_desc": "2255"
+  },
+  {
+    "tid": 5012,
+    "type": 3,
+    "age": 5,
+    "show_name": "2256",
+    "assists": [
+      905004,
+      1005004,
+      1105004,
+      1205004
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 8,
+    "show_desc": "2257"
+  },
+  {
+    "tid": 6001,
+    "type": 4,
+    "age": 6,
+    "show_name": "2258",
+    "assists": [
+      106001,
+      206001,
+      306001,
+      406001
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 5,
+    "show_desc": "2259"
+  },
+  {
+    "tid": 6002,
+    "type": 4,
+    "age": 6,
+    "show_name": "2260",
+    "assists": [
+      506001,
+      606001,
+      706001,
+      806001,
+      906001,
+      1006001
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2261"
+  },
+  {
+    "tid": 6003,
+    "type": 4,
+    "age": 6,
+    "show_name": "2262",
+    "assists": [
+      1106001,
+      1206001,
+      106002,
+      206002
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 9,
+    "show_desc": "2263"
+  },
+  {
+    "tid": 6004,
+    "type": 4,
+    "age": 6,
+    "show_name": "2264",
+    "assists": [
+      306002,
+      406002,
+      506002,
+      606002
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 6,
+    "show_desc": "2265"
+  },
+  {
+    "tid": 6005,
+    "type": 4,
+    "age": 6,
+    "show_name": "2266",
+    "assists": [
+      706002,
+      806002,
+      906002,
+      1006002
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 12,
+    "show_desc": "2267"
+  },
+  {
+    "tid": 6006,
+    "type": 4,
+    "age": 6,
+    "show_name": "2268",
+    "assists": [
+      1106002,
+      1206002
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 23,
+    "show_desc": "2269"
+  },
+  {
+    "tid": 6007,
+    "type": 4,
+    "age": 6,
+    "show_name": "2270",
+    "assists": [
+      106003,
+      206003,
+      306003,
+      406003
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 7,
+    "show_desc": "2271"
+  },
+  {
+    "tid": 6008,
+    "type": 4,
+    "age": 6,
+    "show_name": "2272",
+    "assists": [
+      506003,
+      606003,
+      706003,
+      806003
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 18,
+    "show_desc": "2273"
+  },
+  {
+    "tid": 6009,
+    "type": 4,
+    "age": 6,
+    "show_name": "2274",
+    "assists": [
+      906003,
+      1006003
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 24,
+    "show_desc": "2275"
+  },
+  {
+    "tid": 6010,
+    "type": 4,
+    "age": 6,
+    "show_name": "2276",
+    "assists": [
+      1106003,
+      1206003,
+      106004,
+      206004,
+      306004,
+      406004
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2277"
+  },
+  {
+    "tid": 6011,
+    "type": 4,
+    "age": 6,
+    "show_name": "2278",
+    "assists": [
+      506004,
+      606004,
+      706004,
+      806004
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 8,
+    "show_desc": "2279"
+  },
+  {
+    "tid": 6012,
+    "type": 4,
+    "age": 6,
+    "show_name": "2280",
+    "assists": [
+      906004,
+      1006004,
+      1106004,
+      1206004,
+      106005,
+      206005
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2281"
+  },
+  {
+    "tid": 6013,
+    "type": 4,
+    "age": 6,
+    "show_name": "2282",
+    "assists": [
+      306005,
+      406005,
+      506005,
+      606005
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 13,
+    "show_desc": "2283"
+  },
+  {
+    "tid": 6014,
+    "type": 4,
+    "age": 6,
+    "show_name": "2284",
+    "assists": [
+      706005,
+      806005,
+      906005,
+      1006005
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 19,
+    "show_desc": "2285"
+  },
+  {
+    "tid": 6015,
+    "type": 4,
+    "age": 6,
+    "show_name": "2286",
+    "assists": [
+      1106005,
+      1206005,
+      106006,
+      206006,
+      306006
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2287"
+  },
+  {
+    "tid": 6016,
+    "type": 4,
+    "age": 6,
+    "show_name": "2288",
+    "assists": [
+      406006,
+      506006,
+      606006
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 21,
+    "show_desc": "2289"
+  },
+  {
+    "tid": 6017,
+    "type": 4,
+    "age": 6,
+    "show_name": "2290",
+    "assists": [
+      706006,
+      806006,
+      906006,
+      1006006
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 14,
+    "show_desc": "2291"
+  },
+  {
+    "tid": 6018,
+    "type": 4,
+    "age": 6,
+    "show_name": "2292",
+    "assists": [
+      1106006,
+      1206006
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 22,
+    "show_desc": "2293"
+  },
+  {
+    "tid": 6019,
+    "type": 4,
+    "age": 6,
+    "show_name": "2294",
+    "assists": [
+      106007,
+      206007,
+      306007,
+      406007
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 20,
+    "show_desc": "2295"
+  },
+  {
+    "tid": 6020,
+    "type": 4,
+    "age": 6,
+    "show_name": "2296",
+    "assists": [
+      506007,
+      606007,
+      706007,
+      806007
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 10,
+    "show_desc": "2297"
+  },
+  {
+    "tid": 6021,
+    "type": 4,
+    "age": 6,
+    "show_name": "2298",
+    "assists": [
+      906007,
+      1006007,
+      1106007,
+      1206007
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 15,
+    "show_desc": "2299"
+  },
+  {
+    "tid": 6022,
+    "type": 4,
+    "age": 6,
+    "show_name": "2300",
+    "assists": [
+      106008,
+      206008,
+      306008,
+      406008
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 16,
+    "show_desc": "2301"
+  },
+  {
+    "tid": 6023,
+    "type": 4,
+    "age": 6,
+    "show_name": "2302",
+    "assists": [
+      506008,
+      606008,
+      706008,
+      806008
+    ],
+    "skills": [
+      212004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 17,
+    "show_desc": "2303"
+  },
+  {
+    "tid": 6024,
+    "type": 4,
+    "age": 6,
+    "show_name": "2304",
+    "assists": [
+      906008,
+      1006008,
+      1106008,
+      1206008
+    ],
+    "skills": [
+      212202,
+      212209
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2305"
+  },
+  {
+    "tid": 7001,
+    "type": 5,
+    "age": 7,
+    "show_name": "2306",
+    "assists": [
+      107001,
+      207001,
+      307001,
+      407001
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 16,
+    "show_desc": "2307"
+  },
+  {
+    "tid": 7002,
+    "type": 5,
+    "age": 7,
+    "show_name": "2308",
+    "assists": [
+      107002,
+      207002,
+      307002,
+      407002
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2309"
+  },
+  {
+    "tid": 7003,
+    "type": 5,
+    "age": 7,
+    "show_name": "2310",
+    "assists": [
+      107003,
+      207003,
+      307003,
+      407003
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 23,
+    "show_desc": "2311"
+  },
+  {
+    "tid": 7004,
+    "type": 5,
+    "age": 7,
+    "show_name": "2312",
+    "assists": [
+      107004,
+      207004,
+      307004,
+      407004
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 24,
+    "show_desc": "2313"
+  },
+  {
+    "tid": 7005,
+    "type": 5,
+    "age": 7,
+    "show_name": "2314",
+    "assists": [
+      107005,
+      207005,
+      307005,
+      407005
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 25,
+    "show_desc": "2315"
+  },
+  {
+    "tid": 7006,
+    "type": 5,
+    "age": 7,
+    "show_name": "2316",
+    "assists": [
+      107006,
+      207006,
+      307006,
+      407006
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 17,
+    "show_desc": "2317"
+  },
+  {
+    "tid": 7007,
+    "type": 5,
+    "age": 7,
+    "show_name": "2318",
+    "assists": [
+      107007,
+      207007,
+      307007,
+      407007
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 26,
+    "show_desc": "2319"
+  },
+  {
+    "tid": 7008,
+    "type": 5,
+    "age": 7,
+    "show_name": "2320",
+    "assists": [
+      107008,
+      207008,
+      307008,
+      407008
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2321"
+  },
+  {
+    "tid": 7009,
+    "type": 5,
+    "age": 7,
+    "show_name": "2322",
+    "assists": [
+      107009,
+      207009,
+      307009,
+      407009
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 9,
+    "show_desc": "2323"
+  },
+  {
+    "tid": 7010,
+    "type": 5,
+    "age": 7,
+    "show_name": "2324",
+    "assists": [
+      107010,
+      207010,
+      307010,
+      407010
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 10,
+    "show_desc": "2325"
+  },
+  {
+    "tid": 7011,
+    "type": 5,
+    "age": 7,
+    "show_name": "2326",
+    "assists": [
+      507001,
+      607001,
+      707001,
+      807001
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2327"
+  },
+  {
+    "tid": 7012,
+    "type": 5,
+    "age": 7,
+    "show_name": "2328",
+    "assists": [
+      507002,
+      607002,
+      707002,
+      807002
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2329"
+  },
+  {
+    "tid": 7013,
+    "type": 5,
+    "age": 7,
+    "show_name": "2330",
+    "assists": [
+      507003,
+      607003,
+      707003,
+      807003
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2331"
+  },
+  {
+    "tid": 7014,
+    "type": 5,
+    "age": 7,
+    "show_name": "2332",
+    "assists": [
+      507004,
+      607004,
+      707004,
+      807004
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 18,
+    "show_desc": "2333"
+  },
+  {
+    "tid": 7015,
+    "type": 5,
+    "age": 7,
+    "show_name": "2334",
+    "assists": [
+      507005,
+      607005,
+      707005,
+      807005
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2335"
+  },
+  {
+    "tid": 7016,
+    "type": 5,
+    "age": 7,
+    "show_name": "2336",
+    "assists": [
+      507006,
+      607006,
+      707006,
+      807006
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2337"
+  },
+  {
+    "tid": 7017,
+    "type": 5,
+    "age": 7,
+    "show_name": "2338",
+    "assists": [
+      507007,
+      607007,
+      707007,
+      807007
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2339"
+  },
+  {
+    "tid": 7018,
+    "type": 5,
+    "age": 7,
+    "show_name": "2340",
+    "assists": [
+      507008,
+      607008,
+      707008,
+      807008
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 19,
+    "show_desc": "2341"
+  },
+  {
+    "tid": 7019,
+    "type": 5,
+    "age": 7,
+    "show_name": "2342",
+    "assists": [
+      507009,
+      607009,
+      707009,
+      807009
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2343"
+  },
+  {
+    "tid": 7020,
+    "type": 5,
+    "age": 7,
+    "show_name": "2344",
+    "assists": [
+      507010,
+      607010,
+      707010,
+      807010
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2345"
+  },
+  {
+    "tid": 7021,
+    "type": 5,
+    "age": 7,
+    "show_name": "2346",
+    "assists": [
+      907001,
+      1007001,
+      1107001,
+      1207001
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2347"
+  },
+  {
+    "tid": 7022,
+    "type": 5,
+    "age": 7,
+    "show_name": "2348",
+    "assists": [
+      907002,
+      1007002,
+      1107002,
+      1207002
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 7,
+    "show_desc": "2349"
+  },
+  {
+    "tid": 7023,
+    "type": 5,
+    "age": 7,
+    "show_name": "2350",
+    "assists": [
+      907003,
+      1007003,
+      1107003,
+      1207003
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 20,
+    "show_desc": "2351"
+  },
+  {
+    "tid": 7024,
+    "type": 5,
+    "age": 7,
+    "show_name": "2352",
+    "assists": [
+      907004,
+      1007004,
+      1107004,
+      1207004
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2353"
+  },
+  {
+    "tid": 7025,
+    "type": 5,
+    "age": 7,
+    "show_name": "2354",
+    "assists": [
+      907005,
+      1007005,
+      1107005,
+      1207005
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2355"
+  },
+  {
+    "tid": 7026,
+    "type": 5,
+    "age": 7,
+    "show_name": "2356",
+    "assists": [
+      907006,
+      1007006,
+      1107006,
+      1207006
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2357"
+  },
+  {
+    "tid": 7027,
+    "type": 5,
+    "age": 7,
+    "show_name": "2358",
+    "assists": [
+      907007,
+      1007007,
+      1107007,
+      1207007
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 15,
+    "show_desc": "2359"
+  },
+  {
+    "tid": 7028,
+    "type": 5,
+    "age": 7,
+    "show_name": "2360",
+    "assists": [
+      907008,
+      1007008,
+      1107008,
+      1207008
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2361"
+  },
+  {
+    "tid": 7029,
+    "type": 5,
+    "age": 7,
+    "show_name": "2362",
+    "assists": [
+      907009,
+      1007009,
+      1107009,
+      1207009
+    ],
+    "skills": [
+      212005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2363"
+  },
+  {
+    "tid": 7030,
+    "type": 5,
+    "age": 7,
+    "show_name": "2364",
+    "assists": [
+      907010,
+      1007010,
+      1107010,
+      1207010
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 8,
+    "show_desc": "2365"
+  },
+  {
+    "tid": 8001,
+    "type": 6,
+    "age": 8,
+    "show_name": "2366",
+    "assists": [
+      108001,
+      208001,
+      308001,
+      408001
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2367"
+  },
+  {
+    "tid": 8002,
+    "type": 6,
+    "age": 8,
+    "show_name": "2368",
+    "assists": [
+      108002,
+      208002,
+      308002,
+      408002
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2369"
+  },
+  {
+    "tid": 8003,
+    "type": 6,
+    "age": 8,
+    "show_name": "2370",
+    "assists": [
+      108003,
+      208003,
+      308003,
+      408003
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 24,
+    "show_desc": "2371"
+  },
+  {
+    "tid": 8004,
+    "type": 6,
+    "age": 8,
+    "show_name": "2372",
+    "assists": [
+      108004,
+      208004,
+      308004,
+      408004
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2373"
+  },
+  {
+    "tid": 8005,
+    "type": 6,
+    "age": 8,
+    "show_name": "2374",
+    "assists": [
+      108005,
+      208005,
+      308005,
+      408005
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 25,
+    "show_desc": "2375"
+  },
+  {
+    "tid": 8006,
+    "type": 6,
+    "age": 8,
+    "show_name": "2376",
+    "assists": [
+      108006,
+      208006,
+      308006,
+      408006
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 8,
+    "show_desc": "2377"
+  },
+  {
+    "tid": 8007,
+    "type": 6,
+    "age": 8,
+    "show_name": "2378",
+    "assists": [
+      108007,
+      208007,
+      308007,
+      408007
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 9,
+    "show_desc": "2379"
+  },
+  {
+    "tid": 8008,
+    "type": 6,
+    "age": 8,
+    "show_name": "2380",
+    "assists": [
+      108008,
+      208008,
+      308008,
+      408008
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 16,
+    "show_desc": "2381"
+  },
+  {
+    "tid": 8009,
+    "type": 6,
+    "age": 8,
+    "show_name": "2382",
+    "assists": [
+      108009,
+      208009,
+      308009,
+      408009
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 10,
+    "show_desc": "2383"
+  },
+  {
+    "tid": 8010,
+    "type": 6,
+    "age": 8,
+    "show_name": "2384",
+    "assists": [
+      108010,
+      208010,
+      308010,
+      408010
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 26,
+    "show_desc": "2385"
+  },
+  {
+    "tid": 8011,
+    "type": 6,
+    "age": 8,
+    "show_name": "2386",
+    "assists": [
+      508001,
+      608001,
+      708001,
+      808001
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2387"
+  },
+  {
+    "tid": 8012,
+    "type": 6,
+    "age": 8,
+    "show_name": "2388",
+    "assists": [
+      508002,
+      608002,
+      708002,
+      808002
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 17,
+    "show_desc": "2389"
+  },
+  {
+    "tid": 8013,
+    "type": 6,
+    "age": 8,
+    "show_name": "2390",
+    "assists": [
+      508003,
+      608003,
+      708003,
+      808003
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2391"
+  },
+  {
+    "tid": 8014,
+    "type": 6,
+    "age": 8,
+    "show_name": "2392",
+    "assists": [
+      508004,
+      608004,
+      708004,
+      808004
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 18,
+    "show_desc": "2393"
+  },
+  {
+    "tid": 8015,
+    "type": 6,
+    "age": 8,
+    "show_name": "2394",
+    "assists": [
+      508005,
+      608005,
+      708005,
+      808005
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2395"
+  },
+  {
+    "tid": 8016,
+    "type": 6,
+    "age": 8,
+    "show_name": "2396",
+    "assists": [
+      508006,
+      608006,
+      708006,
+      808006
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 19,
+    "show_desc": "2397"
+  },
+  {
+    "tid": 8017,
+    "type": 6,
+    "age": 8,
+    "show_name": "2398",
+    "assists": [
+      508007,
+      608007,
+      708007,
+      808007
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2399"
+  },
+  {
+    "tid": 8018,
+    "type": 6,
+    "age": 8,
+    "show_name": "2400",
+    "assists": [
+      508008,
+      608008,
+      708008,
+      808008
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2401"
+  },
+  {
+    "tid": 8019,
+    "type": 6,
+    "age": 8,
+    "show_name": "2402",
+    "assists": [
+      508009,
+      608009,
+      708009,
+      808009
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2403"
+  },
+  {
+    "tid": 8020,
+    "type": 6,
+    "age": 8,
+    "show_name": "2404",
+    "assists": [
+      508010,
+      608010,
+      708010,
+      808010
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2405"
+  },
+  {
+    "tid": 8021,
+    "type": 6,
+    "age": 8,
+    "show_name": "2406",
+    "assists": [
+      908001,
+      1008001,
+      1108001,
+      1208001
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2407"
+  },
+  {
+    "tid": 8022,
+    "type": 6,
+    "age": 8,
+    "show_name": "2408",
+    "assists": [
+      908002,
+      1008002,
+      1108002,
+      1208002
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2409"
+  },
+  {
+    "tid": 8023,
+    "type": 6,
+    "age": 8,
+    "show_name": "2410",
+    "assists": [
+      908003,
+      1008003,
+      1108003,
+      1208003
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 20,
+    "show_desc": "2411"
+  },
+  {
+    "tid": 8024,
+    "type": 6,
+    "age": 8,
+    "show_name": "2412",
+    "assists": [
+      908004,
+      1008004,
+      1108004,
+      1208004
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2413"
+  },
+  {
+    "tid": 8025,
+    "type": 6,
+    "age": 8,
+    "show_name": "2414",
+    "assists": [
+      908005,
+      1008005,
+      1108005,
+      1208005
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2415"
+  },
+  {
+    "tid": 8026,
+    "type": 6,
+    "age": 8,
+    "show_name": "2416",
+    "assists": [
+      908006,
+      1008006,
+      1108006,
+      1208006
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2417"
+  },
+  {
+    "tid": 8027,
+    "type": 6,
+    "age": 8,
+    "show_name": "2418",
+    "assists": [
+      908007,
+      1008007,
+      1108007,
+      1208007
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2419"
+  },
+  {
+    "tid": 8028,
+    "type": 6,
+    "age": 8,
+    "show_name": "2420",
+    "assists": [
+      908008,
+      1008008,
+      1108008,
+      1208008
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2421"
+  },
+  {
+    "tid": 8029,
+    "type": 6,
+    "age": 8,
+    "show_name": "2422",
+    "assists": [
+      908009,
+      1008009,
+      1108009,
+      1208009
+    ],
+    "skills": [
+      212006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2423"
+  },
+  {
+    "tid": 8030,
+    "type": 6,
+    "age": 8,
+    "show_name": "2424",
+    "assists": [
+      908010,
+      1008010,
+      1108010,
+      1208010
+    ],
+    "skills": [
+      212203,
+      212210
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2425"
+  },
+  {
+    "tid": 9001,
+    "type": 7,
+    "age": 9,
+    "show_name": "2426",
+    "assists": [
+      809001,
+      909001,
+      1009001,
+      1109001,
+      1209001,
+      109002,
+      209002,
+      309002
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2427"
+  },
+  {
+    "tid": 9002,
+    "type": 7,
+    "age": 9,
+    "show_name": "2428",
+    "assists": [
+      409002,
+      509002,
+      609002,
+      709002,
+      809002,
+      909002,
+      1009002,
+      1109002
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2429"
+  },
+  {
+    "tid": 9003,
+    "type": 7,
+    "age": 9,
+    "show_name": "2430",
+    "assists": [
+      109001,
+      209001,
+      309001,
+      409001,
+      509001,
+      609001,
+      709001
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2431"
+  },
+  {
+    "tid": 9004,
+    "type": 7,
+    "age": 9,
+    "show_name": "2432",
+    "assists": [
+      1209002,
+      109003,
+      209003,
+      309003,
+      409003,
+      509003,
+      609003
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2433"
+  },
+  {
+    "tid": 9005,
+    "type": 7,
+    "age": 9,
+    "show_name": "2434",
+    "assists": [
+      709003,
+      809003,
+      909003,
+      1009003,
+      1109003,
+      1209003,
+      109004
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2435"
+  },
+  {
+    "tid": 9006,
+    "type": 7,
+    "age": 9,
+    "show_name": "2436",
+    "assists": [
+      209004,
+      309004,
+      409004,
+      509004,
+      609004
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2437"
+  },
+  {
+    "tid": 9007,
+    "type": 7,
+    "age": 9,
+    "show_name": "2438",
+    "assists": [
+      709004,
+      809004,
+      909004,
+      1009004,
+      1109004
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2439"
+  },
+  {
+    "tid": 9008,
+    "type": 7,
+    "age": 9,
+    "show_name": "2440",
+    "assists": [
+      1209004,
+      109005,
+      209005,
+      309005,
+      409005
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 8,
+    "show_desc": "2441"
+  },
+  {
+    "tid": 9009,
+    "type": 7,
+    "age": 9,
+    "show_name": "2442",
+    "assists": [
+      509005,
+      609005,
+      709005,
+      809005,
+      909005
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 9,
+    "show_desc": "2443"
+  },
+  {
+    "tid": 9010,
+    "type": 7,
+    "age": 9,
+    "show_name": "2444",
+    "assists": [
+      1009005,
+      1109005,
+      1209005,
+      109006
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 10,
+    "show_desc": "2445"
+  },
+  {
+    "tid": 9011,
+    "type": 7,
+    "age": 9,
+    "show_name": "2446",
+    "assists": [
+      209006,
+      309006,
+      409006,
+      509006
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2447"
+  },
+  {
+    "tid": 9012,
+    "type": 7,
+    "age": 9,
+    "show_name": "2448",
+    "assists": [
+      609006,
+      709006,
+      809006,
+      909006
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2449"
+  },
+  {
+    "tid": 9013,
+    "type": 7,
+    "age": 9,
+    "show_name": "2450",
+    "assists": [
+      1009006,
+      1109006,
+      1209006,
+      109007
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2451"
+  },
+  {
+    "tid": 9014,
+    "type": 7,
+    "age": 9,
+    "show_name": "2452",
+    "assists": [
+      209007,
+      309007,
+      409007,
+      509007
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2453"
+  },
+  {
+    "tid": 9015,
+    "type": 7,
+    "age": 9,
+    "show_name": "2454",
+    "assists": [
+      609007,
+      709007,
+      809007,
+      909007
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2455"
+  },
+  {
+    "tid": 9016,
+    "type": 7,
+    "age": 9,
+    "show_name": "2456",
+    "assists": [
+      1009007,
+      1109007,
+      1209007
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 16,
+    "show_desc": "2457"
+  },
+  {
+    "tid": 9017,
+    "type": 7,
+    "age": 9,
+    "show_name": "2458",
+    "assists": [
+      109008,
+      209008,
+      309008
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 17,
+    "show_desc": "2459"
+  },
+  {
+    "tid": 9018,
+    "type": 7,
+    "age": 9,
+    "show_name": "2460",
+    "assists": [
+      409008,
+      509008,
+      609008
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 18,
+    "show_desc": "2461"
+  },
+  {
+    "tid": 9019,
+    "type": 7,
+    "age": 9,
+    "show_name": "2462",
+    "assists": [
+      709008,
+      809008,
+      909008
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 19,
+    "show_desc": "2463"
+  },
+  {
+    "tid": 9020,
+    "type": 7,
+    "age": 9,
+    "show_name": "2464",
+    "assists": [
+      1009008,
+      1109008,
+      1209008
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 20,
+    "show_desc": "2465"
+  },
+  {
+    "tid": 9021,
+    "type": 7,
+    "age": 9,
+    "show_name": "2466",
+    "assists": [
+      109009,
+      209009,
+      309009
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2467"
+  },
+  {
+    "tid": 9022,
+    "type": 7,
+    "age": 9,
+    "show_name": "2468",
+    "assists": [
+      409009,
+      509009,
+      609009
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2469"
+  },
+  {
+    "tid": 9023,
+    "type": 7,
+    "age": 9,
+    "show_name": "2470",
+    "assists": [
+      709009,
+      809009,
+      909009
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2471"
+  },
+  {
+    "tid": 9024,
+    "type": 7,
+    "age": 9,
+    "show_name": "2472",
+    "assists": [
+      1009009,
+      1109009,
+      1209009
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 24,
+    "show_desc": "2473"
+  },
+  {
+    "tid": 9025,
+    "type": 7,
+    "age": 9,
+    "show_name": "2474",
+    "assists": [
+      109010,
+      209010
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 25,
+    "show_desc": "2475"
+  },
+  {
+    "tid": 9026,
+    "type": 7,
+    "age": 9,
+    "show_name": "2476",
+    "assists": [
+      309010,
+      409010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 26,
+    "show_desc": "2477"
+  },
+  {
+    "tid": 9027,
+    "type": 7,
+    "age": 9,
+    "show_name": "2478",
+    "assists": [
+      509010,
+      609010
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2479"
+  },
+  {
+    "tid": 9028,
+    "type": 7,
+    "age": 9,
+    "show_name": "2480",
+    "assists": [
+      709010,
+      809010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2481"
+  },
+  {
+    "tid": 9029,
+    "type": 7,
+    "age": 9,
+    "show_name": "2482",
+    "assists": [
+      909010,
+      1009010
+    ],
+    "skills": [
+      212007
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2483"
+  },
+  {
+    "tid": 9030,
+    "type": 7,
+    "age": 9,
+    "show_name": "2484",
+    "assists": [
+      1109010,
+      1209010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2485"
+  },
+  {
+    "tid": 10001,
+    "type": 8,
+    "age": 10,
+    "show_name": "2486",
+    "assists": [
+      910001,
+      910002,
+      910003,
+      910004,
+      910008,
+      910009,
+      910010,
+      910005
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2487"
+  },
+  {
+    "tid": 10002,
+    "type": 8,
+    "age": 10,
+    "show_name": "2488",
+    "assists": [
+      210003,
+      210004,
+      210005,
+      210006,
+      210008,
+      210009
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2489"
+  },
+  {
+    "tid": 10003,
+    "type": 8,
+    "age": 10,
+    "show_name": "2490",
+    "assists": [
+      810005,
+      810006,
+      810007,
+      810008,
+      810009,
+      810010
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2491"
+  },
+  {
+    "tid": 10004,
+    "type": 8,
+    "age": 10,
+    "show_name": "2492",
+    "assists": [
+      410003,
+      410004,
+      410005,
+      410006,
+      410007
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2493"
+  },
+  {
+    "tid": 10005,
+    "type": 8,
+    "age": 10,
+    "show_name": "2494",
+    "assists": [
+      710001,
+      710002,
+      710003,
+      710004,
+      710005
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2495"
+  },
+  {
+    "tid": 10006,
+    "type": 8,
+    "age": 10,
+    "show_name": "2496",
+    "assists": [
+      710006,
+      710007,
+      710008,
+      710009,
+      710010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2497"
+  },
+  {
+    "tid": 10007,
+    "type": 8,
+    "age": 10,
+    "show_name": "2498",
+    "assists": [
+      310001,
+      310002,
+      310004,
+      310003,
+      310005
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2499"
+  },
+  {
+    "tid": 10008,
+    "type": 8,
+    "age": 10,
+    "show_name": "2500",
+    "assists": [
+      310006,
+      310007,
+      310008,
+      310009,
+      310010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 8,
+    "show_desc": "2501"
+  },
+  {
+    "tid": 10009,
+    "type": 8,
+    "age": 10,
+    "show_name": "2278",
+    "assists": [
+      610001,
+      610002,
+      610003,
+      610004,
+      610005
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 9,
+    "show_desc": "2502"
+  },
+  {
+    "tid": 10010,
+    "type": 8,
+    "age": 10,
+    "show_name": "2503",
+    "assists": [
+      1110001,
+      1110002,
+      1110004,
+      1110005,
+      1110006
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 10,
+    "show_desc": "2504"
+  },
+  {
+    "tid": 10011,
+    "type": 8,
+    "age": 10,
+    "show_name": "2505",
+    "assists": [
+      1010004,
+      1010005,
+      1010006,
+      1010007,
+      1010008
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2506"
+  },
+  {
+    "tid": 10012,
+    "type": 8,
+    "age": 10,
+    "show_name": "2507",
+    "assists": [
+      1210001,
+      1210002,
+      1210003,
+      1210005,
+      1210006
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2508"
+  },
+  {
+    "tid": 10013,
+    "type": 8,
+    "age": 10,
+    "show_name": "2509",
+    "assists": [
+      1210004,
+      1210007,
+      1210008,
+      1210009,
+      1210010
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2510"
+  },
+  {
+    "tid": 10014,
+    "type": 8,
+    "age": 10,
+    "show_name": "2511",
+    "assists": [
+      110001,
+      110002,
+      110003,
+      110004
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2512"
+  },
+  {
+    "tid": 10015,
+    "type": 8,
+    "age": 10,
+    "show_name": "2513",
+    "assists": [
+      210001,
+      210002,
+      210007,
+      210010
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2514"
+  },
+  {
+    "tid": 10016,
+    "type": 8,
+    "age": 10,
+    "show_name": "2515",
+    "assists": [
+      810001,
+      810002,
+      810003,
+      810004
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 16,
+    "show_desc": "2516"
+  },
+  {
+    "tid": 10017,
+    "type": 8,
+    "age": 10,
+    "show_name": "2517",
+    "assists": [
+      510001,
+      510002,
+      510003,
+      510010
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 17,
+    "show_desc": "2518"
+  },
+  {
+    "tid": 10018,
+    "type": 8,
+    "age": 10,
+    "show_name": "2519",
+    "assists": [
+      510006,
+      510007,
+      510008,
+      510009
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 18,
+    "show_desc": "2520"
+  },
+  {
+    "tid": 10019,
+    "type": 8,
+    "age": 10,
+    "show_name": "2521",
+    "assists": [
+      110006,
+      110007,
+      110008
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 19,
+    "show_desc": "2522"
+  },
+  {
+    "tid": 10020,
+    "type": 8,
+    "age": 10,
+    "show_name": "2523",
+    "assists": [
+      110005,
+      110009,
+      110010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 20,
+    "show_desc": "2524"
+  },
+  {
+    "tid": 10021,
+    "type": 8,
+    "age": 10,
+    "show_name": "2525",
+    "assists": [
+      410009,
+      410008,
+      410010
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2526"
+  },
+  {
+    "tid": 10022,
+    "type": 8,
+    "age": 10,
+    "show_name": "2527",
+    "assists": [
+      610008,
+      610009,
+      610010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2528"
+  },
+  {
+    "tid": 10023,
+    "type": 8,
+    "age": 10,
+    "show_name": "2529",
+    "assists": [
+      1110003,
+      1110007,
+      1110008
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2530"
+  },
+  {
+    "tid": 10024,
+    "type": 8,
+    "age": 10,
+    "show_name": "2531",
+    "assists": [
+      1010001,
+      1010002,
+      1010003
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 24,
+    "show_desc": "2532"
+  },
+  {
+    "tid": 10025,
+    "type": 8,
+    "age": 10,
+    "show_name": "2533",
+    "assists": [
+      410001,
+      410002
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 25,
+    "show_desc": "2534"
+  },
+  {
+    "tid": 10026,
+    "type": 8,
+    "age": 10,
+    "show_name": "2535",
+    "assists": [
+      510004,
+      510005
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 26,
+    "show_desc": "2536"
+  },
+  {
+    "tid": 10027,
+    "type": 8,
+    "age": 10,
+    "show_name": "2537",
+    "assists": [
+      910006,
+      910007
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2538"
+  },
+  {
+    "tid": 10028,
+    "type": 8,
+    "age": 10,
+    "show_name": "2539",
+    "assists": [
+      610006,
+      610007
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2540"
+  },
+  {
+    "tid": 10029,
+    "type": 8,
+    "age": 10,
+    "show_name": "2541",
+    "assists": [
+      1110009,
+      1110010
+    ],
+    "skills": [
+      212008
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2542"
+  },
+  {
+    "tid": 10030,
+    "type": 8,
+    "age": 10,
+    "show_name": "2543",
+    "assists": [
+      1010009,
+      1010010
+    ],
+    "skills": [
+      212204,
+      212211
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2544"
+  },
+  {
+    "tid": 11001,
+    "type": 9,
+    "age": 11,
+    "show_name": "2545",
+    "assists": [
+      111001,
+      411001,
+      711001,
+      1011001
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2546"
+  },
+  {
+    "tid": 11002,
+    "type": 9,
+    "age": 11,
+    "show_name": "2547",
+    "assists": [
+      111002,
+      411002,
+      711002,
+      1011002
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2548"
+  },
+  {
+    "tid": 11003,
+    "type": 9,
+    "age": 11,
+    "show_name": "2549",
+    "assists": [
+      111003,
+      411003,
+      711003,
+      1011003
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2550"
+  },
+  {
+    "tid": 11004,
+    "type": 9,
+    "age": 11,
+    "show_name": "2551",
+    "assists": [
+      111004,
+      411004,
+      711004,
+      1011004
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2552"
+  },
+  {
+    "tid": 11005,
+    "type": 9,
+    "age": 11,
+    "show_name": "2553",
+    "assists": [
+      111005,
+      411005,
+      711005,
+      1011005
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2554"
+  },
+  {
+    "tid": 11006,
+    "type": 9,
+    "age": 11,
+    "show_name": "2555",
+    "assists": [
+      111006,
+      411006,
+      711006,
+      1011006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2556"
+  },
+  {
+    "tid": 11007,
+    "type": 9,
+    "age": 11,
+    "show_name": "2557",
+    "assists": [
+      111007,
+      411007,
+      711007,
+      1011007
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2558"
+  },
+  {
+    "tid": 11008,
+    "type": 9,
+    "age": 11,
+    "show_name": "2559",
+    "assists": [
+      111008,
+      411008,
+      711008,
+      1011008
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 8,
+    "show_desc": "2560"
+  },
+  {
+    "tid": 11009,
+    "type": 9,
+    "age": 11,
+    "show_name": "2561",
+    "assists": [
+      111009,
+      411009,
+      711009,
+      1011009
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 9,
+    "show_desc": "2562"
+  },
+  {
+    "tid": 11010,
+    "type": 9,
+    "age": 11,
+    "show_name": "2563",
+    "assists": [
+      111010,
+      411010,
+      711010,
+      1011010
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 10,
+    "show_desc": "2564"
+  },
+  {
+    "tid": 11011,
+    "type": 9,
+    "age": 11,
+    "show_name": "2565",
+    "assists": [
+      211001,
+      511001,
+      811001,
+      1111001
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2566"
+  },
+  {
+    "tid": 11012,
+    "type": 9,
+    "age": 11,
+    "show_name": "2567",
+    "assists": [
+      211002,
+      511002,
+      811002,
+      1111002
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2568"
+  },
+  {
+    "tid": 11013,
+    "type": 9,
+    "age": 11,
+    "show_name": "2569",
+    "assists": [
+      211003,
+      511003,
+      811003,
+      1111003
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2570"
+  },
+  {
+    "tid": 11014,
+    "type": 9,
+    "age": 11,
+    "show_name": "2571",
+    "assists": [
+      211004,
+      511004,
+      811004,
+      1111004
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2572"
+  },
+  {
+    "tid": 11015,
+    "type": 9,
+    "age": 11,
+    "show_name": "2573",
+    "assists": [
+      211005,
+      511005,
+      811005,
+      1111005
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2574"
+  },
+  {
+    "tid": 11016,
+    "type": 9,
+    "age": 11,
+    "show_name": "2575",
+    "assists": [
+      211006,
+      511006,
+      811006,
+      1111006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 16,
+    "show_desc": "2576"
+  },
+  {
+    "tid": 11017,
+    "type": 9,
+    "age": 11,
+    "show_name": "2577",
+    "assists": [
+      211007,
+      511007,
+      811007,
+      1111007
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 17,
+    "show_desc": "2578"
+  },
+  {
+    "tid": 11018,
+    "type": 9,
+    "age": 11,
+    "show_name": "2579",
+    "assists": [
+      211008,
+      511008,
+      811008,
+      1111008
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 18,
+    "show_desc": "2580"
+  },
+  {
+    "tid": 11019,
+    "type": 9,
+    "age": 11,
+    "show_name": "2581",
+    "assists": [
+      211009,
+      511009,
+      811009,
+      1111009
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 19,
+    "show_desc": "2582"
+  },
+  {
+    "tid": 11020,
+    "type": 9,
+    "age": 11,
+    "show_name": "2583",
+    "assists": [
+      211010,
+      511010,
+      811010,
+      1111010
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 20,
+    "show_desc": "2584"
+  },
+  {
+    "tid": 11021,
+    "type": 9,
+    "age": 11,
+    "show_name": "2585",
+    "assists": [
+      311001,
+      611001,
+      911001,
+      1211001
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2586"
+  },
+  {
+    "tid": 11022,
+    "type": 9,
+    "age": 11,
+    "show_name": "2587",
+    "assists": [
+      311002,
+      611002,
+      911002,
+      1211002
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2588"
+  },
+  {
+    "tid": 11023,
+    "type": 9,
+    "age": 11,
+    "show_name": "2589",
+    "assists": [
+      311003,
+      611003,
+      911003,
+      1211003
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2590"
+  },
+  {
+    "tid": 11024,
+    "type": 9,
+    "age": 11,
+    "show_name": "2591",
+    "assists": [
+      311004,
+      611004,
+      911004,
+      1211004
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 24,
+    "show_desc": "2592"
+  },
+  {
+    "tid": 11025,
+    "type": 9,
+    "age": 11,
+    "show_name": "2593",
+    "assists": [
+      311005,
+      611005,
+      911005,
+      1211005
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 25,
+    "show_desc": "2594"
+  },
+  {
+    "tid": 11026,
+    "type": 9,
+    "age": 11,
+    "show_name": "2595",
+    "assists": [
+      311006,
+      611006,
+      911006,
+      1211006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 26,
+    "show_desc": "2596"
+  },
+  {
+    "tid": 11027,
+    "type": 9,
+    "age": 11,
+    "show_name": "2597",
+    "assists": [
+      311007,
+      611007,
+      911007,
+      1211007
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2598"
+  },
+  {
+    "tid": 11028,
+    "type": 9,
+    "age": 11,
+    "show_name": "2599",
+    "assists": [
+      311008,
+      611008,
+      911008,
+      1211008
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2600"
+  },
+  {
+    "tid": 11029,
+    "type": 9,
+    "age": 11,
+    "show_name": "2601",
+    "assists": [
+      311009,
+      611009,
+      911009,
+      1211009
+    ],
+    "skills": [
+      212009
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2602"
+  },
+  {
+    "tid": 11030,
+    "type": 9,
+    "age": 11,
+    "show_name": "2603",
+    "assists": [
+      311010,
+      611010,
+      911010,
+      1211010
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2604"
+  },
+  {
+    "tid": 12001,
+    "type": 10,
+    "age": 12,
+    "show_name": "2605",
+    "assists": [
+      112001,
+      112002,
+      112003,
+      112004,
+      112005,
+      112006
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2606"
+  },
+  {
+    "tid": 12002,
+    "type": 10,
+    "age": 12,
+    "show_name": "2607",
+    "assists": [
+      112007,
+      112008,
+      112009,
+      112010,
+      212001,
+      212002
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2608"
+  },
+  {
+    "tid": 12003,
+    "type": 10,
+    "age": 12,
+    "show_name": "2609",
+    "assists": [
+      212003,
+      212004,
+      212005,
+      212006,
+      212007,
+      212008
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2610"
+  },
+  {
+    "tid": 12004,
+    "type": 10,
+    "age": 12,
+    "show_name": "2611",
+    "assists": [
+      212009,
+      212010,
+      312001,
+      312002,
+      312003,
+      312004
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2612"
+  },
+  {
+    "tid": 12005,
+    "type": 10,
+    "age": 12,
+    "show_name": "2613",
+    "assists": [
+      312005,
+      312006,
+      312007,
+      312008,
+      312009,
+      312010
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2614"
+  },
+  {
+    "tid": 12006,
+    "type": 10,
+    "age": 12,
+    "show_name": "2615",
+    "assists": [
+      412001,
+      412002,
+      412003,
+      412004,
+      412005,
+      412006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2616"
+  },
+  {
+    "tid": 12007,
+    "type": 10,
+    "age": 12,
+    "show_name": "2617",
+    "assists": [
+      412007,
+      412008,
+      412009,
+      412010,
+      512001
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2618"
+  },
+  {
+    "tid": 12008,
+    "type": 10,
+    "age": 12,
+    "show_name": "2619",
+    "assists": [
+      512002,
+      512003,
+      512004,
+      512005,
+      512006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 8,
+    "show_desc": "2620"
+  },
+  {
+    "tid": 12009,
+    "type": 10,
+    "age": 12,
+    "show_name": "2621",
+    "assists": [
+      512007,
+      512008,
+      512009,
+      512010,
+      612001
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 9,
+    "show_desc": "2622"
+  },
+  {
+    "tid": 12010,
+    "type": 10,
+    "age": 12,
+    "show_name": "2623",
+    "assists": [
+      612002,
+      612003,
+      612004,
+      612005,
+      612006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 10,
+    "show_desc": "2624"
+  },
+  {
+    "tid": 12011,
+    "type": 10,
+    "age": 12,
+    "show_name": "2625",
+    "assists": [
+      612007,
+      612008,
+      612009,
+      612010
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2626"
+  },
+  {
+    "tid": 12012,
+    "type": 10,
+    "age": 12,
+    "show_name": "2627",
+    "assists": [
+      712001,
+      712002,
+      712003,
+      712004
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2628"
+  },
+  {
+    "tid": 12013,
+    "type": 10,
+    "age": 12,
+    "show_name": "2629",
+    "assists": [
+      712005,
+      712006,
+      712007,
+      712008
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2630"
+  },
+  {
+    "tid": 12014,
+    "type": 10,
+    "age": 12,
+    "show_name": "2631",
+    "assists": [
+      712009,
+      712010,
+      812001,
+      812002
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2632"
+  },
+  {
+    "tid": 12015,
+    "type": 10,
+    "age": 12,
+    "show_name": "2633",
+    "assists": [
+      812003,
+      812004,
+      812005,
+      812006
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2634"
+  },
+  {
+    "tid": 12016,
+    "type": 10,
+    "age": 12,
+    "show_name": "2635",
+    "assists": [
+      812007,
+      812008,
+      812009,
+      812010
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 16,
+    "show_desc": "2636"
+  },
+  {
+    "tid": 12017,
+    "type": 10,
+    "age": 12,
+    "show_name": "2637",
+    "assists": [
+      912001,
+      912002,
+      912003,
+      912004
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 17,
+    "show_desc": "2638"
+  },
+  {
+    "tid": 12018,
+    "type": 10,
+    "age": 12,
+    "show_name": "2639",
+    "assists": [
+      912005,
+      912006,
+      912007,
+      912008
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 18,
+    "show_desc": "2640"
+  },
+  {
+    "tid": 12019,
+    "type": 10,
+    "age": 12,
+    "show_name": "2641",
+    "assists": [
+      912009,
+      912010,
+      1012001,
+      1012002
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 19,
+    "show_desc": "2642"
+  },
+  {
+    "tid": 12020,
+    "type": 10,
+    "age": 12,
+    "show_name": "2643",
+    "assists": [
+      1012003,
+      1012004,
+      1012005
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 20,
+    "show_desc": "2644"
+  },
+  {
+    "tid": 12021,
+    "type": 10,
+    "age": 12,
+    "show_name": "2645",
+    "assists": [
+      1012006,
+      1012007,
+      1012008
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2646"
+  },
+  {
+    "tid": 12022,
+    "type": 10,
+    "age": 12,
+    "show_name": "2647",
+    "assists": [
+      1012009,
+      1012010,
+      1112001
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2648"
+  },
+  {
+    "tid": 12023,
+    "type": 10,
+    "age": 12,
+    "show_name": "2649",
+    "assists": [
+      1112002,
+      1112003,
+      1112004
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2650"
+  },
+  {
+    "tid": 12024,
+    "type": 10,
+    "age": 12,
+    "show_name": "2651",
+    "assists": [
+      1112005,
+      1112006,
+      1112007
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 24,
+    "show_desc": "2652"
+  },
+  {
+    "tid": 12025,
+    "type": 10,
+    "age": 12,
+    "show_name": "2653",
+    "assists": [
+      1112008,
+      1112009,
+      1112010
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 25,
+    "show_desc": "2654"
+  },
+  {
+    "tid": 12026,
+    "type": 10,
+    "age": 12,
+    "show_name": "2655",
+    "assists": [
+      1212001,
+      1212002
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 26,
+    "show_desc": "2656"
+  },
+  {
+    "tid": 12027,
+    "type": 10,
+    "age": 12,
+    "show_name": "2657",
+    "assists": [
+      1212003,
+      1212004
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2658"
+  },
+  {
+    "tid": 12028,
+    "type": 10,
+    "age": 12,
+    "show_name": "2659",
+    "assists": [
+      1212005,
+      1212006
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2660"
+  },
+  {
+    "tid": 12029,
+    "type": 10,
+    "age": 12,
+    "show_name": "2661",
+    "assists": [
+      1212007,
+      1212008
+    ],
+    "skills": [
+      212010
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2662"
+  },
+  {
+    "tid": 12030,
+    "type": 10,
+    "age": 12,
+    "show_name": "2663",
+    "assists": [
+      1212009,
+      1212010
+    ],
+    "skills": [
+      212205,
+      212212
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2664"
+  },
+  {
+    "tid": 13001,
+    "type": 11,
+    "age": 13,
+    "show_name": "2665",
+    "assists": [
+      113001,
+      213001,
+      313001,
+      413001
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2666"
+  },
+  {
+    "tid": 13002,
+    "type": 11,
+    "age": 13,
+    "show_name": "2667",
+    "assists": [
+      513001,
+      613001,
+      713001,
+      813001
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2668"
+  },
+  {
+    "tid": 13003,
+    "type": 11,
+    "age": 13,
+    "show_name": "2669",
+    "assists": [
+      913001,
+      1013001,
+      1113001,
+      1213001
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2670"
+  },
+  {
+    "tid": 13004,
+    "type": 11,
+    "age": 13,
+    "show_name": "2671",
+    "assists": [
+      113002,
+      213002,
+      313002,
+      413002
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2672"
+  },
+  {
+    "tid": 13005,
+    "type": 11,
+    "age": 13,
+    "show_name": "2673",
+    "assists": [
+      513002,
+      613002,
+      713002,
+      813002
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2674"
+  },
+  {
+    "tid": 13006,
+    "type": 11,
+    "age": 13,
+    "show_name": "2675",
+    "assists": [
+      913002,
+      1013002,
+      1113002,
+      1213002
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2676"
+  },
+  {
+    "tid": 13007,
+    "type": 11,
+    "age": 13,
+    "show_name": "2677",
+    "assists": [
+      113003,
+      213003,
+      313003,
+      413003
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2678"
+  },
+  {
+    "tid": 13008,
+    "type": 11,
+    "age": 13,
+    "show_name": "2679",
+    "assists": [
+      513003,
+      613003,
+      713003,
+      813003
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 8,
+    "show_desc": "2680"
+  },
+  {
+    "tid": 13009,
+    "type": 11,
+    "age": 13,
+    "show_name": "2681",
+    "assists": [
+      913003,
+      1013003,
+      1113003,
+      1213003
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 9,
+    "show_desc": "2682"
+  },
+  {
+    "tid": 13010,
+    "type": 11,
+    "age": 13,
+    "show_name": "2683",
+    "assists": [
+      113004,
+      213004,
+      313004,
+      413004
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 10,
+    "show_desc": "2684"
+  },
+  {
+    "tid": 13011,
+    "type": 11,
+    "age": 13,
+    "show_name": "2685",
+    "assists": [
+      513004,
+      613004,
+      713004,
+      813004
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2686"
+  },
+  {
+    "tid": 13012,
+    "type": 11,
+    "age": 13,
+    "show_name": "2687",
+    "assists": [
+      913004,
+      1013004,
+      1113004,
+      1213004
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2688"
+  },
+  {
+    "tid": 13013,
+    "type": 11,
+    "age": 13,
+    "show_name": "2689",
+    "assists": [
+      113005,
+      213005,
+      313005,
+      413005
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2690"
+  },
+  {
+    "tid": 13014,
+    "type": 11,
+    "age": 13,
+    "show_name": "2691",
+    "assists": [
+      513005,
+      613005,
+      713005,
+      813005
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2692"
+  },
+  {
+    "tid": 13015,
+    "type": 11,
+    "age": 13,
+    "show_name": "2693",
+    "assists": [
+      913005,
+      1013005,
+      1113005,
+      1213005
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2694"
+  },
+  {
+    "tid": 13016,
+    "type": 11,
+    "age": 13,
+    "show_name": "2695",
+    "assists": [
+      113006,
+      213006,
+      313006,
+      413006
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 16,
+    "show_desc": "2696"
+  },
+  {
+    "tid": 13017,
+    "type": 11,
+    "age": 13,
+    "show_name": "2697",
+    "assists": [
+      513006,
+      613006,
+      713006,
+      813006
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 17,
+    "show_desc": "2698"
+  },
+  {
+    "tid": 13018,
+    "type": 11,
+    "age": 13,
+    "show_name": "2699",
+    "assists": [
+      913006,
+      1013006,
+      1113006,
+      1213006
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 18,
+    "show_desc": "2700"
+  },
+  {
+    "tid": 13019,
+    "type": 11,
+    "age": 13,
+    "show_name": "2701",
+    "assists": [
+      113007,
+      213007,
+      313007,
+      413007
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 19,
+    "show_desc": "2702"
+  },
+  {
+    "tid": 13020,
+    "type": 11,
+    "age": 13,
+    "show_name": "2703",
+    "assists": [
+      513007,
+      613007,
+      713007,
+      813007
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 20,
+    "show_desc": "2704"
+  },
+  {
+    "tid": 13021,
+    "type": 11,
+    "age": 13,
+    "show_name": "2705",
+    "assists": [
+      913007,
+      1013007,
+      1113007,
+      1213007
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2706"
+  },
+  {
+    "tid": 13022,
+    "type": 11,
+    "age": 13,
+    "show_name": "2707",
+    "assists": [
+      113008,
+      213008,
+      313008,
+      413008
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2708"
+  },
+  {
+    "tid": 13023,
+    "type": 11,
+    "age": 13,
+    "show_name": "2709",
+    "assists": [
+      513008,
+      613008,
+      713008,
+      813008
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2710"
+  },
+  {
+    "tid": 13024,
+    "type": 11,
+    "age": 13,
+    "show_name": "2711",
+    "assists": [
+      913008,
+      1013008,
+      1113008,
+      1213008
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 24,
+    "show_desc": "2712"
+  },
+  {
+    "tid": 13025,
+    "type": 11,
+    "age": 13,
+    "show_name": "2713",
+    "assists": [
+      113009,
+      213009,
+      313009,
+      413009
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 25,
+    "show_desc": "2714"
+  },
+  {
+    "tid": 13026,
+    "type": 11,
+    "age": 13,
+    "show_name": "2715",
+    "assists": [
+      513009,
+      613009,
+      713009,
+      813009
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 26,
+    "show_desc": "2716"
+  },
+  {
+    "tid": 13027,
+    "type": 11,
+    "age": 13,
+    "show_name": "2717",
+    "assists": [
+      913009,
+      1013009,
+      1113009,
+      1213009
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2718"
+  },
+  {
+    "tid": 13028,
+    "type": 11,
+    "age": 13,
+    "show_name": "2719",
+    "assists": [
+      113010,
+      213010,
+      313010,
+      413010
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2720"
+  },
+  {
+    "tid": 13029,
+    "type": 11,
+    "age": 13,
+    "show_name": "2721",
+    "assists": [
+      513010,
+      613010,
+      713010,
+      813010
+    ],
+    "skills": [
+      212011
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2722"
+  },
+  {
+    "tid": 13030,
+    "type": 11,
+    "age": 13,
+    "show_name": "2723",
+    "assists": [
+      913010,
+      1013010,
+      1113010,
+      1213010
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2724"
+  },
+  {
+    "tid": 14001,
+    "type": 12,
+    "age": 14,
+    "show_name": "2725",
+    "assists": [
+      214010,
+      114001,
+      114003,
+      214004
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 1,
+    "show_desc": "2726"
+  },
+  {
+    "tid": 14002,
+    "type": 12,
+    "age": 14,
+    "show_name": "2727",
+    "assists": [
+      914004,
+      914002,
+      614010,
+      814006
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 2,
+    "show_desc": "2728"
+  },
+  {
+    "tid": 14003,
+    "type": 12,
+    "age": 14,
+    "show_name": "2729",
+    "assists": [
+      1014003,
+      914008,
+      414010,
+      214003
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 3,
+    "show_desc": "2730"
+  },
+  {
+    "tid": 14004,
+    "type": 12,
+    "age": 14,
+    "show_name": "2731",
+    "assists": [
+      1114001,
+      1014001,
+      314005,
+      314009
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 4,
+    "show_desc": "2732"
+  },
+  {
+    "tid": 14005,
+    "type": 12,
+    "age": 14,
+    "show_name": "2733",
+    "assists": [
+      314001,
+      514003,
+      614002,
+      1114002
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 5,
+    "show_desc": "2734"
+  },
+  {
+    "tid": 14006,
+    "type": 12,
+    "age": 14,
+    "show_name": "2735",
+    "assists": [
+      614008,
+      1114004,
+      214005,
+      1214004
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 6,
+    "show_desc": "2736"
+  },
+  {
+    "tid": 14007,
+    "type": 12,
+    "age": 14,
+    "show_name": "2737",
+    "assists": [
+      114007,
+      914005,
+      1014007,
+      1214005
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 7,
+    "show_desc": "2738"
+  },
+  {
+    "tid": 14008,
+    "type": 12,
+    "age": 14,
+    "show_name": "2739",
+    "assists": [
+      514009,
+      414003,
+      1214010,
+      1114007
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 8,
+    "show_desc": "2740"
+  },
+  {
+    "tid": 14009,
+    "type": 12,
+    "age": 14,
+    "show_name": "2741",
+    "assists": [
+      1214001,
+      114010,
+      414002,
+      614006
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 9,
+    "show_desc": "2742"
+  },
+  {
+    "tid": 14010,
+    "type": 12,
+    "age": 14,
+    "show_name": "2743",
+    "assists": [
+      1114005,
+      1014010,
+      914001,
+      714003
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 6,
+    "sort": 10,
+    "show_desc": "2744"
+  },
+  {
+    "tid": 14011,
+    "type": 12,
+    "age": 14,
+    "show_name": "2745",
+    "assists": [
+      1214006,
+      914010,
+      1014006,
+      514004
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 11,
+    "show_desc": "2746"
+  },
+  {
+    "tid": 14012,
+    "type": 12,
+    "age": 14,
+    "show_name": "2747",
+    "assists": [
+      1014005,
+      814005,
+      414006,
+      1214007
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 12,
+    "show_desc": "2748"
+  },
+  {
+    "tid": 14013,
+    "type": 12,
+    "age": 14,
+    "show_name": "2749",
+    "assists": [
+      714007,
+      814008,
+      614001,
+      614003
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 13,
+    "show_desc": "2750"
+  },
+  {
+    "tid": 14014,
+    "type": 12,
+    "age": 14,
+    "show_name": "2751",
+    "assists": [
+      314008,
+      214002,
+      1114010,
+      1114009
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 14,
+    "show_desc": "2752"
+  },
+  {
+    "tid": 14015,
+    "type": 12,
+    "age": 14,
+    "show_name": "2753",
+    "assists": [
+      314007,
+      214007,
+      514008,
+      314010
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 15,
+    "show_desc": "2754"
+  },
+  {
+    "tid": 14016,
+    "type": 12,
+    "age": 14,
+    "show_name": "2755",
+    "assists": [
+      114004,
+      714008,
+      714010,
+      414001
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 16,
+    "show_desc": "2756"
+  },
+  {
+    "tid": 14017,
+    "type": 12,
+    "age": 14,
+    "show_name": "2757",
+    "assists": [
+      914007,
+      1214003,
+      114009,
+      1014002
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 17,
+    "show_desc": "2758"
+  },
+  {
+    "tid": 14018,
+    "type": 12,
+    "age": 14,
+    "show_name": "2759",
+    "assists": [
+      814010,
+      814007,
+      714006,
+      814002
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 18,
+    "show_desc": "2760"
+  },
+  {
+    "tid": 14019,
+    "type": 12,
+    "age": 14,
+    "show_name": "2761",
+    "assists": [
+      1214002,
+      1214009,
+      1014009,
+      814004
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 19,
+    "show_desc": "2762"
+  },
+  {
+    "tid": 14020,
+    "type": 12,
+    "age": 14,
+    "show_name": "2763",
+    "assists": [
+      114008,
+      914003,
+      1114006,
+      414007
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 5,
+    "sort": 20,
+    "show_desc": "2764"
+  },
+  {
+    "tid": 14021,
+    "type": 12,
+    "age": 14,
+    "show_name": "2765",
+    "assists": [
+      614007,
+      114002,
+      714005,
+      114005
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 21,
+    "show_desc": "2766"
+  },
+  {
+    "tid": 14022,
+    "type": 12,
+    "age": 14,
+    "show_name": "2767",
+    "assists": [
+      1214008,
+      214006,
+      714009,
+      614005
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 22,
+    "show_desc": "2768"
+  },
+  {
+    "tid": 14023,
+    "type": 12,
+    "age": 14,
+    "show_name": "2769",
+    "assists": [
+      314003,
+      714002,
+      914009,
+      1114003
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 23,
+    "show_desc": "2770"
+  },
+  {
+    "tid": 14024,
+    "type": 12,
+    "age": 14,
+    "show_name": "2771",
+    "assists": [
+      214001,
+      414004,
+      514006,
+      414005
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 24,
+    "show_desc": "2772"
+  },
+  {
+    "tid": 14025,
+    "type": 12,
+    "age": 14,
+    "show_name": "2773",
+    "assists": [
+      1014008,
+      114006,
+      914006,
+      314004
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 25,
+    "show_desc": "2774"
+  },
+  {
+    "tid": 14026,
+    "type": 12,
+    "age": 14,
+    "show_name": "2775",
+    "assists": [
+      614009,
+      314006,
+      514005,
+      1114008
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 4,
+    "sort": 26,
+    "show_desc": "2776"
+  },
+  {
+    "tid": 14027,
+    "type": 12,
+    "age": 14,
+    "show_name": "2777",
+    "assists": [
+      714004,
+      414008,
+      814003,
+      214009
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 27,
+    "show_desc": "2778"
+  },
+  {
+    "tid": 14028,
+    "type": 12,
+    "age": 14,
+    "show_name": "2779",
+    "assists": [
+      514002,
+      714001,
+      614004,
+      214008
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 28,
+    "show_desc": "2780"
+  },
+  {
+    "tid": 14029,
+    "type": 12,
+    "age": 14,
+    "show_name": "2781",
+    "assists": [
+      514007,
+      514010,
+      1014004,
+      314002
+    ],
+    "skills": [
+      212012
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 29,
+    "show_desc": "2782"
+  },
+  {
+    "tid": 14030,
+    "type": 12,
+    "age": 14,
+    "show_name": "2783",
+    "assists": [
+      514001,
+      814009,
+      814001,
+      414009
+    ],
+    "skills": [
+      212206,
+      212213
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 3,
+    "sort": 30,
+    "show_desc": "2784"
+  },
+  {
+    "tid": 15001,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      115001,
+      115002,
+      115003,
+      115004
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15002,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      115005,
+      115006,
+      115007,
+      115008
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15003,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      115009,
+      115010,
+      215001,
+      215002
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15004,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      215003,
+      215004,
+      215005,
+      215006
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15005,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      215007,
+      215008,
+      215009,
+      215010
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15006,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      315001,
+      315002,
+      315003,
+      315004
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15007,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      315005,
+      315006,
+      315007,
+      315008
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15008,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      315009,
+      315010,
+      415001,
+      415002
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15009,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      415003,
+      415004,
+      415005,
+      415006
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15010,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      415007,
+      415008,
+      415009,
+      415010
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15011,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      515001,
+      515002,
+      515003,
+      515004
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15012,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      515005,
+      515006,
+      515007,
+      515008
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15013,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      515009,
+      515010,
+      615001,
+      615002
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15014,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      615003,
+      615004,
+      615005,
+      615006
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15015,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      615007,
+      615008,
+      615009,
+      615010
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15016,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      715001,
+      715002,
+      715003,
+      715004
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15017,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      715005,
+      715006,
+      715007,
+      715008
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15018,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      715009,
+      715010,
+      815001,
+      815002
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15019,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      815003,
+      815004,
+      815005,
+      815006
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15020,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      815007,
+      815008,
+      815009,
+      815010
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15021,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      915001,
+      915002,
+      915003,
+      915004
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15022,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      915005,
+      915006,
+      915007,
+      915008
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15023,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      915009,
+      915010,
+      1015001,
+      1015002
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15024,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1015003,
+      1015004,
+      1015005,
+      1015006
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15025,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1015007,
+      1015008,
+      1015009,
+      1015010
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15026,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1115001,
+      1115002,
+      1115003,
+      1115004
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15027,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1115005,
+      1115006,
+      1115007,
+      1115008
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15028,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1115009,
+      1115010,
+      1215001,
+      1215002
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15029,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1215003,
+      1215004,
+      1215005,
+      1215006
+    ],
+    "skills": [
+      212013
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 15030,
+    "type": 13,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1215007,
+      1215008,
+      1215009,
+      1215010
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16001,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      116001,
+      116002,
+      116003,
+      116004
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16002,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      116005,
+      116006,
+      116007,
+      116008
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16003,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      116009,
+      116010,
+      216001,
+      216002
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16004,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      216003,
+      216004,
+      216005,
+      216006
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16005,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      216007,
+      216008,
+      216009,
+      216010
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16006,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      316001,
+      316002,
+      316003,
+      316004
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16007,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      316005,
+      316006,
+      316007,
+      316008
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16008,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      316009,
+      316010,
+      416001,
+      416002
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16009,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      416003,
+      416004,
+      416005,
+      416006
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16010,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      416007,
+      416008,
+      416009,
+      416010
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16011,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      516001,
+      516002,
+      516003,
+      516004
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16012,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      516005,
+      516006,
+      516007,
+      516008
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16013,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      516009,
+      516010,
+      616001,
+      616002
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16014,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      616003,
+      616004,
+      616005,
+      616006
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16015,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      616007,
+      616008,
+      616009,
+      616010
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16016,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      716001,
+      716002,
+      716003,
+      716004
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16017,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      716005,
+      716006,
+      716007,
+      716008
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16018,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      716009,
+      716010,
+      816001,
+      816002
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16019,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      816003,
+      816004,
+      816005,
+      816006
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16020,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      816007,
+      816008,
+      816009,
+      816010
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16021,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      916001,
+      916002,
+      916003,
+      916004
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16022,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      916005,
+      916006,
+      916007,
+      916008
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16023,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      916009,
+      916010,
+      1016001,
+      1016002
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16024,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1016003,
+      1016004,
+      1016005,
+      1016006
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16025,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1016007,
+      1016008,
+      1016009,
+      1016010
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16026,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1116001,
+      1116002,
+      1116003,
+      1116004
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16027,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1116005,
+      1116006,
+      1116007,
+      1116008
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16028,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1116009,
+      1116010,
+      1216001,
+      1216002
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16029,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1216003,
+      1216004,
+      1216005,
+      1216006
+    ],
+    "skills": [
+      212014
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  },
+  {
+    "tid": 16030,
+    "type": 14,
+    "age": 0,
+    "show_name": "1054",
+    "assists": [
+      1216007,
+      1216008,
+      1216009,
+      1216010
+    ],
+    "skills": [
+      212207,
+      212214
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "quality": 0,
+    "sort": 0,
+    "show_desc": "0"
+  }
+]

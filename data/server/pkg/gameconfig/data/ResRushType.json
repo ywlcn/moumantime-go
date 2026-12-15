@@ -1,0 +1,427 @@
+[
+  {
+    "tid": 100001,
+    "show_name": "27830",
+    "res_id": 1,
+    "res_dec": "resRush/dec/dec1",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 80000,
+    "show_time": 10800,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100002,
+    "show_name": "27831",
+    "res_id": 2,
+    "res_dec": "resRush/dec/dec2",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 150000,
+    "show_time": 10800,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100003,
+    "show_name": "27832",
+    "res_id": 3,
+    "res_dec": "resRush/dec/dec3",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 300000,
+    "show_time": 10800,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100004,
+    "show_name": "27833",
+    "res_id": 4,
+    "res_dec": "resRush/dec/dec4",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 500000,
+    "show_time": 21600,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100006,
+    "show_name": "27834",
+    "res_id": 5,
+    "res_dec": "resRush/dec/dec5",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 750000,
+    "show_time": 21600,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100005,
+    "show_name": "27835",
+    "res_id": 6,
+    "res_dec": "resRush/dec/dec6",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 1000000,
+    "show_time": 21600,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100007,
+    "show_name": "27836",
+    "res_id": 7,
+    "res_dec": "resRush/dec/dec7",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 1800000,
+    "show_time": 21600,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100009,
+    "show_name": "27837",
+    "res_id": 8,
+    "res_dec": "resRush/dec/dec8",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 2500000,
+    "show_time": 43200,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100008,
+    "show_name": "27838",
+    "res_id": 9,
+    "res_dec": "resRush/dec/dec9",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 3500000,
+    "show_time": 43200,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100010,
+    "show_name": "27839",
+    "res_id": 10,
+    "res_dec": "resRush/dec/dec10",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 5000000,
+    "show_time": 43200,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100016,
+    "show_name": "27840",
+    "res_id": 11,
+    "res_dec": "resRush/dec/dec11",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 6500000,
+    "show_time": 43200,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100015,
+    "show_name": "27841",
+    "res_id": 12,
+    "res_dec": "resRush/dec/dec12",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 10000000,
+    "show_time": 86400,
+    "open_user_count": 0,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100014,
+    "show_name": "27842",
+    "res_id": 13,
+    "res_dec": "resRush/dec/dec13",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 12000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100013,
+    "show_name": "27843",
+    "res_id": 14,
+    "res_dec": "resRush/dec/dec14",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 15000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100023,
+    "show_name": "27844",
+    "res_id": 15,
+    "res_dec": "resRush/dec/dec15",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 18000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100018,
+    "show_name": "27845",
+    "res_id": 16,
+    "res_dec": "resRush/dec/dec16",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 20000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100029,
+    "show_name": "27846",
+    "res_id": 17,
+    "res_dec": "resRush/dec/dec17",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 23000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100030,
+    "show_name": "27847",
+    "res_id": 18,
+    "res_dec": "resRush/dec/dec18",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 25000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100031,
+    "show_name": "27848",
+    "res_id": 19,
+    "res_dec": "resRush/dec/dec19",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 28000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100032,
+    "show_name": "27849",
+    "res_id": 20,
+    "res_dec": "resRush/dec/dec20",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 30000000,
+    "show_time": 86400,
+    "open_user_count": 5,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100033,
+    "show_name": "27850",
+    "res_id": 21,
+    "res_dec": "resRush/dec/dec21",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 32000000,
+    "show_time": 86400,
+    "open_user_count": 3,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100034,
+    "show_name": "27851",
+    "res_id": 22,
+    "res_dec": "resRush/dec/dec22",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 35000000,
+    "show_time": 86400,
+    "open_user_count": 3,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100035,
+    "show_name": "27852",
+    "res_id": 23,
+    "res_dec": "resRush/dec/dec23",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 32000000,
+    "show_time": 86400,
+    "open_user_count": 3,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100036,
+    "show_name": "27853",
+    "res_id": 24,
+    "res_dec": "resRush/dec/dec24",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 35000000,
+    "show_time": 86400,
+    "open_user_count": 3,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  },
+  {
+    "tid": 100037,
+    "show_name": "27854",
+    "res_id": 25,
+    "res_dec": "resRush/dec/dec25",
+    "desc": "0",
+    "upgrade_dec": 100,
+    "over_value": 35000000,
+    "show_time": 86400,
+    "open_user_count": 3,
+    "award": [
+      110022
+    ],
+    "award_count": [
+      30
+    ]
+  }
+]

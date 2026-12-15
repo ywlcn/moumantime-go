@@ -1,0 +1,5035 @@
+[
+  {
+    "tid": 102001,
+    "giant": 102001,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140001,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/suir",
+    "small_icon": "giant/small/suir",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12486",
+    "school_star_skills": [
+      191013
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102002,
+    "giant": 102002,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      916,
+      1092
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140002,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/shenn",
+    "small_icon": "giant/small/shenn",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12487",
+    "school_star_skills": [
+      191030
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102003,
+    "giant": 102003,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1099,
+      910
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140003,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1700,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/day",
+    "small_icon": "giant/small/day",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12488",
+    "school_star_skills": [
+      191015
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102004,
+    "giant": 102004,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140004,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/yiy",
+    "small_icon": "giant/small/yiy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12489",
+    "school_star_skills": [
+      191029
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102005,
+    "giant": 102005,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1084,
+      923
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140005,
+    "talent_skills": [
+      170001
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/jif",
+    "small_icon": "giant/small/jif",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12490",
+    "school_star_skills": [
+      191018
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102006,
+    "giant": 102006,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      947,
+      1056
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140006,
+    "talent_skills": [
+      170002
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/zhoug",
+    "small_icon": "giant/small/zhoug",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12491",
+    "school_star_skills": [
+      191036
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102010,
+    "giant": 102010,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      949,
+      1054
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140007,
+    "talent_skills": [
+      170003
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/xuany",
+    "small_icon": "giant/small/xuany",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12492",
+    "school_star_skills": [
+      191017
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102011,
+    "giant": 102011,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1053,
+      950
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140008,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/tianj",
+    "small_icon": "giant/small/tianj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12493",
+    "school_star_skills": [
+      191016
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102012,
+    "giant": 102012,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      927,
+      1079
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140009,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/lianp",
+    "small_icon": "giant/small/lianp",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12494",
+    "school_star_skills": [
+      191031
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102013,
+    "giant": 102013,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      943,
+      1060
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140010,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/gouj",
+    "small_icon": "giant/small/gouj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12495",
+    "school_star_skills": [
+      191032
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102014,
+    "giant": 102014,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1056,
+      947
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140011,
+    "talent_skills": [
+      170004
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/jingk",
+    "small_icon": "giant/small/jingk",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12496",
+    "school_star_skills": [
+      191017
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102015,
+    "giant": 102015,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      901,
+      1110
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140012,
+    "talent_skills": [
+      170033,
+      170005
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/zhangl",
+    "small_icon": "giant/small/zhangl",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12497",
+    "school_star_skills": [
+      191034
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102016,
+    "giant": 102016,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      930,
+      1075
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140013,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/lis",
+    "small_icon": "giant/small/lis",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12498",
+    "school_star_skills": [
+      191014
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102017,
+    "giant": 102017,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      943,
+      1060
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140014,
+    "talent_skills": [
+      170006
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/bianq",
+    "small_icon": "giant/small/bianq",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12499",
+    "school_star_skills": [
+      191035
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102020,
+    "giant": 102020,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1090,
+      917
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140015,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/fank",
+    "small_icon": "giant/small/fank",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12500",
+    "school_star_skills": [
+      191031
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102028,
+    "giant": 102028,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1073,
+      932
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140016,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/boyzq",
+    "small_icon": "giant/small/boyzq",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12501",
+    "school_star_skills": [
+      191014
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102029,
+    "giant": 102029,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1095,
+      913
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140017,
+    "talent_skills": [
+      170015
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/xiangy",
+    "small_icon": "giant/small/xiangy",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/xiangy1",
+    "desc_title": "12502",
+    "school_star_skills": [
+      191024
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102030,
+    "giant": 102030,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140018,
+    "talent_skills": [
+      170008
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/jiangzy",
+    "small_icon": "giant/small/jiangzy",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/jiangzy1",
+    "desc_title": "12503",
+    "school_star_skills": [
+      191038
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102031,
+    "giant": 102031,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1085,
+      922
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140019,
+    "talent_skills": [
+      170009
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/baiq",
+    "small_icon": "giant/small/baiq",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/baiq1",
+    "desc_title": "12504",
+    "school_star_skills": [
+      191037
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102032,
+    "giant": 102032,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1061,
+      943
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140020,
+    "talent_skills": [
+      170010
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/hanx",
+    "small_icon": "giant/small/hanx",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12505",
+    "school_star_skills": [
+      191036
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102033,
+    "giant": 102033,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140021,
+    "talent_skills": [
+      170011
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/kongz",
+    "small_icon": "giant/small/kongz",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/kongz1",
+    "desc_title": "12506",
+    "school_star_skills": [
+      191039
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102034,
+    "giant": 102034,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      950,
+      1053
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140022,
+    "talent_skills": [
+      170012
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/moz",
+    "small_icon": "giant/small/moz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12507",
+    "school_star_skills": [
+      191035
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102035,
+    "giant": 102035,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1077,
+      929
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140023,
+    "talent_skills": [
+      170013
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 700,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/chiy",
+    "small_icon": "giant/small/chiy",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/chiy1",
+    "desc_title": "12508",
+    "school_star_skills": [
+      191037
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102036,
+    "giant": 102036,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1068,
+      936
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140024,
+    "talent_skills": [
+      170034,
+      170014
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/zhugl",
+    "small_icon": "giant/small/zhugl",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/zhugel",
+    "desc_title": "12509",
+    "school_star_skills": [
+      191022
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102037,
+    "giant": 102037,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1065,
+      939
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140025,
+    "talent_skills": [
+      170007
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 1601,
+    "fight_skill": 1600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/qinsh",
+    "small_icon": "giant/small/qinsh",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12510",
+    "school_star_skills": [
+      191022
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102038,
+    "giant": 102038,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      944,
+      1059
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140026,
+    "talent_skills": [
+      170016
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/fuh",
+    "small_icon": "giant/small/fuh",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12511",
+    "school_star_skills": [
+      191033
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102039,
+    "giant": 102039,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      931,
+      1074
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140027,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/bol",
+    "small_icon": "giant/small/bol",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12512",
+    "school_star_skills": [
+      191032
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102041,
+    "giant": 102041,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1083,
+      923
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140029,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/chengyj",
+    "small_icon": "giant/small/chengyj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12513",
+    "school_star_skills": [
+      191013
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102042,
+    "giant": 102042,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1086,
+      921
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140030,
+    "talent_skills": [
+      170017
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 1300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/lib",
+    "small_icon": "giant/small/lib",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12514",
+    "school_star_skills": [
+      191018
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102043,
+    "giant": 102043,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      906,
+      1104
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140031,
+    "talent_skills": [
+      170018
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/xuanz",
+    "small_icon": "giant/small/xuanz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12515",
+    "school_star_skills": [
+      191035
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102044,
+    "giant": 102044,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1073,
+      932
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140032,
+    "talent_skills": [
+      170019
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 2400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/wuzt",
+    "small_icon": "giant/small/wuzt",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/wuzt1",
+    "desc_title": "12516",
+    "school_star_skills": [
+      191023
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102046,
+    "giant": 102046,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      941,
+      1063
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140034,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/shaobl",
+    "small_icon": "giant/small/shaobl",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12517",
+    "school_star_skills": [
+      191027
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102047,
+    "giant": 102047,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1061,
+      943
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140035,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/lindz",
+    "small_icon": "giant/small/lindz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12518",
+    "school_star_skills": [
+      191010
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102048,
+    "giant": 102048,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140036,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/gaos",
+    "small_icon": "giant/small/gaos",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12519",
+    "school_star_skills": [
+      191025
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102050,
+    "giant": 102050,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      922,
+      1085
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140038,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/ningss",
+    "small_icon": "giant/small/ningss",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12520",
+    "school_star_skills": [
+      191026
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102051,
+    "giant": 102051,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      908,
+      1101
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140039,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/zhaocj",
+    "small_icon": "giant/small/zhaocj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12521",
+    "school_star_skills": [
+      191012
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102053,
+    "giant": 102053,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1093,
+      915
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140041,
+    "talent_skills": [
+      170020
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/huoqb",
+    "small_icon": "giant/small/huoqb",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12522",
+    "school_star_skills": [
+      191020
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102054,
+    "giant": 102054,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1052,
+      951
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140044,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3700,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/yug",
+    "small_icon": "giant/small/yug",
+    "figure_path": "giant/figure/yug",
+    "figure_without_bg": "giant/figure/yug1",
+    "desc_title": "12523",
+    "school_star_skills": [
+      191009
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102055,
+    "giant": 102055,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      902,
+      1109
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140043,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/zhis",
+    "small_icon": "giant/small/zhis",
+    "figure_path": "giant/figure/zhis",
+    "figure_without_bg": "giant/figure/zhis1",
+    "desc_title": "12524",
+    "school_star_skills": [
+      191012
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102056,
+    "giant": 102056,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1053,
+      950
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140042,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 3300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/wug",
+    "small_icon": "giant/small/wug",
+    "figure_path": "giant/figure/wug",
+    "figure_without_bg": "giant/figure/wug1",
+    "desc_title": "12525",
+    "school_star_skills": [
+      191011
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102057,
+    "giant": 102057,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      949,
+      1054
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140045,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/chaods",
+    "small_icon": "giant/small/chaods",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12526",
+    "school_star_skills": [
+      191027
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102058,
+    "giant": 102058,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140046,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/lumj",
+    "small_icon": "giant/small/lumj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12527",
+    "school_star_skills": [
+      191025
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102059,
+    "giant": 102059,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1073,
+      932
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140047,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/yangdx",
+    "small_icon": "giant/small/yangdx",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12528",
+    "school_star_skills": [
+      191010
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102060,
+    "giant": 102060,
+    "is_rare": false,
+    "quality": 3,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      939,
+      1065
+    ],
+    "lvUp_add": [
+      2101,
+      2111
+    ],
+    "worker_add": 2001,
+    "soldier_add": 2216,
+    "breakThough_add": [
+      2201,
+      2211
+    ],
+    "star_skills": [
+      90001,
+      90002
+    ],
+    "appoint_skill": 140048,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/baoen",
+    "small_icon": "giant/small/baoen",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12529",
+    "school_star_skills": [
+      191028
+    ],
+    "add_power": 9000,
+    "level_power": 2251,
+    "star_power": 6050,
+    "fight_link": 0
+  },
+  {
+    "tid": 102061,
+    "giant": 102061,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1062,
+      942
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140049,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/tangbh",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12530",
+    "school_star_skills": [
+      191015
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102062,
+    "giant": 102062,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      935,
+      1070
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140050,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4700,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/caoxq",
+    "small_icon": "giant/small/caoxq",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12531",
+    "school_star_skills": [
+      191029
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102063,
+    "giant": 102063,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      939,
+      1065
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140051,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/simg",
+    "small_icon": "giant/small/simg",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12532",
+    "school_star_skills": [
+      191030
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102064,
+    "giant": 102064,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1000,
+      1000
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140052,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 4900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/makbl",
+    "small_icon": "giant/small/makbl",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12533",
+    "school_star_skills": [
+      191016
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102065,
+    "giant": 102065,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      921,
+      1086
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140053,
+    "talent_skills": [
+      170021
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/sus",
+    "small_icon": "giant/small/sus",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12534",
+    "school_star_skills": [
+      191019
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102066,
+    "giant": 102066,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1062,
+      942
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140054,
+    "talent_skills": [
+      170022
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/qijg",
+    "small_icon": "giant/small/qijg",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12535",
+    "school_star_skills": [
+      191019
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102067,
+    "giant": 102067,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      944,
+      1059
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140055,
+    "talent_skills": [
+      170023
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/baoz",
+    "small_icon": "giant/small/baoz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12536",
+    "school_star_skills": [
+      191017
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102068,
+    "giant": 102068,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1057,
+      946
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140056,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/wat",
+    "small_icon": "giant/small/wat",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12537",
+    "school_star_skills": [
+      191014
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102069,
+    "giant": 102069,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      945,
+      1058
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140057,
+    "talent_skills": [
+      170024
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/zhengh",
+    "small_icon": "giant/small/zhengh",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12538",
+    "school_star_skills": [
+      191033
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102070,
+    "giant": 102070,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1096,
+      912
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140058,
+    "talent_skills": [
+      170025
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/linzx",
+    "small_icon": "giant/small/linzx",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12539",
+    "school_star_skills": [
+      191034
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102071,
+    "giant": 102071,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      946,
+      1057
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140059,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/songj",
+    "small_icon": "giant/small/songj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12540",
+    "school_star_skills": [
+      191030
+    ],
+    "add_power": 40000,
+    "level_power": 2252,
+    "star_power": 6051,
+    "fight_link": 0
+  },
+  {
+    "tid": 102072,
+    "giant": 102072,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1067,
+      937
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140060,
+    "talent_skills": [
+      170026
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5700,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/gelb",
+    "small_icon": "giant/small/gelb",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12541",
+    "school_star_skills": [
+      191020
+    ],
+    "add_power": 300000,
+    "level_power": 2253,
+    "star_power": 6052,
+    "fight_link": 0
+  },
+  {
+    "tid": 102073,
+    "giant": 102073,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      908,
+      1101
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140061,
+    "talent_skills": [
+      170027
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/niud",
+    "small_icon": "giant/small/niud",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/niud1",
+    "desc_title": "12542",
+    "school_star_skills": [
+      191039
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102074,
+    "giant": 102074,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      948,
+      1055
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140062,
+    "talent_skills": [
+      170028
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 5900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/dafq",
+    "small_icon": "giant/small/dafq",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/dafq1",
+    "desc_title": "12543",
+    "school_star_skills": [
+      191038
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102075,
+    "giant": 102075,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1056,
+      947
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140063,
+    "talent_skills": [
+      170029
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/yuef",
+    "small_icon": "giant/small/yuef",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/yuef1",
+    "desc_title": "12544",
+    "school_star_skills": [
+      191021
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102076,
+    "giant": 102076,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1073,
+      932
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140064,
+    "talent_skills": [
+      170030
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6100,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/napl",
+    "small_icon": "giant/small/napl",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/napl1",
+    "desc_title": "12545",
+    "school_star_skills": [
+      191024
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102077,
+    "giant": 102077,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1065,
+      939
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140065,
+    "talent_skills": [
+      170031
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 41018,
+    "fight_skill": 6200,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/guany",
+    "figure_path": "",
+    "figure_without_bg": "giant/figure/guany1",
+    "desc_title": "12546",
+    "school_star_skills": [
+      191024
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102078,
+    "giant": 102078,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      908,
+      1101
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140066,
+    "talent_skills": [
+      170032
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6300,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/sunw",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12547",
+    "school_star_skills": [
+      191023
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102079,
+    "giant": 102079,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      908,
+      1101
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140067,
+    "talent_skills": [
+      170035
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6400,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/tangtz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12548",
+    "school_star_skills": [
+      191023
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102080,
+    "giant": 102080,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      906,
+      1104
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140068,
+    "talent_skills": [
+      170036
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6500,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/liub",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12549",
+    "school_star_skills": [
+      191039
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102081,
+    "giant": 102081,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1095,
+      913
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140069,
+    "talent_skills": [
+      170037
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6600,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/caoc",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12550",
+    "school_star_skills": [
+      191040
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102082,
+    "giant": 102082,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1084,
+      923
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140070,
+    "talent_skills": [
+      170038
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6700,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/sunq",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12551",
+    "school_star_skills": [
+      191038
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102083,
+    "giant": 102083,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      908,
+      1101
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140071,
+    "talent_skills": [
+      170039
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6800,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/hanwd",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12552",
+    "school_star_skills": [
+      191024
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 102053
+  },
+  {
+    "tid": 102084,
+    "giant": 102084,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1108,
+      901
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140072,
+    "talent_skills": [
+      170040
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 6900,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/link",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12553",
+    "school_star_skills": [
+      191021
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102087,
+    "giant": 102087,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1008,
+      951
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140075,
+    "talent_skills": [
+      170043
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7000,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/laoz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12554",
+    "school_star_skills": [
+      191040
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102085,
+    "giant": 102085,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140073,
+    "talent_skills": [
+      170041
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7002,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/aiyst",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12555",
+    "school_star_skills": [
+      191021
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102086,
+    "giant": 102086,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1038,
+      962
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140074,
+    "talent_skills": [
+      170042
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7001,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/songtz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12556",
+    "school_star_skills": [
+      191039
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102092,
+    "giant": 102092,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      962,
+      1038
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140076,
+    "talent_skills": [
+      170044
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7004,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/nuobe",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12557",
+    "school_star_skills": [
+      191024
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102088,
+    "giant": 102088,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1108,
+      901
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140080,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7005,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fanxzi",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12558",
+    "school_star_skills": [
+      191054
+    ],
+    "add_power": 1200000,
+    "level_power": 2252,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020881,
+    "giant": 102088,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [
+      1
+    ],
+    "appoint_desc": "12559",
+    "appoint_sort_desc": "12560",
+    "lv_attr_correct": [
+      1108,
+      901
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140081,
+    "talent_skills": [
+      170046
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7006,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fanxcheng",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12558",
+    "school_star_skills": [
+      191054
+    ],
+    "add_power": 1200000,
+    "level_power": 2253,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020882,
+    "giant": 102088,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [
+      1
+    ],
+    "appoint_desc": "12559",
+    "appoint_sort_desc": "12560",
+    "lv_attr_correct": [
+      1108,
+      901
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140082,
+    "talent_skills": [
+      170046
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7007,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fanxcheng",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12558",
+    "school_star_skills": [
+      191054
+    ],
+    "add_power": 1200000,
+    "level_power": 2254,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020883,
+    "giant": 102088,
+    "is_rare": false,
+    "quality": 6,
+    "appoint_map": [
+      1,
+      2,
+      6
+    ],
+    "appoint_desc": "12561",
+    "appoint_sort_desc": "12562",
+    "lv_attr_correct": [
+      1108,
+      901
+    ],
+    "lvUp_add": [
+      2105,
+      2115
+    ],
+    "worker_add": 2005,
+    "soldier_add": 2220,
+    "breakThough_add": [
+      2205,
+      2215
+    ],
+    "star_skills": [
+      90401,
+      90402
+    ],
+    "appoint_skill": 140083,
+    "talent_skills": [
+      170048
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7011,
+    "red_skill": 7013,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fanxhong",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12558",
+    "school_star_skills": [
+      191054
+    ],
+    "add_power": 1200000,
+    "level_power": 2255,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 102089,
+    "giant": 102089,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      920,
+      1080
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140084,
+    "talent_skills": [
+      170045
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7009,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/zhuangz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12563",
+    "school_star_skills": [
+      191039
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020885,
+    "giant": 102093,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1080,
+      920
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140085,
+    "talent_skills": [
+      170047,
+      170049
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7010,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/wuz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12564",
+    "school_star_skills": [
+      191021
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102090,
+    "giant": 102094,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1050,
+      950
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140086,
+    "talent_skills": [
+      170050,
+      170051,
+      170052,
+      170053,
+      170054,
+      170055,
+      170056,
+      170057,
+      170058,
+      170059
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7015,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/chengjsh",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12565",
+    "school_star_skills": [
+      191022
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102091,
+    "giant": 102095,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140100,
+    "talent_skills": [
+      170100
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7020,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/mengz",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12566",
+    "school_star_skills": [
+      191021
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102093,
+    "giant": 102096,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      1096,
+      912
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140101,
+    "talent_skills": [
+      170101
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7017,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/mugy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12567",
+    "school_star_skills": [
+      191021
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102094,
+    "giant": 102097,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      912,
+      1096
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140102,
+    "talent_skills": [
+      170102
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7023,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/zhouy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12568",
+    "school_star_skills": [
+      191038
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102095,
+    "giant": 102098,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140103,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7024,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shizxy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12569",
+    "school_star_skills": [
+      191053
+    ],
+    "add_power": 1200000,
+    "level_power": 2252,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020951,
+    "giant": 102098,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [
+      2
+    ],
+    "appoint_desc": "12570",
+    "appoint_sort_desc": "12571",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140104,
+    "talent_skills": [
+      170103
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7025,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shizxy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12569",
+    "school_star_skills": [
+      191053
+    ],
+    "add_power": 1200000,
+    "level_power": 2253,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020952,
+    "giant": 102098,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [
+      2
+    ],
+    "appoint_desc": "12570",
+    "appoint_sort_desc": "12571",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140105,
+    "talent_skills": [
+      170103
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7026,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shizxy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12569",
+    "school_star_skills": [
+      191053
+    ],
+    "add_power": 1200000,
+    "level_power": 2254,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020953,
+    "giant": 102098,
+    "is_rare": false,
+    "quality": 6,
+    "appoint_map": [
+      1,
+      2,
+      6
+    ],
+    "appoint_desc": "12561",
+    "appoint_sort_desc": "12562",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2105,
+      2115
+    ],
+    "worker_add": 2005,
+    "soldier_add": 2220,
+    "breakThough_add": [
+      2205,
+      2215
+    ],
+    "star_skills": [
+      90401,
+      90402
+    ],
+    "appoint_skill": 140106,
+    "talent_skills": [
+      170104
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7027,
+    "red_skill": 7028,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shizxy",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12569",
+    "school_star_skills": [
+      191053
+    ],
+    "add_power": 1200000,
+    "level_power": 2255,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 102096,
+    "giant": 102099,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140107,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7032,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fux",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12572",
+    "school_star_skills": [
+      191055
+    ],
+    "add_power": 1200000,
+    "level_power": 2252,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020961,
+    "giant": 102099,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [
+      1
+    ],
+    "appoint_desc": "12559",
+    "appoint_sort_desc": "12560",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140108,
+    "talent_skills": [
+      170105
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7033,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fux",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12572",
+    "school_star_skills": [
+      191055
+    ],
+    "add_power": 1200000,
+    "level_power": 2253,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020962,
+    "giant": 102099,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [
+      1
+    ],
+    "appoint_desc": "12559",
+    "appoint_sort_desc": "12560",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140109,
+    "talent_skills": [
+      170105
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7034,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fux",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12572",
+    "school_star_skills": [
+      191055
+    ],
+    "add_power": 1200000,
+    "level_power": 2254,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1020963,
+    "giant": 102099,
+    "is_rare": false,
+    "quality": 6,
+    "appoint_map": [
+      1,
+      2,
+      6
+    ],
+    "appoint_desc": "12561",
+    "appoint_sort_desc": "12562",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2105,
+      2115
+    ],
+    "worker_add": 2005,
+    "soldier_add": 2220,
+    "breakThough_add": [
+      2205,
+      2215
+    ],
+    "star_skills": [
+      90401,
+      90402
+    ],
+    "appoint_skill": 140110,
+    "talent_skills": [
+      170106
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7035,
+    "red_skill": 7036,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/fux2",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12572",
+    "school_star_skills": [
+      191055
+    ],
+    "add_power": 1200000,
+    "level_power": 2255,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 102097,
+    "giant": 102100,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      921,
+      1087
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 1401110,
+    "talent_skills": [
+      170107
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7031,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/lvbu",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12573",
+    "school_star_skills": [
+      191024
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102098,
+    "giant": 102101,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      921,
+      1087
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140112,
+    "talent_skills": [
+      170108
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7037,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/guoj",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12574",
+    "school_star_skills": [
+      191022
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102102,
+    "giant": 102102,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140113,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7040,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shengznw",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12575",
+    "school_star_skills": [
+      191052
+    ],
+    "add_power": 1200000,
+    "level_power": 2252,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1021021,
+    "giant": 102102,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [
+      2
+    ],
+    "appoint_desc": "12570",
+    "appoint_sort_desc": "12571",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140114,
+    "talent_skills": [
+      170109
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7041,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shengznw",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12575",
+    "school_star_skills": [
+      191052
+    ],
+    "add_power": 1200000,
+    "level_power": 2253,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1021022,
+    "giant": 102102,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [
+      2
+    ],
+    "appoint_desc": "12570",
+    "appoint_sort_desc": "12571",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140115,
+    "talent_skills": [
+      170109
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7042,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shengznw",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12575",
+    "school_star_skills": [
+      191052
+    ],
+    "add_power": 1200000,
+    "level_power": 2254,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1021023,
+    "giant": 102102,
+    "is_rare": false,
+    "quality": 6,
+    "appoint_map": [
+      1,
+      2,
+      6
+    ],
+    "appoint_desc": "12561",
+    "appoint_sort_desc": "12562",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2105,
+      2115
+    ],
+    "worker_add": 2005,
+    "soldier_add": 2220,
+    "breakThough_add": [
+      2205,
+      2215
+    ],
+    "star_skills": [
+      90401,
+      90402
+    ],
+    "appoint_skill": 140116,
+    "talent_skills": [
+      170110
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7043,
+    "red_skill": 7044,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/shengznw2",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12575",
+    "school_star_skills": [
+      191052
+    ],
+    "add_power": 1200000,
+    "level_power": 2255,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 102103,
+    "giant": 102103,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      921,
+      1087
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140117,
+    "talent_skills": [
+      170111,
+      170112
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7050,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/zhangq",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12576",
+    "school_star_skills": [
+      191022
+    ],
+    "add_power": 600000,
+    "level_power": 2254,
+    "star_power": 6053,
+    "fight_link": 0
+  },
+  {
+    "tid": 102104,
+    "giant": 102104,
+    "is_rare": false,
+    "quality": 4,
+    "appoint_map": [],
+    "appoint_desc": "0",
+    "appoint_sort_desc": "0",
+    "lv_attr_correct": [
+      985,
+      1015
+    ],
+    "lvUp_add": [
+      2102,
+      2112
+    ],
+    "worker_add": 2002,
+    "soldier_add": 2217,
+    "breakThough_add": [
+      2202,
+      2212
+    ],
+    "star_skills": [
+      90101,
+      90102
+    ],
+    "appoint_skill": 140118,
+    "talent_skills": [],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7051,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/kuaf",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12577",
+    "school_star_skills": [
+      191051
+    ],
+    "add_power": 1200000,
+    "level_power": 2252,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1021041,
+    "giant": 102104,
+    "is_rare": false,
+    "quality": 5,
+    "appoint_map": [
+      1
+    ],
+    "appoint_desc": "12559",
+    "appoint_sort_desc": "12560",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2103,
+      2113
+    ],
+    "worker_add": 2003,
+    "soldier_add": 2218,
+    "breakThough_add": [
+      2203,
+      2213
+    ],
+    "star_skills": [
+      90201,
+      90202
+    ],
+    "appoint_skill": 140119,
+    "talent_skills": [
+      170113
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7052,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/kuaf",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12577",
+    "school_star_skills": [
+      191051
+    ],
+    "add_power": 1200000,
+    "level_power": 2253,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1021042,
+    "giant": 102104,
+    "is_rare": true,
+    "quality": 5,
+    "appoint_map": [
+      1
+    ],
+    "appoint_desc": "12559",
+    "appoint_sort_desc": "12560",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2104,
+      2114
+    ],
+    "worker_add": 2004,
+    "soldier_add": 2219,
+    "breakThough_add": [
+      2204,
+      2214
+    ],
+    "star_skills": [
+      90301,
+      90302
+    ],
+    "appoint_skill": 140120,
+    "talent_skills": [
+      170113
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7053,
+    "red_skill": 0,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/kuaf",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12577",
+    "school_star_skills": [
+      191051
+    ],
+    "add_power": 1200000,
+    "level_power": 2254,
+    "star_power": 6054,
+    "fight_link": 0
+  },
+  {
+    "tid": 1021043,
+    "giant": 102104,
+    "is_rare": false,
+    "quality": 6,
+    "appoint_map": [
+      1,
+      2,
+      6
+    ],
+    "appoint_desc": "12561",
+    "appoint_sort_desc": "12562",
+    "lv_attr_correct": [
+      1015,
+      985
+    ],
+    "lvUp_add": [
+      2105,
+      2115
+    ],
+    "worker_add": 2005,
+    "soldier_add": 2220,
+    "breakThough_add": [
+      2205,
+      2215
+    ],
+    "star_skills": [
+      90401,
+      90402
+    ],
+    "appoint_skill": 140121,
+    "talent_skills": [
+      170114
+    ],
+    "star_skill_lvs": [
+      6003,
+      6004
+    ],
+    "pre_fight_skill": 0,
+    "fight_skill": 7054,
+    "red_skill": 7055,
+    "fight_skill_flag": "fight/giant_skill/guany",
+    "small_icon": "giant/small/kuaf2",
+    "figure_path": "",
+    "figure_without_bg": "",
+    "desc_title": "12577",
+    "school_star_skills": [
+      191051
+    ],
+    "add_power": 1200000,
+    "level_power": 2255,
+    "star_power": 6054,
+    "fight_link": 0
+  }
+]

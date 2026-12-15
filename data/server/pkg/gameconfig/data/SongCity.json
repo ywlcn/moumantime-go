@@ -1,0 +1,662 @@
+[
+  {
+    "tid": 1,
+    "area": 5,
+    "type": 4,
+    "show_name": "8937",
+    "pos": [
+      2347,
+      1475
+    ],
+    "part_max_lv": 100,
+    "style": 1
+  },
+  {
+    "tid": 2,
+    "area": 5,
+    "type": 2,
+    "show_name": "29567",
+    "pos": [
+      2073,
+      1462
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 3,
+    "area": 5,
+    "type": 1,
+    "show_name": "29588",
+    "pos": [
+      2278,
+      1727
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 4,
+    "area": 5,
+    "type": 2,
+    "show_name": "23680",
+    "pos": [
+      1851,
+      1743
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 5,
+    "area": 5,
+    "type": 1,
+    "show_name": "31041",
+    "pos": [
+      1605,
+      1942
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 6,
+    "area": 1,
+    "type": 3,
+    "show_name": "31042",
+    "pos": [
+      2583,
+      1027
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 7,
+    "area": 1,
+    "type": 1,
+    "show_name": "31043",
+    "pos": [
+      1926,
+      735
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 8,
+    "area": 1,
+    "type": 1,
+    "show_name": "29651",
+    "pos": [
+      1913,
+      972
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 9,
+    "area": 1,
+    "type": 2,
+    "show_name": "31044",
+    "pos": [
+      2240,
+      579
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 10,
+    "area": 1,
+    "type": 1,
+    "show_name": "31045",
+    "pos": [
+      2726,
+      580
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 11,
+    "area": 2,
+    "type": 3,
+    "show_name": "29776",
+    "pos": [
+      3025,
+      1733
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 12,
+    "area": 2,
+    "type": 2,
+    "show_name": "31046",
+    "pos": [
+      3052,
+      1004
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 13,
+    "area": 2,
+    "type": 2,
+    "show_name": "31047",
+    "pos": [
+      2617,
+      1491
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 14,
+    "area": 2,
+    "type": 1,
+    "show_name": "31048",
+    "pos": [
+      2843,
+      1155
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 15,
+    "area": 2,
+    "type": 1,
+    "show_name": "29582",
+    "pos": [
+      2646,
+      1840
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 16,
+    "area": 2,
+    "type": 1,
+    "show_name": "31049",
+    "pos": [
+      2867,
+      1543
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 17,
+    "area": 2,
+    "type": 1,
+    "show_name": "31050",
+    "pos": [
+      3150,
+      1359
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 18,
+    "area": 2,
+    "type": 1,
+    "show_name": "31051",
+    "pos": [
+      3376,
+      881
+    ],
+    "part_max_lv": 100,
+    "style": 6
+  },
+  {
+    "tid": 19,
+    "area": 4,
+    "type": 3,
+    "show_name": "31052",
+    "pos": [
+      3366,
+      2054
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 20,
+    "area": 9,
+    "type": 2,
+    "show_name": "31053",
+    "pos": [
+      2917,
+      1909
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 21,
+    "area": 4,
+    "type": 1,
+    "show_name": "31054",
+    "pos": [
+      3571,
+      2235
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 22,
+    "area": 4,
+    "type": 1,
+    "show_name": "31055",
+    "pos": [
+      3170,
+      2223
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 23,
+    "area": 9,
+    "type": 1,
+    "show_name": "31056",
+    "pos": [
+      2880,
+      2342
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 24,
+    "area": 9,
+    "type": 2,
+    "show_name": "31057",
+    "pos": [
+      2580,
+      2271
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 25,
+    "area": 9,
+    "type": 1,
+    "show_name": "31058",
+    "pos": [
+      2562,
+      2525
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 26,
+    "area": 9,
+    "type": 1,
+    "show_name": "31059",
+    "pos": [
+      2707,
+      2652
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 27,
+    "area": 6,
+    "type": 3,
+    "show_name": "31060",
+    "pos": [
+      1949,
+      2209
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 28,
+    "area": 6,
+    "type": 2,
+    "show_name": "29583",
+    "pos": [
+      2380,
+      2152
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 29,
+    "area": 6,
+    "type": 2,
+    "show_name": "29584",
+    "pos": [
+      2079,
+      2395
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 30,
+    "area": 6,
+    "type": 1,
+    "show_name": "31061",
+    "pos": [
+      1693,
+      2349
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 31,
+    "area": 6,
+    "type": 1,
+    "show_name": "31062",
+    "pos": [
+      1608,
+      2501
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 32,
+    "area": 6,
+    "type": 1,
+    "show_name": "29590",
+    "pos": [
+      1839,
+      2652
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 33,
+    "area": 6,
+    "type": 1,
+    "show_name": "31063",
+    "pos": [
+      2251,
+      2543
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 34,
+    "area": 6,
+    "type": 1,
+    "show_name": "12976",
+    "pos": [
+      2239,
+      2721
+    ],
+    "part_max_lv": 100,
+    "style": 5
+  },
+  {
+    "tid": 35,
+    "area": 7,
+    "type": 3,
+    "show_name": "23686",
+    "pos": [
+      2333,
+      2983
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 36,
+    "area": 7,
+    "type": 2,
+    "show_name": "31064",
+    "pos": [
+      3420,
+      2594
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 37,
+    "area": 7,
+    "type": 1,
+    "show_name": "31065",
+    "pos": [
+      3213,
+      2781
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 38,
+    "area": 7,
+    "type": 1,
+    "show_name": "31066",
+    "pos": [
+      3114,
+      2481
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 39,
+    "area": 7,
+    "type": 1,
+    "show_name": "31067",
+    "pos": [
+      2823,
+      2920
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 40,
+    "area": 7,
+    "type": 1,
+    "show_name": "31068",
+    "pos": [
+      2003,
+      3210
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 41,
+    "area": 7,
+    "type": 1,
+    "show_name": "31069",
+    "pos": [
+      1455,
+      2992
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 42,
+    "area": 7,
+    "type": 1,
+    "show_name": "31070",
+    "pos": [
+      1705,
+      2838
+    ],
+    "part_max_lv": 100,
+    "style": 2
+  },
+  {
+    "tid": 43,
+    "area": 3,
+    "type": 3,
+    "show_name": "29578",
+    "pos": [
+      388,
+      2090
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 44,
+    "area": 3,
+    "type": 1,
+    "show_name": "31071",
+    "pos": [
+      1021,
+      2227
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 45,
+    "area": 3,
+    "type": 1,
+    "show_name": "31072",
+    "pos": [
+      702,
+      2508
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 46,
+    "area": 3,
+    "type": 1,
+    "show_name": "23652",
+    "pos": [
+      1184,
+      2532
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 47,
+    "area": 3,
+    "type": 2,
+    "show_name": "23668",
+    "pos": [
+      1512,
+      2182
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 48,
+    "area": 3,
+    "type": 1,
+    "show_name": "31073",
+    "pos": [
+      482,
+      1820
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 49,
+    "area": 3,
+    "type": 1,
+    "show_name": "31074",
+    "pos": [
+      867,
+      1897
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 50,
+    "area": 3,
+    "type": 2,
+    "show_name": "29585",
+    "pos": [
+      1020,
+      1647
+    ],
+    "part_max_lv": 100,
+    "style": 4
+  },
+  {
+    "tid": 51,
+    "area": 8,
+    "type": 3,
+    "show_name": "31075",
+    "pos": [
+      1475,
+      1569
+    ],
+    "part_max_lv": 100,
+    "style": 3
+  },
+  {
+    "tid": 52,
+    "area": 8,
+    "type": 1,
+    "show_name": "31076",
+    "pos": [
+      1373,
+      1356
+    ],
+    "part_max_lv": 100,
+    "style": 3
+  },
+  {
+    "tid": 53,
+    "area": 8,
+    "type": 2,
+    "show_name": "31077",
+    "pos": [
+      1355,
+      836
+    ],
+    "part_max_lv": 100,
+    "style": 3
+  },
+  {
+    "tid": 54,
+    "area": 8,
+    "type": 2,
+    "show_name": "29586",
+    "pos": [
+      1009,
+      1334
+    ],
+    "part_max_lv": 100,
+    "style": 3
+  },
+  {
+    "tid": 55,
+    "area": 8,
+    "type": 1,
+    "show_name": "31078",
+    "pos": [
+      905,
+      1056
+    ],
+    "part_max_lv": 100,
+    "style": 3
+  }
+]

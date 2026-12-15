@@ -1,0 +1,42 @@
+[
+  {
+    "tid": 1001,
+    "fight_attr_list": [
+      135,
+      137
+    ],
+    "level_power": [
+      10021,
+      10023
+    ],
+    "accuracy_lv_cfg": 10022,
+    "level_power_title": [
+      "10710",
+      "10711"
+    ],
+    "accuracy_lv_title": "10712",
+    "power_desc": "10713",
+    "penetrate_desc": "10714",
+    "precise_desc": "10715"
+  },
+  {
+    "tid": 2001,
+    "fight_attr_list": [
+      136,
+      138
+    ],
+    "level_power": [
+      10024,
+      10026
+    ],
+    "accuracy_lv_cfg": 10025,
+    "level_power_title": [
+      "10716",
+      "10717"
+    ],
+    "accuracy_lv_title": "10718",
+    "power_desc": "10719",
+    "penetrate_desc": "10720",
+    "precise_desc": "10721"
+  }
+]

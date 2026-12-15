@@ -1,0 +1,128 @@
+[
+  {
+    "tid": 3,
+    "smelt_awards": [],
+    "can_smelt": false,
+    "break_awards": [
+      [
+        110250,
+        5
+      ]
+    ],
+    "cost_item": [
+      110250
+    ],
+    "cost_count": [
+      10
+    ],
+    "bgColor": "4690b7",
+    "refine_qualitys": [
+      4
+    ],
+    "refine_counts": [
+      100
+    ],
+    "skill_tip": "37847",
+    "skill_tip_param": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "tid": 4,
+    "smelt_awards": [],
+    "can_smelt": false,
+    "break_awards": [
+      [
+        110250,
+        50
+      ]
+    ],
+    "cost_item": [
+      110250
+    ],
+    "cost_count": [
+      10
+    ],
+    "bgColor": "a17ebc",
+    "refine_qualitys": [
+      5
+    ],
+    "refine_counts": [
+      200
+    ],
+    "skill_tip": "37847",
+    "skill_tip_param": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "tid": 5,
+    "smelt_awards": [
+      [
+        110601,
+        1
+      ]
+    ],
+    "can_smelt": true,
+    "break_awards": [
+      [
+        110250,
+        300
+      ]
+    ],
+    "cost_item": [
+      110250
+    ],
+    "cost_count": [
+      10
+    ],
+    "bgColor": "d68d52",
+    "refine_qualitys": [
+      6
+    ],
+    "refine_counts": [
+      500
+    ],
+    "skill_tip": "37847",
+    "skill_tip_param": [
+      "0",
+      "2"
+    ]
+  },
+  {
+    "tid": 6,
+    "smelt_awards": [
+      [
+        110602,
+        1
+      ]
+    ],
+    "can_smelt": true,
+    "break_awards": [
+      [
+        110250,
+        2000
+      ]
+    ],
+    "cost_item": [
+      110250
+    ],
+    "cost_count": [
+      10
+    ],
+    "bgColor": "d5604d",
+    "refine_qualitys": [
+      6
+    ],
+    "refine_counts": [
+      500
+    ],
+    "skill_tip": "37848",
+    "skill_tip_param": [
+      "1",
+      "1"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "tid": 1,
+    "icon": 1,
+    "show_name": "3079",
+    "cost_item": 110319,
+    "other_item": [],
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "award": 241034,
+    "trigger_pack": 25
+  },
+  {
+    "tid": 2,
+    "icon": 2,
+    "show_name": "3080",
+    "cost_item": 0,
+    "other_item": [],
+    "unlock_con": [
+      11,
+      [
+        9999
+      ]
+    ],
+    "award": 241034,
+    "trigger_pack": 25
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "tid": 1,
+    "desc": "292",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "sort": 1,
+    "is_client": false
+  },
+  {
+    "tid": 2,
+    "desc": "4095",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "sort": 1,
+    "is_client": false
+  },
+  {
+    "tid": 3,
+    "desc": "4096",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "sort": 1,
+    "is_client": false
+  },
+  {
+    "tid": 4,
+    "desc": "4097",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "sort": 2,
+    "is_client": false
+  },
+  {
+    "tid": 5,
+    "desc": "901",
+    "unlock_con": [
+      277,
+      [
+        8
+      ]
+    ],
+    "sort": 3,
+    "is_client": false
+  },
+  {
+    "tid": 6,
+    "desc": "902",
+    "unlock_con": [
+      278,
+      [
+        8
+      ]
+    ],
+    "sort": 3,
+    "is_client": false
+  },
+  {
+    "tid": 7,
+    "desc": "903",
+    "unlock_con": [
+      279,
+      [
+        8
+      ]
+    ],
+    "sort": 3,
+    "is_client": false
+  },
+  {
+    "tid": 9,
+    "desc": "4098",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "sort": 2,
+    "is_client": false
+  },
+  {
+    "tid": 10,
+    "desc": "4099",
+    "unlock_con": [
+      53,
+      [
+        102
+      ]
+    ],
+    "sort": 2,
+    "is_client": false
+  },
+  {
+    "tid": 11,
+    "desc": "904",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5901
+      ]
+    ],
+    "sort": 3,
+    "is_client": false
+  },
+  {
+    "tid": 12,
+    "desc": "4100",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "sort": 2,
+    "is_client": false
+  },
+  {
+    "tid": 13,
+    "desc": "4101",
+    "unlock_con": [
+      1,
+      [
+        29
+      ]
+    ],
+    "sort": 1,
+    "is_client": false
+  },
+  {
+    "tid": 14,
+    "desc": "4102",
+    "unlock_con": [
+      282,
+      [
+        8,
+        6400
+      ]
+    ],
+    "sort": 3,
+    "is_client": false
+  }
+]

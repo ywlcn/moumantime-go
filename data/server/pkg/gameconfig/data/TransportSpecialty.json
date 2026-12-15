@@ -1,0 +1,900 @@
+[
+  {
+    "tid": 171308,
+    "region": 1,
+    "giant": [
+      102004,
+      102002
+    ],
+    "tag": [
+      11,
+      100
+    ],
+    "origin": "37426",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_01"
+  },
+  {
+    "tid": 171309,
+    "region": 1,
+    "giant": [
+      102012,
+      102003,
+      102054
+    ],
+    "tag": [
+      12,
+      101
+    ],
+    "origin": "37427",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_02"
+  },
+  {
+    "tid": 171310,
+    "region": 1,
+    "giant": [
+      102002,
+      102001
+    ],
+    "tag": [
+      22,
+      102
+    ],
+    "origin": "37428",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_03"
+  },
+  {
+    "tid": 171311,
+    "region": 1,
+    "giant": [
+      102041
+    ],
+    "tag": [
+      20,
+      103
+    ],
+    "origin": "37429",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_04"
+  },
+  {
+    "tid": 171312,
+    "region": 1,
+    "giant": [
+      102030
+    ],
+    "tag": [
+      34,
+      104,
+      105
+    ],
+    "origin": "37430",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_05"
+  },
+  {
+    "tid": 171313,
+    "region": 1,
+    "giant": [
+      102002,
+      102001
+    ],
+    "tag": [
+      35,
+      106,
+      107
+    ],
+    "origin": "37431",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_06"
+  },
+  {
+    "tid": 171314,
+    "region": 1,
+    "giant": [
+      102030
+    ],
+    "tag": [
+      44,
+      108
+    ],
+    "origin": "37426",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_07"
+  },
+  {
+    "tid": 171315,
+    "region": 1,
+    "giant": [
+      102015,
+      102036,
+      102062
+    ],
+    "tag": [
+      41,
+      110,
+      111
+    ],
+    "origin": "10857",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_08"
+  },
+  {
+    "tid": 171316,
+    "region": 2,
+    "giant": [
+      102086,
+      102065,
+      102020
+    ],
+    "tag": [
+      10,
+      112
+    ],
+    "origin": "23645",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_09"
+  },
+  {
+    "tid": 171317,
+    "region": 2,
+    "giant": [
+      102079,
+      102041,
+      102039
+    ],
+    "tag": [
+      10,
+      113
+    ],
+    "origin": "37432",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_10"
+  },
+  {
+    "tid": 171318,
+    "region": 2,
+    "giant": [
+      102083,
+      102053
+    ],
+    "tag": [
+      20,
+      114
+    ],
+    "origin": "31078",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_11"
+  },
+  {
+    "tid": 171319,
+    "region": 2,
+    "giant": [
+      102087,
+      102079
+    ],
+    "tag": [
+      22,
+      115
+    ],
+    "origin": "37433",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_12"
+  },
+  {
+    "tid": 171320,
+    "region": 2,
+    "giant": [
+      102002
+    ],
+    "tag": [
+      31,
+      116
+    ],
+    "origin": "37434",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_13"
+  },
+  {
+    "tid": 171321,
+    "region": 2,
+    "giant": [
+      102086,
+      102095
+    ],
+    "tag": [
+      32,
+      117
+    ],
+    "origin": "37435",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_14"
+  },
+  {
+    "tid": 171322,
+    "region": 2,
+    "giant": [
+      102037,
+      102083
+    ],
+    "tag": [
+      43,
+      118,
+      119
+    ],
+    "origin": "37436",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_15"
+  },
+  {
+    "tid": 171323,
+    "region": 2,
+    "giant": [
+      102065,
+      102032,
+      102053
+    ],
+    "tag": [
+      42,
+      120,
+      121
+    ],
+    "origin": "37437",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_16"
+  },
+  {
+    "tid": 171324,
+    "region": 6,
+    "giant": [
+      102041
+    ],
+    "tag": [
+      10,
+      122
+    ],
+    "origin": "37438",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_17"
+  },
+  {
+    "tid": 171325,
+    "region": 6,
+    "giant": [
+      102075
+    ],
+    "tag": [
+      10,
+      123
+    ],
+    "origin": "37439",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_18"
+  },
+  {
+    "tid": 171326,
+    "region": 6,
+    "giant": [
+      102046
+    ],
+    "tag": [
+      20,
+      124
+    ],
+    "origin": "37440",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_19"
+  },
+  {
+    "tid": 171327,
+    "region": 6,
+    "giant": [
+      102075,
+      102048
+    ],
+    "tag": [
+      20,
+      125
+    ],
+    "origin": "37441",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_20"
+  },
+  {
+    "tid": 171328,
+    "region": 6,
+    "giant": [
+      102048
+    ],
+    "tag": [
+      30,
+      126
+    ],
+    "origin": "37438",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_21"
+  },
+  {
+    "tid": 171329,
+    "region": 6,
+    "giant": [
+      102029
+    ],
+    "tag": [
+      30,
+      127
+    ],
+    "origin": "37439",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_22"
+  },
+  {
+    "tid": 171330,
+    "region": 6,
+    "giant": [
+      102042,
+      102028
+    ],
+    "tag": [
+      42,
+      128
+    ],
+    "origin": "29567",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_23"
+  },
+  {
+    "tid": 171331,
+    "region": 6,
+    "giant": [
+      102034,
+      102058
+    ],
+    "tag": [
+      41,
+      129,
+      130
+    ],
+    "origin": "37442",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_24"
+  },
+  {
+    "tid": 171332,
+    "region": 3,
+    "giant": [
+      102047
+    ],
+    "tag": [
+      10,
+      131
+    ],
+    "origin": "37443",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_25"
+  },
+  {
+    "tid": 171333,
+    "region": 3,
+    "giant": [
+      102013
+    ],
+    "tag": [
+      10,
+      132,
+      133
+    ],
+    "origin": "29578",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_26"
+  },
+  {
+    "tid": 171334,
+    "region": 3,
+    "giant": [
+      102047
+    ],
+    "tag": [
+      21,
+      134
+    ],
+    "origin": "37444",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_27"
+  },
+  {
+    "tid": 171335,
+    "region": 3,
+    "giant": [
+      102046
+    ],
+    "tag": [
+      20,
+      136,
+      137
+    ],
+    "origin": "8926",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_28"
+  },
+  {
+    "tid": 171336,
+    "region": 3,
+    "giant": [
+      102035,
+      102041
+    ],
+    "tag": [
+      30,
+      138,
+      139
+    ],
+    "origin": "37445",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_29"
+  },
+  {
+    "tid": 171337,
+    "region": 3,
+    "giant": [
+      102065
+    ],
+    "tag": [
+      37,
+      140,
+      141
+    ],
+    "origin": "37446",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_30"
+  },
+  {
+    "tid": 171338,
+    "region": 3,
+    "giant": [
+      102087,
+      102051
+    ],
+    "tag": [
+      40,
+      142
+    ],
+    "origin": "37447",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_31"
+  },
+  {
+    "tid": 171339,
+    "region": 3,
+    "giant": [
+      102036,
+      102038
+    ],
+    "tag": [
+      41,
+      143,
+      144
+    ],
+    "origin": "29578",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_32"
+  },
+  {
+    "tid": 171340,
+    "region": 4,
+    "giant": [
+      102011
+    ],
+    "tag": [
+      10,
+      145,
+      146
+    ],
+    "origin": "37448",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_33"
+  },
+  {
+    "tid": 171341,
+    "region": 4,
+    "giant": [
+      102005
+    ],
+    "tag": [
+      10,
+      147
+    ],
+    "origin": "37449",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_34"
+  },
+  {
+    "tid": 171342,
+    "region": 4,
+    "giant": [
+      102039
+    ],
+    "tag": [
+      20,
+      148
+    ],
+    "origin": "37450",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_35"
+  },
+  {
+    "tid": 171343,
+    "region": 4,
+    "giant": [
+      102001,
+      102048
+    ],
+    "tag": [
+      20,
+      149
+    ],
+    "origin": "37451",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_36"
+  },
+  {
+    "tid": 171344,
+    "region": 4,
+    "giant": [
+      102048
+    ],
+    "tag": [
+      30,
+      150
+    ],
+    "origin": "37452",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_37"
+  },
+  {
+    "tid": 171345,
+    "region": 4,
+    "giant": [
+      102056
+    ],
+    "tag": [
+      36,
+      151
+    ],
+    "origin": "23686",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_38"
+  },
+  {
+    "tid": 171346,
+    "region": 4,
+    "giant": [
+      102065,
+      102044,
+      102097,
+      102061
+    ],
+    "tag": [
+      41,
+      152,
+      153
+    ],
+    "origin": "37453",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_39"
+  },
+  {
+    "tid": 171347,
+    "region": 4,
+    "giant": [
+      102051,
+      102060
+    ],
+    "tag": [
+      41,
+      154,
+      155
+    ],
+    "origin": "37454",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_40"
+  },
+  {
+    "tid": 171348,
+    "region": 5,
+    "giant": [
+      102002
+    ],
+    "tag": [
+      10,
+      156
+    ],
+    "origin": "37455",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_41"
+  },
+  {
+    "tid": 171349,
+    "region": 5,
+    "giant": [
+      102013,
+      102020
+    ],
+    "tag": [
+      10,
+      157
+    ],
+    "origin": "29584",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_42"
+  },
+  {
+    "tid": 171350,
+    "region": 5,
+    "giant": [
+      102060
+    ],
+    "tag": [
+      21,
+      158
+    ],
+    "origin": "37456",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_43"
+  },
+  {
+    "tid": 171351,
+    "region": 5,
+    "giant": [
+      102029,
+      102020
+    ],
+    "tag": [
+      20,
+      159,
+      160
+    ],
+    "origin": "37457",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_44"
+  },
+  {
+    "tid": 171352,
+    "region": 5,
+    "giant": [
+      102034,
+      102058
+    ],
+    "tag": [
+      33,
+      161
+    ],
+    "origin": "12849",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_45"
+  },
+  {
+    "tid": 171353,
+    "region": 5,
+    "giant": [
+      102015,
+      102050
+    ],
+    "tag": [
+      33,
+      162
+    ],
+    "origin": "37458",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_46"
+  },
+  {
+    "tid": 171354,
+    "region": 5,
+    "giant": [
+      102036,
+      102065,
+      102051
+    ],
+    "tag": [
+      40,
+      163,
+      164
+    ],
+    "origin": "31052",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_47"
+  },
+  {
+    "tid": 171355,
+    "region": 5,
+    "giant": [
+      102062,
+      102038
+    ],
+    "tag": [
+      41,
+      165,
+      166
+    ],
+    "origin": "37459",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_48"
+  },
+  {
+    "tid": 171356,
+    "region": 7,
+    "giant": [
+      102017,
+      102065
+    ],
+    "tag": [
+      31,
+      167,
+      168
+    ],
+    "origin": "10857",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_49"
+  },
+  {
+    "tid": 171357,
+    "region": 7,
+    "giant": [
+      102002
+    ],
+    "tag": [
+      31,
+      169
+    ],
+    "origin": "37460",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_50"
+  },
+  {
+    "tid": 171358,
+    "region": 7,
+    "giant": [
+      102079,
+      102043
+    ],
+    "tag": [
+      43,
+      170
+    ],
+    "origin": "37461",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_51"
+  },
+  {
+    "tid": 171359,
+    "region": 7,
+    "giant": [
+      102081
+    ],
+    "tag": [
+      43,
+      171
+    ],
+    "origin": "37462",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_52"
+  },
+  {
+    "tid": 171366,
+    "region": 7,
+    "giant": [
+      102087
+    ],
+    "tag": [
+      50,
+      177
+    ],
+    "origin": "37463",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_57"
+  },
+  {
+    "tid": 171367,
+    "region": 7,
+    "giant": [
+      102089
+    ],
+    "tag": [
+      33,
+      178
+    ],
+    "origin": "37438",
+    "is_rare": true,
+    "big_icon": "transport/icon/jzjb_58"
+  },
+  {
+    "tid": 171360,
+    "region": 7,
+    "giant": [
+      102083
+    ],
+    "tag": [
+      50,
+      172
+    ],
+    "origin": "37464",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_53"
+  },
+  {
+    "tid": 171361,
+    "region": 7,
+    "giant": [
+      102037
+    ],
+    "tag": [
+      50,
+      173
+    ],
+    "origin": "10857",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_54"
+  },
+  {
+    "tid": 171362,
+    "region": 7,
+    "giant": [
+      102086
+    ],
+    "tag": [
+      50,
+      174,
+      175
+    ],
+    "origin": "37438",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_55"
+  },
+  {
+    "tid": 171363,
+    "region": 7,
+    "giant": [
+      102033
+    ],
+    "tag": [
+      50,
+      176
+    ],
+    "origin": "37465",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_56"
+  },
+  {
+    "tid": 171368,
+    "region": 7,
+    "giant": [
+      102095
+    ],
+    "tag": [
+      43,
+      179,
+      180
+    ],
+    "origin": "37466",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_59"
+  },
+  {
+    "tid": 171369,
+    "region": 7,
+    "giant": [
+      102086
+    ],
+    "tag": [
+      33,
+      181,
+      182
+    ],
+    "origin": "37467",
+    "is_rare": false,
+    "big_icon": "transport/icon/jzjb_60"
+  }
+]

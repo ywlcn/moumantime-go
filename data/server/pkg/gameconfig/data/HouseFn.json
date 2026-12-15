@@ -1,0 +1,100 @@
+[
+  {
+    "tid": 1,
+    "scene": 1,
+    "pos": [
+      18,
+      625
+    ],
+    "obj": "house.AchieveFn",
+    "show_mod": 106,
+    "guide": 2100,
+    "jump": 137,
+    "red_attr": 40009,
+    "red_only_self": false
+  },
+  {
+    "tid": 2,
+    "scene": 1,
+    "pos": [
+      669,
+      871
+    ],
+    "obj": "house.MateFn",
+    "show_mod": 118,
+    "guide": 10112,
+    "jump": 93,
+    "red_attr": 57090,
+    "red_only_self": true
+  },
+  {
+    "tid": 3,
+    "scene": 2,
+    "pos": [
+      715,
+      919
+    ],
+    "obj": "house.MateFn",
+    "show_mod": 118,
+    "guide": 10112,
+    "jump": 93,
+    "red_attr": 57090,
+    "red_only_self": true
+  },
+  {
+    "tid": 4,
+    "scene": 3,
+    "pos": [
+      665,
+      725
+    ],
+    "obj": "house.MateFn",
+    "show_mod": 118,
+    "guide": 10112,
+    "jump": 93,
+    "red_attr": 57090,
+    "red_only_self": true
+  },
+  {
+    "tid": 5,
+    "scene": 4,
+    "pos": [
+      952,
+      754
+    ],
+    "obj": "house.MateFn",
+    "show_mod": 118,
+    "guide": 10112,
+    "jump": 93,
+    "red_attr": 57090,
+    "red_only_self": true
+  },
+  {
+    "tid": 6,
+    "scene": 5,
+    "pos": [
+      773,
+      790
+    ],
+    "obj": "house.MateFn",
+    "show_mod": 118,
+    "guide": 10112,
+    "jump": 93,
+    "red_attr": 57090,
+    "red_only_self": true
+  },
+  {
+    "tid": 7,
+    "scene": 6,
+    "pos": [
+      1394,
+      813
+    ],
+    "obj": "house.MateFn",
+    "show_mod": 118,
+    "guide": 10112,
+    "jump": 93,
+    "red_attr": 57090,
+    "red_only_self": true
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "tid": 1,
+    "show_name": "9310",
+    "icon": "feast/icon_dish_type1",
+    "tag": "feast/tag_dish_type1",
+    "title_need": 5,
+    "title_award": 114911
+  },
+  {
+    "tid": 2,
+    "show_name": "9311",
+    "icon": "feast/icon_dish_type2",
+    "tag": "feast/tag_dish_type2",
+    "title_need": 10,
+    "title_award": 114912
+  },
+  {
+    "tid": 3,
+    "show_name": "9312",
+    "icon": "feast/icon_dish_type3",
+    "tag": "feast/tag_dish_type3",
+    "title_need": 15,
+    "title_award": 114913
+  },
+  {
+    "tid": 4,
+    "show_name": "9313",
+    "icon": "feast/icon_dish_type4",
+    "tag": "feast/tag_dish_type4",
+    "title_need": 20,
+    "title_award": 114914
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "tid": 1,
+    "need_score": 100,
+    "project_quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "project_quality_weights": [
+      50,
+      44,
+      5,
+      1,
+      0
+    ]
+  },
+  {
+    "tid": 2,
+    "need_score": 400,
+    "project_quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "project_quality_weights": [
+      40,
+      43,
+      15,
+      2,
+      0
+    ]
+  },
+  {
+    "tid": 3,
+    "need_score": 1400,
+    "project_quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "project_quality_weights": [
+      30,
+      35,
+      30,
+      4,
+      1
+    ]
+  },
+  {
+    "tid": 4,
+    "need_score": 6400,
+    "project_quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "project_quality_weights": [
+      30,
+      30,
+      28,
+      10,
+      2
+    ]
+  },
+  {
+    "tid": 5,
+    "need_score": 0,
+    "project_quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "project_quality_weights": [
+      30,
+      25,
+      21,
+      20,
+      4
+    ]
+  }
+]

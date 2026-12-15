@@ -1,0 +1,326 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "need_count": 2,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 10,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "need_count": 4,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 20,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "need_count": 6,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 30,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "need_count": 8,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 40,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "need_count": 10,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 50,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "need_count": 12,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 60,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 7,
+    "type": 1,
+    "need_count": 14,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 70,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 8,
+    "type": 1,
+    "need_count": 16,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 80,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 9,
+    "type": 1,
+    "need_count": 18,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 100,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 101,
+    "type": 2,
+    "need_count": 2,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 10,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 102,
+    "type": 2,
+    "need_count": 4,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 20,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 103,
+    "type": 2,
+    "need_count": 6,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 30,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 104,
+    "type": 2,
+    "need_count": 8,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 40,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 105,
+    "type": 2,
+    "need_count": 10,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 50,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 106,
+    "type": 2,
+    "need_count": 12,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 60,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 107,
+    "type": 2,
+    "need_count": 14,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 70,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 108,
+    "type": 2,
+    "need_count": 16,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 80,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 109,
+    "type": 2,
+    "need_count": 18,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 100,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 201,
+    "type": 3,
+    "need_count": 2,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 10,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 202,
+    "type": 3,
+    "need_count": 4,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 20,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 203,
+    "type": 3,
+    "need_count": 6,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 30,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 204,
+    "type": 3,
+    "need_count": 8,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 40,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 205,
+    "type": 3,
+    "need_count": 10,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 50,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 206,
+    "type": 3,
+    "need_count": 12,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 60,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 207,
+    "type": 3,
+    "need_count": 14,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 70,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 208,
+    "type": 3,
+    "need_count": 16,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 80,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 209,
+    "type": 3,
+    "need_count": 18,
+    "effect": 1114,
+    "effect_param": 0,
+    "effect_value": 100,
+    "effect_desc": "2841"
+  },
+  {
+    "tid": 301,
+    "type": 4,
+    "need_count": 2,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 10,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 302,
+    "type": 4,
+    "need_count": 4,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 20,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 303,
+    "type": 4,
+    "need_count": 6,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 30,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 304,
+    "type": 4,
+    "need_count": 8,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 40,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 305,
+    "type": 4,
+    "need_count": 10,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 50,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 306,
+    "type": 4,
+    "need_count": 12,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 60,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 307,
+    "type": 4,
+    "need_count": 14,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 70,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 308,
+    "type": 4,
+    "need_count": 16,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 80,
+    "effect_desc": "2836"
+  },
+  {
+    "tid": 309,
+    "type": 4,
+    "need_count": 18,
+    "effect": 1014,
+    "effect_param": 0,
+    "effect_value": 100,
+    "effect_desc": "2836"
+  }
+]

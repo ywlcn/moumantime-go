@@ -1,0 +1,164 @@
+[
+  {
+    "tid": 2,
+    "title": [
+      "27217",
+      "27218",
+      "27219"
+    ],
+    "small_title": [
+      "25573",
+      "27220",
+      "27221",
+      "11186",
+      "27222",
+      "27223"
+    ],
+    "content": [
+      "27224",
+      "27225",
+      "27226",
+      "27227",
+      "27228",
+      "27229"
+    ],
+    "jump_fn": [
+      {
+        "$function": "PowerGuideDesc/row-0/jump_fn/0"
+      },
+      {
+        "$function": "PowerGuideDesc/row-0/jump_fn/1"
+      },
+      {
+        "$function": "PowerGuideDesc/row-0/jump_fn/2"
+      },
+      {
+        "$function": "PowerGuideDesc/row-0/jump_fn/3"
+      },
+      {
+        "$function": "PowerGuideDesc/row-0/jump_fn/4"
+      }
+    ]
+  },
+  {
+    "tid": 4,
+    "title": [
+      "27230",
+      "27231",
+      "27232"
+    ],
+    "small_title": [
+      "27233",
+      "27234",
+      "27235",
+      "25593",
+      "27236",
+      "27237",
+      "27238",
+      "27239",
+      "4987",
+      "25593"
+    ],
+    "content": [
+      "27240",
+      "27241",
+      "27242",
+      "27243",
+      "27244",
+      "27245",
+      "27246",
+      "27247",
+      "27248",
+      "27249",
+      "27250",
+      "27251"
+    ],
+    "jump_fn": [
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/0"
+      },
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/1"
+      },
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/2"
+      },
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/3"
+      },
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/4"
+      },
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/5"
+      },
+      {
+        "$function": "PowerGuideDesc/row-1/jump_fn/6"
+      }
+    ]
+  },
+  {
+    "tid": 5,
+    "title": [
+      "27252",
+      "27253"
+    ],
+    "small_title": [
+      "27254",
+      "27255",
+      "27256",
+      "27257"
+    ],
+    "content": [
+      "27258",
+      "27259",
+      "27260",
+      "27261",
+      "27262"
+    ],
+    "jump_fn": [
+      {
+        "$function": "PowerGuideDesc/row-2/jump_fn/0"
+      },
+      {
+        "$function": "PowerGuideDesc/row-2/jump_fn/1"
+      },
+      {
+        "$function": "PowerGuideDesc/row-2/jump_fn/2"
+      }
+    ]
+  },
+  {
+    "tid": 6,
+    "title": [
+      "27263",
+      "27264"
+    ],
+    "small_title": [
+      "27265",
+      "27266",
+      "27267",
+      "11357",
+      "27268"
+    ],
+    "content": [
+      "27269",
+      "27270",
+      "27271",
+      "27272",
+      "27273",
+      "27274"
+    ],
+    "jump_fn": [
+      {
+        "$function": "PowerGuideDesc/row-3/jump_fn/0"
+      },
+      {
+        "$function": "PowerGuideDesc/row-3/jump_fn/1"
+      },
+      {
+        "$function": "PowerGuideDesc/row-3/jump_fn/2"
+      }
+    ]
+  }
+]

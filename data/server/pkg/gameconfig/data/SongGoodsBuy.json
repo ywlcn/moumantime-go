@@ -1,0 +1,2487 @@
+[
+  {
+    "tid": 1,
+    "city": 1,
+    "item": 154025,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 2,
+    "city": 1,
+    "item": 154040,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          250,
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 3,
+    "city": 1,
+    "item": 154030,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 4,
+    "city": 1,
+    "item": 154021,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1250,
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 5,
+    "city": 1,
+    "item": 154056,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1750,
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 6,
+    "city": 2,
+    "item": 154036,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 7,
+    "city": 2,
+    "item": 154016,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 8,
+    "city": 2,
+    "item": 154043,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 9,
+    "city": 2,
+    "item": 154048,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 10,
+    "city": 3,
+    "item": 154037,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 11,
+    "city": 3,
+    "item": 154014,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 12,
+    "city": 3,
+    "item": 154030,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 13,
+    "city": 4,
+    "item": 154010,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 14,
+    "city": 4,
+    "item": 154027,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 15,
+    "city": 4,
+    "item": 154043,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 16,
+    "city": 4,
+    "item": 154046,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 17,
+    "city": 5,
+    "item": 154022,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 18,
+    "city": 5,
+    "item": 154039,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 19,
+    "city": 5,
+    "item": 154042,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 20,
+    "city": 6,
+    "item": 154036,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 21,
+    "city": 6,
+    "item": 154017,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 22,
+    "city": 6,
+    "item": 154031,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 23,
+    "city": 6,
+    "item": 154047,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 24,
+    "city": 6,
+    "item": 154055,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 25,
+    "city": 7,
+    "item": 154022,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 26,
+    "city": 7,
+    "item": 154028,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          7
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 27,
+    "city": 7,
+    "item": 154019,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          7
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 28,
+    "city": 8,
+    "item": 154012,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 29,
+    "city": 8,
+    "item": 154027,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          8
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 30,
+    "city": 8,
+    "item": 154021,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          8
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 31,
+    "city": 9,
+    "item": 154010,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 32,
+    "city": 9,
+    "item": 154026,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 33,
+    "city": 9,
+    "item": 154019,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 34,
+    "city": 9,
+    "item": 154021,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 35,
+    "city": 10,
+    "item": 154023,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 36,
+    "city": 10,
+    "item": 154029,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 37,
+    "city": 10,
+    "item": 154031,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 38,
+    "city": 11,
+    "item": 154034,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 39,
+    "city": 11,
+    "item": 154041,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          11
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 40,
+    "city": 11,
+    "item": 154032,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          11
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 41,
+    "city": 11,
+    "item": 154045,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          11
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 42,
+    "city": 11,
+    "item": 154051,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          11
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 43,
+    "city": 12,
+    "item": 154012,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 44,
+    "city": 12,
+    "item": 154016,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 45,
+    "city": 12,
+    "item": 154019,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 46,
+    "city": 12,
+    "item": 154048,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 47,
+    "city": 13,
+    "item": 154013,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 48,
+    "city": 13,
+    "item": 154039,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          13
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 49,
+    "city": 13,
+    "item": 154032,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          13
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 50,
+    "city": 13,
+    "item": 154048,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          13
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 51,
+    "city": 14,
+    "item": 154035,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 52,
+    "city": 14,
+    "item": 154040,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          14
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 53,
+    "city": 14,
+    "item": 154031,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          14
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 54,
+    "city": 15,
+    "item": 154024,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 55,
+    "city": 15,
+    "item": 154038,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 56,
+    "city": 15,
+    "item": 154047,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 57,
+    "city": 16,
+    "item": 154023,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 58,
+    "city": 16,
+    "item": 154027,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          16
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 59,
+    "city": 16,
+    "item": 154030,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          16
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 60,
+    "city": 17,
+    "item": 154025,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 61,
+    "city": 17,
+    "item": 154029,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          17
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 62,
+    "city": 17,
+    "item": 154043,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          17
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 63,
+    "city": 18,
+    "item": 154010,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 64,
+    "city": 18,
+    "item": 154017,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          18
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 65,
+    "city": 18,
+    "item": 154031,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          18
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 66,
+    "city": 19,
+    "item": 154034,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 67,
+    "city": 19,
+    "item": 154040,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          19
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 68,
+    "city": 19,
+    "item": 154042,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          19
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 69,
+    "city": 19,
+    "item": 154045,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          19
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 70,
+    "city": 19,
+    "item": 154049,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          19
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 71,
+    "city": 20,
+    "item": 154024,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 72,
+    "city": 20,
+    "item": 154041,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 73,
+    "city": 20,
+    "item": 154032,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 74,
+    "city": 20,
+    "item": 154033,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 75,
+    "city": 21,
+    "item": 154025,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 76,
+    "city": 21,
+    "item": 154029,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          21
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 77,
+    "city": 21,
+    "item": 154018,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          21
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 78,
+    "city": 22,
+    "item": 154037,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 79,
+    "city": 22,
+    "item": 154014,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          22
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 80,
+    "city": 22,
+    "item": 154043,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          22
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 81,
+    "city": 23,
+    "item": 154011,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 82,
+    "city": 23,
+    "item": 154015,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          23
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 83,
+    "city": 23,
+    "item": 154044,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          23
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 84,
+    "city": 24,
+    "item": 154024,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 85,
+    "city": 24,
+    "item": 154014,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          24
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 86,
+    "city": 24,
+    "item": 154032,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          24
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 87,
+    "city": 24,
+    "item": 154033,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          24
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 88,
+    "city": 25,
+    "item": 154013,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 89,
+    "city": 25,
+    "item": 154026,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          25
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 90,
+    "city": 25,
+    "item": 154044,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          25
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 91,
+    "city": 26,
+    "item": 154012,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 92,
+    "city": 26,
+    "item": 154038,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          26
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 93,
+    "city": 26,
+    "item": 154046,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          26
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 94,
+    "city": 27,
+    "item": 154025,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 95,
+    "city": 27,
+    "item": 154041,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          27
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 96,
+    "city": 27,
+    "item": 154032,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          27
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 97,
+    "city": 27,
+    "item": 154045,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          27
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 98,
+    "city": 27,
+    "item": 154050,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          27
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 99,
+    "city": 28,
+    "item": 154024,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 100,
+    "city": 28,
+    "item": 154014,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          28
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 101,
+    "city": 28,
+    "item": 154032,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          28
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 102,
+    "city": 28,
+    "item": 154046,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          28
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 103,
+    "city": 29,
+    "item": 154034,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 104,
+    "city": 29,
+    "item": 154026,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          29
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 105,
+    "city": 29,
+    "item": 154018,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          29
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 106,
+    "city": 29,
+    "item": 154048,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          29
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 107,
+    "city": 30,
+    "item": 154037,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 108,
+    "city": 30,
+    "item": 154017,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 109,
+    "city": 30,
+    "item": 154033,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 110,
+    "city": 31,
+    "item": 154036,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 111,
+    "city": 31,
+    "item": 154029,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          31
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 112,
+    "city": 31,
+    "item": 154042,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          31
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 113,
+    "city": 32,
+    "item": 154024,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 114,
+    "city": 32,
+    "item": 154039,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          32
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 115,
+    "city": 32,
+    "item": 154030,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          32
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 116,
+    "city": 33,
+    "item": 154013,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 117,
+    "city": 33,
+    "item": 154017,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          33
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 118,
+    "city": 33,
+    "item": 154042,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          33
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 119,
+    "city": 34,
+    "item": 154011,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 120,
+    "city": 34,
+    "item": 154028,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          34
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 121,
+    "city": 34,
+    "item": 154046,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          34
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 122,
+    "city": 35,
+    "item": 154034,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 123,
+    "city": 35,
+    "item": 154015,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          35
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 124,
+    "city": 35,
+    "item": 154020,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          35
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 125,
+    "city": 35,
+    "item": 154046,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          35
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 126,
+    "city": 35,
+    "item": 154052,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          35
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 127,
+    "city": 36,
+    "item": 154011,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 128,
+    "city": 36,
+    "item": 154028,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 129,
+    "city": 36,
+    "item": 154018,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 130,
+    "city": 36,
+    "item": 154045,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 131,
+    "city": 37,
+    "item": 154010,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 132,
+    "city": 37,
+    "item": 154026,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          37
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 133,
+    "city": 37,
+    "item": 154018,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          37
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 134,
+    "city": 38,
+    "item": 154012,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 135,
+    "city": 38,
+    "item": 154040,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          38
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 136,
+    "city": 38,
+    "item": 154044,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          38
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 137,
+    "city": 39,
+    "item": 154035,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 138,
+    "city": 39,
+    "item": 154039,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          39
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 139,
+    "city": 39,
+    "item": 154020,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          39
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 140,
+    "city": 40,
+    "item": 154025,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 141,
+    "city": 40,
+    "item": 154038,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 142,
+    "city": 40,
+    "item": 154020,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 143,
+    "city": 41,
+    "item": 154036,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 144,
+    "city": 41,
+    "item": 154029,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          41
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 145,
+    "city": 41,
+    "item": 154047,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          41
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 146,
+    "city": 42,
+    "item": 154023,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 147,
+    "city": 42,
+    "item": 154041,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          42
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 148,
+    "city": 42,
+    "item": 154042,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          42
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 149,
+    "city": 43,
+    "item": 154034,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 150,
+    "city": 43,
+    "item": 154014,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          43
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 151,
+    "city": 43,
+    "item": 154031,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          43
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 152,
+    "city": 43,
+    "item": 154045,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          43
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 153,
+    "city": 43,
+    "item": 154053,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          43
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 154,
+    "city": 44,
+    "item": 154010,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 155,
+    "city": 44,
+    "item": 154026,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          44
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 156,
+    "city": 44,
+    "item": 154020,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          44
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 157,
+    "city": 45,
+    "item": 154011,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 158,
+    "city": 45,
+    "item": 154015,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          45
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 159,
+    "city": 45,
+    "item": 154020,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          45
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 160,
+    "city": 46,
+    "item": 154022,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 161,
+    "city": 46,
+    "item": 154040,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          46
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 162,
+    "city": 46,
+    "item": 154047,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          46
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 163,
+    "city": 47,
+    "item": 154037,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 164,
+    "city": 47,
+    "item": 154017,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          47
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 165,
+    "city": 47,
+    "item": 154044,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          47
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 166,
+    "city": 47,
+    "item": 154046,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          47
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 167,
+    "city": 48,
+    "item": 154013,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 168,
+    "city": 48,
+    "item": 154028,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          48
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 169,
+    "city": 48,
+    "item": 154044,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          48
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 170,
+    "city": 49,
+    "item": 154035,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 171,
+    "city": 49,
+    "item": 154041,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          49
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 172,
+    "city": 49,
+    "item": 154033,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          49
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 173,
+    "city": 50,
+    "item": 154023,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 174,
+    "city": 50,
+    "item": 154039,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 175,
+    "city": 50,
+    "item": 154042,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 176,
+    "city": 50,
+    "item": 154048,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 177,
+    "city": 51,
+    "item": 154013,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 178,
+    "city": 51,
+    "item": 154016,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          51
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 179,
+    "city": 51,
+    "item": 154043,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          450,
+          51
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 180,
+    "city": 51,
+    "item": 154021,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          750,
+          51
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 181,
+    "city": 51,
+    "item": 154054,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          1050,
+          51
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 182,
+    "city": 52,
+    "item": 154035,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 183,
+    "city": 52,
+    "item": 154027,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          52
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 184,
+    "city": 52,
+    "item": 154019,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          52
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 185,
+    "city": 53,
+    "item": 154022,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 186,
+    "city": 53,
+    "item": 154038,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          53
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 187,
+    "city": 53,
+    "item": 154030,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          53
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 188,
+    "city": 53,
+    "item": 154021,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          53
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 189,
+    "city": 54,
+    "item": 154023,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 190,
+    "city": 54,
+    "item": 154016,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          100,
+          54
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 191,
+    "city": 54,
+    "item": 154019,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          300,
+          54
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 192,
+    "city": 54,
+    "item": 154047,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          500,
+          54
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 193,
+    "city": 55,
+    "item": 154036,
+    "buy_limit": 300,
+    "unlock_con": []
+  },
+  {
+    "tid": 194,
+    "city": 55,
+    "item": 154015,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          50,
+          55
+        ]
+      ]
+    ]
+  },
+  {
+    "tid": 195,
+    "city": 55,
+    "item": 154048,
+    "buy_limit": 200,
+    "unlock_con": [
+      [
+        253,
+        [
+          150,
+          55
+        ]
+      ]
+    ]
+  }
+]

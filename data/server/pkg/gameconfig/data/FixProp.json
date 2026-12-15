@@ -1,0 +1,870 @@
+[
+  {
+    "tid": 1,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "无",
+    "rate_type": 0
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "征战铜币",
+    "rate_type": 0
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "泰山奖励",
+    "rate_type": 0
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "长城修筑奖励",
+    "rate_type": 0
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "演武挑战积分",
+    "rate_type": 0
+  },
+  {
+    "tid": 7,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "巡视好感度",
+    "rate_type": 0
+  },
+  {
+    "tid": 8,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "巡视土地",
+    "rate_type": 0
+  },
+  {
+    "tid": 9,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "征战轻伤率",
+    "rate_type": 0
+  },
+  {
+    "tid": 10,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "赐福奖励",
+    "rate_type": 0
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "挑战演武币",
+    "rate_type": 0
+  },
+  {
+    "tid": 13,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "技术研究时间",
+    "rate_type": 0
+  },
+  {
+    "tid": 14,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "时光裂隙扫荡奖励",
+    "rate_type": 0
+  },
+  {
+    "tid": 15,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "丝绸之路通商铜币",
+    "rate_type": 0
+  },
+  {
+    "tid": 16,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "征战土地",
+    "rate_type": 0
+  },
+  {
+    "tid": 17,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "泰山胜利礼器",
+    "rate_type": 0
+  },
+  {
+    "tid": 18,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "建筑升级消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 19,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "奇观奖励",
+    "rate_type": 0
+  },
+  {
+    "tid": 21,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "蛮族入侵奖励",
+    "rate_type": 0
+  },
+  {
+    "tid": 22,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "技术研究消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 23,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "联盟远征的联盟经验",
+    "rate_type": 0
+  },
+  {
+    "tid": 25,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "顾问遣散收益",
+    "rate_type": 0
+  },
+  {
+    "tid": 26,
+    "type": 2,
+    "trunc": 0,
+    "show_name": "征兵消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 27,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "丝绸之路出使铜币",
+    "rate_type": 0
+  },
+  {
+    "tid": 28,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "时光裂隙橙品权重",
+    "rate_type": 0
+  },
+  {
+    "tid": 29,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "征战重伤率",
+    "rate_type": 0
+  },
+  {
+    "tid": 30,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "奇观知名度",
+    "rate_type": 0
+  },
+  {
+    "tid": 31,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "士兵克制",
+    "rate_type": 0
+  },
+  {
+    "tid": 32,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "联盟远征轻伤率",
+    "rate_type": 0
+  },
+  {
+    "tid": 33,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "征战名仕增伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 34,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "时光裂隙名仕增伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 35,
+    "type": 4,
+    "trunc": 0,
+    "show_name": "伤兵治疗消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 36,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "50%蛮族入侵捆兽绳",
+    "rate_type": 0
+  },
+  {
+    "tid": 37,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "子建筑升级消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 38,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "奇观观光人数",
+    "rate_type": 0
+  },
+  {
+    "tid": 39,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "演武名仕增伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 40,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "演武名仕减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 41,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "盟友互助次数",
+    "rate_type": 0
+  },
+  {
+    "tid": 42,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "盟友互助时间",
+    "rate_type": 0
+  },
+  {
+    "tid": 43,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "抗击匈奴名仕减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 44,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "封禅道具提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 45,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "集结士兵实力",
+    "rate_type": 0
+  },
+  {
+    "tid": 46,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "精研研究消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 47,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "技术精研时间",
+    "rate_type": 0
+  },
+  {
+    "tid": 48,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "泰山对决增伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 49,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "泰山对决减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 50,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "拿破仑减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 51,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "封禅道具使用上限",
+    "rate_type": 0
+  },
+  {
+    "tid": 52,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "抗击匈奴名仕增伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 53,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "战中统率提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 54,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "联盟远征行军",
+    "rate_type": 0
+  },
+  {
+    "tid": 55,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "时代压制",
+    "rate_type": 0
+  },
+  {
+    "tid": 56,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "埃及建筑升级消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 57,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "诸子百家招募时间",
+    "rate_type": 0
+  },
+  {
+    "tid": 58,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "诸子百家招募数量",
+    "rate_type": 0
+  },
+  {
+    "tid": 59,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "初始谋略值",
+    "rate_type": 0
+  },
+  {
+    "tid": 60,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "威服四海战力提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 61,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "七雄争霸战力提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 62,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "远征实力加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 63,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "谁主三国军队实力提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 64,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "顾问选拔指定概率提升",
+    "rate_type": 1
+  },
+  {
+    "tid": 65,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "征战士兵实力提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 66,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "联盟远征采集效率提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 67,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "封禅开启席位增加",
+    "rate_type": 0
+  },
+  {
+    "tid": 68,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "封禅参与席位增加",
+    "rate_type": 0
+  },
+  {
+    "tid": 69,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "漠北增减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 70,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "十国奖励提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 71,
+    "type": 2,
+    "trunc": 0,
+    "show_name": "大宋进城时间降低",
+    "rate_type": 0
+  },
+  {
+    "tid": 72,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "五岳增减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 73,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "赛季远征增减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 74,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "丝绸之路减伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 75,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "丝绸之路增伤",
+    "rate_type": 0
+  },
+  {
+    "tid": 76,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "宅市风云出售增益",
+    "rate_type": 0
+  },
+  {
+    "tid": 77,
+    "type": 0,
+    "trunc": 0,
+    "show_name": "沙场点兵分数提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 78,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "烽火燕云军队带兵数量提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 79,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "赤壁军队带兵数量提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 80,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "工艺研究消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 81,
+    "type": 2,
+    "trunc": 2,
+    "show_name": "工艺研究时间",
+    "rate_type": 0
+  },
+  {
+    "tid": 82,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "获得玄武岩{0}个",
+    "rate_type": 0
+  },
+  {
+    "tid": 83,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "消耗通商急诏{0}个",
+    "rate_type": 0
+  },
+  {
+    "tid": 84,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "领地每生产资源{0}分钟",
+    "rate_type": 0
+  },
+  {
+    "tid": 85,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "联盟中修建长城{0}里",
+    "rate_type": 0
+  },
+  {
+    "tid": 86,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "消耗虎纹木{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 87,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "消耗{0}个龙甲片",
+    "rate_type": 0
+  },
+  {
+    "tid": 88,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "知己好感提高{0}点",
+    "rate_type": 0
+  },
+  {
+    "tid": 89,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "消耗百工图谱{0}个",
+    "rate_type": 0
+  },
+  {
+    "tid": 90,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "每获得{0}空闲土地",
+    "rate_type": 0
+  },
+  {
+    "tid": 91,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "完成远征个人事件{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 92,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "成功加入远征军团{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 93,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "发出蓝色品质商船{0}个",
+    "rate_type": 0
+  },
+  {
+    "tid": 94,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "发出紫色品质商船{0}个",
+    "rate_type": 0
+  },
+  {
+    "tid": 95,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "远征采集{0}分钟",
+    "rate_type": 0
+  },
+  {
+    "tid": 96,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "技术研究每完成{0}分钟",
+    "rate_type": 0
+  },
+  {
+    "tid": 97,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "成功集结远征军团{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 98,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "完成远征辎重队事件{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 99,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "发出橙色品质船商船{0}个",
+    "rate_type": 0
+  },
+  {
+    "tid": 100,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "精研每完成{0}分钟",
+    "rate_type": 0
+  },
+  {
+    "tid": 101,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "每选拔顾问{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 102,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "诸子百家中培养{0}位学子",
+    "rate_type": 0
+  },
+  {
+    "tid": 103,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "盛唐夜市中迎接{0}位客人",
+    "rate_type": 0
+  },
+  {
+    "tid": 104,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "史前埃及中祈福{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 105,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "富甲天下中移动{0}里",
+    "rate_type": 0
+  },
+  {
+    "tid": 106,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "全部积分加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 107,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "发出船队{0}次",
+    "rate_type": 0
+  },
+  {
+    "tid": 108,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "世界远征资源产出提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 109,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "世界远征运输速率提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 110,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "世界远征实力加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 111,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "诸侯伐董带兵数量提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 112,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "官渡之战带兵数量提升",
+    "rate_type": 0
+  },
+  {
+    "tid": 113,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "消耗远征体力积分加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 114,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "研究积分加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 115,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "世界远征招募速度增加",
+    "rate_type": 0
+  },
+  {
+    "tid": 116,
+    "type": 1,
+    "trunc": 1,
+    "show_name": "丝绸之路免费通商铜币加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 117,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "凿空西域积分加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 118,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "丝绸之路通商铜币取最大",
+    "rate_type": 0
+  },
+  {
+    "tid": 119,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "凿空西域实力加成",
+    "rate_type": 0
+  },
+  {
+    "tid": 120,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "技术研究效率",
+    "rate_type": 0
+  },
+  {
+    "tid": 121,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "劝学帖收益",
+    "rate_type": 0
+  },
+  {
+    "tid": 122,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "宣传册收益",
+    "rate_type": 0
+  },
+  {
+    "tid": 123,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "埃及祈福资源",
+    "rate_type": 0
+  },
+  {
+    "tid": 124,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "富甲分红潜能",
+    "rate_type": 0
+  },
+  {
+    "tid": 125,
+    "type": 1,
+    "trunc": 0,
+    "show_name": "好感翻倍概率",
+    "rate_type": 0
+  },
+  {
+    "tid": 126,
+    "type": 3,
+    "trunc": 0,
+    "show_name": "使馆使者产速",
+    "rate_type": 0
+  },
+  {
+    "tid": 127,
+    "type": 2,
+    "trunc": 0,
+    "show_name": "招募治疗消耗",
+    "rate_type": 0
+  },
+  {
+    "tid": 128,
+    "type": 1,
+    "trunc": 2,
+    "show_name": "大地图采集",
+    "rate_type": 0
+  }
+]

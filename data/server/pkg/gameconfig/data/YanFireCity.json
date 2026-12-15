@@ -1,0 +1,3456 @@
+[
+  {
+    "tid": 1001,
+    "show_name": "39275",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 9,
+    "score": 200,
+    "connect_city": [
+      1002,
+      1005
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1002,
+    "show_name": "39276",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 9,
+    "score": 200,
+    "connect_city": [
+      1001,
+      1003,
+      1006
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1003,
+    "show_name": "39277",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 9,
+    "score": 600,
+    "connect_city": [
+      1002,
+      1008,
+      1009
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1004,
+    "show_name": "39278",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 9,
+    "score": 200,
+    "connect_city": [
+      1005,
+      1116
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1005,
+    "show_name": "39279",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 9,
+    "score": 200,
+    "connect_city": [
+      1001,
+      1004,
+      1006
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1006,
+    "show_name": "39213",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 9,
+    "score": 5000,
+    "connect_city": [
+      1002,
+      1005,
+      1007
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      3
+    ],
+    "add_effect_value": [
+      50
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1007,
+    "show_name": "39280",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 2000,
+    "connect_city": [
+      1006,
+      1011,
+      1013
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1008,
+    "show_name": "39281",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 200,
+    "connect_city": [
+      1003
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1009,
+    "show_name": "39282",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 200,
+    "connect_city": [
+      1003,
+      1011
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1010,
+    "show_name": "39283",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 200,
+    "connect_city": [
+      1012
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1011,
+    "show_name": "39212",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 5000,
+    "connect_city": [
+      1007,
+      1009,
+      1012
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      5
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1012,
+    "show_name": "39284",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 200,
+    "connect_city": [
+      1010,
+      1011,
+      1015
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1013,
+    "show_name": "39285",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 600,
+    "connect_city": [
+      1007,
+      1014,
+      1027,
+      2003
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1014,
+    "show_name": "39286",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 200,
+    "connect_city": [
+      1013,
+      1015
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1015,
+    "show_name": "39287",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 8,
+    "score": 600,
+    "connect_city": [
+      1012,
+      1014,
+      1020
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1016,
+    "show_name": "26143",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1017,
+      1020
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1017,
+    "show_name": "13232",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1016,
+      1018
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1018,
+    "show_name": "39288",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 2000,
+    "connect_city": [
+      1017,
+      1019,
+      1021
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      1
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 2,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1019,
+    "show_name": "39211",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 5000,
+    "connect_city": [
+      1018,
+      1134
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      6
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 2,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1020,
+    "show_name": "39289",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1015,
+      1016,
+      1021,
+      1035
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1021,
+    "show_name": "39290",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1018,
+      1020,
+      1022,
+      1023
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1022,
+    "show_name": "39291",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1021,
+      1024
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1023,
+    "show_name": "39292",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1021
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1024,
+    "show_name": "39293",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1022,
+      1038,
+      1134
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1025,
+    "show_name": "39294",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1026,
+      1045,
+      1134
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1026,
+    "show_name": "39295",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 200,
+    "connect_city": [
+      1025
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1027,
+    "show_name": "39296",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 200,
+    "connect_city": [
+      1013,
+      1028,
+      1032,
+      1117
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1028,
+    "show_name": "39297",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 200,
+    "connect_city": [
+      1027,
+      1029
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1029,
+    "show_name": "39214",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 5000,
+    "connect_city": [
+      1028,
+      1030,
+      1033
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1030,
+    "show_name": "39298",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 600,
+    "connect_city": [
+      1029,
+      1034,
+      1035
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 500,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1031,
+    "show_name": "39299",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 200,
+    "connect_city": [
+      1032,
+      1122
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1032,
+    "show_name": "39300",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 200,
+    "connect_city": [
+      1027,
+      1031
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1033,
+    "show_name": "16898",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 10,
+    "score": 2000,
+    "connect_city": [
+      1029,
+      1125
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      2
+    ],
+    "add_effect_value": [
+      30
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1034,
+    "show_name": "39301",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 2,
+    "big_city": 10,
+    "score": 200,
+    "connect_city": [
+      1030,
+      1036
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1035,
+    "show_name": "39302",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 2,
+    "big_city": 6,
+    "score": 200,
+    "connect_city": [
+      1020,
+      1030,
+      1036
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1036,
+    "show_name": "39303",
+    "fight_bg": "yanFire/cityBg/bg1",
+    "type": 1,
+    "init_camp": 2,
+    "big_city": 6,
+    "score": 0,
+    "connect_city": [
+      1034,
+      1035,
+      1037
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 1000,
+    "army_count": 300,
+    "army_power": 10000
+  },
+  {
+    "tid": 1037,
+    "show_name": "39304",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 2,
+    "big_city": 6,
+    "score": 200,
+    "connect_city": [
+      1036,
+      1038
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1038,
+    "show_name": "38283",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 2,
+    "big_city": 6,
+    "score": 200,
+    "connect_city": [
+      1024,
+      1037,
+      1041,
+      1133
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 2,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1039,
+    "show_name": "39305",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 200,
+    "connect_city": [
+      1040,
+      1043
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1040,
+    "show_name": "39306",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 200,
+    "connect_city": [
+      1039,
+      1041,
+      1057
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1041,
+    "show_name": "39307",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 600,
+    "connect_city": [
+      1038,
+      1040,
+      1058
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1042,
+    "show_name": "39308",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 2000,
+    "connect_city": [
+      1043,
+      1129
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      2
+    ],
+    "add_effect_value": [
+      30
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1043,
+    "show_name": "39210",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 5000,
+    "connect_city": [
+      1039,
+      1042,
+      1060
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      6
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1044,
+    "show_name": "39309",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 600,
+    "connect_city": [
+      1050,
+      1058
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1045,
+    "show_name": "39310",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1025,
+      1046,
+      1133
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1046,
+    "show_name": "39311",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1045,
+      1047,
+      1049
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1047,
+    "show_name": "39312",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1046,
+      1048
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1048,
+    "show_name": "39313",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1047
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1049,
+    "show_name": "8917",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1046,
+      1051
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1050,
+    "show_name": "39209",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 5000,
+    "connect_city": [
+      1044,
+      1051,
+      1054
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      5
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1051,
+    "show_name": "39314",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1049,
+      1050,
+      1052,
+      1055
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1052,
+    "show_name": "925",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1051,
+      1053,
+      1055
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1053,
+    "show_name": "39315",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1052,
+      1056
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1054,
+    "show_name": "38212",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1050,
+      1055
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1055,
+    "show_name": "39316",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 600,
+    "connect_city": [
+      1051,
+      1052,
+      1054,
+      1064
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1056,
+    "show_name": "39317",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 5,
+    "score": 200,
+    "connect_city": [
+      1053
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1057,
+    "show_name": "39318",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1040,
+      1058,
+      1060,
+      2001
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1058,
+    "show_name": "39319",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1041,
+      1044,
+      1057,
+      1061
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1059,
+    "show_name": "39206",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 5000,
+    "connect_city": [
+      1060,
+      1068
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      3
+    ],
+    "add_effect_value": [
+      50
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1060,
+    "show_name": "39320",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 600,
+    "connect_city": [
+      1043,
+      1057,
+      1059
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1061,
+    "show_name": "39321",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1058,
+      1063
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1062,
+    "show_name": "39322",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1063,
+      1065,
+      1068,
+      2001
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1063,
+    "show_name": "39323",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 600,
+    "connect_city": [
+      1061,
+      1062,
+      1064
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1064,
+    "show_name": "39324",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1055,
+      1063,
+      1066
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1065,
+    "show_name": "39325",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 2000,
+    "connect_city": [
+      1062,
+      1066
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      5
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1066,
+    "show_name": "39326",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1064,
+      1065,
+      1112
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1067,
+    "show_name": "39327",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 200,
+    "connect_city": [
+      1112
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1068,
+    "show_name": "39328",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 3,
+    "score": 600,
+    "connect_city": [
+      1059,
+      1062,
+      1069,
+      1071
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1069,
+    "show_name": "39207",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 3,
+    "score": 5000,
+    "connect_city": [
+      1068,
+      1070
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1070,
+    "show_name": "39329",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 3,
+    "score": 200,
+    "connect_city": [
+      1069,
+      1074
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1071,
+    "show_name": "13229",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 3,
+    "score": 200,
+    "connect_city": [
+      1068,
+      1139
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1072,
+    "show_name": "39330",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 3,
+    "score": 200,
+    "connect_city": [
+      1112,
+      1139
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1073,
+    "show_name": "39331",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 15,
+    "score": 600,
+    "connect_city": [
+      1077,
+      1089,
+      1136
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 500,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1074,
+    "show_name": "39332",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 1,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1070,
+      1075,
+      1090
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1075,
+    "show_name": "39333",
+    "fight_bg": "yanFire/cityBg/bg1",
+    "type": 1,
+    "init_camp": 1,
+    "big_city": 4,
+    "score": 0,
+    "connect_city": [
+      1074,
+      1076,
+      1077
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 1000,
+    "army_count": 300,
+    "army_power": 10000
+  },
+  {
+    "tid": 1076,
+    "show_name": "31045",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 1,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1075,
+      1078
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1077,
+    "show_name": "39334",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 1,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1073,
+      1075,
+      1079
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1078,
+    "show_name": "39335",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 1,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1076,
+      1080
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1079,
+    "show_name": "39336",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1077,
+      1080
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1080,
+    "show_name": "39337",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1078,
+      1079,
+      1081
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1081,
+    "show_name": "39338",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 4,
+    "score": 200,
+    "connect_city": [
+      1080,
+      1082
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1082,
+    "show_name": "39339",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 4,
+    "score": 2000,
+    "connect_city": [
+      1081,
+      1083
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1083,
+    "show_name": "39208",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 4,
+    "score": 5000,
+    "connect_city": [
+      1082,
+      1139
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      6
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 1,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1084,
+    "show_name": "38235",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 200,
+    "connect_city": [
+      1086,
+      1096,
+      1110,
+      2002
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1085,
+    "show_name": "39340",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 2000,
+    "connect_city": [
+      1088,
+      1131
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      2
+    ],
+    "add_effect_value": [
+      30
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1086,
+    "show_name": "39341",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 600,
+    "connect_city": [
+      1084,
+      1087,
+      1089
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1087,
+    "show_name": "38318",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 200,
+    "connect_city": [
+      1086,
+      1088,
+      1089
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1088,
+    "show_name": "39205",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 5000,
+    "connect_city": [
+      1085,
+      1087,
+      1090
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1089,
+    "show_name": "39342",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 200,
+    "connect_city": [
+      1073,
+      1086,
+      1087
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1090,
+    "show_name": "39343",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 1,
+    "score": 200,
+    "connect_city": [
+      1074,
+      1088
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 1,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1091,
+    "show_name": "39344",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 15,
+    "score": 2000,
+    "connect_city": [
+      1092,
+      1094,
+      1103
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1092,
+    "show_name": "39345",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 14,
+    "score": 200,
+    "connect_city": [
+      1091,
+      1093,
+      1095
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1093,
+    "show_name": "39346",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 14,
+    "score": 200,
+    "connect_city": [
+      1092,
+      1096,
+      1097
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1094,
+    "show_name": "39219",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 15,
+    "score": 5000,
+    "connect_city": [
+      1091,
+      1097
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1095,
+    "show_name": "39347",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 14,
+    "score": 200,
+    "connect_city": [
+      1092,
+      1096,
+      1104
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1096,
+    "show_name": "39218",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 14,
+    "score": 5000,
+    "connect_city": [
+      1084,
+      1093,
+      1095,
+      1137
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      3
+    ],
+    "add_effect_value": [
+      50
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1097,
+    "show_name": "39348",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 15,
+    "score": 600,
+    "connect_city": [
+      1093,
+      1094,
+      1136,
+      1137
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1098,
+    "show_name": "39349",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 3,
+    "big_city": 13,
+    "score": 200,
+    "connect_city": [
+      1099,
+      1138
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1099,
+    "show_name": "39350",
+    "fight_bg": "yanFire/cityBg/bg1",
+    "type": 1,
+    "init_camp": 3,
+    "big_city": 13,
+    "score": 0,
+    "connect_city": [
+      1098,
+      1100,
+      1107
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 1000,
+    "army_count": 300,
+    "army_power": 10000
+  },
+  {
+    "tid": 1100,
+    "show_name": "39351",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 3,
+    "big_city": 13,
+    "score": 200,
+    "connect_city": [
+      1099,
+      1102
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1101,
+    "show_name": "39352",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 13,
+    "score": 200,
+    "connect_city": [
+      1105,
+      1138
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1102,
+    "show_name": "39353",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 13,
+    "score": 200,
+    "connect_city": [
+      1100,
+      1103,
+      1105
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1103,
+    "show_name": "39354",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 13,
+    "score": 600,
+    "connect_city": [
+      1091,
+      1102,
+      1104
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1104,
+    "show_name": "39217",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 13,
+    "score": 5000,
+    "connect_city": [
+      1095,
+      1103
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      5
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1105,
+    "show_name": "39355",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 13,
+    "score": 200,
+    "connect_city": [
+      1101,
+      1102
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1106,
+    "show_name": "39356",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 12,
+    "score": 200,
+    "connect_city": [
+      1107,
+      1111,
+      1122
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1107,
+    "show_name": "39357",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 3,
+    "big_city": 12,
+    "score": 200,
+    "connect_city": [
+      1099,
+      1106,
+      1108
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 750,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1108,
+    "show_name": "39358",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 3,
+    "big_city": 12,
+    "score": 200,
+    "connect_city": [
+      1107,
+      1109
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 500,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1109,
+    "show_name": "39359",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 12,
+    "score": 200,
+    "connect_city": [
+      1108,
+      1110
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1110,
+    "show_name": "39360",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 12,
+    "score": 600,
+    "connect_city": [
+      1084,
+      1109,
+      1111
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1111,
+    "show_name": "39216",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 12,
+    "score": 5000,
+    "connect_city": [
+      1106,
+      1110,
+      1135
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      6
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1112,
+    "show_name": "39361",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 2,
+    "score": 2000,
+    "connect_city": [
+      1066,
+      1067,
+      1072
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      1
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 1,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1113,
+    "show_name": "39362",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1117,
+      2003
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1114,
+    "show_name": "8918",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1115,
+      1119
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1115,
+    "show_name": "39363",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1114,
+      1116
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1116,
+    "show_name": "39364",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1004,
+      1115,
+      1117
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1117,
+    "show_name": "39365",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 600,
+    "connect_city": [
+      1027,
+      1113,
+      1116,
+      1122
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1118,
+    "show_name": "39366",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1119,
+      1123
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1119,
+    "show_name": "39215",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 2,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 5000,
+    "connect_city": [
+      1114,
+      1118,
+      1120
+    ],
+    "produce": 150,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      6
+    ],
+    "add_effect_value": [
+      150
+    ],
+    "link_camp": 3,
+    "add_defend": 0,
+    "army_count": 250,
+    "army_power": 8000
+  },
+  {
+    "tid": 1120,
+    "show_name": "39367",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 2000,
+    "connect_city": [
+      1119,
+      1121
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      4
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1121,
+    "show_name": "39368",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1120,
+      1122
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1122,
+    "show_name": "39369",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 600,
+    "connect_city": [
+      1031,
+      1106,
+      1117,
+      1121
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1123,
+    "show_name": "39370",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 200,
+    "connect_city": [
+      1118,
+      1138
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1124,
+    "show_name": "39371",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1125,
+      1127
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1125,
+    "show_name": "13236",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1033,
+      1124,
+      1126,
+      1128
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1126,
+    "show_name": "39372",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1125,
+      1129
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1127,
+    "show_name": "39373",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1124,
+      1128,
+      1130,
+      1135
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1128,
+    "show_name": "39220",
+    "fight_bg": "yanFire/cityBg/bg3",
+    "type": 6,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 30000,
+    "connect_city": [
+      1125,
+      1127,
+      1129,
+      1131
+    ],
+    "produce": 800,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      5
+    ],
+    "add_effect_value": [
+      200
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 300,
+    "army_power": 10000
+  },
+  {
+    "tid": 1129,
+    "show_name": "39374",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1042,
+      1126,
+      1128,
+      1132
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1130,
+    "show_name": "39375",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1127,
+      1131
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1131,
+    "show_name": "39376",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1085,
+      1128,
+      1130,
+      1132
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1132,
+    "show_name": "39377",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 16,
+    "score": 600,
+    "connect_city": [
+      1129,
+      1131
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1133,
+    "show_name": "39378",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 6,
+    "score": 200,
+    "connect_city": [
+      1038,
+      1045,
+      1134
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1134,
+    "show_name": "39379",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 7,
+    "score": 600,
+    "connect_city": [
+      1019,
+      1024,
+      1025,
+      1133
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1135,
+    "show_name": "39380",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 12,
+    "score": 2000,
+    "connect_city": [
+      1111,
+      1127
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      2
+    ],
+    "add_effect_value": [
+      30
+    ],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1136,
+    "show_name": "39381",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 3,
+    "init_camp": 4,
+    "big_city": 15,
+    "score": 2000,
+    "connect_city": [
+      1073,
+      1097
+    ],
+    "produce": 100,
+    "produce_add_arm_item": 0,
+    "add_effect": [
+      1
+    ],
+    "add_effect_value": [
+      100
+    ],
+    "link_camp": 3,
+    "add_defend": 0,
+    "army_count": 150,
+    "army_power": 6000
+  },
+  {
+    "tid": 1137,
+    "show_name": "38522",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 14,
+    "score": 200,
+    "connect_city": [
+      1096,
+      1097,
+      2002
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 1138,
+    "show_name": "39382",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 4,
+    "init_camp": 4,
+    "big_city": 11,
+    "score": 600,
+    "connect_city": [
+      1098,
+      1101,
+      1123
+    ],
+    "produce": 50,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 3,
+    "add_defend": 500,
+    "army_count": 100,
+    "army_power": 5000
+  },
+  {
+    "tid": 1139,
+    "show_name": "39383",
+    "fight_bg": "yanFire/cityBg/bg2",
+    "type": 5,
+    "init_camp": 4,
+    "big_city": 3,
+    "score": 200,
+    "connect_city": [
+      1071,
+      1072,
+      1083
+    ],
+    "produce": 10,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 50,
+    "army_power": 4000
+  },
+  {
+    "tid": 2001,
+    "show_name": "39384",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 7,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [
+      1057,
+      1062
+    ],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 2002,
+    "show_name": "39384",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 7,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [
+      1084,
+      1137
+    ],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 2003,
+    "show_name": "39384",
+    "fight_bg": "yanFire/cityBg/bg4",
+    "type": 7,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [
+      1013,
+      1113
+    ],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 20011057,
+    "show_name": "39385",
+    "fight_bg": "",
+    "type": 9,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 20011062,
+    "show_name": "39386",
+    "fight_bg": "",
+    "type": 9,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 20021084,
+    "show_name": "39387",
+    "fight_bg": "",
+    "type": 9,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 20021137,
+    "show_name": "39388",
+    "fight_bg": "",
+    "type": 9,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 20031013,
+    "show_name": "39389",
+    "fight_bg": "",
+    "type": 9,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 20031113,
+    "show_name": "39390",
+    "fight_bg": "",
+    "type": 9,
+    "init_camp": 4,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 10,
+    "army_power": 25000
+  },
+  {
+    "tid": 3001,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 1,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 3002,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 1,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 3003,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 1,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 4001,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 2,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 4002,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 2,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 4003,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 2,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 5001,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 3,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 5002,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 3,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  },
+  {
+    "tid": 5003,
+    "show_name": "0",
+    "fight_bg": "",
+    "type": 8,
+    "init_camp": 3,
+    "big_city": 0,
+    "score": 0,
+    "connect_city": [],
+    "produce": 0,
+    "produce_add_arm_item": 0,
+    "add_effect": [],
+    "add_effect_value": [],
+    "link_camp": 0,
+    "add_defend": 0,
+    "army_count": 0,
+    "army_power": 0
+  }
+]

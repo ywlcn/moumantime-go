@@ -1,0 +1,1032 @@
+[
+  {
+    "tid": 1,
+    "title": "4016",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 1,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 2,
+    "title": "4017",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 1,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 3,
+    "title": "4018",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 2,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": true,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 4,
+    "title": "4019",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 3,
+    "ex_title": "4019",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 5,
+    "title": "4020",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 4,
+    "ex_title": "4021",
+    "ex_desc": "4022",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 6,
+    "title": "4023",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 4,
+    "ex_title": "0",
+    "ex_desc": "4024",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 7,
+    "title": "4025",
+    "showSort": 0,
+    "runSort": 2,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "4026",
+    "unlock_con": [
+      277,
+      [
+        8
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 8,
+    "title": "4027",
+    "showSort": 0,
+    "runSort": 2,
+    "report": true,
+    "belong": 6,
+    "ex_title": "0",
+    "ex_desc": "4028",
+    "unlock_con": [
+      278,
+      [
+        8
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 9,
+    "title": "4029",
+    "showSort": 0,
+    "runSort": 3,
+    "report": true,
+    "belong": 6,
+    "ex_title": "4030",
+    "ex_desc": "4022",
+    "unlock_con": [
+      278,
+      [
+        8
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 10,
+    "title": "4031",
+    "showSort": 0,
+    "runSort": 2,
+    "report": true,
+    "belong": 7,
+    "ex_title": "0",
+    "ex_desc": "4032",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 11,
+    "title": "4033",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 4,
+    "ex_title": "0",
+    "ex_desc": "4034",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 12,
+    "title": "4027",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 9,
+    "ex_title": "4035",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 13,
+    "title": "4036",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 9,
+    "ex_title": "4037",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 14,
+    "title": "4038",
+    "showSort": 0,
+    "runSort": 2,
+    "report": false,
+    "belong": 10,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 15,
+    "title": "4039",
+    "showSort": 0,
+    "runSort": 1,
+    "report": false,
+    "belong": 10,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 16,
+    "title": "4040",
+    "showSort": 0,
+    "runSort": 3,
+    "report": true,
+    "belong": 10,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 17,
+    "title": "4041",
+    "showSort": 0,
+    "runSort": 2,
+    "report": true,
+    "belong": 11,
+    "ex_title": "4042",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5901
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 18,
+    "title": "4029",
+    "showSort": 0,
+    "runSort": 1,
+    "report": true,
+    "belong": 11,
+    "ex_title": "4043",
+    "ex_desc": "4022",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5901
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 49,
+    "title": "4044",
+    "showSort": 0,
+    "runSort": 3,
+    "report": true,
+    "belong": 11,
+    "ex_title": "4045",
+    "ex_desc": "4046",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5901
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "4047"
+  },
+  {
+    "tid": 50,
+    "title": "4048",
+    "showSort": 0,
+    "runSort": 4,
+    "report": true,
+    "belong": 11,
+    "ex_title": "4049",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5901
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 19,
+    "title": "4050",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 12,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 20,
+    "title": "4051",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 4,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 22,
+    "title": "4052",
+    "showSort": 0,
+    "runSort": 1,
+    "report": false,
+    "belong": 5,
+    "ex_title": "4053",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 23,
+    "title": "4054",
+    "showSort": 0,
+    "runSort": 3,
+    "report": true,
+    "belong": 5,
+    "ex_title": "4055",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 24,
+    "title": "4056",
+    "showSort": 0,
+    "runSort": 4,
+    "report": false,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 3,
+    "jumpId": 196,
+    "tips": "0"
+  },
+  {
+    "tid": 25,
+    "title": "4057",
+    "showSort": 0,
+    "runSort": 5,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 3,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 26,
+    "title": "4058",
+    "showSort": 0,
+    "runSort": 6,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 3,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 27,
+    "title": "4059",
+    "showSort": 0,
+    "runSort": 7,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 3,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 28,
+    "title": "4060",
+    "showSort": 0,
+    "runSort": 8,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 29,
+    "title": "4061",
+    "showSort": 0,
+    "runSort": 10,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "4062",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 30,
+    "title": "4063",
+    "showSort": 0,
+    "runSort": 9,
+    "report": true,
+    "belong": 5,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      89,
+      [
+        12
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 31,
+    "title": "4052",
+    "showSort": 0,
+    "runSort": 1,
+    "report": false,
+    "belong": 6,
+    "ex_title": "4064",
+    "ex_desc": "0",
+    "unlock_con": [
+      208,
+      [
+        1160
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 32,
+    "title": "4065",
+    "showSort": 0,
+    "runSort": 4,
+    "report": true,
+    "belong": 6,
+    "ex_title": "4066",
+    "ex_desc": "0",
+    "unlock_con": [
+      208,
+      [
+        1160
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "4067"
+  },
+  {
+    "tid": 33,
+    "title": "4068",
+    "showSort": 0,
+    "runSort": 5,
+    "report": true,
+    "belong": 6,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      208,
+      [
+        1160
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "4069"
+  },
+  {
+    "tid": 34,
+    "title": "4070",
+    "showSort": 0,
+    "runSort": 7,
+    "report": true,
+    "belong": 6,
+    "ex_title": "4071",
+    "ex_desc": "4062",
+    "unlock_con": [
+      208,
+      [
+        1160
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 35,
+    "title": "4072",
+    "showSort": 0,
+    "runSort": 6,
+    "report": true,
+    "belong": 6,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      208,
+      [
+        1160
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 36,
+    "title": "4052",
+    "showSort": 0,
+    "runSort": 1,
+    "report": false,
+    "belong": 7,
+    "ex_title": "4073",
+    "ex_desc": "0",
+    "unlock_con": [
+      111,
+      [
+        4
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 37,
+    "title": "4065",
+    "showSort": 0,
+    "runSort": 3,
+    "report": true,
+    "belong": 7,
+    "ex_title": "4074",
+    "ex_desc": "0",
+    "unlock_con": [
+      111,
+      [
+        4
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 38,
+    "title": "4075",
+    "showSort": 0,
+    "runSort": 4,
+    "report": true,
+    "belong": 7,
+    "ex_title": "0",
+    "ex_desc": "4076",
+    "unlock_con": [
+      111,
+      [
+        4
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 39,
+    "title": "4077",
+    "showSort": 0,
+    "runSort": 5,
+    "report": false,
+    "belong": 7,
+    "ex_title": "0",
+    "ex_desc": "0",
+    "unlock_con": [
+      111,
+      [
+        4
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 4,
+    "jumpId": 197,
+    "tips": "0"
+  },
+  {
+    "tid": 40,
+    "title": "4070",
+    "showSort": 0,
+    "runSort": 6,
+    "report": true,
+    "belong": 7,
+    "ex_title": "4078",
+    "ex_desc": "4062",
+    "unlock_con": [
+      111,
+      [
+        4
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 41,
+    "title": "4079",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4080",
+    "ex_desc": "0",
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 42,
+    "title": "4081",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4082",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        6124
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 43,
+    "title": "4083",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4084",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        970
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 44,
+    "title": "4085",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4086",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5005
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 45,
+    "title": "4087",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4088",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5103
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 46,
+    "title": "4089",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4090",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5900
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 47,
+    "title": "4052",
+    "showSort": 0,
+    "runSort": 1,
+    "report": false,
+    "belong": 11,
+    "ex_title": "4091",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        5901
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 48,
+    "title": "4092",
+    "showSort": 0,
+    "runSort": 0,
+    "report": false,
+    "belong": 13,
+    "ex_title": "4093",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        139
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": true,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  },
+  {
+    "tid": 51,
+    "title": "4044",
+    "showSort": 0,
+    "runSort": 0,
+    "report": true,
+    "belong": 14,
+    "ex_title": "4094",
+    "ex_desc": "0",
+    "unlock_con": [
+      282,
+      [
+        8,
+        6400
+      ]
+    ],
+    "isButSetting": false,
+    "isDefaultEnable": false,
+    "limitTimePrivilege": 0,
+    "jumpId": 0,
+    "tips": "0"
+  }
+]

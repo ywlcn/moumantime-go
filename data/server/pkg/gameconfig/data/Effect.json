@@ -1,0 +1,2060 @@
+[
+  {
+    "tid": 1001,
+    "prop": 102,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕伤害"
+  },
+  {
+    "tid": 1002,
+    "prop": 102,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕伤害值|名仕"
+  },
+  {
+    "tid": 1003,
+    "prop": 102,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕伤害值|兵种"
+  },
+  {
+    "tid": 1004,
+    "prop": 102,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕伤害值|全部"
+  },
+  {
+    "tid": 1005,
+    "prop": 98,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕基础伤害"
+  },
+  {
+    "tid": 1006,
+    "prop": 98,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕基础伤害值|名仕"
+  },
+  {
+    "tid": 1007,
+    "prop": 98,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕基础伤害值|兵种"
+  },
+  {
+    "tid": 1008,
+    "prop": 98,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕基础伤害值|全部"
+  },
+  {
+    "tid": 1011,
+    "prop": 104,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕伤害"
+  },
+  {
+    "tid": 1012,
+    "prop": 104,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕伤害|名仕"
+  },
+  {
+    "tid": 1013,
+    "prop": 104,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕伤害|兵种"
+  },
+  {
+    "tid": 1014,
+    "prop": 104,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕伤害|全部"
+  },
+  {
+    "tid": 1015,
+    "prop": 104,
+    "range": 112,
+    "code_range": 112,
+    "dump_name": "提升名仕伤害|时代"
+  },
+  {
+    "tid": 1016,
+    "prop": 99,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕基础伤害"
+  },
+  {
+    "tid": 1017,
+    "prop": 99,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕基础伤害|名仕"
+  },
+  {
+    "tid": 1018,
+    "prop": 99,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕基础伤害|兵种"
+  },
+  {
+    "tid": 1019,
+    "prop": 99,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕基础伤害|全部"
+  },
+  {
+    "tid": 1020,
+    "prop": 99,
+    "range": 112,
+    "code_range": 112,
+    "dump_name": "提升名仕伤害|时代"
+  },
+  {
+    "tid": 1021,
+    "prop": 112,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕最终伤害值|名仕"
+  },
+  {
+    "tid": 1022,
+    "prop": 112,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕最终伤害值|兵种"
+  },
+  {
+    "tid": 1023,
+    "prop": 112,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕最终伤害值|全部"
+  },
+  {
+    "tid": 1024,
+    "prop": 112,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕最终伤害值"
+  },
+  {
+    "tid": 1031,
+    "prop": 108,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加名仕上阵额外攻击"
+  },
+  {
+    "tid": 1101,
+    "prop": 103,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕生命"
+  },
+  {
+    "tid": 1102,
+    "prop": 103,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕生命值|名仕"
+  },
+  {
+    "tid": 1103,
+    "prop": 103,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕生命值|兵种"
+  },
+  {
+    "tid": 1104,
+    "prop": 103,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕生命值|全部"
+  },
+  {
+    "tid": 1105,
+    "prop": 100,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕基础生命"
+  },
+  {
+    "tid": 1106,
+    "prop": 100,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕基础生命值|名仕"
+  },
+  {
+    "tid": 1107,
+    "prop": 100,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕基础生命值|兵种"
+  },
+  {
+    "tid": 1108,
+    "prop": 100,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕基础生命值|全部"
+  },
+  {
+    "tid": 1111,
+    "prop": 105,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕生命"
+  },
+  {
+    "tid": 1112,
+    "prop": 105,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕生命|名仕"
+  },
+  {
+    "tid": 1113,
+    "prop": 105,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕生命|兵种"
+  },
+  {
+    "tid": 1114,
+    "prop": 105,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕生命|全部"
+  },
+  {
+    "tid": 1115,
+    "prop": 105,
+    "range": 112,
+    "code_range": 112,
+    "dump_name": "提升名仕生命|时代"
+  },
+  {
+    "tid": 1116,
+    "prop": 101,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕基础生命"
+  },
+  {
+    "tid": 1117,
+    "prop": 101,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕基础生命|名仕"
+  },
+  {
+    "tid": 1118,
+    "prop": 101,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕基础生命|兵种"
+  },
+  {
+    "tid": 1119,
+    "prop": 101,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕基础生命|全部"
+  },
+  {
+    "tid": 1120,
+    "prop": 101,
+    "range": 112,
+    "code_range": 112,
+    "dump_name": "提升名仕生命|时代"
+  },
+  {
+    "tid": 1121,
+    "prop": 113,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕最终生命值|名仕"
+  },
+  {
+    "tid": 1122,
+    "prop": 113,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕最终生命值|兵种"
+  },
+  {
+    "tid": 1123,
+    "prop": 113,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕最终生命值|全部"
+  },
+  {
+    "tid": 1124,
+    "prop": 113,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕最终生命值"
+  },
+  {
+    "tid": 1131,
+    "prop": 109,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加名仕上阵额外生命"
+  },
+  {
+    "tid": 1201,
+    "prop": 111,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕统率值|名仕"
+  },
+  {
+    "tid": 1202,
+    "prop": 111,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕统率值|兵种"
+  },
+  {
+    "tid": 1203,
+    "prop": 111,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕统率值|全部"
+  },
+  {
+    "tid": 1204,
+    "prop": 111,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕统率值"
+  },
+  {
+    "tid": 1211,
+    "prop": 107,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕统率"
+  },
+  {
+    "tid": 1212,
+    "prop": 107,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕统率|兵种"
+  },
+  {
+    "tid": 1213,
+    "prop": 107,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕统率|全部"
+  },
+  {
+    "tid": 1221,
+    "prop": 115,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕最终统率值|名仕"
+  },
+  {
+    "tid": 1301,
+    "prop": 110,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕管理值|兵种"
+  },
+  {
+    "tid": 1302,
+    "prop": 110,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕管理值|名仕"
+  },
+  {
+    "tid": 1303,
+    "prop": 110,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕管理值"
+  },
+  {
+    "tid": 1311,
+    "prop": 106,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕管理"
+  },
+  {
+    "tid": 1312,
+    "prop": 106,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕管理|全部"
+  },
+  {
+    "tid": 1321,
+    "prop": 114,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕最终管理值|名仕"
+  },
+  {
+    "tid": 1331,
+    "prop": 116,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕委任精通|名仕"
+  },
+  {
+    "tid": 1332,
+    "prop": 116,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕委任精通|全部"
+  },
+  {
+    "tid": 1441,
+    "prop": 117,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕攻击继承|名仕"
+  },
+  {
+    "tid": 1451,
+    "prop": 118,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕生命继承|名仕"
+  },
+  {
+    "tid": 1461,
+    "prop": 132,
+    "range": 9999,
+    "code_range": 23,
+    "dump_name": "提升名仕属性继承多名仕"
+  },
+  {
+    "tid": 1501,
+    "prop": 120,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕火力"
+  },
+  {
+    "tid": 1502,
+    "prop": 120,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕火力|名仕"
+  },
+  {
+    "tid": 1503,
+    "prop": 120,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕火力|全部"
+  },
+  {
+    "tid": 1504,
+    "prop": 120,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕火力|兵种"
+  },
+  {
+    "tid": 1511,
+    "prop": 121,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕火力"
+  },
+  {
+    "tid": 1512,
+    "prop": 121,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕火力|名仕"
+  },
+  {
+    "tid": 1513,
+    "prop": 121,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕火力|全部"
+  },
+  {
+    "tid": 1514,
+    "prop": 121,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕火力|兵种"
+  },
+  {
+    "tid": 1601,
+    "prop": 125,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕装甲"
+  },
+  {
+    "tid": 1602,
+    "prop": 125,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕装甲|名仕"
+  },
+  {
+    "tid": 1603,
+    "prop": 125,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕装甲|全部"
+  },
+  {
+    "tid": 1604,
+    "prop": 125,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕装甲|兵种"
+  },
+  {
+    "tid": 1611,
+    "prop": 126,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "提升名仕装甲"
+  },
+  {
+    "tid": 1612,
+    "prop": 126,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "提升名仕装甲|名仕"
+  },
+  {
+    "tid": 1613,
+    "prop": 126,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "提升名仕装甲|全部"
+  },
+  {
+    "tid": 1617,
+    "prop": 126,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "提升名仕装甲|兵种"
+  },
+  {
+    "tid": 1614,
+    "prop": 128,
+    "range": 4,
+    "code_range": 4,
+    "dump_name": "知己技艺额外等级"
+  },
+  {
+    "tid": 1615,
+    "prop": 9933,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "战中士气值A"
+  },
+  {
+    "tid": 1620,
+    "prop": 130,
+    "range": 132,
+    "code_range": 132,
+    "dump_name": "提升知己好感度|兵种"
+  },
+  {
+    "tid": 1621,
+    "prop": 130,
+    "range": 131,
+    "code_range": 131,
+    "dump_name": "提升知己好感度|全部"
+  },
+  {
+    "tid": 1631,
+    "prop": 129,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕神性"
+  },
+  {
+    "tid": 1632,
+    "prop": 129,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕神性|名仕"
+  },
+  {
+    "tid": 1633,
+    "prop": 129,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕神性|全部"
+  },
+  {
+    "tid": 1634,
+    "prop": 129,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕神性|兵种"
+  },
+  {
+    "tid": 1641,
+    "prop": 131,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加名仕座驾统率"
+  },
+  {
+    "tid": 1642,
+    "prop": 131,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "增加名仕座驾统率|名仕"
+  },
+  {
+    "tid": 1643,
+    "prop": 131,
+    "range": 111,
+    "code_range": 111,
+    "dump_name": "增加名仕座驾统率|全部"
+  },
+  {
+    "tid": 1644,
+    "prop": 131,
+    "range": 114,
+    "code_range": 114,
+    "dump_name": "增加名仕座驾统率|兵种"
+  },
+  {
+    "tid": 3001,
+    "prop": 208,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "降低建造消耗|类型"
+  },
+  {
+    "tid": 3002,
+    "prop": 203,
+    "range": 9999,
+    "code_range": 1,
+    "dump_name": "增加产量"
+  },
+  {
+    "tid": 3003,
+    "prop": 202,
+    "range": 9999,
+    "code_range": 1,
+    "dump_name": "提升产速"
+  },
+  {
+    "tid": 3004,
+    "prop": 202,
+    "range": 1,
+    "code_range": 1,
+    "dump_name": "提升产速|建筑"
+  },
+  {
+    "tid": 3005,
+    "prop": 202,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "提升产速|类型"
+  },
+  {
+    "tid": 3035,
+    "prop": 202,
+    "range": 104,
+    "code_range": 104,
+    "dump_name": "提升产速|地图"
+  },
+  {
+    "tid": 3007,
+    "prop": 9904,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加批量人数"
+  },
+  {
+    "tid": 3008,
+    "prop": 9905,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加离线结算时长"
+  },
+  {
+    "tid": 3011,
+    "prop": 205,
+    "range": 9999,
+    "code_range": 1,
+    "dump_name": "增加人均产量"
+  },
+  {
+    "tid": 3013,
+    "prop": 205,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "增加人均产量|类型"
+  },
+  {
+    "tid": 3014,
+    "prop": 206,
+    "range": 9999,
+    "code_range": 1,
+    "dump_name": "增加训练速度"
+  },
+  {
+    "tid": 3015,
+    "prop": 207,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "提升训练速度|类型"
+  },
+  {
+    "tid": 3016,
+    "prop": 204,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "提升最终产速|类型"
+  },
+  {
+    "tid": 3025,
+    "prop": 210,
+    "range": 9999,
+    "code_range": 1,
+    "dump_name": "增加居住容量"
+  },
+  {
+    "tid": 3026,
+    "prop": 210,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "增加居住容量|类型"
+  },
+  {
+    "tid": 3009,
+    "prop": 212,
+    "range": 9999,
+    "code_range": 1,
+    "dump_name": "增加工人上限"
+  },
+  {
+    "tid": 3010,
+    "prop": 212,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "增加工人上限|类型"
+  },
+  {
+    "tid": 3027,
+    "prop": 205,
+    "range": 1,
+    "code_range": 1,
+    "dump_name": "增加人均产量|建筑"
+  },
+  {
+    "tid": 3028,
+    "prop": 203,
+    "range": 1,
+    "code_range": 1,
+    "dump_name": "增加产量|建筑"
+  },
+  {
+    "tid": 3029,
+    "prop": 201,
+    "range": 1,
+    "code_range": 1,
+    "dump_name": "增加基础产量|建筑"
+  },
+  {
+    "tid": 3030,
+    "prop": 203,
+    "range": 102,
+    "code_range": 102,
+    "dump_name": "增加产量|类型"
+  },
+  {
+    "tid": 3031,
+    "prop": 203,
+    "range": 103,
+    "code_range": 103,
+    "dump_name": "增加产量|资源类型"
+  },
+  {
+    "tid": 3032,
+    "prop": 202,
+    "range": 103,
+    "code_range": 103,
+    "dump_name": "提升产速|资源类型"
+  },
+  {
+    "tid": 3033,
+    "prop": 215,
+    "range": 1,
+    "code_range": 1,
+    "dump_name": "降低建筑升级消耗|建筑"
+  },
+  {
+    "tid": 3034,
+    "prop": 216,
+    "range": 1,
+    "code_range": 1,
+    "dump_name": "发电量A|建筑"
+  },
+  {
+    "tid": 3101,
+    "prop": 501,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "增加学宫刀币获取"
+  },
+  {
+    "tid": 3102,
+    "prop": 502,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "提升学宫刀币获取"
+  },
+  {
+    "tid": 3103,
+    "prop": 505,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "增加学宫声望获取"
+  },
+  {
+    "tid": 3104,
+    "prop": 506,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "提升学宫声望获取"
+  },
+  {
+    "tid": 3105,
+    "prop": 504,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "降低授学时长"
+  },
+  {
+    "tid": 3106,
+    "prop": 508,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "学宫槽位增加"
+  },
+  {
+    "tid": 3107,
+    "prop": 509,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "学宫招募时长降低"
+  },
+  {
+    "tid": 3108,
+    "prop": 510,
+    "range": 9999,
+    "code_range": 10,
+    "dump_name": "提升学习效率"
+  },
+  {
+    "tid": 3201,
+    "prop": 401,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及招募时间减少|建筑类型"
+  },
+  {
+    "tid": 3202,
+    "prop": 2301,
+    "range": 12,
+    "code_range": 12,
+    "dump_name": "埃及兵种实力|埃及兵种"
+  },
+  {
+    "tid": 3203,
+    "prop": 402,
+    "range": 12,
+    "code_range": 12,
+    "dump_name": "增加埃及单兵伤害|兵种"
+  },
+  {
+    "tid": 3204,
+    "prop": 405,
+    "range": 12,
+    "code_range": 12,
+    "dump_name": "增加埃及单兵血量|兵种"
+  },
+  {
+    "tid": 3205,
+    "prop": 403,
+    "range": 12,
+    "code_range": 12,
+    "dump_name": "提升埃及兵种伤害|兵种"
+  },
+  {
+    "tid": 3206,
+    "prop": 406,
+    "range": 12,
+    "code_range": 12,
+    "dump_name": "提升埃及兵种生命|兵种"
+  },
+  {
+    "tid": 3207,
+    "prop": 408,
+    "range": 9999,
+    "code_range": 12,
+    "dump_name": "增加埃及屯兵数量"
+  },
+  {
+    "tid": 3208,
+    "prop": 408,
+    "range": 12,
+    "code_range": 12,
+    "dump_name": "增加埃及屯兵数量|兵种"
+  },
+  {
+    "tid": 3209,
+    "prop": 408,
+    "range": 153,
+    "code_range": 153,
+    "dump_name": "增加埃及屯兵数量|全部"
+  },
+  {
+    "tid": 3213,
+    "prop": 410,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及招募人数增加|建筑类型"
+  },
+  {
+    "tid": 3214,
+    "prop": 410,
+    "range": 11,
+    "code_range": 11,
+    "dump_name": "埃及招募人数增加|建筑"
+  },
+  {
+    "tid": 3215,
+    "prop": 410,
+    "range": 154,
+    "code_range": 154,
+    "dump_name": "埃及招募人数增加|全部"
+  },
+  {
+    "tid": 3216,
+    "prop": 412,
+    "range": 9999,
+    "code_range": 11,
+    "dump_name": "埃及提升产速"
+  },
+  {
+    "tid": 3217,
+    "prop": 412,
+    "range": 11,
+    "code_range": 11,
+    "dump_name": "埃及提升产速|建筑"
+  },
+  {
+    "tid": 3218,
+    "prop": 412,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及提升产速|类型"
+  },
+  {
+    "tid": 3219,
+    "prop": 9929,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "埃及增加批量人数"
+  },
+  {
+    "tid": 3220,
+    "prop": 417,
+    "range": 9999,
+    "code_range": 11,
+    "dump_name": "埃及增加人均产量"
+  },
+  {
+    "tid": 3221,
+    "prop": 417,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及增加人均产量|类型"
+  },
+  {
+    "tid": 3222,
+    "prop": 414,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及提升最终产速|类型"
+  },
+  {
+    "tid": 3223,
+    "prop": 419,
+    "range": 9999,
+    "code_range": 11,
+    "dump_name": "埃及增加居住容量"
+  },
+  {
+    "tid": 3224,
+    "prop": 419,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及增加居住容量|类型"
+  },
+  {
+    "tid": 3225,
+    "prop": 417,
+    "range": 11,
+    "code_range": 11,
+    "dump_name": "埃及增加人均产量|建筑"
+  },
+  {
+    "tid": 3226,
+    "prop": 413,
+    "range": 11,
+    "code_range": 11,
+    "dump_name": "埃及增加产量|建筑"
+  },
+  {
+    "tid": 3227,
+    "prop": 411,
+    "range": 11,
+    "code_range": 11,
+    "dump_name": "埃及增加基础产量|建筑"
+  },
+  {
+    "tid": 3228,
+    "prop": 413,
+    "range": 155,
+    "code_range": 155,
+    "dump_name": "埃及增加产量|类型"
+  },
+  {
+    "tid": 4001,
+    "prop": 301,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "增加单兵伤害|兵种"
+  },
+  {
+    "tid": 4002,
+    "prop": 302,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "增加单兵血量|兵种"
+  },
+  {
+    "tid": 4003,
+    "prop": 303,
+    "range": 121,
+    "code_range": 121,
+    "dump_name": "增加兵种统率值|全部"
+  },
+  {
+    "tid": 4004,
+    "prop": 308,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "提升兵种统率值|兵种"
+  },
+  {
+    "tid": 4013,
+    "prop": 309,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "提升兵种伤害|兵种"
+  },
+  {
+    "tid": 4014,
+    "prop": 310,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "提升兵种生命|兵种"
+  },
+  {
+    "tid": 4015,
+    "prop": 303,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "增加兵种统率值|兵种"
+  },
+  {
+    "tid": 4017,
+    "prop": 315,
+    "range": 9999,
+    "code_range": 3,
+    "dump_name": "增加屯兵数量"
+  },
+  {
+    "tid": 4018,
+    "prop": 315,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "增加屯兵数量|兵种"
+  },
+  {
+    "tid": 4019,
+    "prop": 315,
+    "range": 121,
+    "code_range": 121,
+    "dump_name": "增加屯兵数量|全部"
+  },
+  {
+    "tid": 4020,
+    "prop": 317,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "战役单兵攻击"
+  },
+  {
+    "tid": 4021,
+    "prop": 319,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "战役单兵血量"
+  },
+  {
+    "tid": 4022,
+    "prop": 320,
+    "range": 121,
+    "code_range": 121,
+    "dump_name": "战役士兵实力"
+  },
+  {
+    "tid": 4023,
+    "prop": 316,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "战役单兵攻击加成"
+  },
+  {
+    "tid": 4024,
+    "prop": 318,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "战役单兵血量加成"
+  },
+  {
+    "tid": 4100,
+    "prop": 330,
+    "range": 121,
+    "code_range": 121,
+    "dump_name": "世界远征士兵实力加成"
+  },
+  {
+    "tid": 4101,
+    "prop": 330,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "世界远征士兵实力加成"
+  },
+  {
+    "tid": 7001,
+    "prop": 601,
+    "range": 6,
+    "code_range": 6,
+    "dump_name": "市集铜币获取加成|摊位"
+  },
+  {
+    "tid": 7002,
+    "prop": 601,
+    "range": 151,
+    "code_range": 151,
+    "dump_name": "市集铜币获取加成|全部"
+  },
+  {
+    "tid": 7003,
+    "prop": 602,
+    "range": 6,
+    "code_range": 6,
+    "dump_name": "市集售卖数量加成|摊位"
+  },
+  {
+    "tid": 7004,
+    "prop": 602,
+    "range": 151,
+    "code_range": 151,
+    "dump_name": "市集售卖数量加成|全部"
+  },
+  {
+    "tid": 7005,
+    "prop": 604,
+    "range": 6,
+    "code_range": 6,
+    "dump_name": "市集摊位容量增加|摊位"
+  },
+  {
+    "tid": 7006,
+    "prop": 604,
+    "range": 151,
+    "code_range": 151,
+    "dump_name": "市集摊位容量增加|全部"
+  },
+  {
+    "tid": 7007,
+    "prop": 601,
+    "range": 152,
+    "code_range": 152,
+    "dump_name": "市集铜币获取加成|类型"
+  },
+  {
+    "tid": 7008,
+    "prop": 602,
+    "range": 152,
+    "code_range": 152,
+    "dump_name": "市集售卖数量加成|类型"
+  },
+  {
+    "tid": 8001,
+    "prop": 701,
+    "range": 7,
+    "code_range": 7,
+    "dump_name": "恢复道具上限增加|道具"
+  },
+  {
+    "tid": 8002,
+    "prop": 702,
+    "range": 7,
+    "code_range": 7,
+    "dump_name": "恢复道具时间减少|道具"
+  },
+  {
+    "tid": 8003,
+    "prop": 703,
+    "range": 7,
+    "code_range": 7,
+    "dump_name": "恢复道具单次增加数量|道具"
+  },
+  {
+    "tid": 8004,
+    "prop": 704,
+    "range": 7,
+    "code_range": 7,
+    "dump_name": "恢复道具时间降低|道具"
+  },
+  {
+    "tid": 9001,
+    "prop": 801,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "时光裂隙攻击加成|兵种"
+  },
+  {
+    "tid": 9002,
+    "prop": 802,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "时光裂隙生命加成|兵种"
+  },
+  {
+    "tid": 9003,
+    "prop": 803,
+    "range": 3,
+    "code_range": 3,
+    "dump_name": "时光裂隙敌方攻击降低|兵种"
+  },
+  {
+    "tid": 9101,
+    "prop": 2001,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "上阵攻击"
+  },
+  {
+    "tid": 9102,
+    "prop": 2002,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "上阵生命"
+  },
+  {
+    "tid": 9201,
+    "prop": 1000,
+    "range": 8,
+    "code_range": 8,
+    "dump_name": "属性修正比例"
+  },
+  {
+    "tid": 9202,
+    "prop": 1001,
+    "range": 8,
+    "code_range": 8,
+    "dump_name": "属性修正值"
+  },
+  {
+    "tid": 5001,
+    "prop": 9901,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加采集效率"
+  },
+  {
+    "tid": 5002,
+    "prop": 9902,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "提升采集效率"
+  },
+  {
+    "tid": 5003,
+    "prop": 9906,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加每日玉璧"
+  },
+  {
+    "tid": 5004,
+    "prop": 9907,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "子建筑批量次数"
+  },
+  {
+    "tid": 5005,
+    "prop": 9908,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "演武免费次数"
+  },
+  {
+    "tid": 5006,
+    "prop": 9909,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "祝福点赞次数"
+  },
+  {
+    "tid": 5007,
+    "prop": 9910,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "迁徙速度加成值"
+  },
+  {
+    "tid": 5024,
+    "prop": 9928,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "迁徙速度提升"
+  },
+  {
+    "tid": 5014,
+    "prop": 9917,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "蛮族入侵战中增伤"
+  },
+  {
+    "tid": 5015,
+    "prop": 9918,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "演武胜利额外奖励概率"
+  },
+  {
+    "tid": 5017,
+    "prop": 9920,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "祝福效果增加"
+  },
+  {
+    "tid": 5018,
+    "prop": 8003,
+    "range": 7,
+    "code_range": 7,
+    "dump_name": "逐鹿中原奖励加成"
+  },
+  {
+    "tid": 5021,
+    "prop": 9921,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "祝福效果提升"
+  },
+  {
+    "tid": 5022,
+    "prop": 2306,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "埃及技术实力"
+  },
+  {
+    "tid": 5023,
+    "prop": 2305,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "埃及建筑等级实力"
+  },
+  {
+    "tid": 5025,
+    "prop": 2352,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "学派阶级威望"
+  },
+  {
+    "tid": 5026,
+    "prop": 2354,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "学派子建筑威望值"
+  },
+  {
+    "tid": 5027,
+    "prop": 2353,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "学派著作威望"
+  },
+  {
+    "tid": 5028,
+    "prop": 2355,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "学宫星级威望"
+  },
+  {
+    "tid": 5029,
+    "prop": 9922,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "名仕鼓舞"
+  },
+  {
+    "tid": 5030,
+    "prop": 9923,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "名仕抗鼓舞"
+  },
+  {
+    "tid": 5031,
+    "prop": 9924,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "名仕守护"
+  },
+  {
+    "tid": 5032,
+    "prop": 9925,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "名仕抗守护"
+  },
+  {
+    "tid": 5033,
+    "prop": 9926,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "市集顾客效果提升"
+  },
+  {
+    "tid": 5055,
+    "prop": 9931,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "提升发电厂产速加成"
+  },
+  {
+    "tid": 5056,
+    "prop": 9935,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": ""
+  },
+  {
+    "tid": 5019,
+    "prop": 2108,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "科技实力"
+  },
+  {
+    "tid": 5020,
+    "prop": 2107,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "建筑实力"
+  },
+  {
+    "tid": 5035,
+    "prop": 2113,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "领主等级实力"
+  },
+  {
+    "tid": 5037,
+    "prop": 2115,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "座驾实力"
+  },
+  {
+    "tid": 5038,
+    "prop": 2116,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "知己实力"
+  },
+  {
+    "tid": 5039,
+    "prop": 2117,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "士兵实力"
+  },
+  {
+    "tid": 5040,
+    "prop": 2118,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "异兽实力"
+  },
+  {
+    "tid": 5041,
+    "prop": 2119,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "名士实力"
+  },
+  {
+    "tid": 5042,
+    "prop": 2120,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "国策实力"
+  },
+  {
+    "tid": 5043,
+    "prop": 2121,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "顾问实力"
+  },
+  {
+    "tid": 5044,
+    "prop": 2122,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "道具使用实力"
+  },
+  {
+    "tid": 5045,
+    "prop": 2124,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "领主时代百分比实力"
+  },
+  {
+    "tid": 5046,
+    "prop": 2125,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "奇观实力"
+  },
+  {
+    "tid": 5047,
+    "prop": 2126,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "巨作实力"
+  },
+  {
+    "tid": 5048,
+    "prop": 2129,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "私宅实力"
+  },
+  {
+    "tid": 5049,
+    "prop": 2131,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "星象实力"
+  },
+  {
+    "tid": 5050,
+    "prop": 2132,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "天工实力"
+  },
+  {
+    "tid": 5500,
+    "prop": 2500,
+    "range": 15,
+    "code_range": 15,
+    "dump_name": "每小时人口额外产出值"
+  },
+  {
+    "tid": 5501,
+    "prop": 2501,
+    "range": 15,
+    "code_range": 15,
+    "dump_name": "每小时技术减少时间"
+  },
+  {
+    "tid": 5502,
+    "prop": 2502,
+    "range": 15,
+    "code_range": 15,
+    "dump_name": "每小时精研减少时间"
+  },
+  {
+    "tid": 5503,
+    "prop": 2503,
+    "range": 15,
+    "code_range": 15,
+    "dump_name": "每小时精研减少时间"
+  },
+  {
+    "tid": 6001,
+    "prop": 3001,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "增加技能释放概率"
+  },
+  {
+    "tid": 6004,
+    "prop": 3004,
+    "range": 13,
+    "code_range": 13,
+    "dump_name": "时代增伤|时代"
+  },
+  {
+    "tid": 6005,
+    "prop": 3005,
+    "range": 13,
+    "code_range": 13,
+    "dump_name": "时代减伤|时代"
+  },
+  {
+    "tid": 6006,
+    "prop": 3006,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "座驾统率"
+  },
+  {
+    "tid": 6007,
+    "prop": 3007,
+    "range": 17,
+    "code_range": 17,
+    "dump_name": "战斗属性|类型"
+  },
+  {
+    "tid": 6008,
+    "prop": 3008,
+    "range": 17,
+    "code_range": 17,
+    "dump_name": "战斗属性比例|类型"
+  },
+  {
+    "tid": 6009,
+    "prop": 3009,
+    "range": 17,
+    "code_range": 17,
+    "dump_name": "降低敌方战斗属性|类型"
+  },
+  {
+    "tid": 6010,
+    "prop": 3010,
+    "range": 17,
+    "code_range": 17,
+    "dump_name": "降低敌方战斗属性比例|类型"
+  },
+  {
+    "tid": 6011,
+    "prop": 3011,
+    "range": 2,
+    "code_range": 2,
+    "dump_name": "名仕战斗减免|名仕"
+  },
+  {
+    "tid": 6100,
+    "prop": 2451,
+    "range": 9999,
+    "code_range": 16,
+    "dump_name": "增加盛唐客流量获取"
+  },
+  {
+    "tid": 6101,
+    "prop": 2452,
+    "range": 9999,
+    "code_range": 16,
+    "dump_name": "提升盛唐客流量获取"
+  },
+  {
+    "tid": 6102,
+    "prop": 2454,
+    "range": 9999,
+    "code_range": 22,
+    "dump_name": "增加委任技艺经验"
+  },
+  {
+    "tid": 6103,
+    "prop": 2455,
+    "range": 9999,
+    "code_range": 22,
+    "dump_name": "提升委任技艺经验"
+  },
+  {
+    "tid": 6104,
+    "prop": 2457,
+    "range": 9999,
+    "code_range": 16,
+    "dump_name": "增加盛唐单价"
+  },
+  {
+    "tid": 6105,
+    "prop": 2458,
+    "range": 9999,
+    "code_range": 16,
+    "dump_name": "提升盛唐单价"
+  },
+  {
+    "tid": 6106,
+    "prop": 2460,
+    "range": 9999,
+    "code_range": 16,
+    "dump_name": "提升盛唐利润"
+  },
+  {
+    "tid": 6107,
+    "prop": 2450,
+    "range": 9999,
+    "code_range": 0,
+    "dump_name": "增加盛唐威望"
+  },
+  {
+    "tid": 6108,
+    "prop": 2460,
+    "range": 156,
+    "code_range": 156,
+    "dump_name": "提升盛唐利润|全部"
+  },
+  {
+    "tid": 6109,
+    "prop": 2461,
+    "range": 9999,
+    "code_range": 0,
+    "dump_name": "提升盛唐最终利润"
+  },
+  {
+    "tid": 6200,
+    "prop": 2600,
+    "range": 9999,
+    "code_range": 2,
+    "dump_name": "藏品装备繁荣度"
+  },
+  {
+    "tid": 6201,
+    "prop": 2601,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "藏品图鉴繁荣度"
+  },
+  {
+    "tid": 6300,
+    "prop": 2611,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具载重"
+  },
+  {
+    "tid": 6301,
+    "prop": 2612,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "提升大宋载具载重"
+  },
+  {
+    "tid": 6302,
+    "prop": 2610,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具载重"
+  },
+  {
+    "tid": 6303,
+    "prop": 2614,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具速度"
+  },
+  {
+    "tid": 6304,
+    "prop": 2615,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "提升大宋载具速度"
+  },
+  {
+    "tid": 6305,
+    "prop": 2613,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具速度"
+  },
+  {
+    "tid": 6306,
+    "prop": 2617,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具耐久"
+  },
+  {
+    "tid": 6307,
+    "prop": 2618,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "提升大宋载具耐久"
+  },
+  {
+    "tid": 6308,
+    "prop": 2616,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具耐久"
+  },
+  {
+    "tid": 6309,
+    "prop": 2620,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋议价力"
+  },
+  {
+    "tid": 6310,
+    "prop": 2621,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "提升大宋议价力"
+  },
+  {
+    "tid": 6311,
+    "prop": 2619,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋议价力"
+  },
+  {
+    "tid": 6312,
+    "prop": 2622,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋议价成功率"
+  },
+  {
+    "tid": 6313,
+    "prop": 2623,
+    "range": 18,
+    "code_range": 18,
+    "dump_name": "增加大宋市场占有率"
+  },
+  {
+    "tid": 6314,
+    "prop": 2624,
+    "range": 18,
+    "code_range": 18,
+    "dump_name": "增加大宋分红值"
+  },
+  {
+    "tid": 6315,
+    "prop": 2625,
+    "range": 18,
+    "code_range": 18,
+    "dump_name": "增加大宋城市声誉"
+  },
+  {
+    "tid": 6316,
+    "prop": 2629,
+    "range": 19,
+    "code_range": 19,
+    "dump_name": "增加大宋区域货物库存提升"
+  },
+  {
+    "tid": 6317,
+    "prop": 2630,
+    "range": 20,
+    "code_range": 20,
+    "dump_name": "增加大宋买价提升"
+  },
+  {
+    "tid": 6318,
+    "prop": 2631,
+    "range": 20,
+    "code_range": 20,
+    "dump_name": "增加大宋买价降低"
+  },
+  {
+    "tid": 6319,
+    "prop": 2632,
+    "range": 20,
+    "code_range": 20,
+    "dump_name": "增加大宋卖价提升"
+  },
+  {
+    "tid": 6320,
+    "prop": 2633,
+    "range": 20,
+    "code_range": 20,
+    "dump_name": "增加大宋卖价降低"
+  },
+  {
+    "tid": 6321,
+    "prop": 2642,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具维修降低"
+  },
+  {
+    "tid": 6322,
+    "prop": 2634,
+    "range": 21,
+    "code_range": 21,
+    "dump_name": "增加大宋类型买价提升"
+  },
+  {
+    "tid": 6323,
+    "prop": 2635,
+    "range": 21,
+    "code_range": 21,
+    "dump_name": "增加大宋类型买价降低"
+  },
+  {
+    "tid": 6324,
+    "prop": 2636,
+    "range": 21,
+    "code_range": 21,
+    "dump_name": "增加大宋类型卖价提升"
+  },
+  {
+    "tid": 6325,
+    "prop": 2637,
+    "range": 21,
+    "code_range": 21,
+    "dump_name": "增加大宋类型卖价降低"
+  },
+  {
+    "tid": 6326,
+    "prop": 2638,
+    "range": 19,
+    "code_range": 19,
+    "dump_name": "增加区域买价提升"
+  },
+  {
+    "tid": 6327,
+    "prop": 2639,
+    "range": 19,
+    "code_range": 19,
+    "dump_name": "增加区域买价降低"
+  },
+  {
+    "tid": 6328,
+    "prop": 2640,
+    "range": 19,
+    "code_range": 19,
+    "dump_name": "增加区域卖价提升"
+  },
+  {
+    "tid": 6329,
+    "prop": 2641,
+    "range": 19,
+    "code_range": 19,
+    "dump_name": "增加区域卖价降低"
+  },
+  {
+    "tid": 6330,
+    "prop": 2644,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具等级实力"
+  },
+  {
+    "tid": 6331,
+    "prop": 2645,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋载具部件等级实力"
+  },
+  {
+    "tid": 6332,
+    "prop": 2646,
+    "range": 18,
+    "code_range": 18,
+    "dump_name": "增加大宋城市投资实力"
+  },
+  {
+    "tid": 6333,
+    "prop": 2626,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加异兽随行经验"
+  },
+  {
+    "tid": 6334,
+    "prop": 2648,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋全卖价提升"
+  },
+  {
+    "tid": 6335,
+    "prop": 2649,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": "增加大宋全分红提升"
+  },
+  {
+    "tid": 6336,
+    "prop": 2650,
+    "range": 19,
+    "code_range": 19,
+    "dump_name": "增加大宋区域议价成功率"
+  },
+  {
+    "tid": 6400,
+    "prop": 2651,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": ""
+  },
+  {
+    "tid": 6401,
+    "prop": 2652,
+    "range": 0,
+    "code_range": 0,
+    "dump_name": ""
+  }
+]

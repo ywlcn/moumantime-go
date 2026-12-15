@@ -1,0 +1,3541 @@
+[
+  {
+    "activityId": 844,
+    "offers": [
+      {
+        "id": 101,
+        "name": "夺宝启程礼包",
+        "shopType": 203,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 60000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 5
+          },
+          {
+            "Item": 110130,
+            "Count": 1
+          },
+          {
+            "Item": 112001,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "夺宝养成礼包",
+        "shopType": 203,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 150000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 10
+          },
+          {
+            "Item": 110130,
+            "Count": 1
+          },
+          {
+            "Item": 112001,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "夺宝寻访礼包",
+        "shopType": 203,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 300000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 20
+          },
+          {
+            "Item": 110130,
+            "Count": 2
+          },
+          {
+            "Item": 112001,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "夺宝宝器礼包",
+        "shopType": 203,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 30
+          },
+          {
+            "Item": 110130,
+            "Count": 2
+          },
+          {
+            "Item": 112001,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "夺宝珍藏礼包",
+        "shopType": 203,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 800000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 110130,
+            "Count": 3
+          },
+          {
+            "Item": 112001,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "夺宝豪华礼包",
+        "shopType": 203,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 1500000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 100
+          },
+          {
+            "Item": 110130,
+            "Count": 3
+          },
+          {
+            "Item": 112001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "成长材料",
+        "shopType": 204,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 20000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110130,
+            "Count": 4
+          },
+          {
+            "Item": 112001,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "修习材料",
+        "shopType": 204,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 30000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110130,
+            "Count": 4
+          },
+          {
+            "Item": 112001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "寻访拜帖",
+        "shopType": 204,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 200000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110130,
+            "Count": 5
+          },
+          {
+            "Item": 112001,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "宝器碎片",
+        "shopType": 204,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 100000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110130,
+            "Count": 5
+          },
+          {
+            "Item": 112001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "珍宝碎片",
+        "shopType": 204,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 120000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110130,
+            "Count": 6
+          },
+          {
+            "Item": 112001,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "养成组合",
+        "shopType": 204,
+        "param": "4",
+        "costItem": 100000,
+        "cost": 180000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110130,
+            "Count": 6
+          },
+          {
+            "Item": 112001,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 832,
+    "offers": [
+      {
+        "id": 101,
+        "name": "星盘启程礼包",
+        "shopType": 343,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 5
+          },
+          {
+            "Item": 105003,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "星盘星光礼包",
+        "shopType": 343,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 11
+          },
+          {
+            "Item": 105003,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "星盘璀璨礼包",
+        "shopType": 343,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 22
+          },
+          {
+            "Item": 105002,
+            "Count": 1
+          },
+          {
+            "Item": 105003,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "星盘远航礼包",
+        "shopType": 343,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 52
+          },
+          {
+            "Item": 105003,
+            "Count": 22
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "星盘珍藏礼包",
+        "shopType": 343,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 900,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 103
+          },
+          {
+            "Item": 105002,
+            "Count": 3
+          },
+          {
+            "Item": 105003,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "星河玉璧",
+        "shopType": 342,
+        "param": "0|0|0|0",
+        "costItem": 105003,
+        "cost": 50,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "星河寻访拜帖",
+        "shopType": 342,
+        "param": "0|0|0|0",
+        "costItem": 105003,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 4
+          },
+          {
+            "Item": 105003,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "星河养成礼盒",
+        "shopType": 342,
+        "param": "0|0|0|0",
+        "costItem": 105003,
+        "cost": 30,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 4
+          },
+          {
+            "Item": 105003,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "星河宝器碎片",
+        "shopType": 342,
+        "param": "0|0|0|0",
+        "costItem": 105003,
+        "cost": 80,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 5
+          },
+          {
+            "Item": 105003,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "星河珍宝碎片",
+        "shopType": 342,
+        "param": "0|0|0|0",
+        "costItem": 105002,
+        "cost": 3,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 5
+          },
+          {
+            "Item": 105003,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "星河成长补给",
+        "shopType": 342,
+        "param": "0|0|0|0",
+        "costItem": 105002,
+        "cost": 2,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 6
+          },
+          {
+            "Item": 105003,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "寻访珍藏礼包",
+        "shopType": 343,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 105001,
+            "Count": 36
+          },
+          {
+            "Item": 105003,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 854,
+    "offers": [
+      {
+        "id": 101,
+        "name": "寻味种植礼包",
+        "shopType": 318,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 18,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 11
+          },
+          {
+            "Item": 110021,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "寻味丰收礼包",
+        "shopType": 318,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 26
+          },
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "寻味宴会礼包",
+        "shopType": 318,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 52
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "寻味盛宴礼包",
+        "shopType": 318,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 102
+          },
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "食肆成长材料",
+        "shopType": 319,
+        "param": "0|0|0|0",
+        "costItem": 172403,
+        "cost": 30,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 3
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "食肆修习材料",
+        "shopType": 319,
+        "param": "0|0|0|0",
+        "costItem": 172403,
+        "cost": 40,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 3
+          },
+          {
+            "Item": 110021,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "食肆宝器碎片",
+        "shopType": 319,
+        "param": "0|0|0|0",
+        "costItem": 172403,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 4
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "食肆珍宝碎片",
+        "shopType": 319,
+        "param": "0|0|0|0",
+        "costItem": 172403,
+        "cost": 150,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 4
+          },
+          {
+            "Item": 110021,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "食肆花露礼盒",
+        "shopType": 319,
+        "param": "0|0|0|0",
+        "costItem": 172403,
+        "cost": 180,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "食肆寻访礼盒",
+        "shopType": 319,
+        "param": "0|0|0|0",
+        "costItem": 172403,
+        "cost": 280,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 10
+          },
+          {
+            "Item": 172405,
+            "Count": 5
+          },
+          {
+            "Item": 110021,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "养成进阶礼包",
+        "shopType": 318,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 56
+          },
+          {
+            "Item": 110021,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "寻访珍藏礼包",
+        "shopType": 318,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 108,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 172405,
+            "Count": 66
+          },
+          {
+            "Item": 110021,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 868,
+    "offers": [
+      {
+        "id": 101,
+        "name": "祈愿初愿礼包",
+        "shopType": 303,
+        "param": "2|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 6
+          },
+          {
+            "Item": 110124,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "祈愿月华礼包",
+        "shopType": 303,
+        "param": "2|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 11
+          },
+          {
+            "Item": 110124,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "祈愿桂香礼包",
+        "shopType": 303,
+        "param": "2|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 22
+          },
+          {
+            "Item": 110124,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "祈愿福泽礼包",
+        "shopType": 303,
+        "param": "2|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 52
+          },
+          {
+            "Item": 110124,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "月桂成长兑换",
+        "shopType": 304,
+        "param": "1|0|0",
+        "costItem": 110355,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 3
+          },
+          {
+            "Item": 110124,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "月桂修习兑换",
+        "shopType": 304,
+        "param": "1|0|0",
+        "costItem": 110355,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 3
+          },
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "月桂寻访兑换",
+        "shopType": 304,
+        "param": "1|0|0",
+        "costItem": 110355,
+        "cost": 200,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 4
+          },
+          {
+            "Item": 110124,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "月桂宝器兑换",
+        "shopType": 304,
+        "param": "1|0|0",
+        "costItem": 110355,
+        "cost": 250,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 4
+          },
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "月桂珍宝兑换",
+        "shopType": 304,
+        "param": "1|0|0",
+        "costItem": 110355,
+        "cost": 300,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 5
+          },
+          {
+            "Item": 110124,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "养成进阶礼包",
+        "shopType": 303,
+        "param": "2|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 30
+          },
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "寻访珍藏礼包",
+        "shopType": 303,
+        "param": "2|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110356,
+            "Count": 36
+          },
+          {
+            "Item": 110124,
+            "Count": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 846,
+    "offers": [
+      {
+        "id": 101,
+        "name": "觅宝月光礼包",
+        "shopType": 357,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 100000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 10
+          },
+          {
+            "Item": 110219,
+            "Count": 1
+          },
+          {
+            "Item": 110124,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "觅宝玉兔礼包",
+        "shopType": 357,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 250000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 25
+          },
+          {
+            "Item": 110219,
+            "Count": 1
+          },
+          {
+            "Item": 110124,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "觅宝秋宵礼包",
+        "shopType": 357,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 110219,
+            "Count": 2
+          },
+          {
+            "Item": 110124,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "觅宝团圆礼包",
+        "shopType": 357,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 1000000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 100
+          },
+          {
+            "Item": 110219,
+            "Count": 2
+          },
+          {
+            "Item": 110124,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "秋宵修习材料",
+        "shopType": 356,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 20000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 3
+          },
+          {
+            "Item": 110124,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "秋宵寻访拜帖",
+        "shopType": 356,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 150000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 3
+          },
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "秋宵宝器碎片",
+        "shopType": 356,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 80000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 4
+          },
+          {
+            "Item": 110124,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "秋宵珍宝碎片",
+        "shopType": 356,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 120000,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 4
+          },
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "养成进阶礼包",
+        "shopType": 357,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 110219,
+            "Count": 5
+          },
+          {
+            "Item": 110124,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "寻访珍藏礼包",
+        "shopType": 357,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 600000,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 60
+          },
+          {
+            "Item": 110219,
+            "Count": 5
+          },
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 848,
+    "offers": [
+      {
+        "id": 101,
+        "name": "寻宝启程礼包",
+        "shopType": 244,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 142102,
+            "Count": 6
+          },
+          {
+            "Item": 110021,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "寻宝探险礼包",
+        "shopType": 244,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 142102,
+            "Count": 11
+          },
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "寻宝秘境礼包",
+        "shopType": 244,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 142102,
+            "Count": 22
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "寻宝宝藏礼包",
+        "shopType": 244,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 142102,
+            "Count": 52
+          },
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "寻宝珍藏礼包",
+        "shopType": 244,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 900,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 142102,
+            "Count": 103
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 244,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 142102,
+            "Count": 33
+          },
+          {
+            "Item": 110021,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 845,
+    "offers": [
+      {
+        "id": 101,
+        "name": "京都行军礼包",
+        "shopType": 274,
+        "param": "6|0|0",
+        "costItem": 100000,
+        "cost": 100000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 10
+          },
+          {
+            "Item": 112002,
+            "Count": 1
+          },
+          {
+            "Item": 110022,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "京都讨伐礼包",
+        "shopType": 274,
+        "param": "6|0|0",
+        "costItem": 100000,
+        "cost": 250000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 25
+          },
+          {
+            "Item": 112002,
+            "Count": 1
+          },
+          {
+            "Item": 110022,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "京都平叛礼包",
+        "shopType": 274,
+        "param": "6|0|0",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 112002,
+            "Count": 2
+          },
+          {
+            "Item": 110022,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "京都凯旋礼包",
+        "shopType": 274,
+        "param": "6|0|0",
+        "costItem": 100000,
+        "cost": 1000000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 100
+          },
+          {
+            "Item": 112002,
+            "Count": 2
+          },
+          {
+            "Item": 110022,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 274,
+        "param": "6|0|0",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 112002,
+            "Count": 3
+          },
+          {
+            "Item": 110022,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 274,
+        "param": "6|0|0",
+        "costItem": 100000,
+        "cost": 600000,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 60
+          },
+          {
+            "Item": 112002,
+            "Count": 3
+          },
+          {
+            "Item": 110022,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 841,
+    "offers": [
+      {
+        "id": 101,
+        "name": "探星制作礼包",
+        "shopType": 353,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 181002,
+            "Count": 6
+          },
+          {
+            "Item": 182001,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "探星发射礼包",
+        "shopType": 353,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 181002,
+            "Count": 12
+          },
+          {
+            "Item": 182001,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "探星探索礼包",
+        "shopType": 353,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 181002,
+            "Count": 20
+          },
+          {
+            "Item": 182001,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "探星星际礼包",
+        "shopType": 353,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 181002,
+            "Count": 52
+          },
+          {
+            "Item": 182001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "荣誉养成兑换",
+        "shopType": 352,
+        "param": "0|0|0|0",
+        "costItem": 181001,
+        "cost": 50,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 3
+          },
+          {
+            "Item": 181002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "荣誉寻访兑换",
+        "shopType": 352,
+        "param": "0|0|0|0",
+        "costItem": 181001,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 3
+          },
+          {
+            "Item": 181002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "荣誉宝器兑换",
+        "shopType": 352,
+        "param": "0|0|0|0",
+        "costItem": 181001,
+        "cost": 150,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 4
+          },
+          {
+            "Item": 181002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "繁荣探索补给",
+        "shopType": 354,
+        "param": "0|0|0|0",
+        "costItem": 182004,
+        "cost": 50,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "繁荣寻访礼盒",
+        "shopType": 354,
+        "param": "0|0|0|0",
+        "costItem": 182004,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 5
+          },
+          {
+            "Item": 181002,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "繁荣珍宝碎片",
+        "shopType": 354,
+        "param": "0|0|0|0",
+        "costItem": 182004,
+        "cost": 150,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 5
+          },
+          {
+            "Item": 181002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "养成进阶礼包",
+        "shopType": 353,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 181002,
+            "Count": 32
+          },
+          {
+            "Item": 182001,
+            "Count": 6
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "寻访珍藏礼包",
+        "shopType": 353,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 181002,
+            "Count": 38
+          },
+          {
+            "Item": 182001,
+            "Count": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 843,
+    "offers": [
+      {
+        "id": 101,
+        "name": "点兵集结礼包",
+        "shopType": 232,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 135003,
+            "Count": 5
+          },
+          {
+            "Item": 135002,
+            "Count": 30
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "点兵军备礼包",
+        "shopType": 232,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 135003,
+            "Count": 12
+          },
+          {
+            "Item": 135002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "点兵精锐礼包",
+        "shopType": 232,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 135003,
+            "Count": 24
+          },
+          {
+            "Item": 135002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "点兵统帅礼包",
+        "shopType": 232,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 135003,
+            "Count": 52
+          },
+          {
+            "Item": 135002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "点兵凯旋礼包",
+        "shopType": 232,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 900,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 135003,
+            "Count": 104
+          },
+          {
+            "Item": 135002,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 232,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 135003,
+            "Count": 35
+          },
+          {
+            "Item": 135002,
+            "Count": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 856,
+    "offers": [
+      {
+        "id": 101,
+        "name": "逐鹿行军礼包",
+        "shopType": 227,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 18,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 10
+          },
+          {
+            "Item": 167014,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "逐鹿开拓礼包",
+        "shopType": 227,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 25
+          },
+          {
+            "Item": 167014,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "逐鹿征战礼包",
+        "shopType": 227,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 52
+          },
+          {
+            "Item": 167014,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "逐鹿逐鹿礼包",
+        "shopType": 227,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 102
+          },
+          {
+            "Item": 167014,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "战功清障补给",
+        "shopType": 227,
+        "param": "4",
+        "costItem": 167015,
+        "cost": 40,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 167014,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "战功成长礼盒",
+        "shopType": 227,
+        "param": "4",
+        "costItem": 167015,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 3
+          },
+          {
+            "Item": 167014,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "战功寻访拜帖",
+        "shopType": 227,
+        "param": "4",
+        "costItem": 167015,
+        "cost": 150,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 4
+          },
+          {
+            "Item": 167014,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "战功宝器碎片",
+        "shopType": 227,
+        "param": "4",
+        "costItem": 167015,
+        "cost": 200,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 4
+          },
+          {
+            "Item": 167014,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "养成进阶礼包",
+        "shopType": 227,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 55
+          },
+          {
+            "Item": 167014,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "寻访珍藏礼包",
+        "shopType": 227,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 108,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 167001,
+            "Count": 65
+          },
+          {
+            "Item": 167014,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 840,
+    "offers": [
+      {
+        "id": 101,
+        "name": "垓下布阵礼包",
+        "shopType": 263,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156001,
+            "Count": 10
+          },
+          {
+            "Item": 156000,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "垓下破阵礼包",
+        "shopType": 263,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156001,
+            "Count": 22
+          },
+          {
+            "Item": 156000,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "垓下精兵礼包",
+        "shopType": 263,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156001,
+            "Count": 44
+          },
+          {
+            "Item": 156000,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "垓下楚汉礼包",
+        "shopType": 263,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156001,
+            "Count": 102
+          },
+          {
+            "Item": 156000,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 263,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156001,
+            "Count": 54
+          },
+          {
+            "Item": 156000,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 263,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156001,
+            "Count": 65
+          },
+          {
+            "Item": 156000,
+            "Count": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 855,
+    "offers": [
+      {
+        "id": 101,
+        "name": "今生初遇礼包",
+        "shopType": 272,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 157001,
+            "Count": 11
+          },
+          {
+            "Item": 157002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "今生相知礼包",
+        "shopType": 272,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 157001,
+            "Count": 20
+          },
+          {
+            "Item": 157002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "今生相守礼包",
+        "shopType": 272,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 157001,
+            "Count": 42
+          },
+          {
+            "Item": 157002,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "今生永恒礼包",
+        "shopType": 272,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 157001,
+            "Count": 102
+          },
+          {
+            "Item": 157003,
+            "Count": 3
+          },
+          {
+            "Item": 157002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 272,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 157001,
+            "Count": 53
+          },
+          {
+            "Item": 157002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 272,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 157001,
+            "Count": 63
+          },
+          {
+            "Item": 157002,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 847,
+    "offers": [
+      {
+        "id": 101,
+        "name": "集宝启程礼包",
+        "shopType": 321,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 6
+          },
+          {
+            "Item": 171302,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "集宝九州礼包",
+        "shopType": 321,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 11
+          },
+          {
+            "Item": 171302,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "集宝远行礼包",
+        "shopType": 321,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 22
+          },
+          {
+            "Item": 171302,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "集宝集宝礼包",
+        "shopType": 321,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 52
+          },
+          {
+            "Item": 171302,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 321,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 28
+          },
+          {
+            "Item": 171302,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 321,
+        "param": "1",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 33
+          },
+          {
+            "Item": 171302,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 839,
+    "offers": [
+      {
+        "id": 101,
+        "name": "铸剑锻造礼包",
+        "shopType": 345,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 5
+          },
+          {
+            "Item": 129002,
+            "Count": 5
+          },
+          {
+            "Item": 110130,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "铸剑淬炼礼包",
+        "shopType": 345,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 10
+          },
+          {
+            "Item": 129002,
+            "Count": 11
+          },
+          {
+            "Item": 110130,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "铸剑精铸礼包",
+        "shopType": 345,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 20
+          },
+          {
+            "Item": 129002,
+            "Count": 22
+          },
+          {
+            "Item": 110130,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "铸剑神兵礼包",
+        "shopType": 345,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 50
+          },
+          {
+            "Item": 129002,
+            "Count": 52
+          },
+          {
+            "Item": 110130,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 345,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 25
+          },
+          {
+            "Item": 129002,
+            "Count": 3
+          },
+          {
+            "Item": 110130,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 345,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 30
+          },
+          {
+            "Item": 129002,
+            "Count": 3
+          },
+          {
+            "Item": 110130,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 837,
+    "offers": [
+      {
+        "id": 101,
+        "name": "贪吃蛇启程礼包",
+        "shopType": 227,
+        "param": "1|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 5
+          },
+          {
+            "Item": 129002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "贪吃蛇勇气礼包",
+        "shopType": 227,
+        "param": "1|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 10
+          },
+          {
+            "Item": 129002,
+            "Count": 10
+          },
+          {
+            "Item": 129003,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "贪吃蛇探险礼包",
+        "shopType": 227,
+        "param": "1|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 20
+          },
+          {
+            "Item": 129002,
+            "Count": 20
+          },
+          {
+            "Item": 129003,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "贪吃蛇盛宴礼包",
+        "shopType": 227,
+        "param": "1|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 52
+          },
+          {
+            "Item": 129002,
+            "Count": 50
+          },
+          {
+            "Item": 129003,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 227,
+        "param": "1|0|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 28
+          },
+          {
+            "Item": 129003,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 227,
+        "param": "1|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 129001,
+            "Count": 33
+          },
+          {
+            "Item": 129003,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 863,
+    "offers": [
+      {
+        "id": 101,
+        "name": "五岳踏青礼包",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 45,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 6
+          },
+          {
+            "Item": 144002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "五岳登高礼包",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 11
+          },
+          {
+            "Item": 144002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "五岳云游礼包",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 180,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 22
+          },
+          {
+            "Item": 144002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "五岳五岳礼包",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 450,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 52
+          },
+          {
+            "Item": 144002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "五岳宝器兑换",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 145001,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 3
+          },
+          {
+            "Item": 144002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "五岳珍宝兑换",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 145001,
+        "cost": 150,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 3
+          },
+          {
+            "Item": 144002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "五岳寻访兑换",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 145001,
+        "cost": 200,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 4
+          },
+          {
+            "Item": 144002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "五岳成长兑换",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 145001,
+        "cost": 80,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 4
+          },
+          {
+            "Item": 144002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "养成进阶礼包",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 225,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 30
+          },
+          {
+            "Item": 144002,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "寻访珍藏礼包",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 270,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 137014,
+            "Count": 35
+          },
+          {
+            "Item": 144002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "青岚华服",
+        "shopType": 227,
+        "param": "5|0|0|0",
+        "costItem": 145002,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 144002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "云岫华服",
+        "shopType": 227,
+        "param": "5|0|0|0",
+        "costItem": 145003,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 144003,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "name": "清晖华服",
+        "shopType": 227,
+        "param": "5|0|0|0",
+        "costItem": 145004,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 144004,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "name": "瑶光华服",
+        "shopType": 227,
+        "param": "5|0|0|0",
+        "costItem": 145006,
+        "cost": 100,
+        "limit": 10,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 144006,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 802,
+    "offers": [
+      {
+        "id": 101,
+        "name": "活动成长礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110124,
+            "Count": 1
+          },
+          {
+            "Item": 110021,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "活动修习礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110124,
+            "Count": 1
+          },
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "活动寻访礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110124,
+            "Count": 2
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "活动宝器礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 200,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110124,
+            "Count": 2
+          },
+          {
+            "Item": 110021,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "活动珍藏礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 400,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110124,
+            "Count": 3
+          },
+          {
+            "Item": 110021,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "活动豪华礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 800,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110124,
+            "Count": 3
+          },
+          {
+            "Item": 110021,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 849,
+    "offers": [
+      {
+        "id": 101,
+        "name": "转盘初遇礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 100000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 10
+          },
+          {
+            "Item": 110066,
+            "Count": 1
+          },
+          {
+            "Item": 112002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "转盘知音礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 250000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 25
+          },
+          {
+            "Item": 110066,
+            "Count": 1
+          },
+          {
+            "Item": 112002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "转盘请贤礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 110066,
+            "Count": 2
+          },
+          {
+            "Item": 112002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "转盘礼贤礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 1000000,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 100
+          },
+          {
+            "Item": 110066,
+            "Count": 2
+          },
+          {
+            "Item": 112002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "养成进阶礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 500000,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 50
+          },
+          {
+            "Item": 110066,
+            "Count": 3
+          },
+          {
+            "Item": 112002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "寻访珍藏礼包",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 100000,
+        "cost": 600000,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 101000,
+            "Count": 60
+          },
+          {
+            "Item": 110066,
+            "Count": 3
+          },
+          {
+            "Item": 112002,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 866,
+    "offers": [
+      {
+        "id": 101,
+        "name": "启航补给",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 1,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 2
+          },
+          {
+            "Item": 125007,
+            "Count": 30
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "航海行囊",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 6
+          },
+          {
+            "Item": 125007,
+            "Count": 102
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "远洋储备",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 12
+          },
+          {
+            "Item": 125007,
+            "Count": 204
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "船队厚礼",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 2,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 17
+          },
+          {
+            "Item": 125007,
+            "Count": 302
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "海域通行礼",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 150,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 20
+          },
+          {
+            "Item": 125007,
+            "Count": 600
+          },
+          {
+            "Item": 125012,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "name": "万里航程礼",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 250,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 38
+          },
+          {
+            "Item": 125007,
+            "Count": 905
+          },
+          {
+            "Item": 125013,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "name": "四海珍藏礼",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 400,
+        "limit": 2,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 50
+          },
+          {
+            "Item": 125007,
+            "Count": 1500
+          },
+          {
+            "Item": 125012,
+            "Count": 5
+          },
+          {
+            "Item": 125013,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "name": "扬帆盛典礼",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 600,
+        "limit": 1,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 84
+          },
+          {
+            "Item": 125007,
+            "Count": 2405
+          },
+          {
+            "Item": 125012,
+            "Count": 8
+          },
+          {
+            "Item": 125013,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "罗盘补给",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 25,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 10
+          },
+          {
+            "Item": 125007,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "name": "贡品补给",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 35,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125007,
+            "Count": 155
+          },
+          {
+            "Item": 125001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "name": "使节馈赠",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125012,
+            "Count": 2
+          },
+          {
+            "Item": 125013,
+            "Count": 1
+          },
+          {
+            "Item": 125007,
+            "Count": 50
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "商旅资粮",
+        "shopType": 227,
+        "param": "0|0|0|0",
+        "costItem": 101000,
+        "cost": 75,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 125001,
+            "Count": 14
+          },
+          {
+            "Item": 125007,
+            "Count": 158
+          }
+        ]
+      }
+    ]
+  }
+]

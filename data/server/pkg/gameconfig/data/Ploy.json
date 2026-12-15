@@ -1,0 +1,2616 @@
+[
+  {
+    "tid": 123000,
+    "res_id": 1,
+    "type": 1,
+    "childType": 1,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221001
+    ],
+    "skill": [],
+    "fight_skill": [
+      20001
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123001,
+    "res_id": 2,
+    "type": 1,
+    "childType": 1,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221002
+    ],
+    "skill": [],
+    "fight_skill": [
+      20011
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123002,
+    "res_id": 3,
+    "type": 1,
+    "childType": 1,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [],
+    "fight_skill": [
+      20021
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123003,
+    "res_id": 4,
+    "type": 1,
+    "childType": 1,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [],
+    "fight_skill": [
+      20031
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123004,
+    "res_id": 5,
+    "type": 1,
+    "childType": 1,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [],
+    "fight_skill": [
+      20041
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123005,
+    "res_id": 6,
+    "type": 1,
+    "childType": 1,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [],
+    "fight_skill": [
+      20051
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123006,
+    "res_id": 7,
+    "type": 1,
+    "childType": 1,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      20061
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123007,
+    "res_id": 8,
+    "type": 1,
+    "childType": 1,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      20071
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123008,
+    "res_id": 9,
+    "type": 1,
+    "childType": 1,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      20081
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123009,
+    "res_id": 10,
+    "type": 1,
+    "childType": 1,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      20091
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123010,
+    "res_id": 11,
+    "type": 1,
+    "childType": 1,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      20101
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123011,
+    "res_id": 12,
+    "type": 1,
+    "childType": 1,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      20111
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123012,
+    "res_id": 13,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      20121
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123013,
+    "res_id": 14,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      20131
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123014,
+    "res_id": 15,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      20141
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123015,
+    "res_id": 16,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      20151
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123016,
+    "res_id": 17,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      20161
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123017,
+    "res_id": 18,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      20171
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123018,
+    "res_id": 19,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      20181
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123019,
+    "res_id": 20,
+    "type": 1,
+    "childType": 1,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      20191
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123020,
+    "res_id": 21,
+    "type": 1,
+    "childType": 2,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221001
+    ],
+    "skill": [],
+    "fight_skill": [
+      21001
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123021,
+    "res_id": 22,
+    "type": 1,
+    "childType": 2,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221002
+    ],
+    "skill": [],
+    "fight_skill": [
+      21011
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123022,
+    "res_id": 23,
+    "type": 1,
+    "childType": 2,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [],
+    "fight_skill": [
+      21021
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123023,
+    "res_id": 24,
+    "type": 1,
+    "childType": 2,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [],
+    "fight_skill": [
+      21031
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123024,
+    "res_id": 25,
+    "type": 1,
+    "childType": 2,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [],
+    "fight_skill": [
+      21041
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123025,
+    "res_id": 26,
+    "type": 1,
+    "childType": 2,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [],
+    "fight_skill": [
+      21051
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123026,
+    "res_id": 27,
+    "type": 1,
+    "childType": 2,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      21061
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123027,
+    "res_id": 28,
+    "type": 1,
+    "childType": 2,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      21071
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123028,
+    "res_id": 29,
+    "type": 1,
+    "childType": 2,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      21081
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123029,
+    "res_id": 30,
+    "type": 1,
+    "childType": 2,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      21091
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123030,
+    "res_id": 31,
+    "type": 1,
+    "childType": 2,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      21101
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123031,
+    "res_id": 32,
+    "type": 1,
+    "childType": 2,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      21111
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123032,
+    "res_id": 33,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      21121
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123033,
+    "res_id": 34,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      21131
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123034,
+    "res_id": 35,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      21141
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123035,
+    "res_id": 36,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      21151
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123036,
+    "res_id": 37,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      21161
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123037,
+    "res_id": 38,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      21171
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123038,
+    "res_id": 39,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      21181
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123039,
+    "res_id": 40,
+    "type": 1,
+    "childType": 2,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      21191
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123040,
+    "res_id": 41,
+    "type": 1,
+    "childType": 3,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221001
+    ],
+    "skill": [],
+    "fight_skill": [
+      22001
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123041,
+    "res_id": 42,
+    "type": 1,
+    "childType": 3,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221002
+    ],
+    "skill": [],
+    "fight_skill": [
+      22011
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123042,
+    "res_id": 43,
+    "type": 1,
+    "childType": 3,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [],
+    "fight_skill": [
+      22021
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123043,
+    "res_id": 44,
+    "type": 1,
+    "childType": 3,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [],
+    "fight_skill": [
+      22031
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123044,
+    "res_id": 45,
+    "type": 1,
+    "childType": 3,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [],
+    "fight_skill": [
+      22041
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123045,
+    "res_id": 46,
+    "type": 1,
+    "childType": 3,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [],
+    "fight_skill": [
+      22051
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123046,
+    "res_id": 47,
+    "type": 1,
+    "childType": 3,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      22061
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123047,
+    "res_id": 48,
+    "type": 1,
+    "childType": 3,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      22071
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123048,
+    "res_id": 49,
+    "type": 1,
+    "childType": 3,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      22081
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123049,
+    "res_id": 50,
+    "type": 1,
+    "childType": 3,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      22091
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123050,
+    "res_id": 51,
+    "type": 1,
+    "childType": 3,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [],
+    "fight_skill": [
+      22101
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123051,
+    "res_id": 52,
+    "type": 1,
+    "childType": 3,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [],
+    "fight_skill": [
+      22111
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123052,
+    "res_id": 53,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      22121
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123053,
+    "res_id": 54,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      22131
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123054,
+    "res_id": 55,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      22141
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123055,
+    "res_id": 56,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      22151
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123056,
+    "res_id": 57,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      22161
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123057,
+    "res_id": 58,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      22171
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123058,
+    "res_id": 59,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [],
+    "fight_skill": [
+      22181
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123059,
+    "res_id": 60,
+    "type": 1,
+    "childType": 3,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [],
+    "fight_skill": [
+      22191
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123060,
+    "res_id": 61,
+    "type": 2,
+    "childType": 4,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221001
+    ],
+    "skill": [
+      223001
+    ],
+    "fight_skill": [],
+    "skillDesc": "27135",
+    "values": [
+      [
+        40,
+        12
+      ]
+    ],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123061,
+    "res_id": 62,
+    "type": 2,
+    "childType": 4,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221002
+    ],
+    "skill": [
+      223002
+    ],
+    "fight_skill": [],
+    "skillDesc": "27136",
+    "values": [
+      [
+        1,
+        1
+      ]
+    ],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123062,
+    "res_id": 63,
+    "type": 2,
+    "childType": 4,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [
+      223003
+    ],
+    "fight_skill": [],
+    "skillDesc": "27137",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123063,
+    "res_id": 64,
+    "type": 2,
+    "childType": 4,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [
+      223004
+    ],
+    "fight_skill": [],
+    "skillDesc": "27138",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123064,
+    "res_id": 65,
+    "type": 2,
+    "childType": 4,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [
+      223005
+    ],
+    "fight_skill": [],
+    "skillDesc": "27139",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123065,
+    "res_id": 66,
+    "type": 2,
+    "childType": 4,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [
+      223006
+    ],
+    "fight_skill": [],
+    "skillDesc": "27140",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123066,
+    "res_id": 67,
+    "type": 2,
+    "childType": 4,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [
+      223007
+    ],
+    "fight_skill": [],
+    "skillDesc": "27141",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123067,
+    "res_id": 68,
+    "type": 2,
+    "childType": 4,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [
+      223008
+    ],
+    "fight_skill": [],
+    "skillDesc": "27142",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123068,
+    "res_id": 69,
+    "type": 2,
+    "childType": 4,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [
+      223009
+    ],
+    "fight_skill": [],
+    "skillDesc": "27143",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123069,
+    "res_id": 70,
+    "type": 2,
+    "childType": 4,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [
+      223010
+    ],
+    "fight_skill": [],
+    "skillDesc": "27144",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123070,
+    "res_id": 71,
+    "type": 2,
+    "childType": 5,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221001
+    ],
+    "skill": [
+      220001,
+      220002
+    ],
+    "fight_skill": [],
+    "skillDesc": "27145",
+    "values": [
+      [
+        1,
+        1
+      ]
+    ],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123071,
+    "res_id": 72,
+    "type": 2,
+    "childType": 5,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221002
+    ],
+    "skill": [
+      220003,
+      220004
+    ],
+    "fight_skill": [],
+    "skillDesc": "27146",
+    "values": [
+      [
+        1,
+        1
+      ]
+    ],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123072,
+    "res_id": 73,
+    "type": 2,
+    "childType": 5,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [
+      220005,
+      220006
+    ],
+    "fight_skill": [],
+    "skillDesc": "27147",
+    "values": [
+      [
+        2,
+        2
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123073,
+    "res_id": 74,
+    "type": 2,
+    "childType": 5,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [
+      220007,
+      220008
+    ],
+    "fight_skill": [],
+    "skillDesc": "27148",
+    "values": [
+      [
+        2,
+        2
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123074,
+    "res_id": 75,
+    "type": 2,
+    "childType": 5,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [
+      220009,
+      220010,
+      220011,
+      220012
+    ],
+    "fight_skill": [],
+    "skillDesc": "27149",
+    "values": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123075,
+    "res_id": 76,
+    "type": 2,
+    "childType": 5,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [
+      220013,
+      220014
+    ],
+    "fight_skill": [],
+    "skillDesc": "27150",
+    "values": [
+      [
+        8,
+        4
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123076,
+    "res_id": 77,
+    "type": 2,
+    "childType": 5,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [
+      220015,
+      220016
+    ],
+    "fight_skill": [],
+    "skillDesc": "27151",
+    "values": [
+      [
+        8,
+        4
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123077,
+    "res_id": 78,
+    "type": 2,
+    "childType": 5,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [
+      220017,
+      220018,
+      220019,
+      220020
+    ],
+    "fight_skill": [],
+    "skillDesc": "27152",
+    "values": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123078,
+    "res_id": 79,
+    "type": 2,
+    "childType": 5,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [
+      220021,
+      220022
+    ],
+    "fight_skill": [],
+    "skillDesc": "27153",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123079,
+    "res_id": 80,
+    "type": 2,
+    "childType": 5,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [
+      220023,
+      220024
+    ],
+    "fight_skill": [],
+    "skillDesc": "27154",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123080,
+    "res_id": 81,
+    "type": 2,
+    "childType": 6,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221001
+    ],
+    "skill": [
+      224001
+    ],
+    "fight_skill": [],
+    "skillDesc": "27155",
+    "values": [
+      [
+        6,
+        2
+      ]
+    ],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123081,
+    "res_id": 82,
+    "type": 2,
+    "childType": 6,
+    "add_power": 1000,
+    "formation_power": 1000,
+    "formation_power_rate": 1000,
+    "level_power": 1123,
+    "weight": 450,
+    "effect": [
+      221002
+    ],
+    "skill": [
+      224002
+    ],
+    "fight_skill": [],
+    "skillDesc": "27156",
+    "values": [
+      [
+        6,
+        1
+      ]
+    ],
+    "deduce_effect": [
+      225301,
+      225305
+    ],
+    "deduce_power": 1091
+  },
+  {
+    "tid": 123082,
+    "res_id": 83,
+    "type": 2,
+    "childType": 6,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [
+      224003
+    ],
+    "fight_skill": [],
+    "skillDesc": "27157",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123083,
+    "res_id": 84,
+    "type": 2,
+    "childType": 6,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221004
+    ],
+    "skill": [
+      224004
+    ],
+    "fight_skill": [],
+    "skillDesc": "27158",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123084,
+    "res_id": 85,
+    "type": 2,
+    "childType": 6,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_power": 1124,
+    "weight": 200,
+    "effect": [
+      221003
+    ],
+    "skill": [
+      224005
+    ],
+    "fight_skill": [],
+    "skillDesc": "27159",
+    "values": [
+      [
+        10,
+        3
+      ]
+    ],
+    "deduce_effect": [
+      225302,
+      225306
+    ],
+    "deduce_power": 1092
+  },
+  {
+    "tid": 123085,
+    "res_id": 86,
+    "type": 2,
+    "childType": 6,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [
+      224006
+    ],
+    "fight_skill": [],
+    "skillDesc": "27160",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123086,
+    "res_id": 87,
+    "type": 2,
+    "childType": 6,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221006
+    ],
+    "skill": [
+      224007
+    ],
+    "fight_skill": [],
+    "skillDesc": "27161",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123087,
+    "res_id": 88,
+    "type": 2,
+    "childType": 6,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_power": 1125,
+    "weight": 60,
+    "effect": [
+      221005
+    ],
+    "skill": [
+      224008
+    ],
+    "fight_skill": [],
+    "skillDesc": "27162",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225303,
+      225307
+    ],
+    "deduce_power": 1093
+  },
+  {
+    "tid": 123088,
+    "res_id": 89,
+    "type": 2,
+    "childType": 6,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221007
+    ],
+    "skill": [
+      224009
+    ],
+    "fight_skill": [],
+    "skillDesc": "27163",
+    "values": [
+      [
+        20,
+        6
+      ]
+    ],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123089,
+    "res_id": 90,
+    "type": 2,
+    "childType": 6,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_power": 1126,
+    "weight": 4,
+    "effect": [
+      221008
+    ],
+    "skill": [
+      224010
+    ],
+    "fight_skill": [],
+    "skillDesc": "27164",
+    "values": [
+      [
+        5,
+        5
+      ]
+    ],
+    "deduce_effect": [
+      225304,
+      225308
+    ],
+    "deduce_power": 1094
+  },
+  {
+    "tid": 123091,
+    "res_id": 10,
+    "type": 1,
+    "childType": 1,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1174,
+    "weight": 0,
+    "effect": [],
+    "skill": [],
+    "fight_skill": [
+      70001,
+      70011,
+      70013
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123093,
+    "res_id": 10,
+    "type": 1,
+    "childType": 1,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1174,
+    "weight": 0,
+    "effect": [],
+    "skill": [],
+    "fight_skill": [
+      70004,
+      70012,
+      70015
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123094,
+    "res_id": 10,
+    "type": 1,
+    "childType": 2,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1174,
+    "weight": 0,
+    "effect": [],
+    "skill": [],
+    "fight_skill": [
+      80001,
+      80013,
+      80015
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123095,
+    "res_id": 10,
+    "type": 1,
+    "childType": 2,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1174,
+    "weight": 0,
+    "effect": [],
+    "skill": [],
+    "fight_skill": [
+      80003,
+      80014,
+      80016
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123096,
+    "res_id": 10,
+    "type": 1,
+    "childType": 3,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1174,
+    "weight": 0,
+    "effect": [],
+    "skill": [],
+    "fight_skill": [
+      90001,
+      90013,
+      90015
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123097,
+    "res_id": 10,
+    "type": 1,
+    "childType": 3,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1174,
+    "weight": 0,
+    "effect": [],
+    "skill": [],
+    "fight_skill": [
+      90003,
+      90014,
+      90016
+    ],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123099,
+    "res_id": 10,
+    "type": 2,
+    "childType": 4,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1096,
+    "weight": 0,
+    "effect": [],
+    "skill": [
+      225410
+    ],
+    "fight_skill": [],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123100,
+    "res_id": 10,
+    "type": 2,
+    "childType": 5,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1096,
+    "weight": 0,
+    "effect": [],
+    "skill": [
+      225411
+    ],
+    "fight_skill": [],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  },
+  {
+    "tid": 123101,
+    "res_id": 10,
+    "type": 2,
+    "childType": 6,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 2000,
+    "level_power": 1096,
+    "weight": 0,
+    "effect": [],
+    "skill": [
+      225412
+    ],
+    "fight_skill": [],
+    "skillDesc": "0",
+    "values": [],
+    "deduce_effect": [],
+    "deduce_power": 0
+  }
+]

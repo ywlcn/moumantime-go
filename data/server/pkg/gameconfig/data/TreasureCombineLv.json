@@ -1,0 +1,7750 @@
+[
+  {
+    "tid": 1,
+    "combine": 101,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 15000
+  },
+  {
+    "tid": 2,
+    "combine": 101,
+    "lv": 2,
+    "need_gets": [
+      2,
+      2,
+      2
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 30000
+  },
+  {
+    "tid": 3,
+    "combine": 101,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 75000
+  },
+  {
+    "tid": 4,
+    "combine": 101,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 150000
+  },
+  {
+    "tid": 5,
+    "combine": 101,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 225000
+  },
+  {
+    "tid": 6,
+    "combine": 101,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 300000
+  },
+  {
+    "tid": 7,
+    "combine": 101,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 375000
+  },
+  {
+    "tid": 8,
+    "combine": 101,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 9,
+    "combine": 101,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 600000
+  },
+  {
+    "tid": 10,
+    "combine": 101,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 750000
+  },
+  {
+    "tid": 11,
+    "combine": 101,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 12,
+    "combine": 101,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1050000
+  },
+  {
+    "tid": 13,
+    "combine": 101,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 14,
+    "combine": 101,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 15,
+    "combine": 101,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1500000
+  },
+  {
+    "tid": 16,
+    "combine": 101,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1650000
+  },
+  {
+    "tid": 17,
+    "combine": 101,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 18,
+    "combine": 101,
+    "lv": 18,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2100000
+  },
+  {
+    "tid": 19,
+    "combine": 101,
+    "lv": 19,
+    "need_gets": [
+      160,
+      160,
+      160
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2400000
+  },
+  {
+    "tid": 20,
+    "combine": 101,
+    "lv": 20,
+    "need_gets": [
+      180,
+      180,
+      180
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 21,
+    "combine": 101,
+    "lv": 21,
+    "need_gets": [
+      200,
+      200,
+      200
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3000000
+  },
+  {
+    "tid": 22,
+    "combine": 101,
+    "lv": 22,
+    "need_gets": [
+      220,
+      220,
+      220
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3300000
+  },
+  {
+    "tid": 23,
+    "combine": 101,
+    "lv": 23,
+    "need_gets": [
+      240,
+      240,
+      240
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 24,
+    "combine": 101,
+    "lv": 24,
+    "need_gets": [
+      260,
+      260,
+      260
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3900000
+  },
+  {
+    "tid": 25,
+    "combine": 101,
+    "lv": 25,
+    "need_gets": [
+      280,
+      280,
+      280
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4200000
+  },
+  {
+    "tid": 26,
+    "combine": 101,
+    "lv": 26,
+    "need_gets": [
+      300,
+      300,
+      300
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 27,
+    "combine": 101,
+    "lv": 27,
+    "need_gets": [
+      320,
+      320,
+      320
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4800000
+  },
+  {
+    "tid": 28,
+    "combine": 101,
+    "lv": 28,
+    "need_gets": [
+      340,
+      340,
+      340
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5100000
+  },
+  {
+    "tid": 29,
+    "combine": 101,
+    "lv": 29,
+    "need_gets": [
+      360,
+      360,
+      360
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 30,
+    "combine": 101,
+    "lv": 30,
+    "need_gets": [
+      380,
+      380,
+      380
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5700000
+  },
+  {
+    "tid": 31,
+    "combine": 101,
+    "lv": 31,
+    "need_gets": [
+      400,
+      400,
+      400
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 32,
+    "combine": 101,
+    "lv": 32,
+    "need_gets": [
+      420,
+      420,
+      420
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 33,
+    "combine": 101,
+    "lv": 33,
+    "need_gets": [
+      440,
+      440,
+      440
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 6600000
+  },
+  {
+    "tid": 34,
+    "combine": 101,
+    "lv": 34,
+    "need_gets": [
+      470,
+      470,
+      470
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 7050000
+  },
+  {
+    "tid": 35,
+    "combine": 101,
+    "lv": 35,
+    "need_gets": [
+      500,
+      500,
+      500
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 7500000
+  },
+  {
+    "tid": 36,
+    "combine": 101,
+    "lv": 36,
+    "need_gets": [
+      530,
+      530,
+      530
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 7950000
+  },
+  {
+    "tid": 37,
+    "combine": 101,
+    "lv": 37,
+    "need_gets": [
+      560,
+      560,
+      560
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 8400000
+  },
+  {
+    "tid": 38,
+    "combine": 101,
+    "lv": 38,
+    "need_gets": [
+      590,
+      590,
+      590
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 8850000
+  },
+  {
+    "tid": 39,
+    "combine": 101,
+    "lv": 39,
+    "need_gets": [
+      620,
+      620,
+      620
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 9300000
+  },
+  {
+    "tid": 40,
+    "combine": 101,
+    "lv": 40,
+    "need_gets": [
+      650,
+      650,
+      650
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 9750000
+  },
+  {
+    "tid": 41,
+    "combine": 101,
+    "lv": 41,
+    "need_gets": [
+      680,
+      680,
+      680
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 10200000
+  },
+  {
+    "tid": 42,
+    "combine": 101,
+    "lv": 42,
+    "need_gets": [
+      710,
+      710,
+      710
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 10650000
+  },
+  {
+    "tid": 43,
+    "combine": 101,
+    "lv": 43,
+    "need_gets": [
+      740,
+      740,
+      740
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 11100000
+  },
+  {
+    "tid": 44,
+    "combine": 101,
+    "lv": 44,
+    "need_gets": [
+      770,
+      770,
+      770
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 11550000
+  },
+  {
+    "tid": 45,
+    "combine": 101,
+    "lv": 45,
+    "need_gets": [
+      800,
+      800,
+      800
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 46,
+    "combine": 101,
+    "lv": 46,
+    "need_gets": [
+      830,
+      830,
+      830
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 12450000
+  },
+  {
+    "tid": 47,
+    "combine": 101,
+    "lv": 47,
+    "need_gets": [
+      860,
+      860,
+      860
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 12900000
+  },
+  {
+    "tid": 48,
+    "combine": 101,
+    "lv": 48,
+    "need_gets": [
+      890,
+      890,
+      890
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 13350000
+  },
+  {
+    "tid": 49,
+    "combine": 101,
+    "lv": 49,
+    "need_gets": [
+      920,
+      920,
+      920
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 13800000
+  },
+  {
+    "tid": 50,
+    "combine": 101,
+    "lv": 50,
+    "need_gets": [
+      950,
+      950,
+      950
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 14250000
+  },
+  {
+    "tid": 51,
+    "combine": 102,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 52,
+    "combine": 102,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 53,
+    "combine": 102,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 54,
+    "combine": 102,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 55,
+    "combine": 102,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 56,
+    "combine": 102,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 57,
+    "combine": 102,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 58,
+    "combine": 102,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 59,
+    "combine": 102,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 60,
+    "combine": 102,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 61,
+    "combine": 102,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 62,
+    "combine": 102,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 63,
+    "combine": 102,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 64,
+    "combine": 102,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 65,
+    "combine": 102,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 66,
+    "combine": 102,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 67,
+    "combine": 102,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 68,
+    "combine": 102,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 69,
+    "combine": 102,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 70,
+    "combine": 102,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244002
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 71,
+    "combine": 103,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 72,
+    "combine": 103,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 73,
+    "combine": 103,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 74,
+    "combine": 103,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 75,
+    "combine": 103,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 76,
+    "combine": 103,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 77,
+    "combine": 103,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 78,
+    "combine": 103,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 79,
+    "combine": 103,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 80,
+    "combine": 103,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 81,
+    "combine": 103,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 82,
+    "combine": 103,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 83,
+    "combine": 103,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 84,
+    "combine": 103,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 85,
+    "combine": 103,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 86,
+    "combine": 103,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 87,
+    "combine": 103,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 88,
+    "combine": 103,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 89,
+    "combine": 103,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 90,
+    "combine": 103,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244003
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 91,
+    "combine": 104,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 92,
+    "combine": 104,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 93,
+    "combine": 104,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 94,
+    "combine": 104,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 95,
+    "combine": 104,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 96,
+    "combine": 104,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 97,
+    "combine": 104,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 98,
+    "combine": 104,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 99,
+    "combine": 104,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 100,
+    "combine": 104,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 101,
+    "combine": 104,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 102,
+    "combine": 104,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 103,
+    "combine": 201,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 15000
+  },
+  {
+    "tid": 104,
+    "combine": 201,
+    "lv": 2,
+    "need_gets": [
+      2,
+      2,
+      2
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 30000
+  },
+  {
+    "tid": 105,
+    "combine": 201,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 75000
+  },
+  {
+    "tid": 106,
+    "combine": 201,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 150000
+  },
+  {
+    "tid": 107,
+    "combine": 201,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 225000
+  },
+  {
+    "tid": 108,
+    "combine": 201,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 300000
+  },
+  {
+    "tid": 109,
+    "combine": 201,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 375000
+  },
+  {
+    "tid": 110,
+    "combine": 201,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 111,
+    "combine": 201,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 600000
+  },
+  {
+    "tid": 112,
+    "combine": 201,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 750000
+  },
+  {
+    "tid": 113,
+    "combine": 201,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 114,
+    "combine": 201,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1050000
+  },
+  {
+    "tid": 115,
+    "combine": 201,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 116,
+    "combine": 201,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 117,
+    "combine": 201,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1500000
+  },
+  {
+    "tid": 118,
+    "combine": 201,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1650000
+  },
+  {
+    "tid": 119,
+    "combine": 201,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 120,
+    "combine": 201,
+    "lv": 18,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2100000
+  },
+  {
+    "tid": 121,
+    "combine": 201,
+    "lv": 19,
+    "need_gets": [
+      160,
+      160,
+      160
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2400000
+  },
+  {
+    "tid": 122,
+    "combine": 201,
+    "lv": 20,
+    "need_gets": [
+      180,
+      180,
+      180
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 123,
+    "combine": 201,
+    "lv": 21,
+    "need_gets": [
+      200,
+      200,
+      200
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3000000
+  },
+  {
+    "tid": 124,
+    "combine": 201,
+    "lv": 22,
+    "need_gets": [
+      220,
+      220,
+      220
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3300000
+  },
+  {
+    "tid": 125,
+    "combine": 201,
+    "lv": 23,
+    "need_gets": [
+      240,
+      240,
+      240
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 126,
+    "combine": 201,
+    "lv": 24,
+    "need_gets": [
+      260,
+      260,
+      260
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3900000
+  },
+  {
+    "tid": 127,
+    "combine": 201,
+    "lv": 25,
+    "need_gets": [
+      280,
+      280,
+      280
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4200000
+  },
+  {
+    "tid": 128,
+    "combine": 201,
+    "lv": 26,
+    "need_gets": [
+      300,
+      300,
+      300
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 129,
+    "combine": 201,
+    "lv": 27,
+    "need_gets": [
+      320,
+      320,
+      320
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4800000
+  },
+  {
+    "tid": 130,
+    "combine": 201,
+    "lv": 28,
+    "need_gets": [
+      340,
+      340,
+      340
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5100000
+  },
+  {
+    "tid": 131,
+    "combine": 201,
+    "lv": 29,
+    "need_gets": [
+      360,
+      360,
+      360
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 132,
+    "combine": 201,
+    "lv": 30,
+    "need_gets": [
+      380,
+      380,
+      380
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5700000
+  },
+  {
+    "tid": 133,
+    "combine": 201,
+    "lv": 31,
+    "need_gets": [
+      400,
+      400,
+      400
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 134,
+    "combine": 201,
+    "lv": 32,
+    "need_gets": [
+      420,
+      420,
+      420
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 135,
+    "combine": 201,
+    "lv": 33,
+    "need_gets": [
+      440,
+      440,
+      440
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 6600000
+  },
+  {
+    "tid": 136,
+    "combine": 201,
+    "lv": 34,
+    "need_gets": [
+      470,
+      470,
+      470
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 7050000
+  },
+  {
+    "tid": 137,
+    "combine": 201,
+    "lv": 35,
+    "need_gets": [
+      500,
+      500,
+      500
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 7500000
+  },
+  {
+    "tid": 138,
+    "combine": 201,
+    "lv": 36,
+    "need_gets": [
+      530,
+      530,
+      530
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 7950000
+  },
+  {
+    "tid": 139,
+    "combine": 201,
+    "lv": 37,
+    "need_gets": [
+      560,
+      560,
+      560
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 8400000
+  },
+  {
+    "tid": 140,
+    "combine": 201,
+    "lv": 38,
+    "need_gets": [
+      590,
+      590,
+      590
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 8850000
+  },
+  {
+    "tid": 141,
+    "combine": 201,
+    "lv": 39,
+    "need_gets": [
+      620,
+      620,
+      620
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 9300000
+  },
+  {
+    "tid": 142,
+    "combine": 201,
+    "lv": 40,
+    "need_gets": [
+      650,
+      650,
+      650
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 9750000
+  },
+  {
+    "tid": 143,
+    "combine": 201,
+    "lv": 41,
+    "need_gets": [
+      680,
+      680,
+      680
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 10200000
+  },
+  {
+    "tid": 144,
+    "combine": 201,
+    "lv": 42,
+    "need_gets": [
+      710,
+      710,
+      710
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 10650000
+  },
+  {
+    "tid": 145,
+    "combine": 201,
+    "lv": 43,
+    "need_gets": [
+      740,
+      740,
+      740
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 11100000
+  },
+  {
+    "tid": 146,
+    "combine": 201,
+    "lv": 44,
+    "need_gets": [
+      770,
+      770,
+      770
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 11550000
+  },
+  {
+    "tid": 147,
+    "combine": 201,
+    "lv": 45,
+    "need_gets": [
+      800,
+      800,
+      800
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 148,
+    "combine": 201,
+    "lv": 46,
+    "need_gets": [
+      830,
+      830,
+      830
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 12450000
+  },
+  {
+    "tid": 149,
+    "combine": 201,
+    "lv": 47,
+    "need_gets": [
+      860,
+      860,
+      860
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 12900000
+  },
+  {
+    "tid": 150,
+    "combine": 201,
+    "lv": 48,
+    "need_gets": [
+      890,
+      890,
+      890
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 13350000
+  },
+  {
+    "tid": 151,
+    "combine": 201,
+    "lv": 49,
+    "need_gets": [
+      920,
+      920,
+      920
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 13800000
+  },
+  {
+    "tid": 152,
+    "combine": 201,
+    "lv": 50,
+    "need_gets": [
+      950,
+      950,
+      950
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 14250000
+  },
+  {
+    "tid": 153,
+    "combine": 202,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 154,
+    "combine": 202,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 155,
+    "combine": 202,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 156,
+    "combine": 202,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 157,
+    "combine": 202,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 158,
+    "combine": 202,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 159,
+    "combine": 202,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 160,
+    "combine": 202,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 161,
+    "combine": 202,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 162,
+    "combine": 202,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 163,
+    "combine": 202,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 164,
+    "combine": 202,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 165,
+    "combine": 202,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 166,
+    "combine": 202,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 167,
+    "combine": 202,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 168,
+    "combine": 202,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 169,
+    "combine": 202,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 170,
+    "combine": 202,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 171,
+    "combine": 202,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 172,
+    "combine": 202,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244007
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 173,
+    "combine": 203,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 174,
+    "combine": 203,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 175,
+    "combine": 203,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 176,
+    "combine": 203,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 177,
+    "combine": 203,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 178,
+    "combine": 203,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 179,
+    "combine": 203,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 180,
+    "combine": 203,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 181,
+    "combine": 203,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 182,
+    "combine": 203,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 183,
+    "combine": 203,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 184,
+    "combine": 203,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 185,
+    "combine": 203,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 186,
+    "combine": 203,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 187,
+    "combine": 203,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 188,
+    "combine": 203,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 189,
+    "combine": 203,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 190,
+    "combine": 203,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 191,
+    "combine": 203,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 192,
+    "combine": 203,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244008
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 193,
+    "combine": 204,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 194,
+    "combine": 204,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 195,
+    "combine": 204,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 196,
+    "combine": 204,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 197,
+    "combine": 204,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 198,
+    "combine": 204,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 199,
+    "combine": 204,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 200,
+    "combine": 204,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 201,
+    "combine": 204,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 202,
+    "combine": 204,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 203,
+    "combine": 204,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 204,
+    "combine": 204,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 205,
+    "combine": 301,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 10000
+  },
+  {
+    "tid": 206,
+    "combine": 301,
+    "lv": 2,
+    "need_gets": [
+      2,
+      2
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 20000
+  },
+  {
+    "tid": 207,
+    "combine": 301,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 50000
+  },
+  {
+    "tid": 208,
+    "combine": 301,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 100000
+  },
+  {
+    "tid": 209,
+    "combine": 301,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 150000
+  },
+  {
+    "tid": 210,
+    "combine": 301,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 200000
+  },
+  {
+    "tid": 211,
+    "combine": 301,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 250000
+  },
+  {
+    "tid": 212,
+    "combine": 301,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 300000
+  },
+  {
+    "tid": 213,
+    "combine": 301,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 214,
+    "combine": 301,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 500000
+  },
+  {
+    "tid": 215,
+    "combine": 301,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 600000
+  },
+  {
+    "tid": 216,
+    "combine": 301,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 700000
+  },
+  {
+    "tid": 217,
+    "combine": 301,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 800000
+  },
+  {
+    "tid": 218,
+    "combine": 301,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 219,
+    "combine": 301,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1000000
+  },
+  {
+    "tid": 220,
+    "combine": 301,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1100000
+  },
+  {
+    "tid": 221,
+    "combine": 301,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 222,
+    "combine": 301,
+    "lv": 18,
+    "need_gets": [
+      140,
+      140
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 223,
+    "combine": 301,
+    "lv": 19,
+    "need_gets": [
+      160,
+      160
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1600000
+  },
+  {
+    "tid": 224,
+    "combine": 301,
+    "lv": 20,
+    "need_gets": [
+      180,
+      180
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 225,
+    "combine": 301,
+    "lv": 21,
+    "need_gets": [
+      200,
+      200
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 226,
+    "combine": 301,
+    "lv": 22,
+    "need_gets": [
+      220,
+      220
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2200000
+  },
+  {
+    "tid": 227,
+    "combine": 301,
+    "lv": 23,
+    "need_gets": [
+      240,
+      240
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2400000
+  },
+  {
+    "tid": 228,
+    "combine": 301,
+    "lv": 24,
+    "need_gets": [
+      260,
+      260
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2600000
+  },
+  {
+    "tid": 229,
+    "combine": 301,
+    "lv": 25,
+    "need_gets": [
+      280,
+      280
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 2800000
+  },
+  {
+    "tid": 230,
+    "combine": 301,
+    "lv": 26,
+    "need_gets": [
+      300,
+      300
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3000000
+  },
+  {
+    "tid": 231,
+    "combine": 301,
+    "lv": 27,
+    "need_gets": [
+      320,
+      320
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3200000
+  },
+  {
+    "tid": 232,
+    "combine": 301,
+    "lv": 28,
+    "need_gets": [
+      340,
+      340
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3400000
+  },
+  {
+    "tid": 233,
+    "combine": 301,
+    "lv": 29,
+    "need_gets": [
+      360,
+      360
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 234,
+    "combine": 301,
+    "lv": 30,
+    "need_gets": [
+      380,
+      380
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 3800000
+  },
+  {
+    "tid": 235,
+    "combine": 301,
+    "lv": 31,
+    "need_gets": [
+      400,
+      400
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 236,
+    "combine": 301,
+    "lv": 32,
+    "need_gets": [
+      420,
+      420
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4200000
+  },
+  {
+    "tid": 237,
+    "combine": 301,
+    "lv": 33,
+    "need_gets": [
+      440,
+      440
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4400000
+  },
+  {
+    "tid": 238,
+    "combine": 301,
+    "lv": 34,
+    "need_gets": [
+      470,
+      470
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 4700000
+  },
+  {
+    "tid": 239,
+    "combine": 301,
+    "lv": 35,
+    "need_gets": [
+      500,
+      500
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5000000
+  },
+  {
+    "tid": 240,
+    "combine": 301,
+    "lv": 36,
+    "need_gets": [
+      530,
+      530
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5300000
+  },
+  {
+    "tid": 241,
+    "combine": 301,
+    "lv": 37,
+    "need_gets": [
+      560,
+      560
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5600000
+  },
+  {
+    "tid": 242,
+    "combine": 301,
+    "lv": 38,
+    "need_gets": [
+      590,
+      590
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 5900000
+  },
+  {
+    "tid": 243,
+    "combine": 301,
+    "lv": 39,
+    "need_gets": [
+      620,
+      620
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 6200000
+  },
+  {
+    "tid": 244,
+    "combine": 301,
+    "lv": 40,
+    "need_gets": [
+      650,
+      650
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 6500000
+  },
+  {
+    "tid": 245,
+    "combine": 301,
+    "lv": 41,
+    "need_gets": [
+      680,
+      680
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 6800000
+  },
+  {
+    "tid": 246,
+    "combine": 301,
+    "lv": 42,
+    "need_gets": [
+      710,
+      710
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 7100000
+  },
+  {
+    "tid": 247,
+    "combine": 301,
+    "lv": 43,
+    "need_gets": [
+      740,
+      740
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 7400000
+  },
+  {
+    "tid": 248,
+    "combine": 301,
+    "lv": 44,
+    "need_gets": [
+      770,
+      770
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 7700000
+  },
+  {
+    "tid": 249,
+    "combine": 301,
+    "lv": 45,
+    "need_gets": [
+      800,
+      800
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 250,
+    "combine": 301,
+    "lv": 46,
+    "need_gets": [
+      830,
+      830
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 8300000
+  },
+  {
+    "tid": 251,
+    "combine": 301,
+    "lv": 47,
+    "need_gets": [
+      860,
+      860
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 8600000
+  },
+  {
+    "tid": 252,
+    "combine": 301,
+    "lv": 48,
+    "need_gets": [
+      890,
+      890
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 8900000
+  },
+  {
+    "tid": 253,
+    "combine": 301,
+    "lv": 49,
+    "need_gets": [
+      920,
+      920
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 9200000
+  },
+  {
+    "tid": 254,
+    "combine": 301,
+    "lv": 50,
+    "need_gets": [
+      950,
+      950
+    ],
+    "level_skills": [
+      244001
+    ],
+    "power": 9500000
+  },
+  {
+    "tid": 255,
+    "combine": 302,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 256,
+    "combine": 302,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 257,
+    "combine": 302,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 258,
+    "combine": 302,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 259,
+    "combine": 302,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 260,
+    "combine": 302,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 261,
+    "combine": 302,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 262,
+    "combine": 302,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 263,
+    "combine": 302,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 264,
+    "combine": 302,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 265,
+    "combine": 302,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 266,
+    "combine": 302,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 267,
+    "combine": 302,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 268,
+    "combine": 302,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 269,
+    "combine": 302,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 270,
+    "combine": 302,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 271,
+    "combine": 302,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 272,
+    "combine": 302,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 273,
+    "combine": 302,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 274,
+    "combine": 302,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244011
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 275,
+    "combine": 303,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 276,
+    "combine": 303,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 277,
+    "combine": 303,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 278,
+    "combine": 303,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 279,
+    "combine": 303,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 280,
+    "combine": 303,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 281,
+    "combine": 303,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 282,
+    "combine": 303,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 283,
+    "combine": 303,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 284,
+    "combine": 303,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 285,
+    "combine": 303,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 286,
+    "combine": 303,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 287,
+    "combine": 303,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 288,
+    "combine": 303,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 289,
+    "combine": 303,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 290,
+    "combine": 303,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 291,
+    "combine": 303,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 292,
+    "combine": 303,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 293,
+    "combine": 303,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 294,
+    "combine": 303,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244012
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 295,
+    "combine": 304,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 296,
+    "combine": 304,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 297,
+    "combine": 304,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 298,
+    "combine": 304,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 299,
+    "combine": 304,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 300,
+    "combine": 304,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 301,
+    "combine": 304,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 302,
+    "combine": 304,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 303,
+    "combine": 304,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 304,
+    "combine": 304,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 305,
+    "combine": 304,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 306,
+    "combine": 304,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 307,
+    "combine": 401,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 10000
+  },
+  {
+    "tid": 308,
+    "combine": 401,
+    "lv": 2,
+    "need_gets": [
+      2,
+      2
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 20000
+  },
+  {
+    "tid": 309,
+    "combine": 401,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 50000
+  },
+  {
+    "tid": 310,
+    "combine": 401,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 100000
+  },
+  {
+    "tid": 311,
+    "combine": 401,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 150000
+  },
+  {
+    "tid": 312,
+    "combine": 401,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 200000
+  },
+  {
+    "tid": 313,
+    "combine": 401,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 250000
+  },
+  {
+    "tid": 314,
+    "combine": 401,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 300000
+  },
+  {
+    "tid": 315,
+    "combine": 401,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 316,
+    "combine": 401,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 500000
+  },
+  {
+    "tid": 317,
+    "combine": 401,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 600000
+  },
+  {
+    "tid": 318,
+    "combine": 401,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 700000
+  },
+  {
+    "tid": 319,
+    "combine": 401,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 800000
+  },
+  {
+    "tid": 320,
+    "combine": 401,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 321,
+    "combine": 401,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1000000
+  },
+  {
+    "tid": 322,
+    "combine": 401,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1100000
+  },
+  {
+    "tid": 323,
+    "combine": 401,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 324,
+    "combine": 401,
+    "lv": 18,
+    "need_gets": [
+      140,
+      140
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1400000
+  },
+  {
+    "tid": 325,
+    "combine": 401,
+    "lv": 19,
+    "need_gets": [
+      160,
+      160
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1600000
+  },
+  {
+    "tid": 326,
+    "combine": 401,
+    "lv": 20,
+    "need_gets": [
+      180,
+      180
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 327,
+    "combine": 401,
+    "lv": 21,
+    "need_gets": [
+      200,
+      200
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 328,
+    "combine": 401,
+    "lv": 22,
+    "need_gets": [
+      220,
+      220
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2200000
+  },
+  {
+    "tid": 329,
+    "combine": 401,
+    "lv": 23,
+    "need_gets": [
+      240,
+      240
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2400000
+  },
+  {
+    "tid": 330,
+    "combine": 401,
+    "lv": 24,
+    "need_gets": [
+      260,
+      260
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2600000
+  },
+  {
+    "tid": 331,
+    "combine": 401,
+    "lv": 25,
+    "need_gets": [
+      280,
+      280
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 2800000
+  },
+  {
+    "tid": 332,
+    "combine": 401,
+    "lv": 26,
+    "need_gets": [
+      300,
+      300
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3000000
+  },
+  {
+    "tid": 333,
+    "combine": 401,
+    "lv": 27,
+    "need_gets": [
+      320,
+      320
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3200000
+  },
+  {
+    "tid": 334,
+    "combine": 401,
+    "lv": 28,
+    "need_gets": [
+      340,
+      340
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3400000
+  },
+  {
+    "tid": 335,
+    "combine": 401,
+    "lv": 29,
+    "need_gets": [
+      360,
+      360
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 336,
+    "combine": 401,
+    "lv": 30,
+    "need_gets": [
+      380,
+      380
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 3800000
+  },
+  {
+    "tid": 337,
+    "combine": 401,
+    "lv": 31,
+    "need_gets": [
+      400,
+      400
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 338,
+    "combine": 401,
+    "lv": 32,
+    "need_gets": [
+      420,
+      420
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4200000
+  },
+  {
+    "tid": 339,
+    "combine": 401,
+    "lv": 33,
+    "need_gets": [
+      440,
+      440
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4400000
+  },
+  {
+    "tid": 340,
+    "combine": 401,
+    "lv": 34,
+    "need_gets": [
+      470,
+      470
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 4700000
+  },
+  {
+    "tid": 341,
+    "combine": 401,
+    "lv": 35,
+    "need_gets": [
+      500,
+      500
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5000000
+  },
+  {
+    "tid": 342,
+    "combine": 401,
+    "lv": 36,
+    "need_gets": [
+      530,
+      530
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5300000
+  },
+  {
+    "tid": 343,
+    "combine": 401,
+    "lv": 37,
+    "need_gets": [
+      560,
+      560
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5600000
+  },
+  {
+    "tid": 344,
+    "combine": 401,
+    "lv": 38,
+    "need_gets": [
+      590,
+      590
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 5900000
+  },
+  {
+    "tid": 345,
+    "combine": 401,
+    "lv": 39,
+    "need_gets": [
+      620,
+      620
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 6200000
+  },
+  {
+    "tid": 346,
+    "combine": 401,
+    "lv": 40,
+    "need_gets": [
+      650,
+      650
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 6500000
+  },
+  {
+    "tid": 347,
+    "combine": 401,
+    "lv": 41,
+    "need_gets": [
+      680,
+      680
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 6800000
+  },
+  {
+    "tid": 348,
+    "combine": 401,
+    "lv": 42,
+    "need_gets": [
+      710,
+      710
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 7100000
+  },
+  {
+    "tid": 349,
+    "combine": 401,
+    "lv": 43,
+    "need_gets": [
+      740,
+      740
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 7400000
+  },
+  {
+    "tid": 350,
+    "combine": 401,
+    "lv": 44,
+    "need_gets": [
+      770,
+      770
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 7700000
+  },
+  {
+    "tid": 351,
+    "combine": 401,
+    "lv": 45,
+    "need_gets": [
+      800,
+      800
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 352,
+    "combine": 401,
+    "lv": 46,
+    "need_gets": [
+      830,
+      830
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 8300000
+  },
+  {
+    "tid": 353,
+    "combine": 401,
+    "lv": 47,
+    "need_gets": [
+      860,
+      860
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 8600000
+  },
+  {
+    "tid": 354,
+    "combine": 401,
+    "lv": 48,
+    "need_gets": [
+      890,
+      890
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 8900000
+  },
+  {
+    "tid": 355,
+    "combine": 401,
+    "lv": 49,
+    "need_gets": [
+      920,
+      920
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 9200000
+  },
+  {
+    "tid": 356,
+    "combine": 401,
+    "lv": 50,
+    "need_gets": [
+      950,
+      950
+    ],
+    "level_skills": [
+      244006
+    ],
+    "power": 9500000
+  },
+  {
+    "tid": 357,
+    "combine": 402,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 358,
+    "combine": 402,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 359,
+    "combine": 402,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 360,
+    "combine": 402,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 361,
+    "combine": 402,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 362,
+    "combine": 402,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 363,
+    "combine": 402,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 364,
+    "combine": 402,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 365,
+    "combine": 402,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 366,
+    "combine": 402,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 367,
+    "combine": 402,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 368,
+    "combine": 402,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 369,
+    "combine": 402,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 370,
+    "combine": 402,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 371,
+    "combine": 402,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 372,
+    "combine": 402,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 373,
+    "combine": 402,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 374,
+    "combine": 402,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 375,
+    "combine": 402,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 376,
+    "combine": 402,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244015
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 377,
+    "combine": 403,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1,
+      1
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 90000
+  },
+  {
+    "tid": 378,
+    "combine": 403,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3,
+      3
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 270000
+  },
+  {
+    "tid": 379,
+    "combine": 403,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5,
+      5
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 450000
+  },
+  {
+    "tid": 380,
+    "combine": 403,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10,
+      10
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 900000
+  },
+  {
+    "tid": 381,
+    "combine": 403,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15,
+      15
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 1350000
+  },
+  {
+    "tid": 382,
+    "combine": 403,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20,
+      20
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 1800000
+  },
+  {
+    "tid": 383,
+    "combine": 403,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25,
+      25
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 2250000
+  },
+  {
+    "tid": 384,
+    "combine": 403,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30,
+      30
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 2700000
+  },
+  {
+    "tid": 385,
+    "combine": 403,
+    "lv": 9,
+    "need_gets": [
+      40,
+      40,
+      40
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 3600000
+  },
+  {
+    "tid": 386,
+    "combine": 403,
+    "lv": 10,
+    "need_gets": [
+      50,
+      50,
+      50
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 4500000
+  },
+  {
+    "tid": 387,
+    "combine": 403,
+    "lv": 11,
+    "need_gets": [
+      60,
+      60,
+      60
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 5400000
+  },
+  {
+    "tid": 388,
+    "combine": 403,
+    "lv": 12,
+    "need_gets": [
+      70,
+      70,
+      70
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 6300000
+  },
+  {
+    "tid": 389,
+    "combine": 403,
+    "lv": 13,
+    "need_gets": [
+      80,
+      80,
+      80
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 7200000
+  },
+  {
+    "tid": 390,
+    "combine": 403,
+    "lv": 14,
+    "need_gets": [
+      90,
+      90,
+      90
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 8100000
+  },
+  {
+    "tid": 391,
+    "combine": 403,
+    "lv": 15,
+    "need_gets": [
+      100,
+      100,
+      100
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 9000000
+  },
+  {
+    "tid": 392,
+    "combine": 403,
+    "lv": 16,
+    "need_gets": [
+      110,
+      110,
+      110
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 9900000
+  },
+  {
+    "tid": 393,
+    "combine": 403,
+    "lv": 17,
+    "need_gets": [
+      120,
+      120,
+      120
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 10800000
+  },
+  {
+    "tid": 394,
+    "combine": 403,
+    "lv": 18,
+    "need_gets": [
+      130,
+      130,
+      130
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 11700000
+  },
+  {
+    "tid": 395,
+    "combine": 403,
+    "lv": 19,
+    "need_gets": [
+      140,
+      140,
+      140
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 12600000
+  },
+  {
+    "tid": 396,
+    "combine": 403,
+    "lv": 20,
+    "need_gets": [
+      150,
+      150,
+      150
+    ],
+    "level_skills": [
+      244016
+    ],
+    "power": 13500000
+  },
+  {
+    "tid": 397,
+    "combine": 105,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 398,
+    "combine": 105,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 399,
+    "combine": 105,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 400,
+    "combine": 105,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 401,
+    "combine": 105,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 402,
+    "combine": 105,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 403,
+    "combine": 105,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 404,
+    "combine": 105,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 405,
+    "combine": 105,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 406,
+    "combine": 105,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 407,
+    "combine": 105,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 408,
+    "combine": 105,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 409,
+    "combine": 205,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 410,
+    "combine": 205,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 411,
+    "combine": 205,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 412,
+    "combine": 205,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 413,
+    "combine": 205,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 414,
+    "combine": 205,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 415,
+    "combine": 205,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 416,
+    "combine": 205,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 417,
+    "combine": 205,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 418,
+    "combine": 205,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 419,
+    "combine": 205,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 420,
+    "combine": 205,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 421,
+    "combine": 404,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 422,
+    "combine": 404,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 423,
+    "combine": 404,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 424,
+    "combine": 404,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 425,
+    "combine": 404,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 426,
+    "combine": 404,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 427,
+    "combine": 404,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 428,
+    "combine": 404,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 429,
+    "combine": 404,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 430,
+    "combine": 404,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 431,
+    "combine": 404,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 432,
+    "combine": 404,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 433,
+    "combine": 305,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 434,
+    "combine": 305,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 435,
+    "combine": 305,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 436,
+    "combine": 305,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 437,
+    "combine": 305,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 438,
+    "combine": 305,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 439,
+    "combine": 305,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 440,
+    "combine": 305,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 441,
+    "combine": 305,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 442,
+    "combine": 305,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 443,
+    "combine": 305,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 444,
+    "combine": 305,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 445,
+    "combine": 206,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 446,
+    "combine": 206,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 447,
+    "combine": 206,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 448,
+    "combine": 206,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 449,
+    "combine": 206,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 450,
+    "combine": 206,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 451,
+    "combine": 206,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 452,
+    "combine": 206,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 453,
+    "combine": 206,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 454,
+    "combine": 206,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 455,
+    "combine": 206,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 456,
+    "combine": 206,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 457,
+    "combine": 405,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 458,
+    "combine": 405,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 459,
+    "combine": 405,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 460,
+    "combine": 405,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 461,
+    "combine": 405,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 462,
+    "combine": 405,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 463,
+    "combine": 405,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 464,
+    "combine": 405,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 465,
+    "combine": 405,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 466,
+    "combine": 405,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 467,
+    "combine": 405,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 468,
+    "combine": 405,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244014
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 469,
+    "combine": 106,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 470,
+    "combine": 106,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 471,
+    "combine": 106,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 472,
+    "combine": 106,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 473,
+    "combine": 106,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 474,
+    "combine": 106,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 475,
+    "combine": 106,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 476,
+    "combine": 106,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 477,
+    "combine": 106,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 478,
+    "combine": 106,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 479,
+    "combine": 106,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 480,
+    "combine": 106,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244004
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 481,
+    "combine": 406,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 482,
+    "combine": 406,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 483,
+    "combine": 406,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 484,
+    "combine": 406,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 485,
+    "combine": 406,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 486,
+    "combine": 406,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 487,
+    "combine": 406,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 488,
+    "combine": 406,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 489,
+    "combine": 406,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 490,
+    "combine": 406,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 491,
+    "combine": 406,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 492,
+    "combine": 406,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 493,
+    "combine": 306,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 494,
+    "combine": 306,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 495,
+    "combine": 306,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 496,
+    "combine": 306,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 497,
+    "combine": 306,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 498,
+    "combine": 306,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 499,
+    "combine": 306,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 500,
+    "combine": 306,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 501,
+    "combine": 306,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 502,
+    "combine": 306,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 503,
+    "combine": 306,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 504,
+    "combine": 306,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244013
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 505,
+    "combine": 407,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 506,
+    "combine": 407,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 507,
+    "combine": 407,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 508,
+    "combine": 407,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 509,
+    "combine": 407,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 510,
+    "combine": 407,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 511,
+    "combine": 407,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 512,
+    "combine": 407,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 513,
+    "combine": 407,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 514,
+    "combine": 407,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 515,
+    "combine": 407,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 516,
+    "combine": 407,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 517,
+    "combine": 408,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 518,
+    "combine": 408,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 519,
+    "combine": 408,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 520,
+    "combine": 408,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 521,
+    "combine": 408,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 522,
+    "combine": 408,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 523,
+    "combine": 408,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 524,
+    "combine": 408,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 525,
+    "combine": 408,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 526,
+    "combine": 408,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 527,
+    "combine": 408,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 528,
+    "combine": 408,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244017
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 529,
+    "combine": 409,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 530,
+    "combine": 409,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 531,
+    "combine": 409,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 532,
+    "combine": 409,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 533,
+    "combine": 409,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 534,
+    "combine": 409,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 535,
+    "combine": 409,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 536,
+    "combine": 409,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 537,
+    "combine": 409,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 538,
+    "combine": 409,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 539,
+    "combine": 409,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 540,
+    "combine": 409,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244005
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 541,
+    "combine": 410,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 542,
+    "combine": 410,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 543,
+    "combine": 410,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 544,
+    "combine": 410,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 545,
+    "combine": 410,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 546,
+    "combine": 410,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 547,
+    "combine": 410,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 548,
+    "combine": 410,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 549,
+    "combine": 410,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 550,
+    "combine": 410,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 551,
+    "combine": 410,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 552,
+    "combine": 410,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244018
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 553,
+    "combine": 411,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 554,
+    "combine": 411,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 555,
+    "combine": 411,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 556,
+    "combine": 411,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 557,
+    "combine": 411,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 558,
+    "combine": 411,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 559,
+    "combine": 411,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 560,
+    "combine": 411,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 561,
+    "combine": 411,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 562,
+    "combine": 411,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 563,
+    "combine": 411,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 564,
+    "combine": 411,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244010
+    ],
+    "power": 20000000
+  },
+  {
+    "tid": 565,
+    "combine": 412,
+    "lv": 1,
+    "need_gets": [
+      1,
+      1
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 400000
+  },
+  {
+    "tid": 566,
+    "combine": 412,
+    "lv": 2,
+    "need_gets": [
+      3,
+      3
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 1200000
+  },
+  {
+    "tid": 567,
+    "combine": 412,
+    "lv": 3,
+    "need_gets": [
+      5,
+      5
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 2000000
+  },
+  {
+    "tid": 568,
+    "combine": 412,
+    "lv": 4,
+    "need_gets": [
+      10,
+      10
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 4000000
+  },
+  {
+    "tid": 569,
+    "combine": 412,
+    "lv": 5,
+    "need_gets": [
+      15,
+      15
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 6000000
+  },
+  {
+    "tid": 570,
+    "combine": 412,
+    "lv": 6,
+    "need_gets": [
+      20,
+      20
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 8000000
+  },
+  {
+    "tid": 571,
+    "combine": 412,
+    "lv": 7,
+    "need_gets": [
+      25,
+      25
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 10000000
+  },
+  {
+    "tid": 572,
+    "combine": 412,
+    "lv": 8,
+    "need_gets": [
+      30,
+      30
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 12000000
+  },
+  {
+    "tid": 573,
+    "combine": 412,
+    "lv": 9,
+    "need_gets": [
+      35,
+      35
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 14000000
+  },
+  {
+    "tid": 574,
+    "combine": 412,
+    "lv": 10,
+    "need_gets": [
+      40,
+      40
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 16000000
+  },
+  {
+    "tid": 575,
+    "combine": 412,
+    "lv": 11,
+    "need_gets": [
+      45,
+      45
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 18000000
+  },
+  {
+    "tid": 576,
+    "combine": 412,
+    "lv": 12,
+    "need_gets": [
+      50,
+      50
+    ],
+    "level_skills": [
+      244009
+    ],
+    "power": 20000000
+  }
+]

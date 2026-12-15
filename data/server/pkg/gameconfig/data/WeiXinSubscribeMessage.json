@@ -1,0 +1,110 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "mod": 0,
+    "title": "离线收益上限提醒",
+    "wx_template_id": "i0n8cUYHlSaOfizG9NZj6uEs_i1AYnrKOX96h2K-bu0",
+    "dy_template_id": "MSG2152471137207468634442710616356",
+    "alipay_template_id": "6ef61cda2f6f4690bc542e7acd7e20bd"
+  },
+  {
+    "tid": 2,
+    "type": 2,
+    "mod": 0,
+    "title": "科技完成提醒",
+    "wx_template_id": "44EnbfdCYdB4GS6rsD6apaaV0-i1AK1wxqkcoMQVKzQ",
+    "dy_template_id": "MSG2152471137277462963630489930019",
+    "alipay_template_id": "6dc723f368e146d7b33fee91d183c981"
+  },
+  {
+    "tid": 4,
+    "type": 4,
+    "mod": 0,
+    "title": "体力恢复提醒",
+    "wx_template_id": "JCQO2qnQCtEOFUry_Qhh5fCs_oRI9Ntw8XTKNQFH5fI",
+    "dy_template_id": "MSG2152471137187468327955312396594",
+    "alipay_template_id": "6525904943af497087513ade3b8b0302"
+  },
+  {
+    "tid": 6,
+    "type": 6,
+    "mod": 0,
+    "title": "体力恢复提醒",
+    "wx_template_id": "JCQO2qnQCtEOFUry_Qhh5dYJ2K8U1mgB5q0Hu2fA2zo",
+    "dy_template_id": "MSG2152471137187473925022709467429",
+    "alipay_template_id": "4faad9fad5ce420696981b613bfe5c46"
+  },
+  {
+    "tid": 7,
+    "type": 7,
+    "mod": 0,
+    "title": "封禅被替代提醒",
+    "wx_template_id": "t6bX062aG3Yy9AyDuO9naY3bL2jvGeFAwHsHeFkGZc4",
+    "dy_template_id": "MSG2152471746207474573288652409129",
+    "alipay_template_id": "db2756364db14dc2ad876fda511910f9"
+  },
+  {
+    "tid": 8,
+    "type": 8,
+    "mod": 0,
+    "title": "排名下降提醒",
+    "wx_template_id": "O4NXUbDY0CMFfAMvPK3nsw_T9qrKZJS0C59osWMxltk",
+    "dy_template_id": "MSG2152471137247466295589119035660",
+    "alipay_template_id": "1bd10f5cd95c424c94f2cbb19d84def0"
+  },
+  {
+    "tid": 9,
+    "type": 8,
+    "mod": 0,
+    "title": "体力恢复提醒",
+    "wx_template_id": "JCQO2qnQCtEOFUry_Qhh5UR9D4JAuFuqB7xzujD1j9w",
+    "dy_template_id": "MSG2152471137187466037354445310245",
+    "alipay_template_id": "ba59ba2bdbf243a4a73a5a58b46ae6c9"
+  },
+  {
+    "tid": 10,
+    "type": 10,
+    "mod": 0,
+    "title": "排名变化提醒",
+    "wx_template_id": "6mJcf9RFgadFANHV7KPO25fbuo6kIHNfHia3drKVZEQ",
+    "dy_template_id": "MSG2152471137247470355640217962761",
+    "alipay_template_id": "944a4eceb55647c68274fbcf2da17cd2"
+  },
+  {
+    "tid": 11,
+    "type": 11,
+    "mod": 0,
+    "title": "资源刷新提醒",
+    "wx_template_id": "i4lBF5a4YR6yQhI5rlg3D49M74Wd0J9I7UDS6z1b3VY",
+    "dy_template_id": "",
+    "alipay_template_id": "c9b577e5815e4031a1df2a41ae71bf69"
+  },
+  {
+    "tid": 13,
+    "type": 11,
+    "mod": 0,
+    "title": "体力值已满提醒",
+    "wx_template_id": "p3-1ZleJr30TVtzdFBK56CwSf3zr8FUXh4N4pP3s4YA",
+    "dy_template_id": "MSG2152471137187468634969167055158",
+    "alipay_template_id": "8fc7c4e6a3984d0884ac0a24ba561ee7"
+  },
+  {
+    "tid": 14,
+    "type": 12,
+    "mod": 0,
+    "title": "活动开启通知",
+    "wx_template_id": "ePWSK6kzQJ9qBlpOPhEwO50Wa21bSXYfRhdka8KRwyY",
+    "dy_template_id": "MSG2152471137287466295589119052044",
+    "alipay_template_id": "28a19d0b07f042609f50c07c7f9689d6"
+  },
+  {
+    "tid": 15,
+    "type": 13,
+    "mod": 0,
+    "title": "体力恢复提醒",
+    "wx_template_id": "JCQO2qnQCtEOFUry_Qhh5fZvvxvdbhD1VnIYBdgaQcc",
+    "dy_template_id": "MSG2152471137187468634348552735039",
+    "alipay_template_id": "017953c7d7ee4e59977c38554ca4ff5a"
+  }
+]

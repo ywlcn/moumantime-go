@@ -1,0 +1,101 @@
+[
+  {
+    "tid": 1,
+    "snake": 1,
+    "show_icon": "snake/map/map_1",
+    "show_name": "845",
+    "wall_pic": "snake/wall_1",
+    "obstacle_pic": "snake/obstacle_1",
+    "res_pic": "icons/item/food",
+    "block_light": "snake/light_1",
+    "block_gray": "snake/gray_1"
+  },
+  {
+    "tid": 2,
+    "snake": 2,
+    "show_icon": "snake/map/map_2",
+    "show_name": "849",
+    "wall_pic": "snake/wall_2",
+    "obstacle_pic": "snake/obstacle_2",
+    "res_pic": "icons/item/stone",
+    "block_light": "snake/light_2",
+    "block_gray": "snake/gray_2"
+  },
+  {
+    "tid": 3,
+    "snake": 3,
+    "show_icon": "snake/map/map_3",
+    "show_name": "853",
+    "wall_pic": "snake/wall_3",
+    "obstacle_pic": "snake/obstacle_3",
+    "res_pic": "icons/item/dioptase",
+    "block_light": "snake/light_3",
+    "block_gray": "snake/gray_3"
+  },
+  {
+    "tid": 4,
+    "snake": 4,
+    "show_icon": "snake/map/map_4",
+    "show_name": "857",
+    "wall_pic": "snake/wall_4",
+    "obstacle_pic": "snake/obstacle_4",
+    "res_pic": "icons/item/iron",
+    "block_light": "snake/light_4",
+    "block_gray": "snake/gray_4"
+  },
+  {
+    "tid": 5,
+    "snake": 5,
+    "show_icon": "snake/map/map_5",
+    "show_name": "861",
+    "wall_pic": "snake/wall_5",
+    "obstacle_pic": "snake/obstacle_5",
+    "res_pic": "icons/item/txt_wine",
+    "block_light": "snake/light_5",
+    "block_gray": "snake/gray_5"
+  },
+  {
+    "tid": 6,
+    "snake": 6,
+    "show_icon": "snake/map/map_6",
+    "show_name": "865",
+    "wall_pic": "snake/wall_6",
+    "obstacle_pic": "snake/obstacle_6",
+    "res_pic": "icons/item/silk",
+    "block_light": "snake/light_6",
+    "block_gray": "snake/gray_6"
+  },
+  {
+    "tid": 7,
+    "snake": 7,
+    "show_icon": "snake/map/map_7",
+    "show_name": "869",
+    "wall_pic": "snake/wall_7",
+    "obstacle_pic": "snake/obstacle_7",
+    "res_pic": "icons/item/gun",
+    "block_light": "snake/light_7",
+    "block_gray": "snake/gray_7"
+  },
+  {
+    "tid": 8,
+    "snake": 8,
+    "show_icon": "snake/map/map_8",
+    "show_name": "873",
+    "wall_pic": "snake/wall_8",
+    "obstacle_pic": "snake/obstacle_8",
+    "res_pic": "icons/item/tea",
+    "block_light": "snake/light_8",
+    "block_gray": "snake/gray_8"
+  },
+  {
+    "tid": 9,
+    "snake": 9,
+    "show_icon": "snake/map/map_9",
+    "show_name": "877",
+    "wall_pic": "snake/wall_9",
+    "obstacle_pic": "snake/obstacle_9",
+    "res_pic": "icons/item/coal",
+    "block_light": "snake/light_9",
+    "block_gray": "snake/gray_9"
+  }
+]

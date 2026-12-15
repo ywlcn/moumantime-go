@@ -1,0 +1,4248 @@
+[
+  {
+    "tid": 1,
+    "giant": 102088,
+    "stage": 1,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16673",
+    "unlock_effect": 1020881,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020880101,
+      1020880102,
+      1020880103,
+      1020880104,
+      1020880105,
+      1020880106,
+      1020880107
+    ],
+    "node_desc": "16674",
+    "tag": "",
+    "height": 1100,
+    "stage_icon": "giant/qualityUp/stage_icon1",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 2,
+    "giant": 102088,
+    "stage": 2,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16675",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020880201,
+      1020880202,
+      1020880203,
+      1020880204,
+      1020880205,
+      1020880206,
+      1020880207
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon2",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 3,
+    "giant": 102088,
+    "stage": 3,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16677",
+    "unlock_effect": 1020882,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020880301,
+      1020880302,
+      1020880303,
+      1020880304,
+      1020880305,
+      1020880306,
+      1020880307,
+      1020880308
+    ],
+    "node_desc": "16678",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon3",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 4,
+    "giant": 102088,
+    "stage": 4,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16679",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020880401,
+      1020880402,
+      1020880403,
+      1020880404,
+      1020880405,
+      1020880406,
+      1020880407,
+      1020880408,
+      1020880409,
+      1020880410
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon4",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 5,
+    "giant": 102088,
+    "stage": 5,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16680",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020880501,
+      1020880502,
+      1020880503,
+      1020880504,
+      1020880505,
+      1020880506,
+      1020880507,
+      1020880508,
+      1020880509,
+      1020880510
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon5",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 6,
+    "giant": 102088,
+    "stage": 6,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16681",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020880601,
+      1020880602,
+      1020880603,
+      1020880604,
+      1020880605,
+      1020880606,
+      1020880607,
+      1020880608,
+      1020880609,
+      1020880610,
+      1020880611,
+      1020880612,
+      1020880613,
+      1020880614,
+      1020880615
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon6",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 7,
+    "giant": 102088,
+    "stage": 7,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16682",
+    "unlock_effect": 1020883,
+    "red_skill_lv": 1,
+    "node_list": [
+      1020880701,
+      1020880702,
+      1020880703,
+      1020880704,
+      1020880705,
+      1020880706,
+      1020880707,
+      1020880708,
+      1020880709,
+      1020880710,
+      1020880711,
+      1020880712,
+      1020880713,
+      1020880714,
+      1020880715,
+      1020880716,
+      1020880717
+    ],
+    "node_desc": "16683",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon7",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 8,
+    "giant": 102088,
+    "stage": 8,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16684",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020880801,
+      1020880802,
+      1020880803,
+      1020880804,
+      1020880805,
+      1020880806,
+      1020880807,
+      1020880808,
+      1020880809,
+      1020880810,
+      1020880811,
+      1020880812,
+      1020880813,
+      1020880814,
+      1020880815,
+      1020880816,
+      1020880817,
+      1020880818
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon8",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 9,
+    "giant": 102088,
+    "stage": 9,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16686",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020880901,
+      1020880902,
+      1020880903,
+      1020880904,
+      1020880905,
+      1020880906,
+      1020880907,
+      1020880908,
+      1020880909,
+      1020880910,
+      1020880911,
+      1020880912,
+      1020880913,
+      1020880914,
+      1020880915,
+      1020880916,
+      1020880917,
+      1020880918,
+      1020880919
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon9",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 10,
+    "giant": 102088,
+    "stage": 10,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16687",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020881001,
+      1020881002,
+      1020881003,
+      1020881004,
+      1020881005,
+      1020881006,
+      1020881007,
+      1020881008,
+      1020881009,
+      1020881010,
+      1020881011,
+      1020881012,
+      1020881013,
+      1020881014,
+      1020881015,
+      1020881016,
+      1020881017,
+      1020881018,
+      1020881019,
+      1020881020,
+      1020881021
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon10",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 11,
+    "giant": 102088,
+    "stage": 11,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16688",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020881101,
+      1020881102,
+      1020881103,
+      1020881104,
+      1020881105,
+      1020881106,
+      1020881107,
+      1020881108,
+      1020881109,
+      1020881110,
+      1020881111,
+      1020881112,
+      1020881113,
+      1020881114,
+      1020881115,
+      1020881116,
+      1020881117,
+      1020881118,
+      1020881119,
+      1020881120,
+      1020881121,
+      1020881122
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 12,
+    "giant": 102088,
+    "stage": 12,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16689",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020881201,
+      1020881202,
+      1020881203,
+      1020881204,
+      1020881205,
+      1020881206,
+      1020881207,
+      1020881208,
+      1020881209,
+      1020881210,
+      1020881211,
+      1020881212,
+      1020881213,
+      1020881214,
+      1020881215,
+      1020881216,
+      1020881217,
+      1020881218,
+      1020881219,
+      1020881220,
+      1020881221
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 13,
+    "giant": 102088,
+    "stage": 13,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16690",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020881301,
+      1020881302,
+      1020881303,
+      1020881304,
+      1020881305,
+      1020881306,
+      1020881307,
+      1020881308,
+      1020881309,
+      1020881310,
+      1020881311,
+      1020881312,
+      1020881313,
+      1020881314,
+      1020881315,
+      1020881316,
+      1020881317,
+      1020881318,
+      1020881319,
+      1020881320,
+      1020881321,
+      1020881322
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 14,
+    "giant": 102088,
+    "stage": 14,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16691",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020881401,
+      1020881402,
+      1020881403,
+      1020881404,
+      1020881405,
+      1020881406,
+      1020881407,
+      1020881408,
+      1020881409,
+      1020881410,
+      1020881411,
+      1020881412,
+      1020881413,
+      1020881414,
+      1020881415,
+      1020881416,
+      1020881417,
+      1020881418,
+      1020881419,
+      1020881420,
+      1020881421
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 15,
+    "giant": 102088,
+    "stage": 15,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16692",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020881501,
+      1020881502,
+      1020881503,
+      1020881504,
+      1020881505,
+      1020881506,
+      1020881507,
+      1020881508,
+      1020881509,
+      1020881510,
+      1020881511,
+      1020881512,
+      1020881513,
+      1020881514,
+      1020881515,
+      1020881516,
+      1020881517,
+      1020881518,
+      1020881519,
+      1020881520,
+      1020881521,
+      1020881522
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 16,
+    "giant": 102088,
+    "stage": 16,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16693",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020881601,
+      1020881602,
+      1020881603,
+      1020881604,
+      1020881605,
+      1020881606,
+      1020881607,
+      1020881608,
+      1020881609,
+      1020881610,
+      1020881611,
+      1020881612,
+      1020881613,
+      1020881614,
+      1020881615,
+      1020881616,
+      1020881617,
+      1020881618,
+      1020881619,
+      1020881620
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 17,
+    "giant": 102088,
+    "stage": 17,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16694",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020881701,
+      1020881702,
+      1020881703,
+      1020881704,
+      1020881705,
+      1020881706,
+      1020881707,
+      1020881708,
+      1020881709,
+      1020881710,
+      1020881711,
+      1020881712,
+      1020881713,
+      1020881714,
+      1020881715,
+      1020881716,
+      1020881717,
+      1020881718,
+      1020881719,
+      1020881720
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 18,
+    "giant": 102088,
+    "stage": 18,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16695",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020881801,
+      1020881802,
+      1020881803,
+      1020881804,
+      1020881805,
+      1020881806,
+      1020881807,
+      1020881808,
+      1020881809,
+      1020881810,
+      1020881811,
+      1020881812,
+      1020881813,
+      1020881814,
+      1020881815,
+      1020881816,
+      1020881817,
+      1020881818,
+      1020881819,
+      1020881820
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 19,
+    "giant": 102088,
+    "stage": 19,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16696",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020881901,
+      1020881902,
+      1020881903,
+      1020881904,
+      1020881905,
+      1020881906,
+      1020881907,
+      1020881908,
+      1020881909,
+      1020881910,
+      1020881911,
+      1020881912,
+      1020881913,
+      1020881914,
+      1020881915,
+      1020881916,
+      1020881917,
+      1020881918,
+      1020881919,
+      1020881920
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 20,
+    "giant": 102088,
+    "stage": 20,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16697",
+    "unlock_effect": 0,
+    "red_skill_lv": 5,
+    "node_list": [
+      1020882001,
+      1020882002,
+      1020882003,
+      1020882004,
+      1020882005,
+      1020882006,
+      1020882007,
+      1020882008,
+      1020882009,
+      1020882010,
+      1020882011,
+      1020882012,
+      1020882013,
+      1020882014,
+      1020882015,
+      1020882016,
+      1020882017,
+      1020882018,
+      1020882019,
+      1020882020
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 21,
+    "giant": 102098,
+    "stage": 1,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16698",
+    "unlock_effect": 1020951,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020980101,
+      1020980102,
+      1020980103,
+      1020980104,
+      1020980105,
+      1020980106,
+      1020980107
+    ],
+    "node_desc": "16674",
+    "tag": "",
+    "height": 1100,
+    "stage_icon": "giant/qualityUp/stage_icon1",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 22,
+    "giant": 102098,
+    "stage": 2,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16699",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020980201,
+      1020980202,
+      1020980203,
+      1020980204,
+      1020980205,
+      1020980206,
+      1020980207
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon2",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 23,
+    "giant": 102098,
+    "stage": 3,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16700",
+    "unlock_effect": 1020952,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020980301,
+      1020980302,
+      1020980303,
+      1020980304,
+      1020980305,
+      1020980306,
+      1020980307,
+      1020980308
+    ],
+    "node_desc": "16678",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon3",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 24,
+    "giant": 102098,
+    "stage": 4,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16701",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020980401,
+      1020980402,
+      1020980403,
+      1020980404,
+      1020980405,
+      1020980406,
+      1020980407,
+      1020980408,
+      1020980409,
+      1020980410
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon4",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 25,
+    "giant": 102098,
+    "stage": 5,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16702",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020980501,
+      1020980502,
+      1020980503,
+      1020980504,
+      1020980505,
+      1020980506,
+      1020980507,
+      1020980508,
+      1020980509,
+      1020980510
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon5",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 26,
+    "giant": 102098,
+    "stage": 6,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16703",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1020980601,
+      1020980602,
+      1020980603,
+      1020980604,
+      1020980605,
+      1020980606,
+      1020980607,
+      1020980608,
+      1020980609,
+      1020980610,
+      1020980611,
+      1020980612,
+      1020980613,
+      1020980614,
+      1020980615
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon6",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 27,
+    "giant": 102098,
+    "stage": 7,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16704",
+    "unlock_effect": 1020953,
+    "red_skill_lv": 1,
+    "node_list": [
+      1020980701,
+      1020980702,
+      1020980703,
+      1020980704,
+      1020980705,
+      1020980706,
+      1020980707,
+      1020980708,
+      1020980709,
+      1020980710,
+      1020980711,
+      1020980712,
+      1020980713,
+      1020980714,
+      1020980715,
+      1020980716,
+      1020980717
+    ],
+    "node_desc": "16683",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon7",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 28,
+    "giant": 102098,
+    "stage": 8,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16705",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020980801,
+      1020980802,
+      1020980803,
+      1020980804,
+      1020980805,
+      1020980806,
+      1020980807,
+      1020980808,
+      1020980809,
+      1020980810,
+      1020980811,
+      1020980812,
+      1020980813,
+      1020980814,
+      1020980815,
+      1020980816,
+      1020980817,
+      1020980818
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon8",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 29,
+    "giant": 102098,
+    "stage": 9,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16706",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020980901,
+      1020980902,
+      1020980903,
+      1020980904,
+      1020980905,
+      1020980906,
+      1020980907,
+      1020980908,
+      1020980909,
+      1020980910,
+      1020980911,
+      1020980912,
+      1020980913,
+      1020980914,
+      1020980915,
+      1020980916,
+      1020980917,
+      1020980918,
+      1020980919
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon9",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 30,
+    "giant": 102098,
+    "stage": 10,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16707",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020981001,
+      1020981002,
+      1020981003,
+      1020981004,
+      1020981005,
+      1020981006,
+      1020981007,
+      1020981008,
+      1020981009,
+      1020981010,
+      1020981011,
+      1020981012,
+      1020981013,
+      1020981014,
+      1020981015,
+      1020981016,
+      1020981017,
+      1020981018,
+      1020981019,
+      1020981020,
+      1020981021
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon10",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 31,
+    "giant": 102098,
+    "stage": 11,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16708",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1020981101,
+      1020981102,
+      1020981103,
+      1020981104,
+      1020981105,
+      1020981106,
+      1020981107,
+      1020981108,
+      1020981109,
+      1020981110,
+      1020981111,
+      1020981112,
+      1020981113,
+      1020981114,
+      1020981115,
+      1020981116,
+      1020981117,
+      1020981118,
+      1020981119,
+      1020981120,
+      1020981121,
+      1020981122
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 32,
+    "giant": 102098,
+    "stage": 12,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16709",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020981201,
+      1020981202,
+      1020981203,
+      1020981204,
+      1020981205,
+      1020981206,
+      1020981207,
+      1020981208,
+      1020981209,
+      1020981210,
+      1020981211,
+      1020981212,
+      1020981213,
+      1020981214,
+      1020981215,
+      1020981216,
+      1020981217,
+      1020981218,
+      1020981219,
+      1020981220,
+      1020981221
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 33,
+    "giant": 102098,
+    "stage": 13,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16710",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020981301,
+      1020981302,
+      1020981303,
+      1020981304,
+      1020981305,
+      1020981306,
+      1020981307,
+      1020981308,
+      1020981309,
+      1020981310,
+      1020981311,
+      1020981312,
+      1020981313,
+      1020981314,
+      1020981315,
+      1020981316,
+      1020981317,
+      1020981318,
+      1020981319,
+      1020981320,
+      1020981321,
+      1020981322
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 34,
+    "giant": 102098,
+    "stage": 14,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16711",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020981401,
+      1020981402,
+      1020981403,
+      1020981404,
+      1020981405,
+      1020981406,
+      1020981407,
+      1020981408,
+      1020981409,
+      1020981410,
+      1020981411,
+      1020981412,
+      1020981413,
+      1020981414,
+      1020981415,
+      1020981416,
+      1020981417,
+      1020981418,
+      1020981419,
+      1020981420,
+      1020981421
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 35,
+    "giant": 102098,
+    "stage": 15,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16712",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1020981501,
+      1020981502,
+      1020981503,
+      1020981504,
+      1020981505,
+      1020981506,
+      1020981507,
+      1020981508,
+      1020981509,
+      1020981510,
+      1020981511,
+      1020981512,
+      1020981513,
+      1020981514,
+      1020981515,
+      1020981516,
+      1020981517,
+      1020981518,
+      1020981519,
+      1020981520,
+      1020981521,
+      1020981522
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 36,
+    "giant": 102098,
+    "stage": 16,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16713",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020981601,
+      1020981602,
+      1020981603,
+      1020981604,
+      1020981605,
+      1020981606,
+      1020981607,
+      1020981608,
+      1020981609,
+      1020981610,
+      1020981611,
+      1020981612,
+      1020981613,
+      1020981614,
+      1020981615,
+      1020981616,
+      1020981617,
+      1020981618,
+      1020981619,
+      1020981620,
+      1020981621,
+      1020981622
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 37,
+    "giant": 102098,
+    "stage": 17,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16714",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020981701,
+      1020981702,
+      1020981703,
+      1020981704,
+      1020981705,
+      1020981706,
+      1020981707,
+      1020981708,
+      1020981709,
+      1020981710,
+      1020981711,
+      1020981712,
+      1020981713,
+      1020981714,
+      1020981715,
+      1020981716,
+      1020981717,
+      1020981718,
+      1020981719,
+      1020981720,
+      1020981721,
+      1020981722
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 38,
+    "giant": 102098,
+    "stage": 18,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16715",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020981801,
+      1020981802,
+      1020981803,
+      1020981804,
+      1020981805,
+      1020981806,
+      1020981807,
+      1020981808,
+      1020981809,
+      1020981810,
+      1020981811,
+      1020981812,
+      1020981813,
+      1020981814,
+      1020981815,
+      1020981816,
+      1020981817,
+      1020981818,
+      1020981819,
+      1020981820,
+      1020981821,
+      1020981822
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 39,
+    "giant": 102098,
+    "stage": 19,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16716",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1020981901,
+      1020981902,
+      1020981903,
+      1020981904,
+      1020981905,
+      1020981906,
+      1020981907,
+      1020981908,
+      1020981909,
+      1020981910,
+      1020981911,
+      1020981912,
+      1020981913,
+      1020981914,
+      1020981915,
+      1020981916,
+      1020981917,
+      1020981918,
+      1020981919,
+      1020981920,
+      1020981921,
+      1020981922
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 40,
+    "giant": 102098,
+    "stage": 20,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16717",
+    "unlock_effect": 0,
+    "red_skill_lv": 5,
+    "node_list": [
+      1020982001,
+      1020982002,
+      1020982003,
+      1020982004,
+      1020982005,
+      1020982006,
+      1020982007,
+      1020982008,
+      1020982009,
+      1020982010,
+      1020982011,
+      1020982012,
+      1020982013,
+      1020982014,
+      1020982015,
+      1020982016,
+      1020982017,
+      1020982018,
+      1020982019,
+      1020982020,
+      1020982021,
+      1020982022
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 41,
+    "giant": 102099,
+    "stage": 1,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16718",
+    "unlock_effect": 1020961,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021080101,
+      1021080102,
+      1021080103,
+      1021080104,
+      1021080105,
+      1021080106,
+      1021080107
+    ],
+    "node_desc": "16674",
+    "tag": "",
+    "height": 1100,
+    "stage_icon": "giant/qualityUp/stage_icon1",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 42,
+    "giant": 102099,
+    "stage": 2,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16719",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021080201,
+      1021080202,
+      1021080203,
+      1021080204,
+      1021080205,
+      1021080206,
+      1021080207
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon2",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 43,
+    "giant": 102099,
+    "stage": 3,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16720",
+    "unlock_effect": 1020962,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021080301,
+      1021080302,
+      1021080303,
+      1021080304,
+      1021080305,
+      1021080306,
+      1021080307,
+      1021080308
+    ],
+    "node_desc": "16678",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon3",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 44,
+    "giant": 102099,
+    "stage": 4,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16721",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021080401,
+      1021080402,
+      1021080403,
+      1021080404,
+      1021080405,
+      1021080406,
+      1021080407,
+      1021080408,
+      1021080409,
+      1021080410
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon4",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 45,
+    "giant": 102099,
+    "stage": 5,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16722",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021080501,
+      1021080502,
+      1021080503,
+      1021080504,
+      1021080505,
+      1021080506,
+      1021080507,
+      1021080508,
+      1021080509,
+      1021080510
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon5",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 46,
+    "giant": 102099,
+    "stage": 6,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16723",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021080601,
+      1021080602,
+      1021080603,
+      1021080604,
+      1021080605,
+      1021080606,
+      1021080607,
+      1021080608,
+      1021080609,
+      1021080610,
+      1021080611,
+      1021080612,
+      1021080613,
+      1021080614,
+      1021080615
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon6",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 47,
+    "giant": 102099,
+    "stage": 7,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16724",
+    "unlock_effect": 1020963,
+    "red_skill_lv": 1,
+    "node_list": [
+      1021080701,
+      1021080702,
+      1021080703,
+      1021080704,
+      1021080705,
+      1021080706,
+      1021080707,
+      1021080708,
+      1021080709,
+      1021080710,
+      1021080711,
+      1021080712,
+      1021080713,
+      1021080714,
+      1021080715,
+      1021080716,
+      1021080717
+    ],
+    "node_desc": "16683",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon7",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 48,
+    "giant": 102099,
+    "stage": 8,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16725",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021080801,
+      1021080802,
+      1021080803,
+      1021080804,
+      1021080805,
+      1021080806,
+      1021080807,
+      1021080808,
+      1021080809,
+      1021080810,
+      1021080811,
+      1021080812,
+      1021080813,
+      1021080814,
+      1021080815,
+      1021080816,
+      1021080817,
+      1021080818
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon8",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 49,
+    "giant": 102099,
+    "stage": 9,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16726",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021080901,
+      1021080902,
+      1021080903,
+      1021080904,
+      1021080905,
+      1021080906,
+      1021080907,
+      1021080908,
+      1021080909,
+      1021080910,
+      1021080911,
+      1021080912,
+      1021080913,
+      1021080914,
+      1021080915,
+      1021080916,
+      1021080917,
+      1021080918,
+      1021080919
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon9",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 50,
+    "giant": 102099,
+    "stage": 10,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16727",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021081001,
+      1021081002,
+      1021081003,
+      1021081004,
+      1021081005,
+      1021081006,
+      1021081007,
+      1021081008,
+      1021081009,
+      1021081010,
+      1021081011,
+      1021081012,
+      1021081013,
+      1021081014,
+      1021081015,
+      1021081016,
+      1021081017,
+      1021081018,
+      1021081019,
+      1021081020,
+      1021081021
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon10",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 51,
+    "giant": 102099,
+    "stage": 11,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16728",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021081101,
+      1021081102,
+      1021081103,
+      1021081104,
+      1021081105,
+      1021081106,
+      1021081107,
+      1021081108,
+      1021081109,
+      1021081110,
+      1021081111,
+      1021081112,
+      1021081113,
+      1021081114,
+      1021081115,
+      1021081116,
+      1021081117,
+      1021081118,
+      1021081119,
+      1021081120,
+      1021081121,
+      1021081122
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 52,
+    "giant": 102099,
+    "stage": 12,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16729",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021081201,
+      1021081202,
+      1021081203,
+      1021081204,
+      1021081205,
+      1021081206,
+      1021081207,
+      1021081208,
+      1021081209,
+      1021081210,
+      1021081211,
+      1021081212,
+      1021081213,
+      1021081214,
+      1021081215,
+      1021081216,
+      1021081217,
+      1021081218,
+      1021081219,
+      1021081220,
+      1021081221
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 53,
+    "giant": 102099,
+    "stage": 13,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16730",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021081301,
+      1021081302,
+      1021081303,
+      1021081304,
+      1021081305,
+      1021081306,
+      1021081307,
+      1021081308,
+      1021081309,
+      1021081310,
+      1021081311,
+      1021081312,
+      1021081313,
+      1021081314,
+      1021081315,
+      1021081316,
+      1021081317,
+      1021081318,
+      1021081319,
+      1021081320,
+      1021081321,
+      1021081322
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 54,
+    "giant": 102099,
+    "stage": 14,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16731",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021081401,
+      1021081402,
+      1021081403,
+      1021081404,
+      1021081405,
+      1021081406,
+      1021081407,
+      1021081408,
+      1021081409,
+      1021081410,
+      1021081411,
+      1021081412,
+      1021081413,
+      1021081414,
+      1021081415,
+      1021081416,
+      1021081417,
+      1021081418,
+      1021081419,
+      1021081420,
+      1021081421
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 55,
+    "giant": 102099,
+    "stage": 15,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16732",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021081501,
+      1021081502,
+      1021081503,
+      1021081504,
+      1021081505,
+      1021081506,
+      1021081507,
+      1021081508,
+      1021081509,
+      1021081510,
+      1021081511,
+      1021081512,
+      1021081513,
+      1021081514,
+      1021081515,
+      1021081516,
+      1021081517,
+      1021081518,
+      1021081519,
+      1021081520,
+      1021081521,
+      1021081522
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 56,
+    "giant": 102099,
+    "stage": 16,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16733",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021081601,
+      1021081602,
+      1021081603,
+      1021081604,
+      1021081605,
+      1021081606,
+      1021081607,
+      1021081608,
+      1021081609,
+      1021081610,
+      1021081611,
+      1021081612,
+      1021081613,
+      1021081614,
+      1021081615,
+      1021081616,
+      1021081617,
+      1021081618,
+      1021081619,
+      1021081620
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 57,
+    "giant": 102099,
+    "stage": 17,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16734",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021081701,
+      1021081702,
+      1021081703,
+      1021081704,
+      1021081705,
+      1021081706,
+      1021081707,
+      1021081708,
+      1021081709,
+      1021081710,
+      1021081711,
+      1021081712,
+      1021081713,
+      1021081714,
+      1021081715,
+      1021081716,
+      1021081717,
+      1021081718,
+      1021081719,
+      1021081720
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 58,
+    "giant": 102099,
+    "stage": 18,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16735",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021081801,
+      1021081802,
+      1021081803,
+      1021081804,
+      1021081805,
+      1021081806,
+      1021081807,
+      1021081808,
+      1021081809,
+      1021081810,
+      1021081811,
+      1021081812,
+      1021081813,
+      1021081814,
+      1021081815,
+      1021081816,
+      1021081817,
+      1021081818,
+      1021081819,
+      1021081820
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 59,
+    "giant": 102099,
+    "stage": 19,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16736",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021081901,
+      1021081902,
+      1021081903,
+      1021081904,
+      1021081905,
+      1021081906,
+      1021081907,
+      1021081908,
+      1021081909,
+      1021081910,
+      1021081911,
+      1021081912,
+      1021081913,
+      1021081914,
+      1021081915,
+      1021081916,
+      1021081917,
+      1021081918,
+      1021081919,
+      1021081920
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 60,
+    "giant": 102099,
+    "stage": 20,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16737",
+    "unlock_effect": 0,
+    "red_skill_lv": 5,
+    "node_list": [
+      1021082001,
+      1021082002,
+      1021082003,
+      1021082004,
+      1021082005,
+      1021082006,
+      1021082007,
+      1021082008,
+      1021082009,
+      1021082010,
+      1021082011,
+      1021082012,
+      1021082013,
+      1021082014,
+      1021082015,
+      1021082016,
+      1021082017,
+      1021082018,
+      1021082019,
+      1021082020
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 61,
+    "giant": 102102,
+    "stage": 1,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16738",
+    "unlock_effect": 1021021,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021180101,
+      1021180102,
+      1021180103,
+      1021180104,
+      1021180105,
+      1021180106,
+      1021180107
+    ],
+    "node_desc": "16674",
+    "tag": "",
+    "height": 1100,
+    "stage_icon": "giant/qualityUp/stage_icon1",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 62,
+    "giant": 102102,
+    "stage": 2,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16739",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021180201,
+      1021180202,
+      1021180203,
+      1021180204,
+      1021180205,
+      1021180206,
+      1021180207
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon2",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 63,
+    "giant": 102102,
+    "stage": 3,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16740",
+    "unlock_effect": 1021022,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021180301,
+      1021180302,
+      1021180303,
+      1021180304,
+      1021180305,
+      1021180306,
+      1021180307,
+      1021180308
+    ],
+    "node_desc": "16678",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon3",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 64,
+    "giant": 102102,
+    "stage": 4,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16741",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021180401,
+      1021180402,
+      1021180403,
+      1021180404,
+      1021180405,
+      1021180406,
+      1021180407,
+      1021180408,
+      1021180409,
+      1021180410
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon4",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 65,
+    "giant": 102102,
+    "stage": 5,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16742",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021180501,
+      1021180502,
+      1021180503,
+      1021180504,
+      1021180505,
+      1021180506,
+      1021180507,
+      1021180508,
+      1021180509,
+      1021180510
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon5",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 66,
+    "giant": 102102,
+    "stage": 6,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16743",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021180601,
+      1021180602,
+      1021180603,
+      1021180604,
+      1021180605,
+      1021180606,
+      1021180607,
+      1021180608,
+      1021180609,
+      1021180610,
+      1021180611,
+      1021180612,
+      1021180613,
+      1021180614,
+      1021180615
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon6",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 67,
+    "giant": 102102,
+    "stage": 7,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16744",
+    "unlock_effect": 1021023,
+    "red_skill_lv": 1,
+    "node_list": [
+      1021180701,
+      1021180702,
+      1021180703,
+      1021180704,
+      1021180705,
+      1021180706,
+      1021180707,
+      1021180708,
+      1021180709,
+      1021180710,
+      1021180711,
+      1021180712,
+      1021180713,
+      1021180714,
+      1021180715,
+      1021180716,
+      1021180717
+    ],
+    "node_desc": "16683",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon7",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 68,
+    "giant": 102102,
+    "stage": 8,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16745",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021180801,
+      1021180802,
+      1021180803,
+      1021180804,
+      1021180805,
+      1021180806,
+      1021180807,
+      1021180808,
+      1021180809,
+      1021180810,
+      1021180811,
+      1021180812,
+      1021180813,
+      1021180814,
+      1021180815,
+      1021180816,
+      1021180817,
+      1021180818
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon8",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 69,
+    "giant": 102102,
+    "stage": 9,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16746",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021180901,
+      1021180902,
+      1021180903,
+      1021180904,
+      1021180905,
+      1021180906,
+      1021180907,
+      1021180908,
+      1021180909,
+      1021180910,
+      1021180911,
+      1021180912,
+      1021180913,
+      1021180914,
+      1021180915,
+      1021180916,
+      1021180917,
+      1021180918,
+      1021180919
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon9",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 70,
+    "giant": 102102,
+    "stage": 10,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16747",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021181001,
+      1021181002,
+      1021181003,
+      1021181004,
+      1021181005,
+      1021181006,
+      1021181007,
+      1021181008,
+      1021181009,
+      1021181010,
+      1021181011,
+      1021181012,
+      1021181013,
+      1021181014,
+      1021181015,
+      1021181016,
+      1021181017,
+      1021181018,
+      1021181019,
+      1021181020,
+      1021181021
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon10",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 71,
+    "giant": 102102,
+    "stage": 11,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16728",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021181101,
+      1021181102,
+      1021181103,
+      1021181104,
+      1021181105,
+      1021181106,
+      1021181107,
+      1021181108,
+      1021181109,
+      1021181110,
+      1021181111,
+      1021181112,
+      1021181113,
+      1021181114,
+      1021181115,
+      1021181116,
+      1021181117,
+      1021181118,
+      1021181119,
+      1021181120,
+      1021181121,
+      1021181122
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 72,
+    "giant": 102102,
+    "stage": 12,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16729",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021181201,
+      1021181202,
+      1021181203,
+      1021181204,
+      1021181205,
+      1021181206,
+      1021181207,
+      1021181208,
+      1021181209,
+      1021181210,
+      1021181211,
+      1021181212,
+      1021181213,
+      1021181214,
+      1021181215,
+      1021181216,
+      1021181217,
+      1021181218,
+      1021181219,
+      1021181220,
+      1021181221
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 73,
+    "giant": 102102,
+    "stage": 13,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16730",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021181301,
+      1021181302,
+      1021181303,
+      1021181304,
+      1021181305,
+      1021181306,
+      1021181307,
+      1021181308,
+      1021181309,
+      1021181310,
+      1021181311,
+      1021181312,
+      1021181313,
+      1021181314,
+      1021181315,
+      1021181316,
+      1021181317,
+      1021181318,
+      1021181319,
+      1021181320,
+      1021181321,
+      1021181322
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 74,
+    "giant": 102102,
+    "stage": 14,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16731",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021181401,
+      1021181402,
+      1021181403,
+      1021181404,
+      1021181405,
+      1021181406,
+      1021181407,
+      1021181408,
+      1021181409,
+      1021181410,
+      1021181411,
+      1021181412,
+      1021181413,
+      1021181414,
+      1021181415,
+      1021181416,
+      1021181417,
+      1021181418,
+      1021181419,
+      1021181420,
+      1021181421
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 75,
+    "giant": 102102,
+    "stage": 15,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16732",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021181501,
+      1021181502,
+      1021181503,
+      1021181504,
+      1021181505,
+      1021181506,
+      1021181507,
+      1021181508,
+      1021181509,
+      1021181510,
+      1021181511,
+      1021181512,
+      1021181513,
+      1021181514,
+      1021181515,
+      1021181516,
+      1021181517,
+      1021181518,
+      1021181519,
+      1021181520,
+      1021181521,
+      1021181522
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 76,
+    "giant": 102102,
+    "stage": 16,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16733",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021181601,
+      1021181602,
+      1021181603,
+      1021181604,
+      1021181605,
+      1021181606,
+      1021181607,
+      1021181608,
+      1021181609,
+      1021181610,
+      1021181611,
+      1021181612,
+      1021181613,
+      1021181614,
+      1021181615,
+      1021181616,
+      1021181617,
+      1021181618,
+      1021181619,
+      1021181620
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 77,
+    "giant": 102102,
+    "stage": 17,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16734",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021181701,
+      1021181702,
+      1021181703,
+      1021181704,
+      1021181705,
+      1021181706,
+      1021181707,
+      1021181708,
+      1021181709,
+      1021181710,
+      1021181711,
+      1021181712,
+      1021181713,
+      1021181714,
+      1021181715,
+      1021181716,
+      1021181717,
+      1021181718,
+      1021181719,
+      1021181720
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 78,
+    "giant": 102102,
+    "stage": 18,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16735",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021181801,
+      1021181802,
+      1021181803,
+      1021181804,
+      1021181805,
+      1021181806,
+      1021181807,
+      1021181808,
+      1021181809,
+      1021181810,
+      1021181811,
+      1021181812,
+      1021181813,
+      1021181814,
+      1021181815,
+      1021181816,
+      1021181817,
+      1021181818,
+      1021181819,
+      1021181820
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 79,
+    "giant": 102102,
+    "stage": 19,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16736",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021181901,
+      1021181902,
+      1021181903,
+      1021181904,
+      1021181905,
+      1021181906,
+      1021181907,
+      1021181908,
+      1021181909,
+      1021181910,
+      1021181911,
+      1021181912,
+      1021181913,
+      1021181914,
+      1021181915,
+      1021181916,
+      1021181917,
+      1021181918,
+      1021181919,
+      1021181920
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 80,
+    "giant": 102102,
+    "stage": 20,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16737",
+    "unlock_effect": 0,
+    "red_skill_lv": 5,
+    "node_list": [
+      1021182001,
+      1021182002,
+      1021182003,
+      1021182004,
+      1021182005,
+      1021182006,
+      1021182007,
+      1021182008,
+      1021182009,
+      1021182010,
+      1021182011,
+      1021182012,
+      1021182013,
+      1021182014,
+      1021182015,
+      1021182016,
+      1021182017,
+      1021182018,
+      1021182019,
+      1021182020
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 81,
+    "giant": 102104,
+    "stage": 1,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16748",
+    "unlock_effect": 1021041,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021190101,
+      1021190102,
+      1021190103,
+      1021190104,
+      1021190105,
+      1021190106,
+      1021190107
+    ],
+    "node_desc": "16674",
+    "tag": "",
+    "height": 1100,
+    "stage_icon": "giant/qualityUp/stage_icon1",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 82,
+    "giant": 102104,
+    "stage": 2,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16749",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021190201,
+      1021190202,
+      1021190203,
+      1021190204,
+      1021190205,
+      1021190206,
+      1021190207
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon2",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 83,
+    "giant": 102104,
+    "stage": 3,
+    "show_type": 0,
+    "show_con": [
+      9999,
+      []
+    ],
+    "show_name": "16750",
+    "unlock_effect": 1021042,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021190301,
+      1021190302,
+      1021190303,
+      1021190304,
+      1021190305,
+      1021190306,
+      1021190307,
+      1021190308
+    ],
+    "node_desc": "16678",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon3",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 84,
+    "giant": 102104,
+    "stage": 4,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16751",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021190401,
+      1021190402,
+      1021190403,
+      1021190404,
+      1021190405,
+      1021190406,
+      1021190407,
+      1021190408,
+      1021190409,
+      1021190410
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon4",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 85,
+    "giant": 102104,
+    "stage": 5,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16752",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021190501,
+      1021190502,
+      1021190503,
+      1021190504,
+      1021190505,
+      1021190506,
+      1021190507,
+      1021190508,
+      1021190509,
+      1021190510
+    ],
+    "node_desc": "16676",
+    "tag": "",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon5",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 86,
+    "giant": 102104,
+    "stage": 6,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16753",
+    "unlock_effect": 0,
+    "red_skill_lv": 0,
+    "node_list": [
+      1021190601,
+      1021190602,
+      1021190603,
+      1021190604,
+      1021190605,
+      1021190606,
+      1021190607,
+      1021190608,
+      1021190609,
+      1021190610,
+      1021190611,
+      1021190612,
+      1021190613,
+      1021190614,
+      1021190615
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon6",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 87,
+    "giant": 102104,
+    "stage": 7,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16754",
+    "unlock_effect": 1021043,
+    "red_skill_lv": 1,
+    "node_list": [
+      1021190701,
+      1021190702,
+      1021190703,
+      1021190704,
+      1021190705,
+      1021190706,
+      1021190707,
+      1021190708,
+      1021190709,
+      1021190710,
+      1021190711,
+      1021190712,
+      1021190713,
+      1021190714,
+      1021190715,
+      1021190716,
+      1021190717
+    ],
+    "node_desc": "16683",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon7",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 88,
+    "giant": 102104,
+    "stage": 8,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16755",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021190801,
+      1021190802,
+      1021190803,
+      1021190804,
+      1021190805,
+      1021190806,
+      1021190807,
+      1021190808,
+      1021190809,
+      1021190810,
+      1021190811,
+      1021190812,
+      1021190813,
+      1021190814,
+      1021190815,
+      1021190816,
+      1021190817,
+      1021190818
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon8",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 89,
+    "giant": 102104,
+    "stage": 9,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16756",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021190901,
+      1021190902,
+      1021190903,
+      1021190904,
+      1021190905,
+      1021190906,
+      1021190907,
+      1021190908,
+      1021190909,
+      1021190910,
+      1021190911,
+      1021190912,
+      1021190913,
+      1021190914,
+      1021190915,
+      1021190916,
+      1021190917,
+      1021190918,
+      1021190919
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon9",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 90,
+    "giant": 102104,
+    "stage": 10,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16757",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021191001,
+      1021191002,
+      1021191003,
+      1021191004,
+      1021191005,
+      1021191006,
+      1021191007,
+      1021191008,
+      1021191009,
+      1021191010,
+      1021191011,
+      1021191012,
+      1021191013,
+      1021191014,
+      1021191015,
+      1021191016,
+      1021191017,
+      1021191018,
+      1021191019,
+      1021191020,
+      1021191021
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon10",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 91,
+    "giant": 102104,
+    "stage": 11,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16728",
+    "unlock_effect": 0,
+    "red_skill_lv": 2,
+    "node_list": [
+      1021191101,
+      1021191102,
+      1021191103,
+      1021191104,
+      1021191105,
+      1021191106,
+      1021191107,
+      1021191108,
+      1021191109,
+      1021191110,
+      1021191111,
+      1021191112,
+      1021191113,
+      1021191114,
+      1021191115,
+      1021191116,
+      1021191117,
+      1021191118,
+      1021191119,
+      1021191120,
+      1021191121,
+      1021191122
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 92,
+    "giant": 102104,
+    "stage": 12,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16729",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021191201,
+      1021191202,
+      1021191203,
+      1021191204,
+      1021191205,
+      1021191206,
+      1021191207,
+      1021191208,
+      1021191209,
+      1021191210,
+      1021191211,
+      1021191212,
+      1021191213,
+      1021191214,
+      1021191215,
+      1021191216,
+      1021191217,
+      1021191218,
+      1021191219,
+      1021191220,
+      1021191221
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 93,
+    "giant": 102104,
+    "stage": 13,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16730",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021191301,
+      1021191302,
+      1021191303,
+      1021191304,
+      1021191305,
+      1021191306,
+      1021191307,
+      1021191308,
+      1021191309,
+      1021191310,
+      1021191311,
+      1021191312,
+      1021191313,
+      1021191314,
+      1021191315,
+      1021191316,
+      1021191317,
+      1021191318,
+      1021191319,
+      1021191320,
+      1021191321,
+      1021191322
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 94,
+    "giant": 102104,
+    "stage": 14,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16731",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021191401,
+      1021191402,
+      1021191403,
+      1021191404,
+      1021191405,
+      1021191406,
+      1021191407,
+      1021191408,
+      1021191409,
+      1021191410,
+      1021191411,
+      1021191412,
+      1021191413,
+      1021191414,
+      1021191415,
+      1021191416,
+      1021191417,
+      1021191418,
+      1021191419,
+      1021191420,
+      1021191421
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 95,
+    "giant": 102104,
+    "stage": 15,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16732",
+    "unlock_effect": 0,
+    "red_skill_lv": 3,
+    "node_list": [
+      1021191501,
+      1021191502,
+      1021191503,
+      1021191504,
+      1021191505,
+      1021191506,
+      1021191507,
+      1021191508,
+      1021191509,
+      1021191510,
+      1021191511,
+      1021191512,
+      1021191513,
+      1021191514,
+      1021191515,
+      1021191516,
+      1021191517,
+      1021191518,
+      1021191519,
+      1021191520,
+      1021191521,
+      1021191522
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 96,
+    "giant": 102104,
+    "stage": 16,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16733",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021191601,
+      1021191602,
+      1021191603,
+      1021191604,
+      1021191605,
+      1021191606,
+      1021191607,
+      1021191608,
+      1021191609,
+      1021191610,
+      1021191611,
+      1021191612,
+      1021191613,
+      1021191614,
+      1021191615,
+      1021191616,
+      1021191617,
+      1021191618,
+      1021191619,
+      1021191620
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 97,
+    "giant": 102104,
+    "stage": 17,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16734",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021191701,
+      1021191702,
+      1021191703,
+      1021191704,
+      1021191705,
+      1021191706,
+      1021191707,
+      1021191708,
+      1021191709,
+      1021191710,
+      1021191711,
+      1021191712,
+      1021191713,
+      1021191714,
+      1021191715,
+      1021191716,
+      1021191717,
+      1021191718,
+      1021191719,
+      1021191720
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 98,
+    "giant": 102104,
+    "stage": 18,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16735",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021191801,
+      1021191802,
+      1021191803,
+      1021191804,
+      1021191805,
+      1021191806,
+      1021191807,
+      1021191808,
+      1021191809,
+      1021191810,
+      1021191811,
+      1021191812,
+      1021191813,
+      1021191814,
+      1021191815,
+      1021191816,
+      1021191817,
+      1021191818,
+      1021191819,
+      1021191820
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 99,
+    "giant": 102104,
+    "stage": 19,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16736",
+    "unlock_effect": 0,
+    "red_skill_lv": 4,
+    "node_list": [
+      1021191901,
+      1021191902,
+      1021191903,
+      1021191904,
+      1021191905,
+      1021191906,
+      1021191907,
+      1021191908,
+      1021191909,
+      1021191910,
+      1021191911,
+      1021191912,
+      1021191913,
+      1021191914,
+      1021191915,
+      1021191916,
+      1021191917,
+      1021191918,
+      1021191919,
+      1021191920
+    ],
+    "node_desc": "16676",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  },
+  {
+    "tid": 100,
+    "giant": 102104,
+    "stage": 20,
+    "show_type": 1,
+    "show_con": [
+      1,
+      [
+        60
+      ]
+    ],
+    "show_name": "16737",
+    "unlock_effect": 0,
+    "red_skill_lv": 5,
+    "node_list": [
+      1021192001,
+      1021192002,
+      1021192003,
+      1021192004,
+      1021192005,
+      1021192006,
+      1021192007,
+      1021192008,
+      1021192009,
+      1021192010,
+      1021192011,
+      1021192012,
+      1021192013,
+      1021192014,
+      1021192015,
+      1021192016,
+      1021192017,
+      1021192018,
+      1021192019,
+      1021192020
+    ],
+    "node_desc": "16685",
+    "tag": "giant/qualityUp/tag",
+    "height": 1200,
+    "stage_icon": "giant/qualityUp/stage_icon11",
+    "icon": "giant/qualityUp/line1",
+    "icon_pos": [
+      113,
+      8
+    ]
+  }
+]

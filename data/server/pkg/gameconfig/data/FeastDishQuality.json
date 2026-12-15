@@ -1,0 +1,26 @@
+[
+  {
+    "tid": 3,
+    "score": 60,
+    "exp": 1000,
+    "tip_skel": "feast/skel/quality_blue"
+  },
+  {
+    "tid": 4,
+    "score": 400,
+    "exp": 3300,
+    "tip_skel": "feast/skel/quality_purple"
+  },
+  {
+    "tid": 5,
+    "score": 1400,
+    "exp": 13000,
+    "tip_skel": "feast/skel/quality_orange"
+  },
+  {
+    "tid": 6,
+    "score": 0,
+    "exp": 0,
+    "tip_skel": "feast/skel/quality_red"
+  }
+]

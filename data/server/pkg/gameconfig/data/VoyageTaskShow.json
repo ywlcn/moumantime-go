@@ -1,0 +1,52 @@
+[
+  {
+    "tid": 1,
+    "show_name": "38171",
+    "giant": 10204601,
+    "icon_bg": "icons/voyage/bg3",
+    "dialog": "38172",
+    "dialog_pre": "38172",
+    "dialog_finish": "38173",
+    "boat_desc": "38174"
+  },
+  {
+    "tid": 2,
+    "show_name": "38175",
+    "giant": 10202901,
+    "icon_bg": "icons/voyage/bg3",
+    "dialog": "38176",
+    "dialog_pre": "38176",
+    "dialog_finish": "38177",
+    "boat_desc": "38178"
+  },
+  {
+    "tid": 3,
+    "show_name": "38179",
+    "giant": 10203401,
+    "icon_bg": "icons/voyage/bg3",
+    "dialog": "38180",
+    "dialog_pre": "38180",
+    "dialog_finish": "38181",
+    "boat_desc": "38182"
+  },
+  {
+    "tid": 4,
+    "show_name": "38183",
+    "giant": 10203901,
+    "icon_bg": "icons/voyage/bg3",
+    "dialog": "38184",
+    "dialog_pre": "38184",
+    "dialog_finish": "38185",
+    "boat_desc": "38186"
+  },
+  {
+    "tid": 99,
+    "show_name": "38187",
+    "giant": 0,
+    "icon_bg": "",
+    "dialog": "0",
+    "dialog_pre": "0",
+    "dialog_finish": "0",
+    "boat_desc": "0"
+  }
+]

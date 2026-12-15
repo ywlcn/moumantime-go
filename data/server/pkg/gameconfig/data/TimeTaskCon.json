@@ -1,0 +1,91 @@
+[
+  {
+    "tid": 101,
+    "task": 1,
+    "need_con": [
+      8,
+      [
+        3,
+        301
+      ]
+    ],
+    "reset_count": false,
+    "hide_value": false,
+    "titlefmt": "37161",
+    "info_desc": "37162"
+  },
+  {
+    "tid": 103,
+    "task": 1,
+    "need_con": [
+      29,
+      [
+        200,
+        100002
+      ]
+    ],
+    "reset_count": false,
+    "hide_value": false,
+    "titlefmt": "37163",
+    "info_desc": "0"
+  },
+  {
+    "tid": 104,
+    "task": 1,
+    "need_con": [
+      5,
+      [
+        103
+      ]
+    ],
+    "reset_count": false,
+    "hide_value": false,
+    "titlefmt": "37164",
+    "info_desc": "25538"
+  },
+  {
+    "tid": 110,
+    "task": 2,
+    "need_con": [
+      29,
+      [
+        1000,
+        100027
+      ]
+    ],
+    "reset_count": false,
+    "hide_value": false,
+    "titlefmt": "37165",
+    "info_desc": "37166"
+  },
+  {
+    "tid": 111,
+    "task": 2,
+    "need_con": [
+      29,
+      [
+        1000,
+        100028
+      ]
+    ],
+    "reset_count": false,
+    "hide_value": false,
+    "titlefmt": "37165",
+    "info_desc": "37166"
+  },
+  {
+    "tid": 112,
+    "task": 2,
+    "need_con": [
+      29,
+      [
+        300,
+        100026
+      ]
+    ],
+    "reset_count": false,
+    "hide_value": false,
+    "titlefmt": "37167",
+    "info_desc": "37168"
+  }
+]

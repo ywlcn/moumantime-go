@@ -1,0 +1,1410 @@
+[
+  {
+    "tid": 1001,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102029
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1002,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102030
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1003,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102031
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1004,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102033
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1005,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102035
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1006,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102036
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1007,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102044
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1008,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102073
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1009,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102074
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1010,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102075
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1011,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102076
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1012,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102077
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1013,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102037
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1014,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102078
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1015,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102079
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1016,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102080
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1017,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102081
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1018,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102082
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1019,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102083
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1020,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102084
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1021,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102087
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1022,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102085
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1023,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102086
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1024,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102092
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1025,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102089
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1026,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102093
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1027,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102094
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1028,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102095
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1029,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102096
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1030,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102097
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1031,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102100
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1032,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102101
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 1033,
+    "type": 38,
+    "need_con": [
+      38,
+      [
+        102103
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37886",
+    "settle_desc": [
+      "37887",
+      "37888",
+      "37889"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37890",
+    "msg_item_desc": "37891"
+  },
+  {
+    "tid": 2001,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1020882
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37892",
+    "settle_desc": [
+      "37893",
+      "37894",
+      "37895"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37896",
+    "msg_item_desc": "37897"
+  },
+  {
+    "tid": 2002,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1020883
+      ]
+    ],
+    "reward_count_min": 100,
+    "reward_count_max": 150,
+    "spine_scale": 0,
+    "card_dialog": "37898",
+    "settle_desc": [
+      "37899",
+      "37900",
+      "37901"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37902",
+    "msg_item_desc": "37903"
+  },
+  {
+    "tid": 2003,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1020952
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37904",
+    "settle_desc": [
+      "37893",
+      "37894",
+      "37895"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37896",
+    "msg_item_desc": "37897"
+  },
+  {
+    "tid": 2004,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1020953
+      ]
+    ],
+    "reward_count_min": 100,
+    "reward_count_max": 150,
+    "spine_scale": 0,
+    "card_dialog": "37898",
+    "settle_desc": [
+      "37899",
+      "37900",
+      "37901"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37902",
+    "msg_item_desc": "37903"
+  },
+  {
+    "tid": 2005,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1020962
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37904",
+    "settle_desc": [
+      "37893",
+      "37894",
+      "37895"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37896",
+    "msg_item_desc": "37897"
+  },
+  {
+    "tid": 2006,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1020963
+      ]
+    ],
+    "reward_count_min": 100,
+    "reward_count_max": 150,
+    "spine_scale": 0,
+    "card_dialog": "37898",
+    "settle_desc": [
+      "37899",
+      "37900",
+      "37901"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37902",
+    "msg_item_desc": "37903"
+  },
+  {
+    "tid": 2007,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1021022
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37904",
+    "settle_desc": [
+      "37893",
+      "37894",
+      "37895"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37896",
+    "msg_item_desc": "37897"
+  },
+  {
+    "tid": 2008,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1021023
+      ]
+    ],
+    "reward_count_min": 100,
+    "reward_count_max": 150,
+    "spine_scale": 0,
+    "card_dialog": "37898",
+    "settle_desc": [
+      "37899",
+      "37900",
+      "37901"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37902",
+    "msg_item_desc": "37903"
+  },
+  {
+    "tid": 2009,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1021042
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 0,
+    "card_dialog": "37904",
+    "settle_desc": [
+      "37893",
+      "37894",
+      "37895"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37896",
+    "msg_item_desc": "37897"
+  },
+  {
+    "tid": 2010,
+    "type": 362,
+    "need_con": [
+      362,
+      [
+        1021043
+      ]
+    ],
+    "reward_count_min": 100,
+    "reward_count_max": 150,
+    "spine_scale": 0,
+    "card_dialog": "37898",
+    "settle_desc": [
+      "37899",
+      "37900",
+      "37901"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37902",
+    "msg_item_desc": "37903"
+  },
+  {
+    "tid": 3001,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "reward_count_min": 100,
+    "reward_count_max": 140,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/chengse_diwang",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3002,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "reward_count_min": 120,
+    "reward_count_max": 160,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3003,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        7
+      ]
+    ],
+    "reward_count_min": 140,
+    "reward_count_max": 180,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/huoqi",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3004,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        8
+      ]
+    ],
+    "reward_count_min": 160,
+    "reward_count_max": 200,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hanghai",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3005,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        9
+      ]
+    ],
+    "reward_count_min": 180,
+    "reward_count_max": 220,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/zhengqi",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3006,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        10
+      ]
+    ],
+    "reward_count_min": 200,
+    "reward_count_max": 240,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/dianqi",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3007,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        11
+      ]
+    ],
+    "reward_count_min": 220,
+    "reward_count_max": 260,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/yuanzi",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3008,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        12
+      ]
+    ],
+    "reward_count_min": 240,
+    "reward_count_max": 280,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/xinxi",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 3009,
+    "type": 18,
+    "need_con": [
+      18,
+      [
+        13
+      ]
+    ],
+    "reward_count_min": 260,
+    "reward_count_max": 300,
+    "spine_scale": 0,
+    "card_dialog": "37905",
+    "settle_desc": [
+      "37906",
+      "37889",
+      "37907"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/zhineng",
+    "msg_item_title": "37908",
+    "msg_item_desc": "37909"
+  },
+  {
+    "tid": 4001,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        1
+      ]
+    ],
+    "reward_count_min": 50,
+    "reward_count_max": 80,
+    "spine_scale": 1500,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4002,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        2
+      ]
+    ],
+    "reward_count_min": 70,
+    "reward_count_max": 100,
+    "spine_scale": 1400,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4003,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        3
+      ]
+    ],
+    "reward_count_min": 90,
+    "reward_count_max": 120,
+    "spine_scale": 1500,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4004,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        4
+      ]
+    ],
+    "reward_count_min": 110,
+    "reward_count_max": 140,
+    "spine_scale": 1400,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4005,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        5
+      ]
+    ],
+    "reward_count_min": 130,
+    "reward_count_max": 160,
+    "spine_scale": 730,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4006,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        6
+      ]
+    ],
+    "reward_count_min": 150,
+    "reward_count_max": 180,
+    "spine_scale": 930,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4007,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        7
+      ]
+    ],
+    "reward_count_min": 170,
+    "reward_count_max": 200,
+    "spine_scale": 1000,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4008,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        8
+      ]
+    ],
+    "reward_count_min": 190,
+    "reward_count_max": 220,
+    "spine_scale": 820,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4009,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        9
+      ]
+    ],
+    "reward_count_min": 210,
+    "reward_count_max": 240,
+    "spine_scale": 1100,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4010,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        10
+      ]
+    ],
+    "reward_count_min": 230,
+    "reward_count_max": 260,
+    "spine_scale": 1230,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4011,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        11
+      ]
+    ],
+    "reward_count_min": 250,
+    "reward_count_max": 280,
+    "spine_scale": 1150,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  },
+  {
+    "tid": 4012,
+    "type": 336,
+    "need_con": [
+      336,
+      [
+        12
+      ]
+    ],
+    "reward_count_min": 270,
+    "reward_count_max": 300,
+    "spine_scale": 1300,
+    "card_dialog": "37910",
+    "settle_desc": [
+      "37911",
+      "37912",
+      "37913"
+    ],
+    "msg_item_bg": "icons/union_congratulate_msg_card_bg/hongse_qiguan_shengshi",
+    "msg_item_title": "37914",
+    "msg_item_desc": "37915"
+  }
+]

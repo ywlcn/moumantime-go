@@ -1,0 +1,322 @@
+[
+  {
+    "tid": 1,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/pinfang1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 2,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/pinfang2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 3,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/pinfang3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 4,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/maitian1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 5,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/maitian2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 6,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/maitian3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 7,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/buyuchang1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 8,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/buyuchang2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 9,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/buyuchang3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 10,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/zhisuocaochang1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 11,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/zhisuocaochang2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 12,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/zhisuocaochang3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 13,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/zonglvlin1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 14,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/zonglvlin2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 15,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/zonglvlin3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 16,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/shifang1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 17,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/shifang2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 18,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/shifang3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 19,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/niku1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 20,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/niku2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 21,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/niku3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 22,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/machang1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 23,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/machang2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 24,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/machang3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 25,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/zhanchebingying1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 26,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/zhanchebingying2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 27,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/zhanchebingying3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 28,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/daobingying1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 29,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/daobingying2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 30,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/daobingying3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 31,
+    "min_lv": 1,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/gongbingying1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 32,
+    "min_lv": 5,
+    "max_lv": 9,
+    "banner": "build/banner/egypt/gongbingying2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 33,
+    "min_lv": 10,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/gongbingying3",
+    "age": 0,
+    "show_lv": 10
+  },
+  {
+    "tid": 34,
+    "min_lv": 1,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/jushijiagongchang3",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 35,
+    "min_lv": 1,
+    "max_lv": 250,
+    "banner": "build/banner/egypt/shenmiao",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 36,
+    "min_lv": 0,
+    "max_lv": 1,
+    "banner": "build/banner/egypt/gongbingying1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 37,
+    "min_lv": 2,
+    "max_lv": 2,
+    "banner": "build/banner/egypt/gongbingying2",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 38,
+    "min_lv": 3,
+    "max_lv": 3,
+    "banner": "build/banner/egypt/gongbingying3",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 39,
+    "min_lv": 4,
+    "max_lv": 4,
+    "banner": "build/banner/egypt/zhanchebingying1",
+    "age": 0,
+    "show_lv": 0
+  },
+  {
+    "tid": 40,
+    "min_lv": 5,
+    "max_lv": 5,
+    "banner": "build/banner/egypt/zhanchebingying2",
+    "age": 0,
+    "show_lv": 0
+  }
+]

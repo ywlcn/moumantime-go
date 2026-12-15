@@ -1,0 +1,3350 @@
+[
+  {
+    "tid": 1,
+    "deduce_lv": 0,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 6,
+    "cost": 5,
+    "showNum": 4
+  },
+  {
+    "tid": 2,
+    "deduce_lv": 1,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 6,
+    "cost": 5,
+    "showNum": 4
+  },
+  {
+    "tid": 3,
+    "deduce_lv": 2,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 6,
+    "cost": 5,
+    "showNum": 4
+  },
+  {
+    "tid": 4,
+    "deduce_lv": 3,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 6,
+    "cost": 5,
+    "showNum": 4
+  },
+  {
+    "tid": 5,
+    "deduce_lv": 4,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 6,
+    "cost": 5,
+    "showNum": 4
+  },
+  {
+    "tid": 6,
+    "deduce_lv": 5,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 7,
+    "cost": 5,
+    "showNum": 4
+  },
+  {
+    "tid": 7,
+    "deduce_lv": 6,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 7,
+    "cost": 8,
+    "showNum": 4
+  },
+  {
+    "tid": 8,
+    "deduce_lv": 7,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 7,
+    "cost": 8,
+    "showNum": 4
+  },
+  {
+    "tid": 9,
+    "deduce_lv": 8,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 7,
+    "cost": 8,
+    "showNum": 4
+  },
+  {
+    "tid": 10,
+    "deduce_lv": 9,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 7,
+    "cost": 8,
+    "showNum": 4
+  },
+  {
+    "tid": 11,
+    "deduce_lv": 10,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 8,
+    "cost": 8,
+    "showNum": 3
+  },
+  {
+    "tid": 12,
+    "deduce_lv": 11,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 13,
+    "deduce_lv": 12,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 14,
+    "deduce_lv": 13,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 15,
+    "deduce_lv": 14,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 16,
+    "deduce_lv": 15,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 17,
+    "deduce_lv": 16,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 18,
+    "deduce_lv": 17,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 8,
+    "cost": 10,
+    "showNum": 3
+  },
+  {
+    "tid": 19,
+    "deduce_lv": 18,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 20,
+    "deduce_lv": 19,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 21,
+    "deduce_lv": 20,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 22,
+    "deduce_lv": 21,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 23,
+    "deduce_lv": 22,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 24,
+    "deduce_lv": 23,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 25,
+    "deduce_lv": 24,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 26,
+    "deduce_lv": 25,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 27,
+    "deduce_lv": 26,
+    "quality": 5,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 28,
+    "deduce_lv": 27,
+    "quality": 5,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 9,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 29,
+    "deduce_lv": 28,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 10,
+    "cost": 10,
+    "showNum": 4
+  },
+  {
+    "tid": 30,
+    "deduce_lv": 29,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 31,
+    "deduce_lv": 30,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 32,
+    "deduce_lv": 31,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 33,
+    "deduce_lv": 32,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 34,
+    "deduce_lv": 33,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 35,
+    "deduce_lv": 34,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 36,
+    "deduce_lv": 35,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 37,
+    "deduce_lv": 36,
+    "quality": 5,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 38,
+    "deduce_lv": 37,
+    "quality": 5,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 10,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 39,
+    "deduce_lv": 38,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 40,
+    "deduce_lv": 39,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 41,
+    "deduce_lv": 40,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 42,
+    "deduce_lv": 41,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 43,
+    "deduce_lv": 42,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 44,
+    "deduce_lv": 43,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 45,
+    "deduce_lv": 44,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 46,
+    "deduce_lv": 45,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 47,
+    "deduce_lv": 46,
+    "quality": 5,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 48,
+    "deduce_lv": 47,
+    "quality": 5,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 49,
+    "deduce_lv": 48,
+    "quality": 5,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 50,
+    "deduce_lv": 49,
+    "quality": 5,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 11,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 51,
+    "deduce_lv": 50,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 12,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 52,
+    "deduce_lv": 51,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 53,
+    "deduce_lv": 52,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 54,
+    "deduce_lv": 53,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 55,
+    "deduce_lv": 54,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 56,
+    "deduce_lv": 55,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 57,
+    "deduce_lv": 56,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 58,
+    "deduce_lv": 57,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 59,
+    "deduce_lv": 58,
+    "quality": 5,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 60,
+    "deduce_lv": 59,
+    "quality": 5,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 61,
+    "deduce_lv": 60,
+    "quality": 5,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 62,
+    "deduce_lv": 61,
+    "quality": 5,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 12,
+    "cost": 15,
+    "showNum": 3
+  },
+  {
+    "tid": 63,
+    "deduce_lv": 62,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 64,
+    "deduce_lv": 63,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 65,
+    "deduce_lv": 64,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 66,
+    "deduce_lv": 65,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 67,
+    "deduce_lv": 66,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 68,
+    "deduce_lv": 67,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 69,
+    "deduce_lv": 68,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 70,
+    "deduce_lv": 69,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 71,
+    "deduce_lv": 70,
+    "quality": 5,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 72,
+    "deduce_lv": 71,
+    "quality": 5,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 73,
+    "deduce_lv": 72,
+    "quality": 5,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 74,
+    "deduce_lv": 73,
+    "quality": 5,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 75,
+    "deduce_lv": 74,
+    "quality": 5,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 76,
+    "deduce_lv": 75,
+    "quality": 5,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 77,
+    "deduce_lv": 76,
+    "quality": 5,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 13,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 78,
+    "deduce_lv": 77,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 14,
+    "cost": 15,
+    "showNum": 4
+  },
+  {
+    "tid": 79,
+    "deduce_lv": 78,
+    "quality": 5,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 80,
+    "deduce_lv": 79,
+    "quality": 5,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 81,
+    "deduce_lv": 80,
+    "quality": 5,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 82,
+    "deduce_lv": 81,
+    "quality": 5,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 83,
+    "deduce_lv": 82,
+    "quality": 5,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 84,
+    "deduce_lv": 83,
+    "quality": 5,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 85,
+    "deduce_lv": 84,
+    "quality": 5,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 86,
+    "deduce_lv": 85,
+    "quality": 5,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 87,
+    "deduce_lv": 86,
+    "quality": 5,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 88,
+    "deduce_lv": 87,
+    "quality": 5,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 89,
+    "deduce_lv": 88,
+    "quality": 5,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 90,
+    "deduce_lv": 89,
+    "quality": 5,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 91,
+    "deduce_lv": 90,
+    "quality": 5,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 92,
+    "deduce_lv": 91,
+    "quality": 5,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 14,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 93,
+    "deduce_lv": 92,
+    "quality": 5,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 15,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 94,
+    "deduce_lv": 0,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 95,
+    "deduce_lv": 1,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 96,
+    "deduce_lv": 2,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 97,
+    "deduce_lv": 3,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 98,
+    "deduce_lv": 4,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 99,
+    "deduce_lv": 5,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 7,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 100,
+    "deduce_lv": 6,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 101,
+    "deduce_lv": 7,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 102,
+    "deduce_lv": 8,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 103,
+    "deduce_lv": 9,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 104,
+    "deduce_lv": 10,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 8,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 105,
+    "deduce_lv": 11,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 106,
+    "deduce_lv": 12,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 107,
+    "deduce_lv": 13,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 108,
+    "deduce_lv": 14,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 109,
+    "deduce_lv": 15,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 110,
+    "deduce_lv": 16,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 111,
+    "deduce_lv": 17,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 112,
+    "deduce_lv": 18,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 9,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 113,
+    "deduce_lv": 19,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 114,
+    "deduce_lv": 20,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 115,
+    "deduce_lv": 21,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 116,
+    "deduce_lv": 22,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 117,
+    "deduce_lv": 23,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 118,
+    "deduce_lv": 24,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 119,
+    "deduce_lv": 25,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 120,
+    "deduce_lv": 26,
+    "quality": 4,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 121,
+    "deduce_lv": 27,
+    "quality": 4,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 122,
+    "deduce_lv": 28,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 10,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 123,
+    "deduce_lv": 29,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 124,
+    "deduce_lv": 30,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 125,
+    "deduce_lv": 31,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 126,
+    "deduce_lv": 32,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 127,
+    "deduce_lv": 33,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 128,
+    "deduce_lv": 34,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 129,
+    "deduce_lv": 35,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 130,
+    "deduce_lv": 36,
+    "quality": 4,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 131,
+    "deduce_lv": 37,
+    "quality": 4,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 132,
+    "deduce_lv": 38,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 11,
+    "cost": 50,
+    "showNum": 3
+  },
+  {
+    "tid": 133,
+    "deduce_lv": 39,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 134,
+    "deduce_lv": 40,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 135,
+    "deduce_lv": 41,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 136,
+    "deduce_lv": 42,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 137,
+    "deduce_lv": 43,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 138,
+    "deduce_lv": 44,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 139,
+    "deduce_lv": 45,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 140,
+    "deduce_lv": 46,
+    "quality": 4,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 141,
+    "deduce_lv": 47,
+    "quality": 4,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 142,
+    "deduce_lv": 48,
+    "quality": 4,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 143,
+    "deduce_lv": 49,
+    "quality": 4,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 144,
+    "deduce_lv": 50,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 12,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 145,
+    "deduce_lv": 51,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 146,
+    "deduce_lv": 52,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 147,
+    "deduce_lv": 53,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 148,
+    "deduce_lv": 54,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 149,
+    "deduce_lv": 55,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 150,
+    "deduce_lv": 56,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 151,
+    "deduce_lv": 57,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 152,
+    "deduce_lv": 58,
+    "quality": 4,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 153,
+    "deduce_lv": 59,
+    "quality": 4,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 154,
+    "deduce_lv": 60,
+    "quality": 4,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 155,
+    "deduce_lv": 61,
+    "quality": 4,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 156,
+    "deduce_lv": 62,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 13,
+    "cost": 110,
+    "showNum": 4
+  },
+  {
+    "tid": 157,
+    "deduce_lv": 63,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 158,
+    "deduce_lv": 64,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 159,
+    "deduce_lv": 65,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 160,
+    "deduce_lv": 66,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 161,
+    "deduce_lv": 67,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 162,
+    "deduce_lv": 68,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 163,
+    "deduce_lv": 69,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 164,
+    "deduce_lv": 70,
+    "quality": 4,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 165,
+    "deduce_lv": 71,
+    "quality": 4,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 166,
+    "deduce_lv": 72,
+    "quality": 4,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 167,
+    "deduce_lv": 73,
+    "quality": 4,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 168,
+    "deduce_lv": 74,
+    "quality": 4,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 169,
+    "deduce_lv": 75,
+    "quality": 4,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 170,
+    "deduce_lv": 76,
+    "quality": 4,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 171,
+    "deduce_lv": 77,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 14,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 172,
+    "deduce_lv": 78,
+    "quality": 4,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 173,
+    "deduce_lv": 79,
+    "quality": 4,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 174,
+    "deduce_lv": 80,
+    "quality": 4,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 175,
+    "deduce_lv": 81,
+    "quality": 4,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 176,
+    "deduce_lv": 82,
+    "quality": 4,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 177,
+    "deduce_lv": 83,
+    "quality": 4,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 178,
+    "deduce_lv": 84,
+    "quality": 4,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 179,
+    "deduce_lv": 85,
+    "quality": 4,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 180,
+    "deduce_lv": 86,
+    "quality": 4,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 181,
+    "deduce_lv": 87,
+    "quality": 4,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 182,
+    "deduce_lv": 88,
+    "quality": 4,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 183,
+    "deduce_lv": 89,
+    "quality": 4,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 184,
+    "deduce_lv": 90,
+    "quality": 4,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 185,
+    "deduce_lv": 91,
+    "quality": 4,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 186,
+    "deduce_lv": 92,
+    "quality": 4,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 15,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 187,
+    "deduce_lv": 0,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 188,
+    "deduce_lv": 1,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 189,
+    "deduce_lv": 2,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 190,
+    "deduce_lv": 3,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 191,
+    "deduce_lv": 4,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 192,
+    "deduce_lv": 5,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 7,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 193,
+    "deduce_lv": 6,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 194,
+    "deduce_lv": 7,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 195,
+    "deduce_lv": 8,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 196,
+    "deduce_lv": 9,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 197,
+    "deduce_lv": 10,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 8,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 198,
+    "deduce_lv": 11,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 199,
+    "deduce_lv": 12,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 200,
+    "deduce_lv": 13,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 201,
+    "deduce_lv": 14,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 202,
+    "deduce_lv": 15,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 203,
+    "deduce_lv": 16,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 204,
+    "deduce_lv": 17,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 205,
+    "deduce_lv": 18,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 9,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 206,
+    "deduce_lv": 19,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 207,
+    "deduce_lv": 20,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 208,
+    "deduce_lv": 21,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 209,
+    "deduce_lv": 22,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 210,
+    "deduce_lv": 23,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 211,
+    "deduce_lv": 24,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 212,
+    "deduce_lv": 25,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 213,
+    "deduce_lv": 26,
+    "quality": 3,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 214,
+    "deduce_lv": 27,
+    "quality": 3,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 215,
+    "deduce_lv": 28,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 10,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 216,
+    "deduce_lv": 29,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 217,
+    "deduce_lv": 30,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 218,
+    "deduce_lv": 31,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 219,
+    "deduce_lv": 32,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 220,
+    "deduce_lv": 33,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 221,
+    "deduce_lv": 34,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 222,
+    "deduce_lv": 35,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 223,
+    "deduce_lv": 36,
+    "quality": 3,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 224,
+    "deduce_lv": 37,
+    "quality": 3,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 225,
+    "deduce_lv": 38,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 11,
+    "cost": 50,
+    "showNum": 3
+  },
+  {
+    "tid": 226,
+    "deduce_lv": 39,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 227,
+    "deduce_lv": 40,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 228,
+    "deduce_lv": 41,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 229,
+    "deduce_lv": 42,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 230,
+    "deduce_lv": 43,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 231,
+    "deduce_lv": 44,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 232,
+    "deduce_lv": 45,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 233,
+    "deduce_lv": 46,
+    "quality": 3,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 234,
+    "deduce_lv": 47,
+    "quality": 3,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 235,
+    "deduce_lv": 48,
+    "quality": 3,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 236,
+    "deduce_lv": 49,
+    "quality": 3,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 237,
+    "deduce_lv": 50,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 12,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 238,
+    "deduce_lv": 51,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 239,
+    "deduce_lv": 52,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 240,
+    "deduce_lv": 53,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 241,
+    "deduce_lv": 54,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 242,
+    "deduce_lv": 55,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 243,
+    "deduce_lv": 56,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 244,
+    "deduce_lv": 57,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 245,
+    "deduce_lv": 58,
+    "quality": 3,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 246,
+    "deduce_lv": 59,
+    "quality": 3,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 247,
+    "deduce_lv": 60,
+    "quality": 3,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 248,
+    "deduce_lv": 61,
+    "quality": 3,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 249,
+    "deduce_lv": 62,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 13,
+    "cost": 110,
+    "showNum": 4
+  },
+  {
+    "tid": 250,
+    "deduce_lv": 63,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 251,
+    "deduce_lv": 64,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 252,
+    "deduce_lv": 65,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 253,
+    "deduce_lv": 66,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 254,
+    "deduce_lv": 67,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 255,
+    "deduce_lv": 68,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 256,
+    "deduce_lv": 69,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 257,
+    "deduce_lv": 70,
+    "quality": 3,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 258,
+    "deduce_lv": 71,
+    "quality": 3,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 259,
+    "deduce_lv": 72,
+    "quality": 3,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 260,
+    "deduce_lv": 73,
+    "quality": 3,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 261,
+    "deduce_lv": 74,
+    "quality": 3,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 262,
+    "deduce_lv": 75,
+    "quality": 3,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 263,
+    "deduce_lv": 76,
+    "quality": 3,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 264,
+    "deduce_lv": 77,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 14,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 265,
+    "deduce_lv": 78,
+    "quality": 3,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 266,
+    "deduce_lv": 79,
+    "quality": 3,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 267,
+    "deduce_lv": 80,
+    "quality": 3,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 268,
+    "deduce_lv": 81,
+    "quality": 3,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 269,
+    "deduce_lv": 82,
+    "quality": 3,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 270,
+    "deduce_lv": 83,
+    "quality": 3,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 271,
+    "deduce_lv": 84,
+    "quality": 3,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 272,
+    "deduce_lv": 85,
+    "quality": 3,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 273,
+    "deduce_lv": 86,
+    "quality": 3,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 274,
+    "deduce_lv": 87,
+    "quality": 3,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 275,
+    "deduce_lv": 88,
+    "quality": 3,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 276,
+    "deduce_lv": 89,
+    "quality": 3,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 277,
+    "deduce_lv": 90,
+    "quality": 3,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 278,
+    "deduce_lv": 91,
+    "quality": 3,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 279,
+    "deduce_lv": 92,
+    "quality": 3,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 15,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 280,
+    "deduce_lv": 0,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 281,
+    "deduce_lv": 1,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 282,
+    "deduce_lv": 2,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 283,
+    "deduce_lv": 3,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 284,
+    "deduce_lv": 4,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 6,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 285,
+    "deduce_lv": 5,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 7,
+    "cost": 6,
+    "showNum": 4
+  },
+  {
+    "tid": 286,
+    "deduce_lv": 6,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 287,
+    "deduce_lv": 7,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 288,
+    "deduce_lv": 8,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 289,
+    "deduce_lv": 9,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 7,
+    "cost": 12,
+    "showNum": 4
+  },
+  {
+    "tid": 290,
+    "deduce_lv": 10,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 8,
+    "cost": 12,
+    "showNum": 3
+  },
+  {
+    "tid": 291,
+    "deduce_lv": 11,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 292,
+    "deduce_lv": 12,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 293,
+    "deduce_lv": 13,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 294,
+    "deduce_lv": 14,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 295,
+    "deduce_lv": 15,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 296,
+    "deduce_lv": 16,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 297,
+    "deduce_lv": 17,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 8,
+    "cost": 20,
+    "showNum": 3
+  },
+  {
+    "tid": 298,
+    "deduce_lv": 18,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 9,
+    "cost": 20,
+    "showNum": 4
+  },
+  {
+    "tid": 299,
+    "deduce_lv": 19,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 300,
+    "deduce_lv": 20,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 301,
+    "deduce_lv": 21,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 302,
+    "deduce_lv": 22,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 303,
+    "deduce_lv": 23,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 304,
+    "deduce_lv": 24,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 305,
+    "deduce_lv": 25,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 306,
+    "deduce_lv": 26,
+    "quality": 2,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 307,
+    "deduce_lv": 27,
+    "quality": 2,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 9,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 308,
+    "deduce_lv": 28,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 10,
+    "cost": 30,
+    "showNum": 4
+  },
+  {
+    "tid": 309,
+    "deduce_lv": 29,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 310,
+    "deduce_lv": 30,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 311,
+    "deduce_lv": 31,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 312,
+    "deduce_lv": 32,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 313,
+    "deduce_lv": 33,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 314,
+    "deduce_lv": 34,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 315,
+    "deduce_lv": 35,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 316,
+    "deduce_lv": 36,
+    "quality": 2,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 317,
+    "deduce_lv": 37,
+    "quality": 2,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 10,
+    "cost": 50,
+    "showNum": 4
+  },
+  {
+    "tid": 318,
+    "deduce_lv": 38,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 11,
+    "cost": 50,
+    "showNum": 3
+  },
+  {
+    "tid": 319,
+    "deduce_lv": 39,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 320,
+    "deduce_lv": 40,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 321,
+    "deduce_lv": 41,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 322,
+    "deduce_lv": 42,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 323,
+    "deduce_lv": 43,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 324,
+    "deduce_lv": 44,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 325,
+    "deduce_lv": 45,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 326,
+    "deduce_lv": 46,
+    "quality": 2,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 327,
+    "deduce_lv": 47,
+    "quality": 2,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 328,
+    "deduce_lv": 48,
+    "quality": 2,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 329,
+    "deduce_lv": 49,
+    "quality": 2,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 11,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 330,
+    "deduce_lv": 50,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 12,
+    "cost": 80,
+    "showNum": 3
+  },
+  {
+    "tid": 331,
+    "deduce_lv": 51,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 332,
+    "deduce_lv": 52,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 333,
+    "deduce_lv": 53,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 334,
+    "deduce_lv": 54,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 335,
+    "deduce_lv": 55,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 336,
+    "deduce_lv": 56,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 337,
+    "deduce_lv": 57,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 338,
+    "deduce_lv": 58,
+    "quality": 2,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 339,
+    "deduce_lv": 59,
+    "quality": 2,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 340,
+    "deduce_lv": 60,
+    "quality": 2,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 341,
+    "deduce_lv": 61,
+    "quality": 2,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 12,
+    "cost": 110,
+    "showNum": 3
+  },
+  {
+    "tid": 342,
+    "deduce_lv": 62,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 13,
+    "cost": 110,
+    "showNum": 4
+  },
+  {
+    "tid": 343,
+    "deduce_lv": 63,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 344,
+    "deduce_lv": 64,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 345,
+    "deduce_lv": 65,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 346,
+    "deduce_lv": 66,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 347,
+    "deduce_lv": 67,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 348,
+    "deduce_lv": 68,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 349,
+    "deduce_lv": 69,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 350,
+    "deduce_lv": 70,
+    "quality": 2,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 351,
+    "deduce_lv": 71,
+    "quality": 2,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 352,
+    "deduce_lv": 72,
+    "quality": 2,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 353,
+    "deduce_lv": 73,
+    "quality": 2,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 354,
+    "deduce_lv": 74,
+    "quality": 2,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 355,
+    "deduce_lv": 75,
+    "quality": 2,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 356,
+    "deduce_lv": 76,
+    "quality": 2,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 13,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 357,
+    "deduce_lv": 77,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 14,
+    "cost": 140,
+    "showNum": 4
+  },
+  {
+    "tid": 358,
+    "deduce_lv": 78,
+    "quality": 2,
+    "deduce_sub_lv": 1,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 359,
+    "deduce_lv": 79,
+    "quality": 2,
+    "deduce_sub_lv": 2,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 360,
+    "deduce_lv": 80,
+    "quality": 2,
+    "deduce_sub_lv": 3,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 361,
+    "deduce_lv": 81,
+    "quality": 2,
+    "deduce_sub_lv": 4,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 362,
+    "deduce_lv": 82,
+    "quality": 2,
+    "deduce_sub_lv": 5,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 363,
+    "deduce_lv": 83,
+    "quality": 2,
+    "deduce_sub_lv": 6,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 364,
+    "deduce_lv": 84,
+    "quality": 2,
+    "deduce_sub_lv": 7,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 365,
+    "deduce_lv": 85,
+    "quality": 2,
+    "deduce_sub_lv": 8,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 366,
+    "deduce_lv": 86,
+    "quality": 2,
+    "deduce_sub_lv": 9,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 367,
+    "deduce_lv": 87,
+    "quality": 2,
+    "deduce_sub_lv": 10,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 368,
+    "deduce_lv": 88,
+    "quality": 2,
+    "deduce_sub_lv": 11,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 369,
+    "deduce_lv": 89,
+    "quality": 2,
+    "deduce_sub_lv": 12,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 370,
+    "deduce_lv": 90,
+    "quality": 2,
+    "deduce_sub_lv": 13,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 371,
+    "deduce_lv": 91,
+    "quality": 2,
+    "deduce_sub_lv": 14,
+    "ploy_lv": 14,
+    "cost": 180,
+    "showNum": 4
+  },
+  {
+    "tid": 372,
+    "deduce_lv": 92,
+    "quality": 2,
+    "deduce_sub_lv": 0,
+    "ploy_lv": 15,
+    "cost": 180,
+    "showNum": 4
+  }
+]

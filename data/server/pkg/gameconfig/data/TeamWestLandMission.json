@@ -1,0 +1,3002 @@
+[
+  {
+    "tid": 1,
+    "map": 1,
+    "show_name": "33335",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33336"
+  },
+  {
+    "tid": 2,
+    "map": 2,
+    "show_name": "33337",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33338"
+  },
+  {
+    "tid": 3,
+    "map": 3,
+    "show_name": "33339",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33340"
+  },
+  {
+    "tid": 4,
+    "map": 4,
+    "show_name": "33341",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33342"
+  },
+  {
+    "tid": 5,
+    "map": 5,
+    "show_name": "33343",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33344"
+  },
+  {
+    "tid": 6,
+    "map": 6,
+    "show_name": "33345",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33346"
+  },
+  {
+    "tid": 7,
+    "map": 7,
+    "show_name": "33347",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33348"
+  },
+  {
+    "tid": 8,
+    "map": 8,
+    "show_name": "33349",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33350"
+  },
+  {
+    "tid": 9,
+    "map": 9,
+    "show_name": "33351",
+    "flag_icon": "flag3",
+    "cell_bg": "icons/team_west_land/chapter_cell/3",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/3",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/3",
+    "new_map_desc": "33352"
+  },
+  {
+    "tid": 10,
+    "map": 1,
+    "show_name": "33353",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33354"
+  },
+  {
+    "tid": 11,
+    "map": 2,
+    "show_name": "33355",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33356"
+  },
+  {
+    "tid": 12,
+    "map": 3,
+    "show_name": "33357",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33358"
+  },
+  {
+    "tid": 13,
+    "map": 4,
+    "show_name": "33359",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33360"
+  },
+  {
+    "tid": 14,
+    "map": 5,
+    "show_name": "33361",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33362"
+  },
+  {
+    "tid": 15,
+    "map": 6,
+    "show_name": "33363",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33364"
+  },
+  {
+    "tid": 16,
+    "map": 7,
+    "show_name": "33365",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33366"
+  },
+  {
+    "tid": 17,
+    "map": 8,
+    "show_name": "33367",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33368"
+  },
+  {
+    "tid": 18,
+    "map": 9,
+    "show_name": "33369",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33370"
+  },
+  {
+    "tid": 19,
+    "map": 1,
+    "show_name": "33371",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33372"
+  },
+  {
+    "tid": 20,
+    "map": 2,
+    "show_name": "33373",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33374"
+  },
+  {
+    "tid": 21,
+    "map": 3,
+    "show_name": "33375",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33376"
+  },
+  {
+    "tid": 22,
+    "map": 4,
+    "show_name": "33377",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33378"
+  },
+  {
+    "tid": 23,
+    "map": 5,
+    "show_name": "33379",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33380"
+  },
+  {
+    "tid": 24,
+    "map": 6,
+    "show_name": "33381",
+    "flag_icon": "flag1",
+    "cell_bg": "icons/team_west_land/chapter_cell/1",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/1",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/1",
+    "new_map_desc": "33382"
+  },
+  {
+    "tid": 25,
+    "map": 7,
+    "show_name": "33383",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33384"
+  },
+  {
+    "tid": 26,
+    "map": 8,
+    "show_name": "33385",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33386"
+  },
+  {
+    "tid": 27,
+    "map": 9,
+    "show_name": "33387",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33388"
+  },
+  {
+    "tid": 28,
+    "map": 1,
+    "show_name": "33389",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33390"
+  },
+  {
+    "tid": 29,
+    "map": 2,
+    "show_name": "33391",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33392"
+  },
+  {
+    "tid": 30,
+    "map": 3,
+    "show_name": "33393",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33394"
+  },
+  {
+    "tid": 31,
+    "map": 4,
+    "show_name": "8943",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33395"
+  },
+  {
+    "tid": 32,
+    "map": 5,
+    "show_name": "33396",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33397"
+  },
+  {
+    "tid": 33,
+    "map": 6,
+    "show_name": "33398",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33399"
+  },
+  {
+    "tid": 34,
+    "map": 7,
+    "show_name": "33400",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33401"
+  },
+  {
+    "tid": 35,
+    "map": 8,
+    "show_name": "33402",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33403"
+  },
+  {
+    "tid": 36,
+    "map": 9,
+    "show_name": "33404",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33405"
+  },
+  {
+    "tid": 37,
+    "map": 1,
+    "show_name": "33406",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33407"
+  },
+  {
+    "tid": 38,
+    "map": 2,
+    "show_name": "33408",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33409"
+  },
+  {
+    "tid": 39,
+    "map": 3,
+    "show_name": "33410",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33411"
+  },
+  {
+    "tid": 40,
+    "map": 4,
+    "show_name": "33412",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33413"
+  },
+  {
+    "tid": 41,
+    "map": 5,
+    "show_name": "33414",
+    "flag_icon": "flag2",
+    "cell_bg": "icons/team_west_land/chapter_cell/2",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/2",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/2",
+    "new_map_desc": "33415"
+  },
+  {
+    "tid": 42,
+    "map": 6,
+    "show_name": "33416",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33417"
+  },
+  {
+    "tid": 43,
+    "map": 7,
+    "show_name": "33418",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33419"
+  },
+  {
+    "tid": 44,
+    "map": 8,
+    "show_name": "33420",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33421"
+  },
+  {
+    "tid": 45,
+    "map": 9,
+    "show_name": "33422",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33423"
+  },
+  {
+    "tid": 46,
+    "map": 1,
+    "show_name": "33424",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33425"
+  },
+  {
+    "tid": 47,
+    "map": 2,
+    "show_name": "33426",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33427"
+  },
+  {
+    "tid": 48,
+    "map": 3,
+    "show_name": "33428",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33429"
+  },
+  {
+    "tid": 49,
+    "map": 4,
+    "show_name": "33430",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33431"
+  },
+  {
+    "tid": 50,
+    "map": 5,
+    "show_name": "33432",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33433"
+  },
+  {
+    "tid": 51,
+    "map": 6,
+    "show_name": "33434",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33435"
+  },
+  {
+    "tid": 52,
+    "map": 7,
+    "show_name": "33436",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33437"
+  },
+  {
+    "tid": 53,
+    "map": 8,
+    "show_name": "33438",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33439"
+  },
+  {
+    "tid": 54,
+    "map": 9,
+    "show_name": "33440",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33441"
+  },
+  {
+    "tid": 55,
+    "map": 1,
+    "show_name": "33442",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33443"
+  },
+  {
+    "tid": 56,
+    "map": 2,
+    "show_name": "33444",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33445"
+  },
+  {
+    "tid": 57,
+    "map": 3,
+    "show_name": "33446",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33447"
+  },
+  {
+    "tid": 58,
+    "map": 4,
+    "show_name": "33448",
+    "flag_icon": "flag4",
+    "cell_bg": "icons/team_west_land/chapter_cell/4",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/4",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/4",
+    "new_map_desc": "33449"
+  },
+  {
+    "tid": 59,
+    "map": 5,
+    "show_name": "33450",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33451"
+  },
+  {
+    "tid": 60,
+    "map": 6,
+    "show_name": "33452",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33453"
+  },
+  {
+    "tid": 61,
+    "map": 7,
+    "show_name": "33454",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33455"
+  },
+  {
+    "tid": 62,
+    "map": 8,
+    "show_name": "33456",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33457"
+  },
+  {
+    "tid": 63,
+    "map": 9,
+    "show_name": "33458",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33459"
+  },
+  {
+    "tid": 64,
+    "map": 1,
+    "show_name": "33460",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33461"
+  },
+  {
+    "tid": 65,
+    "map": 2,
+    "show_name": "33462",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33463"
+  },
+  {
+    "tid": 66,
+    "map": 3,
+    "show_name": "33464",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33465"
+  },
+  {
+    "tid": 67,
+    "map": 4,
+    "show_name": "33466",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33467"
+  },
+  {
+    "tid": 68,
+    "map": 5,
+    "show_name": "33468",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33469"
+  },
+  {
+    "tid": 69,
+    "map": 6,
+    "show_name": "33470",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33471"
+  },
+  {
+    "tid": 70,
+    "map": 7,
+    "show_name": "33472",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33473"
+  },
+  {
+    "tid": 71,
+    "map": 8,
+    "show_name": "33474",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33475"
+  },
+  {
+    "tid": 72,
+    "map": 9,
+    "show_name": "33476",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33477"
+  },
+  {
+    "tid": 73,
+    "map": 1,
+    "show_name": "33478",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33479"
+  },
+  {
+    "tid": 74,
+    "map": 2,
+    "show_name": "33480",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33481"
+  },
+  {
+    "tid": 75,
+    "map": 3,
+    "show_name": "33482",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33483"
+  },
+  {
+    "tid": 76,
+    "map": 4,
+    "show_name": "33484",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33485"
+  },
+  {
+    "tid": 77,
+    "map": 5,
+    "show_name": "33486",
+    "flag_icon": "flag5",
+    "cell_bg": "icons/team_west_land/chapter_cell/5",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/5",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/5",
+    "new_map_desc": "33487"
+  },
+  {
+    "tid": 78,
+    "map": 6,
+    "show_name": "33488",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33489"
+  },
+  {
+    "tid": 79,
+    "map": 7,
+    "show_name": "33490",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33491"
+  },
+  {
+    "tid": 80,
+    "map": 8,
+    "show_name": "33492",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33493"
+  },
+  {
+    "tid": 81,
+    "map": 9,
+    "show_name": "33494",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33495"
+  },
+  {
+    "tid": 82,
+    "map": 1,
+    "show_name": "33496",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33497"
+  },
+  {
+    "tid": 83,
+    "map": 2,
+    "show_name": "33498",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33499"
+  },
+  {
+    "tid": 84,
+    "map": 3,
+    "show_name": "33500",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33501"
+  },
+  {
+    "tid": 85,
+    "map": 4,
+    "show_name": "33502",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33503"
+  },
+  {
+    "tid": 86,
+    "map": 5,
+    "show_name": "33504",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33505"
+  },
+  {
+    "tid": 87,
+    "map": 6,
+    "show_name": "33506",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33507"
+  },
+  {
+    "tid": 88,
+    "map": 7,
+    "show_name": "33508",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33509"
+  },
+  {
+    "tid": 89,
+    "map": 8,
+    "show_name": "33510",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33511"
+  },
+  {
+    "tid": 90,
+    "map": 9,
+    "show_name": "33512",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33513"
+  },
+  {
+    "tid": 91,
+    "map": 1,
+    "show_name": "33514",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33515"
+  },
+  {
+    "tid": 92,
+    "map": 2,
+    "show_name": "33516",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33517"
+  },
+  {
+    "tid": 93,
+    "map": 3,
+    "show_name": "33518",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33519"
+  },
+  {
+    "tid": 94,
+    "map": 4,
+    "show_name": "33520",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33521"
+  },
+  {
+    "tid": 95,
+    "map": 5,
+    "show_name": "33522",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33523"
+  },
+  {
+    "tid": 96,
+    "map": 6,
+    "show_name": "33524",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33525"
+  },
+  {
+    "tid": 97,
+    "map": 7,
+    "show_name": "33526",
+    "flag_icon": "flag6",
+    "cell_bg": "icons/team_west_land/chapter_cell/6",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/6",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/6",
+    "new_map_desc": "33527"
+  },
+  {
+    "tid": 98,
+    "map": 8,
+    "show_name": "33528",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33529"
+  },
+  {
+    "tid": 99,
+    "map": 9,
+    "show_name": "33530",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33531"
+  },
+  {
+    "tid": 100,
+    "map": 1,
+    "show_name": "33532",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33533"
+  },
+  {
+    "tid": 101,
+    "map": 2,
+    "show_name": "33534",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33535"
+  },
+  {
+    "tid": 102,
+    "map": 3,
+    "show_name": "33536",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33537"
+  },
+  {
+    "tid": 103,
+    "map": 4,
+    "show_name": "33538",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33539"
+  },
+  {
+    "tid": 104,
+    "map": 5,
+    "show_name": "33540",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33541"
+  },
+  {
+    "tid": 105,
+    "map": 6,
+    "show_name": "33542",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33543"
+  },
+  {
+    "tid": 106,
+    "map": 7,
+    "show_name": "33544",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33545"
+  },
+  {
+    "tid": 107,
+    "map": 8,
+    "show_name": "33546",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33547"
+  },
+  {
+    "tid": 108,
+    "map": 9,
+    "show_name": "33548",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33549"
+  },
+  {
+    "tid": 109,
+    "map": 1,
+    "show_name": "33550",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33551"
+  },
+  {
+    "tid": 110,
+    "map": 2,
+    "show_name": "33552",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33553"
+  },
+  {
+    "tid": 111,
+    "map": 3,
+    "show_name": "33554",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33555"
+  },
+  {
+    "tid": 112,
+    "map": 4,
+    "show_name": "33556",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33557"
+  },
+  {
+    "tid": 113,
+    "map": 5,
+    "show_name": "33558",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33559"
+  },
+  {
+    "tid": 114,
+    "map": 6,
+    "show_name": "33560",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33561"
+  },
+  {
+    "tid": 115,
+    "map": 7,
+    "show_name": "33562",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33563"
+  },
+  {
+    "tid": 116,
+    "map": 8,
+    "show_name": "33564",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33565"
+  },
+  {
+    "tid": 117,
+    "map": 9,
+    "show_name": "33566",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33567"
+  },
+  {
+    "tid": 118,
+    "map": 1,
+    "show_name": "33568",
+    "flag_icon": "flag7",
+    "cell_bg": "icons/team_west_land/chapter_cell/7",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/7",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/7",
+    "new_map_desc": "33569"
+  },
+  {
+    "tid": 119,
+    "map": 2,
+    "show_name": "33556",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33570"
+  },
+  {
+    "tid": 120,
+    "map": 3,
+    "show_name": "33571",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33572"
+  },
+  {
+    "tid": 121,
+    "map": 4,
+    "show_name": "33573",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33574"
+  },
+  {
+    "tid": 122,
+    "map": 5,
+    "show_name": "33575",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33576"
+  },
+  {
+    "tid": 123,
+    "map": 6,
+    "show_name": "33577",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33578"
+  },
+  {
+    "tid": 124,
+    "map": 7,
+    "show_name": "33579",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33580"
+  },
+  {
+    "tid": 125,
+    "map": 8,
+    "show_name": "33581",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33582"
+  },
+  {
+    "tid": 126,
+    "map": 9,
+    "show_name": "33583",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33584"
+  },
+  {
+    "tid": 127,
+    "map": 1,
+    "show_name": "33585",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33586"
+  },
+  {
+    "tid": 128,
+    "map": 2,
+    "show_name": "33587",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33588"
+  },
+  {
+    "tid": 129,
+    "map": 3,
+    "show_name": "33589",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33590"
+  },
+  {
+    "tid": 130,
+    "map": 4,
+    "show_name": "33591",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33592"
+  },
+  {
+    "tid": 131,
+    "map": 5,
+    "show_name": "33593",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33594"
+  },
+  {
+    "tid": 132,
+    "map": 6,
+    "show_name": "33595",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33596"
+  },
+  {
+    "tid": 133,
+    "map": 7,
+    "show_name": "33597",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33598"
+  },
+  {
+    "tid": 134,
+    "map": 8,
+    "show_name": "33599",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33600"
+  },
+  {
+    "tid": 135,
+    "map": 9,
+    "show_name": "33601",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33602"
+  },
+  {
+    "tid": 136,
+    "map": 1,
+    "show_name": "33603",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33604"
+  },
+  {
+    "tid": 137,
+    "map": 2,
+    "show_name": "33605",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33606"
+  },
+  {
+    "tid": 138,
+    "map": 3,
+    "show_name": "33607",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33608"
+  },
+  {
+    "tid": 139,
+    "map": 4,
+    "show_name": "33609",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33610"
+  },
+  {
+    "tid": 140,
+    "map": 5,
+    "show_name": "33611",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33612"
+  },
+  {
+    "tid": 141,
+    "map": 6,
+    "show_name": "33613",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33614"
+  },
+  {
+    "tid": 142,
+    "map": 7,
+    "show_name": "33615",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33616"
+  },
+  {
+    "tid": 143,
+    "map": 8,
+    "show_name": "33617",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33618"
+  },
+  {
+    "tid": 144,
+    "map": 9,
+    "show_name": "33619",
+    "flag_icon": "flag8",
+    "cell_bg": "icons/team_west_land/chapter_cell/8",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/8",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/8",
+    "new_map_desc": "33620"
+  },
+  {
+    "tid": 145,
+    "map": 6,
+    "show_name": "33621",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33622"
+  },
+  {
+    "tid": 146,
+    "map": 6,
+    "show_name": "33623",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33624"
+  },
+  {
+    "tid": 147,
+    "map": 6,
+    "show_name": "33625",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33626"
+  },
+  {
+    "tid": 148,
+    "map": 6,
+    "show_name": "33627",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33628"
+  },
+  {
+    "tid": 149,
+    "map": 6,
+    "show_name": "33629",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33630"
+  },
+  {
+    "tid": 150,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 151,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 152,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 153,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 154,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 155,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 156,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 157,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 158,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 159,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 160,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 161,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 162,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 163,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 164,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 165,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 166,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 167,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 168,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 169,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 170,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 171,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 172,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 173,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 174,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 175,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 176,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 177,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 178,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 179,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 180,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 181,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 182,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 183,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 184,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 185,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 186,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 187,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 188,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 189,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 190,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 191,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 192,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 193,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 194,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 195,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 196,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 197,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 198,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 199,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 200,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 201,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 202,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 203,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 204,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 205,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 206,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 207,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 208,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 209,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 210,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 211,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 212,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 213,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 214,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 215,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 216,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 217,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 218,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 219,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 220,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 221,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 222,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 223,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 224,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 225,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 226,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 227,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 228,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 229,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 230,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 231,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 232,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 233,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 234,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 235,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 236,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 237,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 238,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 239,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 240,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 241,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 242,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 243,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 244,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 245,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 246,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 247,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 248,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 249,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 250,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 251,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 252,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 253,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 254,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 255,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 256,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 257,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 258,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 259,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 260,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 261,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 262,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 263,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 264,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 265,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 266,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 267,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 268,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 269,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 270,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 271,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 272,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 273,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 274,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 275,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 276,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 277,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 278,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 279,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 280,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 281,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 282,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 283,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 284,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 285,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 286,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 287,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 288,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 289,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 290,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 291,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 292,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 293,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 294,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 295,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 296,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 297,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 298,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 299,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  },
+  {
+    "tid": 300,
+    "map": 6,
+    "show_name": "33631",
+    "flag_icon": "flag9",
+    "cell_bg": "icons/team_west_land/chapter_cell/9",
+    "progress_cell_bg": "icons/team_west_land/chapter_draw_cell_bg/9",
+    "new_map_popup_bg": "icons/team_west_land/new_map_popup_bg/9",
+    "new_map_desc": "33632"
+  }
+]

@@ -1,0 +1,494 @@
+[
+  {
+    "tid": 1,
+    "mate": 103000,
+    "quality": 3,
+    "level_config": 5001,
+    "power_config": 5010,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 2,
+    "mate": 103000,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12001,
+      12002
+    ]
+  },
+  {
+    "tid": 3,
+    "mate": 103001,
+    "quality": 4,
+    "level_config": 5002,
+    "power_config": 5011,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 4,
+    "mate": 103001,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12011,
+      12012
+    ]
+  },
+  {
+    "tid": 5,
+    "mate": 103001,
+    "quality": 6,
+    "level_config": 5006,
+    "power_config": 5013,
+    "rare_power_config": 0,
+    "skills": [
+      12013,
+      12014
+    ]
+  },
+  {
+    "tid": 6,
+    "mate": 103002,
+    "quality": 3,
+    "level_config": 5001,
+    "power_config": 5010,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 7,
+    "mate": 103002,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12041,
+      12042
+    ]
+  },
+  {
+    "tid": 8,
+    "mate": 103002,
+    "quality": 6,
+    "level_config": 5006,
+    "power_config": 5013,
+    "rare_power_config": 0,
+    "skills": [
+      12043,
+      12044
+    ]
+  },
+  {
+    "tid": 9,
+    "mate": 103004,
+    "quality": 4,
+    "level_config": 5002,
+    "power_config": 5011,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 10,
+    "mate": 103004,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 5007,
+    "skills": [
+      12021,
+      12022
+    ]
+  },
+  {
+    "tid": 11,
+    "mate": 103004,
+    "quality": 6,
+    "level_config": 5006,
+    "power_config": 5013,
+    "rare_power_config": 0,
+    "skills": [
+      12023,
+      12024
+    ]
+  },
+  {
+    "tid": 12,
+    "mate": 103007,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 13,
+    "mate": 103008,
+    "quality": 3,
+    "level_config": 5001,
+    "power_config": 5010,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 14,
+    "mate": 103008,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12051,
+      12052
+    ]
+  },
+  {
+    "tid": 15,
+    "mate": 103009,
+    "quality": 3,
+    "level_config": 5001,
+    "power_config": 5010,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 16,
+    "mate": 103009,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12061,
+      12062
+    ]
+  },
+  {
+    "tid": 17,
+    "mate": 103010,
+    "quality": 4,
+    "level_config": 5002,
+    "power_config": 5011,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 18,
+    "mate": 103010,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12031,
+      12032
+    ]
+  },
+  {
+    "tid": 19,
+    "mate": 103012,
+    "quality": 4,
+    "level_config": 5002,
+    "power_config": 5011,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 20,
+    "mate": 103012,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": [
+      12071,
+      12072
+    ]
+  },
+  {
+    "tid": 21,
+    "mate": 103012,
+    "quality": 6,
+    "level_config": 5006,
+    "power_config": 5013,
+    "rare_power_config": 0,
+    "skills": [
+      12073,
+      12074
+    ]
+  },
+  {
+    "tid": 22,
+    "mate": 103013,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 23,
+    "mate": 103014,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 24,
+    "mate": 103015,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 25,
+    "mate": 103016,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 26,
+    "mate": 103021,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 27,
+    "mate": 103011,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 28,
+    "mate": 103018,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 29,
+    "mate": 103003,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 30,
+    "mate": 103017,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 31,
+    "mate": 103020,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 32,
+    "mate": 103022,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 33,
+    "mate": 103023,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 34,
+    "mate": 103019,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 35,
+    "mate": 103008,
+    "quality": 6,
+    "level_config": 5006,
+    "power_config": 5013,
+    "rare_power_config": 0,
+    "skills": [
+      12053,
+      12054
+    ]
+  },
+  {
+    "tid": 36,
+    "mate": 103024,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 37,
+    "mate": 103025,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 38,
+    "mate": 103026,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 39,
+    "mate": 103026,
+    "quality": 6,
+    "level_config": 5006,
+    "power_config": 5013,
+    "rare_power_config": 0,
+    "skills": [
+      12083,
+      12084
+    ]
+  },
+  {
+    "tid": 40,
+    "mate": 103027,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 41,
+    "mate": 103028,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 42,
+    "mate": 103029,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 43,
+    "mate": 103030,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 44,
+    "mate": 103031,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 45,
+    "mate": 103032,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 46,
+    "mate": 103033,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 47,
+    "mate": 103034,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 48,
+    "mate": 103036,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 49,
+    "mate": 103035,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  },
+  {
+    "tid": 50,
+    "mate": 103037,
+    "quality": 5,
+    "level_config": 5004,
+    "power_config": 5012,
+    "rare_power_config": 0,
+    "skills": []
+  }
+]

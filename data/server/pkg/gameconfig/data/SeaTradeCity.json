@@ -1,0 +1,58 @@
+[
+  {
+    "tid": 1,
+    "show_name": "29389",
+    "desc": "29390",
+    "banner": "seaTrade/cityBanner/banner1",
+    "duration": 0,
+    "union_duration": 0
+  },
+  {
+    "tid": 2,
+    "show_name": "29391",
+    "desc": "29392",
+    "banner": "seaTrade/cityBanner/banner2",
+    "duration": 1500,
+    "union_duration": 1200
+  },
+  {
+    "tid": 3,
+    "show_name": "29393",
+    "desc": "29394",
+    "banner": "seaTrade/cityBanner/banner3",
+    "duration": 4200,
+    "union_duration": 3000
+  },
+  {
+    "tid": 4,
+    "show_name": "29395",
+    "desc": "29396",
+    "banner": "seaTrade/cityBanner/banner4",
+    "duration": 6900,
+    "union_duration": 4800
+  },
+  {
+    "tid": 5,
+    "show_name": "29397",
+    "desc": "29398",
+    "banner": "seaTrade/cityBanner/banner5",
+    "duration": 8400,
+    "union_duration": 6000
+  },
+  {
+    "tid": 6,
+    "show_name": "29399",
+    "desc": "29400",
+    "banner": "seaTrade/cityBanner/banner6",
+    "duration": 11400,
+    "union_duration": 8400
+  },
+  {
+    "tid": 7,
+    "show_name": "29401",
+    "desc": "29402",
+    "banner": "seaTrade/cityBanner/banner7",
+    "duration": 14400,
+    "union_duration": 10800
+  }
+]

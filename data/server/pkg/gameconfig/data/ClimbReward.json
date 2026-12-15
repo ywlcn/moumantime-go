@@ -1,0 +1,982 @@
+[
+  {
+    "tid": 101,
+    "type": 0,
+    "rank": 1,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      10,
+      1000
+    ]
+  },
+  {
+    "tid": 102,
+    "type": 0,
+    "rank": 2,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      8,
+      900
+    ]
+  },
+  {
+    "tid": 103,
+    "type": 0,
+    "rank": 3,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      6,
+      800
+    ]
+  },
+  {
+    "tid": 104,
+    "type": 0,
+    "rank": 5,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      5,
+      600
+    ]
+  },
+  {
+    "tid": 105,
+    "type": 0,
+    "rank": 10,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      4,
+      550
+    ]
+  },
+  {
+    "tid": 106,
+    "type": 0,
+    "rank": 50,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      3,
+      500
+    ]
+  },
+  {
+    "tid": 107,
+    "type": 0,
+    "rank": 100,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      3,
+      450
+    ]
+  },
+  {
+    "tid": 108,
+    "type": 0,
+    "rank": 200,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      2,
+      400
+    ]
+  },
+  {
+    "tid": 109,
+    "type": 0,
+    "rank": 500,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      2,
+      350
+    ]
+  },
+  {
+    "tid": 110,
+    "type": 0,
+    "rank": 1000,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      1,
+      300
+    ]
+  },
+  {
+    "tid": 111,
+    "type": 0,
+    "rank": 2000,
+    "reward": [
+      110134,
+      101004
+    ],
+    "reward_count": [
+      1,
+      250
+    ]
+  },
+  {
+    "tid": 112,
+    "type": 0,
+    "rank": 5000,
+    "reward": [
+      101004
+    ],
+    "reward_count": [
+      200
+    ]
+  },
+  {
+    "tid": 113,
+    "type": 0,
+    "rank": 9999,
+    "reward": [
+      101004
+    ],
+    "reward_count": [
+      150
+    ]
+  },
+  {
+    "tid": 201,
+    "type": 1,
+    "rank": 1,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      40,
+      1000
+    ]
+  },
+  {
+    "tid": 202,
+    "type": 1,
+    "rank": 2,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      35,
+      800
+    ]
+  },
+  {
+    "tid": 203,
+    "type": 1,
+    "rank": 3,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      30,
+      600
+    ]
+  },
+  {
+    "tid": 204,
+    "type": 1,
+    "rank": 5,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      25,
+      550
+    ]
+  },
+  {
+    "tid": 205,
+    "type": 1,
+    "rank": 10,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      20,
+      500
+    ]
+  },
+  {
+    "tid": 206,
+    "type": 1,
+    "rank": 50,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      15,
+      450
+    ]
+  },
+  {
+    "tid": 207,
+    "type": 1,
+    "rank": 100,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      10,
+      400
+    ]
+  },
+  {
+    "tid": 208,
+    "type": 1,
+    "rank": 200,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      8,
+      350
+    ]
+  },
+  {
+    "tid": 209,
+    "type": 1,
+    "rank": 500,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      5,
+      300
+    ]
+  },
+  {
+    "tid": 210,
+    "type": 1,
+    "rank": 1000,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      3,
+      250
+    ]
+  },
+  {
+    "tid": 211,
+    "type": 1,
+    "rank": 2000,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      2,
+      200
+    ]
+  },
+  {
+    "tid": 212,
+    "type": 1,
+    "rank": 5000,
+    "reward": [
+      110134,
+      110135
+    ],
+    "reward_count": [
+      1,
+      150
+    ]
+  },
+  {
+    "tid": 213,
+    "type": 1,
+    "rank": 9999,
+    "reward": [
+      110135
+    ],
+    "reward_count": [
+      150
+    ]
+  },
+  {
+    "tid": 301,
+    "type": 2,
+    "rank": 1,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      20,
+      2000
+    ]
+  },
+  {
+    "tid": 302,
+    "type": 2,
+    "rank": 2,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      15,
+      1500
+    ]
+  },
+  {
+    "tid": 303,
+    "type": 2,
+    "rank": 3,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      10,
+      1000
+    ]
+  },
+  {
+    "tid": 304,
+    "type": 2,
+    "rank": 5,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      5,
+      950
+    ]
+  },
+  {
+    "tid": 305,
+    "type": 2,
+    "rank": 10,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      5,
+      900
+    ]
+  },
+  {
+    "tid": 306,
+    "type": 2,
+    "rank": 50,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      5,
+      850
+    ]
+  },
+  {
+    "tid": 307,
+    "type": 2,
+    "rank": 100,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      5,
+      800
+    ]
+  },
+  {
+    "tid": 308,
+    "type": 2,
+    "rank": 500,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      5,
+      750
+    ]
+  },
+  {
+    "tid": 309,
+    "type": 2,
+    "rank": 1000,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      2,
+      600
+    ]
+  },
+  {
+    "tid": 310,
+    "type": 2,
+    "rank": 1500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      2,
+      600
+    ]
+  },
+  {
+    "tid": 311,
+    "type": 2,
+    "rank": 2000,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      2,
+      600
+    ]
+  },
+  {
+    "tid": 312,
+    "type": 2,
+    "rank": 2500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      2,
+      600
+    ]
+  },
+  {
+    "tid": 313,
+    "type": 2,
+    "rank": 3000,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      2,
+      600
+    ]
+  },
+  {
+    "tid": 314,
+    "type": 2,
+    "rank": 3500,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      1,
+      600
+    ]
+  },
+  {
+    "tid": 315,
+    "type": 2,
+    "rank": 4000,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      600
+    ]
+  },
+  {
+    "tid": 316,
+    "type": 2,
+    "rank": 4500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      600
+    ]
+  },
+  {
+    "tid": 317,
+    "type": 2,
+    "rank": 5000,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      1,
+      600
+    ]
+  },
+  {
+    "tid": 318,
+    "type": 2,
+    "rank": 5500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      550
+    ]
+  },
+  {
+    "tid": 319,
+    "type": 2,
+    "rank": 6000,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      500
+    ]
+  },
+  {
+    "tid": 320,
+    "type": 2,
+    "rank": 6500,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      1,
+      400
+    ]
+  },
+  {
+    "tid": 321,
+    "type": 2,
+    "rank": 7000,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      350
+    ]
+  },
+  {
+    "tid": 322,
+    "type": 2,
+    "rank": 7500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      300
+    ]
+  },
+  {
+    "tid": 323,
+    "type": 2,
+    "rank": 8000,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      1,
+      250
+    ]
+  },
+  {
+    "tid": 324,
+    "type": 2,
+    "rank": 8500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      200
+    ]
+  },
+  {
+    "tid": 325,
+    "type": 2,
+    "rank": 9000,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      150
+    ]
+  },
+  {
+    "tid": 326,
+    "type": 2,
+    "rank": 9500,
+    "reward": [
+      110134,
+      110022
+    ],
+    "reward_count": [
+      1,
+      60
+    ]
+  },
+  {
+    "tid": 350,
+    "type": 3,
+    "rank": 1,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      20,
+      2000
+    ]
+  },
+  {
+    "tid": 351,
+    "type": 3,
+    "rank": 2,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      30,
+      1500
+    ]
+  },
+  {
+    "tid": 352,
+    "type": 3,
+    "rank": 3,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      10,
+      1000
+    ]
+  },
+  {
+    "tid": 353,
+    "type": 3,
+    "rank": 5,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      20,
+      800
+    ]
+  },
+  {
+    "tid": 354,
+    "type": 3,
+    "rank": 10,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      5,
+      800
+    ]
+  },
+  {
+    "tid": 355,
+    "type": 3,
+    "rank": 15,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      15,
+      800
+    ]
+  },
+  {
+    "tid": 356,
+    "type": 3,
+    "rank": 20,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      5,
+      700
+    ]
+  },
+  {
+    "tid": 357,
+    "type": 3,
+    "rank": 30,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      10,
+      700
+    ]
+  },
+  {
+    "tid": 358,
+    "type": 3,
+    "rank": 40,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      5,
+      600
+    ]
+  },
+  {
+    "tid": 359,
+    "type": 3,
+    "rank": 50,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      10,
+      600
+    ]
+  },
+  {
+    "tid": 360,
+    "type": 3,
+    "rank": 60,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      3,
+      500
+    ]
+  },
+  {
+    "tid": 361,
+    "type": 3,
+    "rank": 80,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      5,
+      500
+    ]
+  },
+  {
+    "tid": 362,
+    "type": 3,
+    "rank": 100,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      3,
+      400
+    ]
+  },
+  {
+    "tid": 363,
+    "type": 3,
+    "rank": 120,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      5,
+      400
+    ]
+  },
+  {
+    "tid": 364,
+    "type": 3,
+    "rank": 150,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      2,
+      300
+    ]
+  },
+  {
+    "tid": 365,
+    "type": 3,
+    "rank": 200,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      3,
+      300
+    ]
+  },
+  {
+    "tid": 366,
+    "type": 3,
+    "rank": 300,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      2,
+      200
+    ]
+  },
+  {
+    "tid": 367,
+    "type": 3,
+    "rank": 400,
+    "reward": [
+      116002,
+      110022
+    ],
+    "reward_count": [
+      2,
+      200
+    ]
+  },
+  {
+    "tid": 368,
+    "type": 3,
+    "rank": 500,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      100
+    ]
+  },
+  {
+    "tid": 369,
+    "type": 3,
+    "rank": 650,
+    "reward": [
+      116001,
+      110022
+    ],
+    "reward_count": [
+      10,
+      100
+    ]
+  },
+  {
+    "tid": 370,
+    "type": 3,
+    "rank": 800,
+    "reward": [
+      110130,
+      110022
+    ],
+    "reward_count": [
+      1,
+      60
+    ]
+  },
+  {
+    "tid": 371,
+    "type": 3,
+    "rank": 1000,
+    "reward": [
+      116001,
+      110022
+    ],
+    "reward_count": [
+      10,
+      60
+    ]
+  },
+  {
+    "tid": 401,
+    "type": 4,
+    "rank": 0,
+    "reward": [
+      101004,
+      116001
+    ],
+    "reward_count": [
+      300,
+      8
+    ]
+  },
+  {
+    "tid": 402,
+    "type": 5,
+    "rank": 0,
+    "reward": [
+      101004
+    ],
+    "reward_count": [
+      0
+    ]
+  }
+]

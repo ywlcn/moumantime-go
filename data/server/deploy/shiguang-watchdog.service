@@ -1,0 +1,7 @@
+[Unit]
+Description=Shiguang game process watchdog
+After=shiguang.service
+
+[Service]
+Type=oneshot
+ExecStart=/data/server/deploy/watchdog.sh

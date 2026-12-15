@@ -1,0 +1,101 @@
+192.168.3.99
+
+时光大爆炸   Linux  搭建教程
+
+测试系统：CentOS 7.6
+
+
+安装宝塔：
+
+if [ -f /usr/bin/curl ];then curl -sSO https://download.bt.cn/install/install_panel.sh ; else wget -O install_panel.sh https://download.bt.cn/install/install_panel.sh ; fi ; bash install_panel.sh ed8484bec -y
+
+
+========================�ʔ�??�o?�M��==========================
+
+ �y�]��?��z?�݈��S?���s 14100 �[��
+ �O�ipv4�ʔn��: https://60.112.5.190:14100/d8244a2f
+ �O�ipv6�ʔn��: https://[2400:2411:1f00:b400:536d:be80:dab1:939d]:14100/d8244a2f
+ ��㤖ʔn��:     https://192.168.3.99:14100/d8244a2f
+ username: lba4yzii
+ password: 43a6f631
+
+ ??��??�ȉ�?�ځC�Y���󓃋q��
+ https://www.bt.cn/new/wechat_customer
+
+
+
+安装环境：
+Nginx 1.30
+MySQL 5.7
+PHP 8.3
+redis-7.4
+
+
+
+
+上传服务端“data.zip”到服务器根目录：
+
+cd /
+unzip data.zip
+
+
+
+重启NG：
+
+/etc/init.d/nginx reload
+
+
+给权限：
+
+chmod 777 -R /data
+
+
+
+设置数据库root密码为：123456
+
+
+配置环境：
+
+cd /data/server/deploy
+./setup.sh
+
+
+
+启动游戏：
+
+cd /data/server/deploy
+./start.sh
+
+
+停止游戏：
+
+cd /data/server/deploy
+./stop.sh
+
+
+
+
+游戏地址：
+
+http://IP:81/
+
+
+
+CDK授权后台：
+
+cdk生成：
+
+http://IP:81/ht/cdk/
+
+GM码：51boshao.com
+
+cdk激活：
+
+http://IP:81/ht/pay/
+
+玩家后台：
+
+http://IP:81/ht/gm/
+http://127.0.0.1:8188/ht/gm/
+
+

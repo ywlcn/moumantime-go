@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "Conditions": [
+    {
+      "ID": 100,
+      "Type": 331,
+      "Target": 2,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 5
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 10
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 20
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 101,
+      "Type": 331,
+      "Target": 3,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 20
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 40
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 102,
+      "Type": 331,
+      "Target": 5,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 15
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 30
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 60
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 103,
+      "Type": 331,
+      "Target": 8,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 20
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 40
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 80
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 104,
+      "Type": 331,
+      "Target": 12,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 25
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 50
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 100
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 105,
+      "Type": 331,
+      "Target": 18,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 30
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 60
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 120
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 106,
+      "Type": 331,
+      "Target": 25,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 35
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 70
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 140
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 107,
+      "Type": 331,
+      "Target": 35,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 40
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 80
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 160
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 108,
+      "Type": 331,
+      "Target": 50,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 45
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 90
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 180
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 109,
+      "Type": 331,
+      "Target": 75,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 50
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 100
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 200
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 110,
+      "Type": 331,
+      "Target": 100,
+      "SourceID": 1,
+      "Client": false,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 55
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 110
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 220
+            }
+          ]
+        ]
+      ]
+    }
+  ]
+}

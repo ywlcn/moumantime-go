@@ -1,0 +1,50 @@
+[
+  {
+    "tid": 1,
+    "type": 0,
+    "show_name": "10776",
+    "enter_name": "10776",
+    "enter_icon": "",
+    "enter_direc": 0
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "show_name": "752",
+    "enter_name": "10777",
+    "enter_icon": "",
+    "enter_direc": 0
+  },
+  {
+    "tid": 3,
+    "type": 2,
+    "show_name": "10778",
+    "enter_name": "10779",
+    "enter_icon": "fiveHill/hillEnter/tai",
+    "enter_direc": 3
+  },
+  {
+    "tid": 4,
+    "type": 2,
+    "show_name": "10780",
+    "enter_name": "10781",
+    "enter_icon": "fiveHill/hillEnter/hen2",
+    "enter_direc": 2
+  },
+  {
+    "tid": 5,
+    "type": 2,
+    "show_name": "10782",
+    "enter_name": "10783",
+    "enter_icon": "fiveHill/hillEnter/huashan",
+    "enter_direc": 0
+  },
+  {
+    "tid": 6,
+    "type": 2,
+    "show_name": "10784",
+    "enter_name": "10785",
+    "enter_icon": "fiveHill/hillEnter/hen1",
+    "enter_direc": 1
+  }
+]

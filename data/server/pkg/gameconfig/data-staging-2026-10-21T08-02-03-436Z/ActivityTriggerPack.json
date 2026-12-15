@@ -1,0 +1,2156 @@
+[
+  {
+    "tid": 2,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/mate",
+    "title": "triggerPack/title/txt_title_mate",
+    "bg_offsetY": 968,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [
+      110065,
+      110066,
+      110067
+    ],
+    "daily_item_cost_trigger_count": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 4,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/tech",
+    "title": "triggerPack/title/txt_title_tech",
+    "bg_offsetY": 935,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 5,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/box",
+    "title": "triggerPack/title/txt_title_box",
+    "bg_offsetY": 932,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 7,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/tour",
+    "title": "triggerPack/title/txt_title_tour",
+    "bg_offsetY": 953,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        11,
+        [
+          24
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 8,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/giant",
+    "title": "triggerPack/title/txt_title_giant",
+    "bg_offsetY": 905,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        34,
+        [
+          20
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110130
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 9,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/pet_unlock",
+    "title": "triggerPack/title/txt_title_pet_unlock",
+    "bg_offsetY": 915,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        59,
+        [
+          3
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110240
+    ],
+    "daily_item_cost_trigger_count": [
+      9
+    ]
+  },
+  {
+    "tid": 10,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/pet_level_up",
+    "title": "triggerPack/title/txt_title_pet_level_up",
+    "bg_offsetY": 1038,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        60,
+        [
+          10
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 11,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/people",
+    "title": "triggerPack/title/txt_title_people",
+    "bg_offsetY": 874,
+    "time_color": "#DD4F4F",
+    "pop_ui": [
+      "main.Home"
+    ],
+    "ext_cons": [
+      [
+        11,
+        [
+          24
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110124
+    ],
+    "daily_item_cost_trigger_count": [
+      100
+    ]
+  },
+  {
+    "tid": 12,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/power",
+    "title": "triggerPack/title/txt_title_power",
+    "bg_offsetY": 920,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 13,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/car",
+    "title": "triggerPack/title/txt_title_car",
+    "bg_offsetY": 838,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        11,
+        [
+          20
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 14,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/grab",
+    "title": "triggerPack/title/txt_title_grab",
+    "bg_offsetY": 902,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 15,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/resItem",
+    "title": "triggerPack/title/txt_title_resItem",
+    "bg_offsetY": 852,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 16,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/mastery",
+    "title": "triggerPack/title/txt_title_mastery",
+    "bg_offsetY": 860,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 17,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/giant2",
+    "title": "triggerPack/title/txt_title_giant2",
+    "bg_offsetY": 908,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        30,
+        [
+          3,
+          110133
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110133
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 18,
+    "giant": 0,
+    "type": 6,
+    "bg": "triggerPack/bg/school",
+    "title": "triggerPack/title/txt_title_school",
+    "bg_offsetY": 926,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        89,
+        [
+          3
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110200
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 19,
+    "giant": 0,
+    "type": 7,
+    "bg": "triggerPack/bg/egypt",
+    "title": "triggerPack/title/txt_title_egypt",
+    "bg_offsetY": 932,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        100,
+        [
+          5
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110207
+    ],
+    "daily_item_cost_trigger_count": [
+      300
+    ]
+  },
+  {
+    "tid": 20,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/ploy",
+    "title": "triggerPack/title/txt_title_poly",
+    "bg_offsetY": 882,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        30,
+        [
+          3,
+          110134
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110134
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 21,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/trade",
+    "title": "triggerPack/title/txt_title_trade",
+    "bg_offsetY": 1060,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [
+      110131
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 22,
+    "giant": 0,
+    "type": 5,
+    "bg": "triggerPack/bg/tang_market",
+    "title": "triggerPack/title/txt_title_tangmarket",
+    "bg_offsetY": 1080,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        30,
+        [
+          3,
+          110247
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110247
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 23,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/treasure",
+    "title": "triggerPack/title/txt_title_treasure",
+    "bg_offsetY": 932,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        209,
+        [
+          10
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110221
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 24,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/treasure_refine",
+    "title": "triggerPack/title/txt_title_treasureRefine",
+    "bg_offsetY": 932,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        209,
+        [
+          20
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110250
+    ],
+    "daily_item_cost_trigger_count": [
+      60
+    ]
+  },
+  {
+    "tid": 25,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/book",
+    "title": "triggerPack/title/txt_title_book",
+    "bg_offsetY": 938,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        242,
+        [
+          3
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110319
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 26,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/yxbook",
+    "title": "triggerPack/title/txt_title_yxbook",
+    "bg_offsetY": 938,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        242,
+        [
+          3
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      110320,
+      110321,
+      110322,
+      110323
+    ],
+    "daily_item_cost_trigger_count": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 27,
+    "giant": 0,
+    "type": 4,
+    "bg": "triggerPack/bg/song",
+    "title": "triggerPack/title/txt_title_song",
+    "bg_offsetY": 1251,
+    "time_color": "#a8ec7c",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        30,
+        [
+          3,
+          154001
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      154001
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 28,
+    "giant": 0,
+    "type": 8,
+    "bg": "triggerPack/bg/house",
+    "title": "triggerPack/title/txt_title_house",
+    "bg_offsetY": 895,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        319,
+        [
+          3,
+          1
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [
+      163001
+    ],
+    "daily_item_cost_trigger_count": [
+      3
+    ]
+  },
+  {
+    "tid": 29,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/house",
+    "title": "triggerPack/title/txt_title_house",
+    "bg_offsetY": 895,
+    "time_color": "#DD4F4F",
+    "pop_ui": [],
+    "ext_cons": [],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 30,
+    "giant": 0,
+    "type": 0,
+    "bg": "triggerPack/bg/star",
+    "title": "triggerPack/title/txt_title_star",
+    "bg_offsetY": 949,
+    "time_color": "#a8ec7c",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        328,
+        [
+          10
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1001,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1002,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1003,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1004,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1005,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1006,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1007,
+    "giant": 102035,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102035
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1011,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1012,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1013,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1014,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1015,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1016,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1017,
+    "giant": 102036,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102036
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1021,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1022,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1023,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1024,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1025,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1026,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1027,
+    "giant": 102044,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102044
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1031,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1032,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1033,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1034,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1035,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1036,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1037,
+    "giant": 102029,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102029
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1041,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1042,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1043,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1044,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1045,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1046,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1047,
+    "giant": 102031,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102031
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1051,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1052,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1053,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1054,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1055,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1056,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1057,
+    "giant": 102033,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102033
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1061,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1062,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1063,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1064,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1065,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1066,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1067,
+    "giant": 102030,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102030
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1071,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1072,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1073,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1074,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1075,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1076,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          7,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1077,
+    "giant": 102077,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          8,
+          102077
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1081,
+    "giant": 102073,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102073
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1082,
+    "giant": 102073,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102073
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1083,
+    "giant": 102073,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102073
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1084,
+    "giant": 102073,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102073
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1085,
+    "giant": 102073,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102073
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1091,
+    "giant": 102074,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102074
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1092,
+    "giant": 102074,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102074
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1093,
+    "giant": 102074,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102074
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1094,
+    "giant": 102074,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102074
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1095,
+    "giant": 102074,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102074
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1101,
+    "giant": 102075,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102075
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1102,
+    "giant": 102075,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102075
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1103,
+    "giant": 102075,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102075
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1104,
+    "giant": 102075,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102075
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1105,
+    "giant": 102075,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102075
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1111,
+    "giant": 102076,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          2,
+          102076
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1112,
+    "giant": 102076,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          3,
+          102076
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1113,
+    "giant": 102076,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          4,
+          102076
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1114,
+    "giant": 102076,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          5,
+          102076
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  },
+  {
+    "tid": 1115,
+    "giant": 102076,
+    "type": 0,
+    "bg": "",
+    "title": "",
+    "bg_offsetY": 0,
+    "time_color": "",
+    "pop_ui": [],
+    "ext_cons": [
+      [
+        147,
+        [
+          6,
+          102076
+        ]
+      ]
+    ],
+    "daily_item_cost_trigger": [],
+    "daily_item_cost_trigger_count": []
+  }
+]

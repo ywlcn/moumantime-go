@@ -1,0 +1,74 @@
+[
+  {
+    "tid": 1,
+    "tab_img": "legendEnter/tab1",
+    "text_img": "legendEnter/text1",
+    "img": [
+      "legendEnter/img1",
+      "legendEnter/img4",
+      "legendEnter/img5"
+    ],
+    "show_name": [
+      "3081",
+      "23620",
+      "23621"
+    ],
+    "show_desc": [
+      "901",
+      "902",
+      "904"
+    ],
+    "mod": [
+      3101,
+      3150,
+      5901
+    ],
+    "bind_red": [
+      80090,
+      1202,
+      2219
+    ],
+    "diag_desc": [
+      "23622",
+      "23623",
+      "23624"
+    ],
+    "full_desc": [
+      "23625",
+      "23626",
+      "23627"
+    ]
+  },
+  {
+    "tid": 2,
+    "tab_img": "legendEnter/tab2",
+    "text_img": "legendEnter/text2",
+    "img": [
+      "legendEnter/img3",
+      "legendEnter/img2",
+      "legendEnter/img2"
+    ],
+    "show_name": [
+      "23628",
+      "23629",
+      "23630"
+    ],
+    "show_desc": [
+      "903",
+      "17481",
+      "5767"
+    ],
+    "mod": [
+      2040
+    ],
+    "bind_red": [
+      26116
+    ],
+    "diag_desc": [
+      "23631"
+    ],
+    "full_desc": [
+      "23632"
+    ]
+  }
+]

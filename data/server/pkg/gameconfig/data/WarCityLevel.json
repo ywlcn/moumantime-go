@@ -1,0 +1,818 @@
+[
+  {
+    "tid": 1,
+    "map": 1,
+    "lv": 1,
+    "score": 10,
+    "first_score": 1000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      50,
+      1,
+      30,
+      20,
+      20000
+    ],
+    "icon": "city1",
+    "spine": "war/skel/city/city1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      10000,
+      10000,
+      10000
+    ]
+  },
+  {
+    "tid": 2,
+    "map": 1,
+    "lv": 2,
+    "score": 20,
+    "first_score": 2000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      60,
+      1,
+      35,
+      30,
+      24000
+    ],
+    "icon": "city1",
+    "spine": "war/skel/city/city1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      15000,
+      15000,
+      15000
+    ]
+  },
+  {
+    "tid": 3,
+    "map": 1,
+    "lv": 3,
+    "score": 30,
+    "first_score": 3000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      70,
+      1,
+      45,
+      40,
+      28000
+    ],
+    "icon": "city2",
+    "spine": "war/skel/city/city2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      20000,
+      20000,
+      20000
+    ]
+  },
+  {
+    "tid": 4,
+    "map": 1,
+    "lv": 4,
+    "score": 40,
+    "first_score": 4000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      80,
+      1,
+      50,
+      50,
+      32000
+    ],
+    "icon": "city2",
+    "spine": "war/skel/city/city2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      25000,
+      25000,
+      25000
+    ]
+  },
+  {
+    "tid": 5,
+    "map": 1,
+    "lv": 5,
+    "score": 60,
+    "first_score": 5000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      90,
+      2,
+      50,
+      60,
+      36000
+    ],
+    "icon": "city3",
+    "spine": "war/skel/city/city3",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      30000,
+      30000,
+      30000
+    ]
+  },
+  {
+    "tid": 6,
+    "map": 1,
+    "lv": 6,
+    "score": 80,
+    "first_score": 6000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      100,
+      2,
+      50,
+      70,
+      40000
+    ],
+    "icon": "city4",
+    "spine": "war/skel/city/city4",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      40000,
+      40000,
+      40000
+    ]
+  },
+  {
+    "tid": 7,
+    "map": 1,
+    "lv": 7,
+    "score": 100,
+    "first_score": 8000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      150,
+      3,
+      50,
+      100,
+      50000
+    ],
+    "icon": "city5",
+    "spine": "war/skel/city/city5",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      50000,
+      50000,
+      50000
+    ]
+  },
+  {
+    "tid": 11,
+    "map": 2,
+    "lv": 1,
+    "score": 10,
+    "first_score": 1000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      30,
+      1,
+      10,
+      10,
+      5000
+    ],
+    "icon": "city1",
+    "spine": "war/skel/city/city1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      3000,
+      3000,
+      3000
+    ]
+  },
+  {
+    "tid": 12,
+    "map": 2,
+    "lv": 2,
+    "score": 15,
+    "first_score": 2000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      50,
+      1,
+      15,
+      20,
+      10000
+    ],
+    "icon": "city1",
+    "spine": "war/skel/city/city1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      5000,
+      5000,
+      5000
+    ]
+  },
+  {
+    "tid": 13,
+    "map": 2,
+    "lv": 3,
+    "score": 20,
+    "first_score": 3000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      50,
+      1,
+      20,
+      20,
+      10000
+    ],
+    "icon": "city2",
+    "spine": "war/skel/city/city2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      5000,
+      5000,
+      5000
+    ]
+  },
+  {
+    "tid": 14,
+    "map": 2,
+    "lv": 4,
+    "score": 25,
+    "first_score": 4000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      80,
+      2,
+      25,
+      30,
+      20000
+    ],
+    "icon": "city2",
+    "spine": "war/skel/city/city2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      10000,
+      10000,
+      10000
+    ]
+  },
+  {
+    "tid": 15,
+    "map": 2,
+    "lv": 5,
+    "score": 30,
+    "first_score": 5000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      80,
+      2,
+      30,
+      30,
+      20000
+    ],
+    "icon": "gate1",
+    "spine": "war/skel/city/gate1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      10000,
+      10000,
+      10000
+    ]
+  },
+  {
+    "tid": 16,
+    "map": 2,
+    "lv": 6,
+    "score": 40,
+    "first_score": 6000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      100,
+      2,
+      35,
+      40,
+      30000
+    ],
+    "icon": "city3",
+    "spine": "war/skel/city/city3",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      15000,
+      15000,
+      15000
+    ]
+  },
+  {
+    "tid": 17,
+    "map": 2,
+    "lv": 7,
+    "score": 60,
+    "first_score": 7000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      100,
+      3,
+      40,
+      40,
+      30000
+    ],
+    "icon": "city3",
+    "spine": "war/skel/city/city3",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      20000,
+      20000,
+      20000
+    ]
+  },
+  {
+    "tid": 18,
+    "map": 2,
+    "lv": 8,
+    "score": 100,
+    "first_score": 8000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      120,
+      3,
+      50,
+      50,
+      40000
+    ],
+    "icon": "gate2",
+    "spine": "war/skel/city/gate2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      30000,
+      30000,
+      30000
+    ]
+  },
+  {
+    "tid": 19,
+    "map": 2,
+    "lv": 9,
+    "score": 400,
+    "first_score": 9000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      120,
+      3,
+      50,
+      50,
+      40000
+    ],
+    "icon": "city4",
+    "spine": "war/skel/city/city4",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      40000,
+      40000,
+      40000
+    ]
+  },
+  {
+    "tid": 20,
+    "map": 2,
+    "lv": 10,
+    "score": 1000,
+    "first_score": 10000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      150,
+      5,
+      50,
+      100,
+      50000
+    ],
+    "icon": "city5",
+    "spine": "war/skel/city/city5",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      50000,
+      50000,
+      50000
+    ]
+  },
+  {
+    "tid": 21,
+    "map": 3,
+    "lv": 1,
+    "score": 10,
+    "first_score": 1000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      50,
+      1,
+      30,
+      20,
+      20000
+    ],
+    "icon": "city1",
+    "spine": "war/skel/city/city1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      10000,
+      10000,
+      10000
+    ]
+  },
+  {
+    "tid": 22,
+    "map": 3,
+    "lv": 2,
+    "score": 20,
+    "first_score": 2000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      60,
+      1,
+      35,
+      30,
+      24000
+    ],
+    "icon": "city1",
+    "spine": "war/skel/city/city1",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      15000,
+      15000,
+      15000
+    ]
+  },
+  {
+    "tid": 23,
+    "map": 3,
+    "lv": 3,
+    "score": 30,
+    "first_score": 3000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      70,
+      1,
+      45,
+      40,
+      28000
+    ],
+    "icon": "city2",
+    "spine": "war/skel/city/city2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      20000,
+      20000,
+      20000
+    ]
+  },
+  {
+    "tid": 24,
+    "map": 3,
+    "lv": 4,
+    "score": 40,
+    "first_score": 4000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      80,
+      1,
+      50,
+      50,
+      32000
+    ],
+    "icon": "city2",
+    "spine": "war/skel/city/city2",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      25000,
+      25000,
+      25000
+    ]
+  },
+  {
+    "tid": 25,
+    "map": 3,
+    "lv": 5,
+    "score": 60,
+    "first_score": 5000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      90,
+      2,
+      50,
+      60,
+      36000
+    ],
+    "icon": "city3",
+    "spine": "war/skel/city/city3",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      30000,
+      30000,
+      30000
+    ]
+  },
+  {
+    "tid": 26,
+    "map": 3,
+    "lv": 6,
+    "score": 80,
+    "first_score": 6000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      100,
+      2,
+      50,
+      70,
+      40000
+    ],
+    "icon": "city4",
+    "spine": "war/skel/city/city4",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      40000,
+      40000,
+      40000
+    ]
+  },
+  {
+    "tid": 27,
+    "map": 3,
+    "lv": 7,
+    "score": 100,
+    "first_score": 8000,
+    "mem_limit": 20,
+    "reward_item": [
+      101000,
+      110130,
+      110389,
+      110131,
+      110329
+    ],
+    "reward_count": [
+      150,
+      3,
+      50,
+      100,
+      50000
+    ],
+    "icon": "city5",
+    "spine": "war/skel/city/city5",
+    "first_award": [
+      110329,
+      110329,
+      110329
+    ],
+    "first_award_count": [
+      50000,
+      50000,
+      50000
+    ]
+  }
+]

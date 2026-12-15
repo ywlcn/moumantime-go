@@ -1,0 +1,4562 @@
+[
+  {
+    "tid": 11,
+    "stage": 1,
+    "index": 1,
+    "power": 200000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 700,
+    "armour": 1200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 12,
+    "stage": 1,
+    "index": 2,
+    "power": 200000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 650,
+    "armour": 1400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 13,
+    "stage": 1,
+    "index": 3,
+    "power": 200000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 350,
+    "armour": 2600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 14,
+    "stage": 1,
+    "index": 4,
+    "power": 200000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 350,
+    "armour": 2600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 21,
+    "stage": 2,
+    "index": 1,
+    "power": 240000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 660,
+    "armour": 1760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 22,
+    "stage": 2,
+    "index": 2,
+    "power": 240000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 715,
+    "armour": 1540,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 23,
+    "stage": 2,
+    "index": 3,
+    "power": 240000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 770,
+    "armour": 1320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 24,
+    "stage": 2,
+    "index": 4,
+    "power": 240000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 275,
+    "armour": 3300,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 31,
+    "stage": 3,
+    "index": 1,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 480,
+    "armour": 2880,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 32,
+    "stage": 3,
+    "index": 2,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 420,
+    "armour": 3120,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 33,
+    "stage": 3,
+    "index": 3,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 780,
+    "armour": 1680,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 34,
+    "stage": 3,
+    "index": 4,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 300,
+    "armour": 3600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 41,
+    "stage": 4,
+    "index": 1,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 585,
+    "armour": 2860,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 42,
+    "stage": 4,
+    "index": 2,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 390,
+    "armour": 3640,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 43,
+    "stage": 4,
+    "index": 3,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 455,
+    "armour": 3380,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 44,
+    "stage": 4,
+    "index": 4,
+    "power": 280000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 715,
+    "armour": 2340,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 51,
+    "stage": 5,
+    "index": 1,
+    "power": 336000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 490,
+    "armour": 3640,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 52,
+    "stage": 5,
+    "index": 2,
+    "power": 336000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 980,
+    "armour": 1680,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 53,
+    "stage": 5,
+    "index": 3,
+    "power": 336000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 840,
+    "armour": 2240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 54,
+    "stage": 5,
+    "index": 4,
+    "power": 336000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 840,
+    "armour": 2240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 61,
+    "stage": 6,
+    "index": 1,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 450,
+    "armour": 4200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 62,
+    "stage": 6,
+    "index": 2,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 450,
+    "armour": 4200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 63,
+    "stage": 6,
+    "index": 3,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 450,
+    "armour": 4200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 64,
+    "stage": 6,
+    "index": 4,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 600,
+    "armour": 3600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 71,
+    "stage": 7,
+    "index": 1,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 960,
+    "armour": 2560,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 72,
+    "stage": 7,
+    "index": 2,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1200,
+    "armour": 1600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 73,
+    "stage": 7,
+    "index": 3,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1120,
+    "armour": 1920,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 74,
+    "stage": 7,
+    "index": 4,
+    "power": 392000000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1040,
+    "armour": 2240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 81,
+    "stage": 8,
+    "index": 1,
+    "power": 470400000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1190,
+    "armour": 2040,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 82,
+    "stage": 8,
+    "index": 2,
+    "power": 470400000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 935,
+    "armour": 3060,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 83,
+    "stage": 8,
+    "index": 3,
+    "power": 470400000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 765,
+    "armour": 3740,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 84,
+    "stage": 8,
+    "index": 4,
+    "power": 470400000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1105,
+    "armour": 2380,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 91,
+    "stage": 9,
+    "index": 1,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 450,
+    "armour": 5400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 92,
+    "stage": 9,
+    "index": 2,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 720,
+    "armour": 4320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 93,
+    "stage": 9,
+    "index": 3,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1350,
+    "armour": 1800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 94,
+    "stage": 9,
+    "index": 4,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 450,
+    "armour": 5400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 101,
+    "stage": 10,
+    "index": 1,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 950,
+    "armour": 3800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 102,
+    "stage": 10,
+    "index": 2,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 665,
+    "armour": 4940,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 103,
+    "stage": 10,
+    "index": 3,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1140,
+    "armour": 3040,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 104,
+    "stage": 10,
+    "index": 4,
+    "power": 548800000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 855,
+    "armour": 4180,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 111,
+    "stage": 11,
+    "index": 1,
+    "power": 658560000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1500,
+    "armour": 2000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 112,
+    "stage": 11,
+    "index": 2,
+    "power": 658560000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 700,
+    "armour": 5200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 113,
+    "stage": 11,
+    "index": 3,
+    "power": 658560000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1400,
+    "armour": 2400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 114,
+    "stage": 11,
+    "index": 4,
+    "power": 658560000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 600,
+    "armour": 5600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 121,
+    "stage": 12,
+    "index": 1,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 945,
+    "armour": 4620,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 122,
+    "stage": 12,
+    "index": 2,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1050,
+    "armour": 4200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 123,
+    "stage": 12,
+    "index": 3,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 840,
+    "armour": 5040,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 124,
+    "stage": 12,
+    "index": 4,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 525,
+    "armour": 6300,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 131,
+    "stage": 13,
+    "index": 1,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1320,
+    "armour": 3520,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 132,
+    "stage": 13,
+    "index": 2,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1650,
+    "armour": 2200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 133,
+    "stage": 13,
+    "index": 3,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1540,
+    "armour": 2640,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 134,
+    "stage": 13,
+    "index": 4,
+    "power": 768320000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 770,
+    "armour": 5720,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 141,
+    "stage": 14,
+    "index": 1,
+    "power": 921984000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1495,
+    "armour": 3220,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 142,
+    "stage": 14,
+    "index": 2,
+    "power": 921984000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 690,
+    "armour": 6440,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 143,
+    "stage": 14,
+    "index": 3,
+    "power": 921984000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1150,
+    "armour": 4600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 144,
+    "stage": 14,
+    "index": 4,
+    "power": 921984000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1035,
+    "armour": 5060,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 151,
+    "stage": 15,
+    "index": 1,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1680,
+    "armour": 2880,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 152,
+    "stage": 15,
+    "index": 2,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1560,
+    "armour": 3360,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 153,
+    "stage": 15,
+    "index": 3,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1320,
+    "armour": 4320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 154,
+    "stage": 15,
+    "index": 4,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1680,
+    "armour": 2880,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 161,
+    "stage": 16,
+    "index": 1,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1500,
+    "armour": 4000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 162,
+    "stage": 16,
+    "index": 2,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1625,
+    "armour": 3500,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 163,
+    "stage": 16,
+    "index": 3,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1750,
+    "armour": 3000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 164,
+    "stage": 16,
+    "index": 4,
+    "power": 1075648000,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1750,
+    "armour": 3000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 171,
+    "stage": 17,
+    "index": 1,
+    "power": 1290777600,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 650,
+    "armour": 7800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 172,
+    "stage": 17,
+    "index": 2,
+    "power": 1290777600,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1300,
+    "armour": 5200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 173,
+    "stage": 17,
+    "index": 3,
+    "power": 1290777600,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 910,
+    "armour": 6760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 174,
+    "stage": 17,
+    "index": 4,
+    "power": 1290777600,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1430,
+    "armour": 4680,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 181,
+    "stage": 18,
+    "index": 1,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1620,
+    "armour": 4320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 182,
+    "stage": 18,
+    "index": 2,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 945,
+    "armour": 7020,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 183,
+    "stage": 18,
+    "index": 3,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2025,
+    "armour": 2700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 184,
+    "stage": 18,
+    "index": 4,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1215,
+    "armour": 5940,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 191,
+    "stage": 19,
+    "index": 1,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2100,
+    "armour": 2800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 192,
+    "stage": 19,
+    "index": 2,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1820,
+    "armour": 3920,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 193,
+    "stage": 19,
+    "index": 3,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2100,
+    "armour": 2800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 194,
+    "stage": 19,
+    "index": 4,
+    "power": 1505907200,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 980,
+    "armour": 7280,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 201,
+    "stage": 20,
+    "index": 1,
+    "power": 1807088640,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 725,
+    "armour": 8700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 202,
+    "stage": 20,
+    "index": 2,
+    "power": 1807088640,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 870,
+    "armour": 8120,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 203,
+    "stage": 20,
+    "index": 3,
+    "power": 1807088640,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 870,
+    "armour": 8120,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 204,
+    "stage": 20,
+    "index": 4,
+    "power": 1807088640,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1015,
+    "armour": 7540,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 211,
+    "stage": 21,
+    "index": 1,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 750,
+    "armour": 9000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 212,
+    "stage": 21,
+    "index": 2,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1500,
+    "armour": 6000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 213,
+    "stage": 21,
+    "index": 3,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1950,
+    "armour": 4200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 214,
+    "stage": 21,
+    "index": 4,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1650,
+    "armour": 5400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 221,
+    "stage": 22,
+    "index": 1,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1860,
+    "armour": 4960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 222,
+    "stage": 22,
+    "index": 2,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1550,
+    "armour": 6200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 223,
+    "stage": 22,
+    "index": 3,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2015,
+    "armour": 4340,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 224,
+    "stage": 22,
+    "index": 4,
+    "power": 2108270080,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2170,
+    "armour": 3720,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 231,
+    "stage": 23,
+    "index": 1,
+    "power": 2529924096,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1760,
+    "armour": 5760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 232,
+    "stage": 23,
+    "index": 2,
+    "power": 2529924096,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1440,
+    "armour": 7040,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 233,
+    "stage": 23,
+    "index": 3,
+    "power": 2529924096,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 800,
+    "armour": 9600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 234,
+    "stage": 23,
+    "index": 4,
+    "power": 2529924096,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 960,
+    "armour": 8960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 241,
+    "stage": 24,
+    "index": 1,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1155,
+    "armour": 8580,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 242,
+    "stage": 24,
+    "index": 2,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2310,
+    "armour": 3960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 243,
+    "stage": 24,
+    "index": 3,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2310,
+    "armour": 3960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 244,
+    "stage": 24,
+    "index": 4,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1485,
+    "armour": 7260,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 251,
+    "stage": 25,
+    "index": 1,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2550,
+    "armour": 3400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 252,
+    "stage": 25,
+    "index": 2,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1360,
+    "armour": 8160,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 253,
+    "stage": 25,
+    "index": 3,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1870,
+    "armour": 6120,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 254,
+    "stage": 25,
+    "index": 4,
+    "power": 2951578112,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2380,
+    "armour": 4080,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 261,
+    "stage": 26,
+    "index": 1,
+    "power": 3541893734,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1050,
+    "armour": 9800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 262,
+    "stage": 26,
+    "index": 2,
+    "power": 3541893734,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2625,
+    "armour": 3500,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 263,
+    "stage": 26,
+    "index": 3,
+    "power": 3541893734,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1225,
+    "armour": 9100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 264,
+    "stage": 26,
+    "index": 4,
+    "power": 3541893734,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1750,
+    "armour": 7000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 271,
+    "stage": 27,
+    "index": 1,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1440,
+    "armour": 8640,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 272,
+    "stage": 27,
+    "index": 2,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1440,
+    "armour": 8640,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 273,
+    "stage": 27,
+    "index": 3,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1620,
+    "armour": 7920,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 274,
+    "stage": 27,
+    "index": 4,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2520,
+    "armour": 4320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 281,
+    "stage": 28,
+    "index": 1,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2220,
+    "armour": 5920,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 282,
+    "stage": 28,
+    "index": 2,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 925,
+    "armour": 11100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 283,
+    "stage": 28,
+    "index": 3,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1850,
+    "armour": 7400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 284,
+    "stage": 28,
+    "index": 4,
+    "power": 4132209356,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1665,
+    "armour": 8140,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 291,
+    "stage": 29,
+    "index": 1,
+    "power": 4958651228,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 950,
+    "armour": 11400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 292,
+    "stage": 29,
+    "index": 2,
+    "power": 4958651228,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1140,
+    "armour": 10640,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 293,
+    "stage": 29,
+    "index": 3,
+    "power": 4958651228,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2850,
+    "armour": 3800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 294,
+    "stage": 29,
+    "index": 4,
+    "power": 4958651228,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 950,
+    "armour": 11400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 301,
+    "stage": 30,
+    "index": 1,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1950,
+    "armour": 7800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 302,
+    "stage": 30,
+    "index": 2,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 975,
+    "armour": 11700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 303,
+    "stage": 30,
+    "index": 3,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2340,
+    "armour": 6240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 304,
+    "stage": 30,
+    "index": 4,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2340,
+    "armour": 6240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 311,
+    "stage": 31,
+    "index": 1,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1800,
+    "armour": 8800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 312,
+    "stage": 31,
+    "index": 2,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1600,
+    "armour": 9600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 313,
+    "stage": 31,
+    "index": 3,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2000,
+    "armour": 8000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 314,
+    "stage": 31,
+    "index": 4,
+    "power": 5785093099,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2000,
+    "armour": 8000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 321,
+    "stage": 32,
+    "index": 1,
+    "power": 6942111719,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2870,
+    "armour": 4920,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 322,
+    "stage": 32,
+    "index": 2,
+    "power": 6942111719,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2665,
+    "armour": 5740,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 323,
+    "stage": 32,
+    "index": 3,
+    "power": 6942111719,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3075,
+    "armour": 4100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 324,
+    "stage": 32,
+    "index": 4,
+    "power": 6942111719,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1640,
+    "armour": 9840,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 331,
+    "stage": 33,
+    "index": 1,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2730,
+    "armour": 5880,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 332,
+    "stage": 33,
+    "index": 2,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1050,
+    "armour": 12600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 333,
+    "stage": 33,
+    "index": 3,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1260,
+    "armour": 11760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 334,
+    "stage": 33,
+    "index": 4,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1260,
+    "armour": 11760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 341,
+    "stage": 34,
+    "index": 1,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1505,
+    "armour": 11180,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 342,
+    "stage": 34,
+    "index": 2,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2580,
+    "armour": 6880,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 343,
+    "stage": 34,
+    "index": 3,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2150,
+    "armour": 8600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 344,
+    "stage": 34,
+    "index": 4,
+    "power": 8099130339,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2580,
+    "armour": 6880,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 351,
+    "stage": 35,
+    "index": 1,
+    "power": 9718956407,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1980,
+    "armour": 9680,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 352,
+    "stage": 35,
+    "index": 2,
+    "power": 9718956407,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1320,
+    "armour": 12320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 353,
+    "stage": 35,
+    "index": 3,
+    "power": 9718956407,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2200,
+    "armour": 8800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 354,
+    "stage": 35,
+    "index": 4,
+    "power": 9718956407,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2200,
+    "armour": 8800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 361,
+    "stage": 36,
+    "index": 1,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2025,
+    "armour": 9900,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 362,
+    "stage": 36,
+    "index": 2,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1350,
+    "armour": 12600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 363,
+    "stage": 36,
+    "index": 3,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2475,
+    "armour": 8100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 364,
+    "stage": 36,
+    "index": 4,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3150,
+    "armour": 5400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 371,
+    "stage": 37,
+    "index": 1,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2760,
+    "armour": 7360,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 372,
+    "stage": 37,
+    "index": 2,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2760,
+    "armour": 7360,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 373,
+    "stage": 37,
+    "index": 3,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2760,
+    "armour": 7360,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 374,
+    "stage": 37,
+    "index": 4,
+    "power": 11338782475,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1610,
+    "armour": 11960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 381,
+    "stage": 38,
+    "index": 1,
+    "power": 13606538970,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3525,
+    "armour": 4700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 382,
+    "stage": 38,
+    "index": 2,
+    "power": 13606538970,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3525,
+    "armour": 4700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 383,
+    "stage": 38,
+    "index": 3,
+    "power": 13606538970,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2115,
+    "armour": 10340,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 384,
+    "stage": 38,
+    "index": 4,
+    "power": 13606538970,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3525,
+    "armour": 4700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 391,
+    "stage": 39,
+    "index": 1,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1920,
+    "armour": 11520,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 392,
+    "stage": 39,
+    "index": 2,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2160,
+    "armour": 10560,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 393,
+    "stage": 39,
+    "index": 3,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3120,
+    "armour": 6720,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 394,
+    "stage": 39,
+    "index": 4,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3360,
+    "armour": 5760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 401,
+    "stage": 40,
+    "index": 1,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3675,
+    "armour": 4900,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 402,
+    "stage": 40,
+    "index": 2,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2695,
+    "armour": 8820,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 403,
+    "stage": 40,
+    "index": 3,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1225,
+    "armour": 14700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 404,
+    "stage": 40,
+    "index": 4,
+    "power": 15874295465,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1470,
+    "armour": 13720,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 411,
+    "stage": 41,
+    "index": 1,
+    "power": 19049154558,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2500,
+    "armour": 10000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 412,
+    "stage": 41,
+    "index": 2,
+    "power": 19049154558,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1250,
+    "armour": 15000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 413,
+    "stage": 41,
+    "index": 3,
+    "power": 19049154558,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1750,
+    "armour": 13000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 414,
+    "stage": 41,
+    "index": 4,
+    "power": 19049154558,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3250,
+    "armour": 7000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 421,
+    "stage": 42,
+    "index": 1,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3825,
+    "armour": 5100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 422,
+    "stage": 42,
+    "index": 2,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1275,
+    "armour": 15300,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 423,
+    "stage": 42,
+    "index": 3,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2550,
+    "armour": 10200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 424,
+    "stage": 42,
+    "index": 4,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3315,
+    "armour": 7140,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 431,
+    "stage": 43,
+    "index": 1,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3900,
+    "armour": 5200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 432,
+    "stage": 43,
+    "index": 2,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2860,
+    "armour": 9360,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 433,
+    "stage": 43,
+    "index": 3,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2080,
+    "armour": 12480,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 434,
+    "stage": 43,
+    "index": 4,
+    "power": 22224013651,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2600,
+    "armour": 10400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 441,
+    "stage": 44,
+    "index": 1,
+    "power": 26668816381,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2650,
+    "armour": 10600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 442,
+    "stage": 44,
+    "index": 2,
+    "power": 26668816381,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1855,
+    "armour": 13780,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 443,
+    "stage": 44,
+    "index": 3,
+    "power": 26668816381,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3180,
+    "armour": 8480,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 444,
+    "stage": 44,
+    "index": 4,
+    "power": 26668816381,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2915,
+    "armour": 9540,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 451,
+    "stage": 45,
+    "index": 1,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2160,
+    "armour": 12960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 452,
+    "stage": 45,
+    "index": 2,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2160,
+    "armour": 12960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 453,
+    "stage": 45,
+    "index": 3,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2160,
+    "armour": 12960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 454,
+    "stage": 45,
+    "index": 4,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2970,
+    "armour": 9720,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 461,
+    "stage": 46,
+    "index": 1,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3025,
+    "armour": 9900,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 462,
+    "stage": 46,
+    "index": 2,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3300,
+    "armour": 8800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 463,
+    "stage": 46,
+    "index": 3,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3850,
+    "armour": 6600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 464,
+    "stage": 46,
+    "index": 4,
+    "power": 31113619111,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3300,
+    "armour": 8800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 471,
+    "stage": 47,
+    "index": 1,
+    "power": 37336342933,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2240,
+    "armour": 13440,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 472,
+    "stage": 47,
+    "index": 2,
+    "power": 37336342933,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3360,
+    "armour": 8960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 473,
+    "stage": 47,
+    "index": 3,
+    "power": 37336342933,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3920,
+    "armour": 6720,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 474,
+    "stage": 47,
+    "index": 4,
+    "power": 37336342933,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2240,
+    "armour": 13440,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 481,
+    "stage": 48,
+    "index": 1,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1425,
+    "armour": 17100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 482,
+    "stage": 48,
+    "index": 2,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1425,
+    "armour": 17100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 483,
+    "stage": 48,
+    "index": 3,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4275,
+    "armour": 5700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 484,
+    "stage": 48,
+    "index": 4,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1995,
+    "armour": 14820,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 491,
+    "stage": 49,
+    "index": 1,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2900,
+    "armour": 11600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 492,
+    "stage": 49,
+    "index": 2,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2610,
+    "armour": 12760,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 493,
+    "stage": 49,
+    "index": 3,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3190,
+    "armour": 10440,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 494,
+    "stage": 49,
+    "index": 4,
+    "power": 43559066756,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1450,
+    "armour": 17400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 501,
+    "stage": 50,
+    "index": 1,
+    "power": 52270880107,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3540,
+    "armour": 9440,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 502,
+    "stage": 50,
+    "index": 2,
+    "power": 52270880107,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1770,
+    "armour": 16520,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 503,
+    "stage": 50,
+    "index": 3,
+    "power": 52270880107,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2950,
+    "armour": 11800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 504,
+    "stage": 50,
+    "index": 4,
+    "power": 52270880107,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2360,
+    "armour": 14160,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 511,
+    "stage": 51,
+    "index": 1,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2100,
+    "armour": 15600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 512,
+    "stage": 51,
+    "index": 2,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3300,
+    "armour": 10800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 513,
+    "stage": 51,
+    "index": 3,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4500,
+    "armour": 6000,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 514,
+    "stage": 51,
+    "index": 4,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3900,
+    "armour": 8400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 521,
+    "stage": 52,
+    "index": 1,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2135,
+    "armour": 15860,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 522,
+    "stage": 52,
+    "index": 2,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4270,
+    "armour": 7320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 523,
+    "stage": 52,
+    "index": 3,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1830,
+    "armour": 17080,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 524,
+    "stage": 52,
+    "index": 4,
+    "power": 60982693458,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3355,
+    "armour": 10980,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 531,
+    "stage": 53,
+    "index": 1,
+    "power": 73179232150,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4030,
+    "armour": 8680,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 532,
+    "stage": 53,
+    "index": 2,
+    "power": 73179232150,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3100,
+    "armour": 12400,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 533,
+    "stage": 53,
+    "index": 3,
+    "power": 73179232150,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1860,
+    "armour": 17360,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 534,
+    "stage": 53,
+    "index": 4,
+    "power": 73179232150,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4650,
+    "armour": 6200,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 541,
+    "stage": 54,
+    "index": 1,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3150,
+    "armour": 12600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 542,
+    "stage": 54,
+    "index": 2,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3780,
+    "armour": 10080,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 543,
+    "stage": 54,
+    "index": 3,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4095,
+    "armour": 8820,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 544,
+    "stage": 54,
+    "index": 4,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2835,
+    "armour": 13860,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 551,
+    "stage": 55,
+    "index": 1,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1920,
+    "armour": 17920,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 552,
+    "stage": 55,
+    "index": 2,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3200,
+    "armour": 12800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 553,
+    "stage": 55,
+    "index": 3,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3840,
+    "armour": 10240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 554,
+    "stage": 55,
+    "index": 4,
+    "power": 85375770842,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3840,
+    "armour": 10240,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 561,
+    "stage": 56,
+    "index": 1,
+    "power": 102450925010,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1625,
+    "armour": 19500,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 562,
+    "stage": 56,
+    "index": 2,
+    "power": 102450925010,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2600,
+    "armour": 15600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 563,
+    "stage": 56,
+    "index": 3,
+    "power": 102450925010,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2600,
+    "armour": 15600,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 564,
+    "stage": 56,
+    "index": 4,
+    "power": 102450925010,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3575,
+    "armour": 11700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 571,
+    "stage": 57,
+    "index": 1,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2640,
+    "armour": 15840,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 572,
+    "stage": 57,
+    "index": 2,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2640,
+    "armour": 15840,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 573,
+    "stage": 57,
+    "index": 3,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2310,
+    "armour": 17160,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 574,
+    "stage": 57,
+    "index": 4,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1650,
+    "armour": 19800,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 581,
+    "stage": 58,
+    "index": 1,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4355,
+    "armour": 9380,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 582,
+    "stage": 58,
+    "index": 2,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2680,
+    "armour": 16080,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 583,
+    "stage": 58,
+    "index": 3,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1675,
+    "armour": 20100,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 584,
+    "stage": 58,
+    "index": 4,
+    "power": 119526079178,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3015,
+    "armour": 14740,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 591,
+    "stage": 59,
+    "index": 1,
+    "power": 143431295014,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3060,
+    "armour": 14960,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 592,
+    "stage": 59,
+    "index": 2,
+    "power": 143431295014,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4760,
+    "armour": 8160,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 593,
+    "stage": 59,
+    "index": 3,
+    "power": 143431295014,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2720,
+    "armour": 16320,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 594,
+    "stage": 59,
+    "index": 4,
+    "power": 143431295014,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 2040,
+    "armour": 19040,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 601,
+    "stage": 60,
+    "index": 1,
+    "power": 167336510850,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 4140,
+    "armour": 11040,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 602,
+    "stage": 60,
+    "index": 2,
+    "power": 167336510850,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 5175,
+    "armour": 6900,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 603,
+    "stage": 60,
+    "index": 3,
+    "power": 167336510850,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 1725,
+    "armour": 20700,
+    "age": 0,
+    "skip_round": 3
+  },
+  {
+    "tid": 604,
+    "stage": 60,
+    "index": 4,
+    "power": 167336510850,
+    "fight_bg": 0,
+    "giant_effect_list": [
+      102001
+    ],
+    "dmg_add": 0,
+    "dmg_dec": 0,
+    "robot_skel_tid": 0,
+    "robot_car_tid": 0,
+    "car_skill_lv": 0,
+    "firepower": 3105,
+    "armour": 15180,
+    "age": 0,
+    "skip_round": 3
+  }
+]

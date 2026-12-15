@@ -1,0 +1,38 @@
+[
+  {
+    "tid": 1,
+    "loss_rate": 0,
+    "show_name": "25475",
+    "color": "e25e4e"
+  },
+  {
+    "tid": 2,
+    "loss_rate": 25,
+    "show_name": "25476",
+    "color": "e68245"
+  },
+  {
+    "tid": 3,
+    "loss_rate": 50,
+    "show_name": "25477",
+    "color": "d9a140"
+  },
+  {
+    "tid": 4,
+    "loss_rate": 75,
+    "show_name": "25478",
+    "color": "9da934"
+  },
+  {
+    "tid": 5,
+    "loss_rate": 100,
+    "show_name": "25479",
+    "color": "97ba61"
+  },
+  {
+    "tid": 6,
+    "loss_rate": 125,
+    "show_name": "25480",
+    "color": "73b076"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "wait_accept": 1,
+  "running": 2,
+  "wait_commit": 3,
+  "finish": 4
+}

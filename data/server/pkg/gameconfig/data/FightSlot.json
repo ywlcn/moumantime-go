@@ -1,0 +1,38 @@
+[
+  {
+    "tid": 1,
+    "soldierType": 1,
+    "need_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 2,
+    "soldierType": 2,
+    "need_con": [
+      9999,
+      []
+    ]
+  },
+  {
+    "tid": 3,
+    "soldierType": 3,
+    "need_con": [
+      11,
+      [
+        20
+      ]
+    ]
+  },
+  {
+    "tid": 4,
+    "soldierType": 4,
+    "need_con": [
+      11,
+      [
+        30
+      ]
+    ]
+  }
+]

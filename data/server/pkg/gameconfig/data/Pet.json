@@ -1,0 +1,3051 @@
+[
+  {
+    "tid": 115001,
+    "res_id": 1,
+    "quality": 3,
+    "giants": [
+      102004,
+      102013,
+      102041,
+      102061,
+      102068
+    ],
+    "replace_count": 35,
+    "add_power": 30000,
+    "formation_power": 30000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82102,
+      82107
+    ],
+    "star_skills": [
+      80003,
+      80004
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3103,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19019",
+    "figure_scale": 65,
+    "skel_scale": 40,
+    "suits": [
+      1
+    ],
+    "audio": 127,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3121,
+    "star_power": 3131,
+    "rise_power": 0,
+    "evolution_sort": 401,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      47,
+      32,
+      32,
+      35
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115002,
+    "res_id": 2,
+    "quality": 3,
+    "giants": [
+      102001,
+      102012,
+      102016,
+      102063,
+      102064
+    ],
+    "replace_count": 35,
+    "add_power": 30000,
+    "formation_power": 30000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82102,
+      82107
+    ],
+    "star_skills": [
+      80003,
+      80004
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3103,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19021",
+    "figure_scale": 70,
+    "skel_scale": 40,
+    "suits": [
+      5
+    ],
+    "audio": 128,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3121,
+    "star_power": 3131,
+    "rise_power": 0,
+    "evolution_sort": 402,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      27,
+      36,
+      42,
+      34
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115003,
+    "res_id": 3,
+    "quality": 2,
+    "giants": [
+      102047,
+      102056,
+      102058,
+      102059
+    ],
+    "replace_count": 10,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82101,
+      82106
+    ],
+    "star_skills": [
+      80001,
+      80002
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3102,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19022",
+    "figure_scale": 50,
+    "skel_scale": 40,
+    "suits": [
+      2
+    ],
+    "audio": 129,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3120,
+    "star_power": 3130,
+    "rise_power": 0,
+    "evolution_sort": 501,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      25,
+      19,
+      23,
+      30
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115004,
+    "res_id": 4,
+    "quality": 2,
+    "giants": [
+      102050,
+      102055,
+      102058,
+      102060
+    ],
+    "replace_count": 10,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82101,
+      82106
+    ],
+    "star_skills": [
+      80001,
+      80002
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3102,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19023",
+    "figure_scale": 60,
+    "skel_scale": 40,
+    "suits": [
+      3
+    ],
+    "audio": 130,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3120,
+    "star_power": 3130,
+    "rise_power": 0,
+    "evolution_sort": 502,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      26,
+      23,
+      33,
+      21
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115005,
+    "res_id": 5,
+    "quality": 2,
+    "giants": [
+      102051,
+      102046,
+      102057,
+      102058,
+      102059
+    ],
+    "replace_count": 10,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82101,
+      82106
+    ],
+    "star_skills": [
+      80001,
+      80002
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3102,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19024",
+    "figure_scale": 50,
+    "skel_scale": 40,
+    "suits": [
+      4
+    ],
+    "audio": 131,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3120,
+    "star_power": 3130,
+    "rise_power": 0,
+    "evolution_sort": 503,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      32,
+      20,
+      20,
+      29
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115006,
+    "res_id": 6,
+    "quality": 4,
+    "giants": [
+      102047,
+      102001,
+      102012,
+      102039,
+      102063,
+      102064
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19025",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      2
+    ],
+    "audio": 132,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 301,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      50,
+      40,
+      57,
+      44
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115007,
+    "res_id": 7,
+    "quality": 4,
+    "giants": [
+      102056,
+      102003,
+      102002,
+      102013,
+      102068
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "27064",
+    "figure_scale": 75,
+    "skel_scale": 45,
+    "suits": [
+      3
+    ],
+    "audio": 133,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 302,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      51,
+      42,
+      36,
+      62
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115008,
+    "res_id": 8,
+    "quality": 4,
+    "giants": [
+      102051,
+      102002,
+      102028,
+      102020,
+      102064
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "17382",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      4
+    ],
+    "audio": 134,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 303,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      42,
+      53,
+      58,
+      39
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115009,
+    "res_id": 9,
+    "quality": 4,
+    "giants": [
+      102046,
+      102004,
+      102011,
+      102041,
+      102071
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19027",
+    "figure_scale": 70,
+    "skel_scale": 45,
+    "suits": [
+      5
+    ],
+    "audio": 135,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 304,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      61,
+      44,
+      42,
+      52
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115010,
+    "res_id": 10,
+    "quality": 4,
+    "giants": [
+      102048,
+      102011,
+      102020,
+      102016,
+      102071
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19028",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      6
+    ],
+    "audio": 136,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 305,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      39,
+      61,
+      53,
+      36
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115011,
+    "res_id": 11,
+    "quality": 5,
+    "giants": [
+      102005,
+      102043,
+      102072,
+      102065,
+      102035,
+      102036,
+      102086,
+      102092
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19029",
+    "figure_scale": 100,
+    "skel_scale": 45,
+    "suits": [
+      9
+    ],
+    "audio": 137,
+    "rise_pos_list": [
+      [
+        320,
+        260
+      ],
+      [
+        459,
+        194
+      ],
+      [
+        404,
+        418
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 201,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      55,
+      78,
+      65,
+      46
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115012,
+    "res_id": 12,
+    "quality": 5,
+    "giants": [
+      102010,
+      102034,
+      102042,
+      102066,
+      102030,
+      102075,
+      102083,
+      102101
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19030",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      9
+    ],
+    "audio": 138,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        399,
+        229
+      ],
+      [
+        555,
+        301
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 202,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      72,
+      54,
+      61,
+      51
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115013,
+    "res_id": 13,
+    "quality": 5,
+    "giants": [
+      102038,
+      102015,
+      102053,
+      102067,
+      102033,
+      102076,
+      102084,
+      102094
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "5533",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      9
+    ],
+    "audio": 139,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        369,
+        264
+      ],
+      [
+        390,
+        417
+      ],
+      [
+        281,
+        417
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 203,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      65,
+      53,
+      47,
+      78
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115014,
+    "res_id": 14,
+    "quality": 5,
+    "giants": [
+      102014,
+      102032,
+      102069,
+      102070,
+      102031,
+      102078,
+      102096
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19031",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      10
+    ],
+    "audio": 140,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        409,
+        233
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 204,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      49,
+      67,
+      50,
+      77
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115015,
+    "res_id": 15,
+    "quality": 5,
+    "giants": [
+      102006,
+      102014,
+      102043,
+      102072,
+      102066,
+      102037,
+      102085,
+      102100
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19032",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      10
+    ],
+    "audio": 141,
+    "rise_pos_list": [
+      [
+        272,
+        301
+      ],
+      [
+        383,
+        131
+      ],
+      [
+        532,
+        303
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 205,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      74,
+      50,
+      62,
+      54
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115016,
+    "res_id": 16,
+    "quality": 5,
+    "giants": [
+      102010,
+      102017,
+      102070,
+      102067,
+      102029,
+      102081,
+      102087
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19033",
+    "figure_scale": 80,
+    "skel_scale": 45,
+    "suits": [
+      10
+    ],
+    "audio": 142,
+    "rise_pos_list": [
+      [
+        262,
+        297
+      ],
+      [
+        413,
+        227
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 206,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      54,
+      72,
+      52,
+      61
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115017,
+    "res_id": 17,
+    "quality": 5,
+    "giants": [
+      102005,
+      102034,
+      102053,
+      102065,
+      102074,
+      102080,
+      102093
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19034",
+    "figure_scale": 70,
+    "skel_scale": 45,
+    "suits": [
+      12
+    ],
+    "audio": 143,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 207,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      61,
+      56,
+      77,
+      47
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115018,
+    "res_id": 18,
+    "quality": 6,
+    "giants": [
+      102010,
+      102017,
+      102053,
+      102037,
+      102074,
+      102076,
+      102078,
+      102080,
+      102085,
+      102089,
+      102096,
+      102097,
+      102099,
+      102104
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19035",
+    "figure_scale": 110,
+    "skel_scale": 50,
+    "suits": [
+      11
+    ],
+    "audio": 144,
+    "rise_pos_list": [
+      [
+        165,
+        269
+      ],
+      [
+        428,
+        229
+      ],
+      [
+        360,
+        387
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 101,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      62,
+      89,
+      76,
+      64
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115019,
+    "res_id": 19,
+    "quality": 6,
+    "giants": [
+      102005,
+      102014,
+      102069,
+      102029,
+      102044,
+      102073,
+      102077,
+      102082,
+      102084,
+      102092,
+      102093,
+      102098,
+      102099,
+      102103
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19036",
+    "figure_scale": 90,
+    "skel_scale": 50,
+    "suits": [
+      11
+    ],
+    "audio": 145,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        370,
+        338
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 102,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      61,
+      61,
+      88,
+      76
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115020,
+    "res_id": 20,
+    "quality": 6,
+    "giants": [
+      102038,
+      102032,
+      102070,
+      102033,
+      102036,
+      102073,
+      102078,
+      102079,
+      102084,
+      102085,
+      102089,
+      102094,
+      102098,
+      102102,
+      102103
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19037",
+    "figure_scale": 80,
+    "skel_scale": 50,
+    "suits": [
+      11
+    ],
+    "audio": 146,
+    "rise_pos_list": [
+      [
+        205,
+        276
+      ],
+      [
+        442,
+        161
+      ],
+      [
+        517,
+        377
+      ],
+      [
+        375,
+        436
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 103,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      77,
+      61,
+      60,
+      92
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115021,
+    "res_id": 21,
+    "quality": 6,
+    "giants": [
+      102043,
+      102072,
+      102035,
+      102033,
+      102031,
+      102075,
+      102080,
+      102083,
+      102086,
+      102088,
+      102095,
+      102100,
+      102101,
+      102104
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19038",
+    "figure_scale": 90,
+    "skel_scale": 50,
+    "suits": [
+      12
+    ],
+    "audio": 147,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 104,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      58,
+      80,
+      89,
+      61
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115022,
+    "res_id": 22,
+    "quality": 6,
+    "giants": [
+      102042,
+      102065,
+      102035,
+      102031,
+      102044,
+      102075,
+      102081,
+      102083,
+      102087,
+      102088,
+      102094,
+      102097,
+      102099,
+      102102
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19039",
+    "figure_scale": 80,
+    "skel_scale": 50,
+    "suits": [
+      12
+    ],
+    "audio": 148,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 105,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      91,
+      80,
+      57,
+      66
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115023,
+    "res_id": 23,
+    "quality": 2,
+    "giants": [
+      102054,
+      102055,
+      102057,
+      102060
+    ],
+    "replace_count": 10,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82101,
+      82106
+    ],
+    "star_skills": [
+      80001,
+      80002
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3102,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19040",
+    "figure_scale": 55,
+    "skel_scale": 55,
+    "suits": [
+      1
+    ],
+    "audio": 149,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3120,
+    "star_power": 3130,
+    "rise_power": 0,
+    "evolution_sort": 504,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      19,
+      27,
+      21,
+      29
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115024,
+    "res_id": 24,
+    "quality": 2,
+    "giants": [
+      102048,
+      102055,
+      102057,
+      102059,
+      102060
+    ],
+    "replace_count": 10,
+    "add_power": 10000,
+    "formation_power": 10000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82101,
+      82106
+    ],
+    "star_skills": [
+      80001,
+      80002
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3102,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19041",
+    "figure_scale": 50,
+    "skel_scale": 47,
+    "suits": [
+      1
+    ],
+    "audio": 150,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3120,
+    "star_power": 3130,
+    "rise_power": 0,
+    "evolution_sort": 505,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      19,
+      29,
+      20,
+      29
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115025,
+    "res_id": 25,
+    "quality": 3,
+    "giants": [
+      102001,
+      102002,
+      102011,
+      102061,
+      102071
+    ],
+    "replace_count": 35,
+    "add_power": 30000,
+    "formation_power": 30000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82102,
+      82107
+    ],
+    "star_skills": [
+      80003,
+      80004
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3103,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19042",
+    "figure_scale": 55,
+    "skel_scale": 40,
+    "suits": [
+      6
+    ],
+    "audio": 151,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3121,
+    "star_power": 3131,
+    "rise_power": 0,
+    "evolution_sort": 403,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      35,
+      45,
+      35,
+      31
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115026,
+    "res_id": 26,
+    "quality": 3,
+    "giants": [
+      102004,
+      102012,
+      102039,
+      102062,
+      102068
+    ],
+    "replace_count": 35,
+    "add_power": 30000,
+    "formation_power": 30000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82102,
+      82107
+    ],
+    "star_skills": [
+      80003,
+      80004
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3103,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19043",
+    "figure_scale": 60,
+    "skel_scale": 45,
+    "suits": [
+      7
+    ],
+    "audio": 152,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3121,
+    "star_power": 3131,
+    "rise_power": 0,
+    "evolution_sort": 404,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      29,
+      44,
+      32,
+      37
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115027,
+    "res_id": 27,
+    "quality": 3,
+    "giants": [
+      102003,
+      102028,
+      102020,
+      102041,
+      102063
+    ],
+    "replace_count": 35,
+    "add_power": 30000,
+    "formation_power": 30000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82102,
+      82107
+    ],
+    "star_skills": [
+      80003,
+      80004
+    ],
+    "lv_cost": 1051,
+    "lv_need_star": 3201,
+    "star_com": 3103,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19044",
+    "figure_scale": 50,
+    "skel_scale": 45,
+    "suits": [
+      8
+    ],
+    "audio": 153,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3121,
+    "star_power": 3131,
+    "rise_power": 0,
+    "evolution_sort": 405,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      31,
+      33,
+      38,
+      42
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115028,
+    "res_id": 28,
+    "quality": 4,
+    "giants": [
+      102054,
+      102028,
+      102013,
+      102061,
+      102062
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19045",
+    "figure_scale": 60,
+    "skel_scale": 40,
+    "suits": [
+      7
+    ],
+    "audio": 154,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 306,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      61,
+      49,
+      44,
+      42
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115029,
+    "res_id": 29,
+    "quality": 4,
+    "giants": [
+      102050,
+      102003,
+      102039,
+      102016,
+      102062
+    ],
+    "replace_count": 150,
+    "add_power": 100000,
+    "formation_power": 100000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82103,
+      82108
+    ],
+    "star_skills": [
+      80005,
+      80006
+    ],
+    "lv_cost": 1052,
+    "lv_need_star": 3201,
+    "star_com": 3104,
+    "rise_skills": [],
+    "rise_cost": 0,
+    "show_name": "19046",
+    "figure_scale": 60,
+    "skel_scale": 47,
+    "suits": [
+      8
+    ],
+    "audio": 155,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3122,
+    "star_power": 3132,
+    "rise_power": 0,
+    "evolution_sort": 307,
+    "unlock_potential": false,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      53,
+      41,
+      40,
+      60
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115030,
+    "res_id": 30,
+    "quality": 5,
+    "giants": [
+      102006,
+      102017,
+      102015,
+      102069,
+      102044,
+      102082,
+      102095,
+      102103
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19047",
+    "figure_scale": 75,
+    "skel_scale": 42,
+    "suits": [
+      12
+    ],
+    "audio": 156,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        368,
+        111
+      ],
+      [
+        442,
+        420
+      ],
+      [
+        216,
+        402
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 208,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      50,
+      64,
+      72,
+      56
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115031,
+    "res_id": 31,
+    "quality": 5,
+    "giants": [
+      102038,
+      102032,
+      102042,
+      102073,
+      102077,
+      102079,
+      102089,
+      102097
+    ],
+    "replace_count": 500,
+    "add_power": 300000,
+    "formation_power": 300000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82104,
+      82109
+    ],
+    "star_skills": [
+      80007,
+      80008
+    ],
+    "lv_cost": 1053,
+    "lv_need_star": 3201,
+    "star_com": 3105,
+    "rise_skills": [
+      85003,
+      85009,
+      85004,
+      85010
+    ],
+    "rise_cost": 3110,
+    "show_name": "19048",
+    "figure_scale": 70,
+    "skel_scale": 45,
+    "suits": [
+      11
+    ],
+    "audio": 157,
+    "rise_pos_list": [
+      [
+        189,
+        233
+      ],
+      [
+        445,
+        185
+      ],
+      [
+        442,
+        262
+      ],
+      [
+        378,
+        348
+      ]
+    ],
+    "level_power": 3123,
+    "star_power": 3133,
+    "rise_power": 3140,
+    "evolution_sort": 209,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      78,
+      50,
+      50,
+      61
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85015,
+      85021,
+      85016,
+      85022
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115032,
+    "res_id": 32,
+    "quality": 6,
+    "giants": [
+      102006,
+      102034,
+      102030,
+      102037,
+      102074,
+      102076,
+      102082,
+      102081,
+      102087,
+      102088,
+      102096,
+      102100,
+      102101,
+      102102
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19049",
+    "figure_scale": 85,
+    "skel_scale": 45,
+    "suits": [
+      9
+    ],
+    "audio": 158,
+    "rise_pos_list": [
+      [
+        210,
+        296
+      ],
+      [
+        395,
+        215
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        321,
+        446
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 106,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      78,
+      62,
+      64,
+      90
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115033,
+    "res_id": 33,
+    "quality": 6,
+    "giants": [
+      102015,
+      102066,
+      102067,
+      102030,
+      102029,
+      102036,
+      102077,
+      102079,
+      102086,
+      102092,
+      102093,
+      102095,
+      102098,
+      102104
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19050",
+    "figure_scale": 75,
+    "skel_scale": 45,
+    "suits": [
+      10
+    ],
+    "audio": 159,
+    "rise_pos_list": [
+      [
+        217,
+        433
+      ],
+      [
+        366,
+        286
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 107,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      65,
+      90,
+      79,
+      56
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": false,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115035,
+    "res_id": 34,
+    "quality": 6,
+    "giants": [
+      102088,
+      102098,
+      102037,
+      102079,
+      102083,
+      102086,
+      102094,
+      102099,
+      102102,
+      102104
+    ],
+    "replace_count": 1200,
+    "add_power": 600000,
+    "formation_power": 600000,
+    "formation_power_rate": 1000,
+    "level_skills": [
+      82105,
+      82110
+    ],
+    "star_skills": [
+      80009,
+      80010
+    ],
+    "lv_cost": 1054,
+    "lv_need_star": 3201,
+    "star_com": 3106,
+    "rise_skills": [
+      85007,
+      85011,
+      85008,
+      85012
+    ],
+    "rise_cost": 3109,
+    "show_name": "19052",
+    "figure_scale": 75,
+    "skel_scale": 55,
+    "suits": [],
+    "audio": 160,
+    "rise_pos_list": [
+      [
+        217,
+        433
+      ],
+      [
+        366,
+        286
+      ],
+      [
+        471,
+        386
+      ],
+      [
+        278,
+        480
+      ]
+    ],
+    "level_power": 3124,
+    "star_power": 3134,
+    "rise_power": 3141,
+    "evolution_sort": 108,
+    "unlock_potential": true,
+    "pet_follow_prop": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pet_follow_prop_value": [
+      93,
+      65,
+      58,
+      74
+    ],
+    "holy": false,
+    "follower": [],
+    "rise_skills_fake": [
+      85019,
+      85023,
+      85020,
+      85024
+    ],
+    "star_name": "0",
+    "holy_part_name": [],
+    "pool_ban": true,
+    "preview_skill": 0,
+    "holy_star_cost": 0
+  },
+  {
+    "tid": 115034,
+    "res_id": 101,
+    "quality": 6,
+    "giants": [],
+    "replace_count": 0,
+    "add_power": 10000000,
+    "formation_power": 10000000,
+    "formation_power_rate": 1000,
+    "level_skills": [],
+    "star_skills": [],
+    "lv_cost": 0,
+    "lv_need_star": 0,
+    "star_com": 0,
+    "rise_skills": [
+      85025,
+      85026,
+      85025,
+      85026
+    ],
+    "rise_cost": 3142,
+    "show_name": "10102",
+    "figure_scale": 65,
+    "skel_scale": 45,
+    "suits": [],
+    "audio": 161,
+    "rise_pos_list": [],
+    "level_power": 0,
+    "star_power": 0,
+    "rise_power": 3147,
+    "evolution_sort": 600,
+    "unlock_potential": false,
+    "pet_follow_prop": [],
+    "pet_follow_prop_value": [],
+    "holy": true,
+    "follower": [
+      115018,
+      115019
+    ],
+    "rise_skills_fake": [],
+    "star_name": "27065",
+    "holy_part_name": [
+      "27066",
+      "27067",
+      "27068",
+      "27069",
+      "27070"
+    ],
+    "pool_ban": true,
+    "preview_skill": 13403,
+    "holy_star_cost": 170132
+  },
+  {
+    "tid": 115036,
+    "res_id": 102,
+    "quality": 6,
+    "giants": [],
+    "replace_count": 0,
+    "add_power": 10000000,
+    "formation_power": 10000000,
+    "formation_power_rate": 1000,
+    "level_skills": [],
+    "star_skills": [],
+    "lv_cost": 0,
+    "lv_need_star": 0,
+    "star_com": 0,
+    "rise_skills": [
+      85025,
+      85026,
+      85025,
+      85026
+    ],
+    "rise_cost": 3142,
+    "show_name": "19053",
+    "figure_scale": 65,
+    "skel_scale": 45,
+    "suits": [],
+    "audio": 162,
+    "rise_pos_list": [],
+    "level_power": 0,
+    "star_power": 0,
+    "rise_power": 3147,
+    "evolution_sort": 601,
+    "unlock_potential": false,
+    "pet_follow_prop": [],
+    "pet_follow_prop_value": [],
+    "holy": true,
+    "follower": [
+      115020,
+      115035
+    ],
+    "rise_skills_fake": [],
+    "star_name": "27071",
+    "holy_part_name": [
+      "27072",
+      "27073",
+      "27074",
+      "27075",
+      "27076"
+    ],
+    "pool_ban": true,
+    "preview_skill": 13409,
+    "holy_star_cost": 170135
+  }
+]

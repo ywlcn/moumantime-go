@@ -1,0 +1,706 @@
+[
+  {
+    "tid": 1001,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/male_1",
+    "x": -350,
+    "y": -1250
+  },
+  {
+    "tid": 1002,
+    "skel": "skels/dialogue/xiaoman",
+    "spine_scale": 0,
+    "path": "",
+    "x": 87,
+    "y": -189
+  },
+  {
+    "tid": 2001,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/male_1",
+    "x": -263,
+    "y": -775
+  },
+  {
+    "tid": 2002,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/female_1",
+    "x": -263,
+    "y": -775
+  },
+  {
+    "tid": 3011,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/suir1",
+    "x": -363,
+    "y": -750
+  },
+  {
+    "tid": 3021,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/shenn1",
+    "x": -463,
+    "y": -908
+  },
+  {
+    "tid": 3031,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/guany",
+    "x": -280,
+    "y": -750
+  },
+  {
+    "tid": 3041,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/wenqx",
+    "x": -280,
+    "y": -750
+  },
+  {
+    "tid": 3051,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/wuqx",
+    "x": -280,
+    "y": -750
+  },
+  {
+    "tid": 3061,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/female_1",
+    "x": -280,
+    "y": -750
+  },
+  {
+    "tid": 3071,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/day1",
+    "x": -413,
+    "y": -708
+  },
+  {
+    "tid": 3081,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "",
+    "x": 0,
+    "y": 0
+  },
+  {
+    "tid": 3082,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/aijyh",
+    "x": -180,
+    "y": -1300
+  },
+  {
+    "tid": 3083,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/xiangyu",
+    "x": -180,
+    "y": -1200
+  },
+  {
+    "tid": 3084,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/liubang",
+    "x": -180,
+    "y": -800
+  },
+  {
+    "tid": 4051,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/suir1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4061,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/shenn1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4071,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/day1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4081,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/yiy1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4091,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/jif1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4101,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhoug1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4141,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/xuany1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4151,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/tianj1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4161,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/lianp1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4171,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/gouj1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4181,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/jingk1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4191,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhangl1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4201,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/lis1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4211,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/bianq1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4241,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/fank1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4321,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/boyzq1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4331,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/xiangy1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4341,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/jiangzy1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4351,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/baiq1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4361,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/hanx1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4371,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/kongz1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4381,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/moz1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4391,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/chiy1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4392,
+    "skel": "giant/skel/fux",
+    "spine_scale": 0,
+    "path": "",
+    "x": 87,
+    "y": -189
+  },
+  {
+    "tid": 4393,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/wuzt1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4394,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/guany1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4395,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/yuef1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4396,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/dafq1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4397,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/niud1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4398,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/napl1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4401,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10301301",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4231,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10300401",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4111,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10300001",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4121,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10300101",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 5001,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/male_1",
+    "x": -342,
+    "y": -848
+  },
+  {
+    "tid": 5002,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/male_2",
+    "x": -342,
+    "y": -848
+  },
+  {
+    "tid": 5003,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/male_3",
+    "x": -342,
+    "y": -848
+  },
+  {
+    "tid": 5004,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/male_4",
+    "x": -342,
+    "y": -848
+  },
+  {
+    "tid": 5005,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/male_5",
+    "x": -342,
+    "y": -848
+  },
+  {
+    "tid": 5101,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/female_1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 5102,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/female_2",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 5103,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/female_3",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 5104,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/female_4",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 5105,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "leader/figure/female_5",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 4011,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "figure/story/manw",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6001,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10300001",
+    "x": -363,
+    "y": -1000
+  },
+  {
+    "tid": 6011,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/yiy1",
+    "x": -150,
+    "y": -748
+  },
+  {
+    "tid": 6021,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/jif1",
+    "x": -152,
+    "y": -748
+  },
+  {
+    "tid": 6031,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhoug1",
+    "x": -152,
+    "y": -688
+  },
+  {
+    "tid": 6041,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10300101",
+    "x": -242,
+    "y": -948
+  },
+  {
+    "tid": 6051,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/tianj1",
+    "x": -122,
+    "y": -848
+  },
+  {
+    "tid": 6061,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/lianp1",
+    "x": -242,
+    "y": -748
+  },
+  {
+    "tid": 6071,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/gouj1",
+    "x": -242,
+    "y": -748
+  },
+  {
+    "tid": 6081,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/jingk1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6091,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/boyzq1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6101,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/bianq1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6111,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/fank1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6121,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhangl1",
+    "x": -152,
+    "y": -748
+  },
+  {
+    "tid": 6131,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/lis1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6141,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "mate/figure_no_bg/10301301",
+    "x": -242,
+    "y": -1148
+  },
+  {
+    "tid": 6151,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/xiangy1",
+    "x": -242,
+    "y": -708
+  },
+  {
+    "tid": 6161,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/shenn1",
+    "x": -450,
+    "y": -648
+  },
+  {
+    "tid": 6162,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/kongz1",
+    "x": -242,
+    "y": -1000
+  },
+  {
+    "tid": 6163,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/wuzhu1",
+    "x": -242,
+    "y": -848
+  },
+  {
+    "tid": 6164,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/caoc1",
+    "x": -500,
+    "y": -600
+  },
+  {
+    "tid": 6165,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/liub1",
+    "x": -280,
+    "y": -600
+  },
+  {
+    "tid": 6166,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/sunq1",
+    "x": -280,
+    "y": -600
+  },
+  {
+    "tid": 6167,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhouy1",
+    "x": -370,
+    "y": -650
+  },
+  {
+    "tid": 6168,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhugel",
+    "x": -180,
+    "y": -650
+  },
+  {
+    "tid": 6169,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/zhugel1",
+    "x": -250,
+    "y": -650
+  },
+  {
+    "tid": 6170,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/shizxy",
+    "x": -651,
+    "y": -1094
+  },
+  {
+    "tid": 6171,
+    "skel": "",
+    "spine_scale": 0,
+    "path": "giant/figure/mocy",
+    "x": -236,
+    "y": -994
+  },
+  {
+    "tid": 6172,
+    "skel": "wonderland/ske/car/1",
+    "spine_scale": 0,
+    "path": "",
+    "x": 87,
+    "y": -189
+  }
+]

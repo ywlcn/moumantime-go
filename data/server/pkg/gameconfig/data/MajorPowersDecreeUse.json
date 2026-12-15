@@ -1,0 +1,42 @@
+[
+  {
+    "tid": 1,
+    "show_name": "20633",
+    "desc": "24150",
+    "cost_item": 150002,
+    "cost_count": 1,
+    "show_icon": "embassy/decreeUse/banner5"
+  },
+  {
+    "tid": 2,
+    "show_name": "24138",
+    "desc": "24151",
+    "cost_item": 150003,
+    "cost_count": 1,
+    "show_icon": "embassy/decreeUse/banner1"
+  },
+  {
+    "tid": 3,
+    "show_name": "24141",
+    "desc": "24152",
+    "cost_item": 150004,
+    "cost_count": 1,
+    "show_icon": "embassy/decreeUse/banner2"
+  },
+  {
+    "tid": 4,
+    "show_name": "24144",
+    "desc": "24153",
+    "cost_item": 150005,
+    "cost_count": 1,
+    "show_icon": "embassy/decreeUse/banner3"
+  },
+  {
+    "tid": 5,
+    "show_name": "24147",
+    "desc": "24154",
+    "cost_item": 150006,
+    "cost_count": 1,
+    "show_icon": "embassy/decreeUse/banner4"
+  }
+]

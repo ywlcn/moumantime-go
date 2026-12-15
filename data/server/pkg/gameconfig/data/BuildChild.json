@@ -1,0 +1,3402 @@
+[
+  {
+    "tid": 101,
+    "show_name": "3304",
+    "build": 401,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3305",
+    "trade_name": "3304",
+    "trade_desc": "3306",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 102,
+    "show_name": "3307",
+    "build": 401,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3308",
+    "trade_name": "3307",
+    "trade_desc": "3309",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 103,
+    "show_name": "3310",
+    "build": 401,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3311",
+    "trade_name": "3310",
+    "trade_desc": "3312",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 104,
+    "show_name": "3313",
+    "build": 401,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3314",
+    "trade_name": "3313",
+    "trade_desc": "3315",
+    "market_sale_con": [
+      335,
+      [
+        6,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 105,
+    "show_name": "3316",
+    "build": 401,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3317",
+    "trade_name": "3316",
+    "trade_desc": "3318",
+    "market_sale_con": [
+      335,
+      [
+        14,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 106,
+    "show_name": "3319",
+    "build": 401,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3320",
+    "trade_name": "3319",
+    "trade_desc": "3321",
+    "market_sale_con": [
+      335,
+      [
+        24,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 107,
+    "show_name": "3322",
+    "build": 401,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3323",
+    "trade_name": "3322",
+    "trade_desc": "3324",
+    "market_sale_con": [
+      335,
+      [
+        33,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 108,
+    "show_name": "3325",
+    "build": 401,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3326",
+    "trade_name": "3325",
+    "trade_desc": "3327",
+    "market_sale_con": [
+      335,
+      [
+        43,
+        100002
+      ]
+    ]
+  },
+  {
+    "tid": 201,
+    "show_name": "3328",
+    "build": 402,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3329",
+    "trade_name": "3330",
+    "trade_desc": "3331",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 202,
+    "show_name": "3332",
+    "build": 402,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3333",
+    "trade_name": "3334",
+    "trade_desc": "3335",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 203,
+    "show_name": "3336",
+    "build": 402,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3337",
+    "trade_name": "3338",
+    "trade_desc": "3339",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 204,
+    "show_name": "3340",
+    "build": 402,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3341",
+    "trade_name": "3342",
+    "trade_desc": "3343",
+    "market_sale_con": [
+      335,
+      [
+        4,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 205,
+    "show_name": "3344",
+    "build": 402,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3345",
+    "trade_name": "3346",
+    "trade_desc": "3347",
+    "market_sale_con": [
+      335,
+      [
+        13,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 206,
+    "show_name": "3348",
+    "build": 402,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3349",
+    "trade_name": "3348",
+    "trade_desc": "3350",
+    "market_sale_con": [
+      335,
+      [
+        23,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 207,
+    "show_name": "3351",
+    "build": 402,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3352",
+    "trade_name": "3351",
+    "trade_desc": "3353",
+    "market_sale_con": [
+      335,
+      [
+        32,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 208,
+    "show_name": "3354",
+    "build": 402,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3355",
+    "trade_name": "3354",
+    "trade_desc": "3356",
+    "market_sale_con": [
+      335,
+      [
+        41,
+        100001
+      ]
+    ]
+  },
+  {
+    "tid": 301,
+    "show_name": "3357",
+    "build": 403,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3358",
+    "trade_name": "3357",
+    "trade_desc": "3359",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 302,
+    "show_name": "3360",
+    "build": 403,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3361",
+    "trade_name": "3360",
+    "trade_desc": "3362",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 303,
+    "show_name": "3363",
+    "build": 403,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3364",
+    "trade_name": "3363",
+    "trade_desc": "3365",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 304,
+    "show_name": "3366",
+    "build": 403,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3367",
+    "trade_name": "3366",
+    "trade_desc": "3368",
+    "market_sale_con": [
+      335,
+      [
+        6,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 305,
+    "show_name": "3369",
+    "build": 403,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3370",
+    "trade_name": "3369",
+    "trade_desc": "3371",
+    "market_sale_con": [
+      335,
+      [
+        15,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 306,
+    "show_name": "3372",
+    "build": 403,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3373",
+    "trade_name": "3372",
+    "trade_desc": "3374",
+    "market_sale_con": [
+      335,
+      [
+        25,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 307,
+    "show_name": "3375",
+    "build": 403,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3376",
+    "trade_name": "3375",
+    "trade_desc": "3377",
+    "market_sale_con": [
+      335,
+      [
+        34,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 308,
+    "show_name": "3378",
+    "build": 403,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3379",
+    "trade_name": "3378",
+    "trade_desc": "3380",
+    "market_sale_con": [
+      335,
+      [
+        43,
+        100003
+      ]
+    ]
+  },
+  {
+    "tid": 401,
+    "show_name": "3381",
+    "build": 404,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3382",
+    "trade_name": "3381",
+    "trade_desc": "3383",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 402,
+    "show_name": "3384",
+    "build": 404,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3385",
+    "trade_name": "3384",
+    "trade_desc": "3386",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 403,
+    "show_name": "3387",
+    "build": 404,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3388",
+    "trade_name": "3387",
+    "trade_desc": "3389",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 404,
+    "show_name": "3390",
+    "build": 404,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3391",
+    "trade_name": "3390",
+    "trade_desc": "3392",
+    "market_sale_con": [
+      335,
+      [
+        7,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 405,
+    "show_name": "3393",
+    "build": 404,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3394",
+    "trade_name": "3393",
+    "trade_desc": "3395",
+    "market_sale_con": [
+      335,
+      [
+        16,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 406,
+    "show_name": "3396",
+    "build": 404,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3397",
+    "trade_name": "3396",
+    "trade_desc": "3398",
+    "market_sale_con": [
+      335,
+      [
+        26,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 407,
+    "show_name": "3399",
+    "build": 404,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3400",
+    "trade_name": "3399",
+    "trade_desc": "3401",
+    "market_sale_con": [
+      335,
+      [
+        35,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 408,
+    "show_name": "3402",
+    "build": 404,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3403",
+    "trade_name": "3402",
+    "trade_desc": "3404",
+    "market_sale_con": [
+      335,
+      [
+        44,
+        100004
+      ]
+    ]
+  },
+  {
+    "tid": 501,
+    "show_name": "3405",
+    "build": 405,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3406",
+    "trade_name": "3405",
+    "trade_desc": "3407",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 502,
+    "show_name": "3408",
+    "build": 405,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3409",
+    "trade_name": "3408",
+    "trade_desc": "3410",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 503,
+    "show_name": "3411",
+    "build": 405,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3412",
+    "trade_name": "3411",
+    "trade_desc": "3413",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 504,
+    "show_name": "3414",
+    "build": 405,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3415",
+    "trade_name": "3414",
+    "trade_desc": "3416",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 505,
+    "show_name": "3417",
+    "build": 405,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3418",
+    "trade_name": "3417",
+    "trade_desc": "3419",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 506,
+    "show_name": "3420",
+    "build": 405,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3421",
+    "trade_name": "3420",
+    "trade_desc": "3422",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 507,
+    "show_name": "3423",
+    "build": 405,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3424",
+    "trade_name": "3423",
+    "trade_desc": "3425",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 508,
+    "show_name": "3426",
+    "build": 405,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3427",
+    "trade_name": "3426",
+    "trade_desc": "3428",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100005
+      ]
+    ]
+  },
+  {
+    "tid": 601,
+    "show_name": "3429",
+    "build": 406,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3430",
+    "trade_name": "3429",
+    "trade_desc": "3431",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 602,
+    "show_name": "3432",
+    "build": 406,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3433",
+    "trade_name": "3432",
+    "trade_desc": "3434",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 603,
+    "show_name": "3435",
+    "build": 406,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3436",
+    "trade_name": "3435",
+    "trade_desc": "3437",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 604,
+    "show_name": "3438",
+    "build": 406,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3439",
+    "trade_name": "3438",
+    "trade_desc": "3440",
+    "market_sale_con": [
+      335,
+      [
+        8,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 605,
+    "show_name": "3441",
+    "build": 406,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3442",
+    "trade_name": "3441",
+    "trade_desc": "3443",
+    "market_sale_con": [
+      335,
+      [
+        16,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 606,
+    "show_name": "3444",
+    "build": 406,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3445",
+    "trade_name": "3444",
+    "trade_desc": "3446",
+    "market_sale_con": [
+      335,
+      [
+        26,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 607,
+    "show_name": "3447",
+    "build": 406,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3448",
+    "trade_name": "3447",
+    "trade_desc": "3449",
+    "market_sale_con": [
+      335,
+      [
+        35,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 608,
+    "show_name": "3450",
+    "build": 406,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3451",
+    "trade_name": "3450",
+    "trade_desc": "3452",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100006
+      ]
+    ]
+  },
+  {
+    "tid": 701,
+    "show_name": "3453",
+    "build": 407,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3454",
+    "trade_name": "3453",
+    "trade_desc": "3455",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 702,
+    "show_name": "3456",
+    "build": 407,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3457",
+    "trade_name": "3456",
+    "trade_desc": "3458",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 703,
+    "show_name": "3459",
+    "build": 407,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3460",
+    "trade_name": "3459",
+    "trade_desc": "3461",
+    "market_sale_con": [
+      335,
+      [
+        4,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 704,
+    "show_name": "3462",
+    "build": 407,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3463",
+    "trade_name": "3462",
+    "trade_desc": "3464",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 705,
+    "show_name": "3465",
+    "build": 407,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3466",
+    "trade_name": "3465",
+    "trade_desc": "3467",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 706,
+    "show_name": "3468",
+    "build": 407,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3469",
+    "trade_name": "3468",
+    "trade_desc": "3470",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 707,
+    "show_name": "3471",
+    "build": 407,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3472",
+    "trade_name": "3471",
+    "trade_desc": "3473",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 708,
+    "show_name": "3474",
+    "build": 407,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3475",
+    "trade_name": "3474",
+    "trade_desc": "3476",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100007
+      ]
+    ]
+  },
+  {
+    "tid": 801,
+    "show_name": "3477",
+    "build": 408,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3478",
+    "trade_name": "3477",
+    "trade_desc": "3479",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 802,
+    "show_name": "3480",
+    "build": 408,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3481",
+    "trade_name": "3480",
+    "trade_desc": "3482",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 803,
+    "show_name": "3483",
+    "build": 408,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3484",
+    "trade_name": "3483",
+    "trade_desc": "3485",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 804,
+    "show_name": "3486",
+    "build": 408,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3487",
+    "trade_name": "3486",
+    "trade_desc": "3488",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 805,
+    "show_name": "3489",
+    "build": 408,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3490",
+    "trade_name": "3489",
+    "trade_desc": "3491",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 806,
+    "show_name": "3492",
+    "build": 408,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3493",
+    "trade_name": "3492",
+    "trade_desc": "3494",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 807,
+    "show_name": "3495",
+    "build": 408,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3496",
+    "trade_name": "3495",
+    "trade_desc": "3497",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 808,
+    "show_name": "3498",
+    "build": 408,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3499",
+    "trade_name": "3498",
+    "trade_desc": "3500",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100008
+      ]
+    ]
+  },
+  {
+    "tid": 901,
+    "show_name": "3501",
+    "build": 409,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3502",
+    "trade_name": "3501",
+    "trade_desc": "3503",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 902,
+    "show_name": "3504",
+    "build": 409,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3505",
+    "trade_name": "3504",
+    "trade_desc": "3506",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 903,
+    "show_name": "3507",
+    "build": 409,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3508",
+    "trade_name": "3507",
+    "trade_desc": "3509",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 904,
+    "show_name": "3510",
+    "build": 409,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3511",
+    "trade_name": "3510",
+    "trade_desc": "3512",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 905,
+    "show_name": "3513",
+    "build": 409,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3514",
+    "trade_name": "3513",
+    "trade_desc": "3515",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 906,
+    "show_name": "3516",
+    "build": 409,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3517",
+    "trade_name": "3516",
+    "trade_desc": "3518",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 907,
+    "show_name": "3519",
+    "build": 409,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3520",
+    "trade_name": "3519",
+    "trade_desc": "3521",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 908,
+    "show_name": "3522",
+    "build": 409,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3523",
+    "trade_name": "3522",
+    "trade_desc": "3524",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100009
+      ]
+    ]
+  },
+  {
+    "tid": 1001,
+    "show_name": "3525",
+    "build": 410,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3526",
+    "trade_name": "3525",
+    "trade_desc": "3527",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1002,
+    "show_name": "3528",
+    "build": 410,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3529",
+    "trade_name": "3528",
+    "trade_desc": "3530",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1003,
+    "show_name": "3531",
+    "build": 410,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3532",
+    "trade_name": "3531",
+    "trade_desc": "3533",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1004,
+    "show_name": "3534",
+    "build": 410,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3535",
+    "trade_name": "3534",
+    "trade_desc": "3536",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1005,
+    "show_name": "3537",
+    "build": 410,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3538",
+    "trade_name": "3537",
+    "trade_desc": "3539",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1006,
+    "show_name": "3540",
+    "build": 410,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3541",
+    "trade_name": "3540",
+    "trade_desc": "3542",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1007,
+    "show_name": "3543",
+    "build": 410,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3544",
+    "trade_name": "3543",
+    "trade_desc": "3545",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1008,
+    "show_name": "3546",
+    "build": 410,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3547",
+    "trade_name": "3546",
+    "trade_desc": "3548",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100010
+      ]
+    ]
+  },
+  {
+    "tid": 1101,
+    "show_name": "3549",
+    "build": 411,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3550",
+    "trade_name": "3549",
+    "trade_desc": "3551",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1102,
+    "show_name": "3552",
+    "build": 411,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3553",
+    "trade_name": "3552",
+    "trade_desc": "3554",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1103,
+    "show_name": "3555",
+    "build": 411,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3556",
+    "trade_name": "3555",
+    "trade_desc": "3557",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1104,
+    "show_name": "3558",
+    "build": 411,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3559",
+    "trade_name": "3558",
+    "trade_desc": "3560",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1105,
+    "show_name": "3561",
+    "build": 411,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3562",
+    "trade_name": "3561",
+    "trade_desc": "3563",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1106,
+    "show_name": "3564",
+    "build": 411,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3565",
+    "trade_name": "3564",
+    "trade_desc": "3566",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1107,
+    "show_name": "3567",
+    "build": 411,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3568",
+    "trade_name": "3567",
+    "trade_desc": "3569",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1108,
+    "show_name": "3570",
+    "build": 411,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3571",
+    "trade_name": "3570",
+    "trade_desc": "3572",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100016
+      ]
+    ]
+  },
+  {
+    "tid": 1201,
+    "show_name": "3573",
+    "build": 412,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3574",
+    "trade_name": "3573",
+    "trade_desc": "3575",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1202,
+    "show_name": "3576",
+    "build": 412,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3577",
+    "trade_name": "3576",
+    "trade_desc": "3578",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1203,
+    "show_name": "3579",
+    "build": 412,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3580",
+    "trade_name": "3579",
+    "trade_desc": "3581",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1204,
+    "show_name": "3582",
+    "build": 412,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3583",
+    "trade_name": "3582",
+    "trade_desc": "3584",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1205,
+    "show_name": "3585",
+    "build": 412,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3586",
+    "trade_name": "3585",
+    "trade_desc": "3587",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1206,
+    "show_name": "3588",
+    "build": 412,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3589",
+    "trade_name": "3588",
+    "trade_desc": "3590",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1207,
+    "show_name": "3591",
+    "build": 412,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3592",
+    "trade_name": "3591",
+    "trade_desc": "3593",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1208,
+    "show_name": "3594",
+    "build": 412,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3595",
+    "trade_name": "3594",
+    "trade_desc": "3596",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100015
+      ]
+    ]
+  },
+  {
+    "tid": 1301,
+    "show_name": "3597",
+    "build": 413,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3598",
+    "trade_name": "3597",
+    "trade_desc": "3599",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1302,
+    "show_name": "3600",
+    "build": 413,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3601",
+    "trade_name": "3600",
+    "trade_desc": "3602",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1303,
+    "show_name": "3603",
+    "build": 413,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3604",
+    "trade_name": "3603",
+    "trade_desc": "3605",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1304,
+    "show_name": "3606",
+    "build": 413,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3607",
+    "trade_name": "3606",
+    "trade_desc": "3608",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1305,
+    "show_name": "3609",
+    "build": 413,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3610",
+    "trade_name": "3609",
+    "trade_desc": "3611",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1306,
+    "show_name": "3612",
+    "build": 413,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3613",
+    "trade_name": "3612",
+    "trade_desc": "3614",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1307,
+    "show_name": "3615",
+    "build": 413,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3616",
+    "trade_name": "3615",
+    "trade_desc": "3617",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1308,
+    "show_name": "3618",
+    "build": 413,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3619",
+    "trade_name": "3618",
+    "trade_desc": "3620",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100014
+      ]
+    ]
+  },
+  {
+    "tid": 1401,
+    "show_name": "3621",
+    "build": 414,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3622",
+    "trade_name": "3621",
+    "trade_desc": "3623",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1402,
+    "show_name": "3624",
+    "build": 414,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3625",
+    "trade_name": "3624",
+    "trade_desc": "3626",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1403,
+    "show_name": "3627",
+    "build": 414,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3628",
+    "trade_name": "3627",
+    "trade_desc": "3629",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1404,
+    "show_name": "3630",
+    "build": 414,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3631",
+    "trade_name": "3630",
+    "trade_desc": "3632",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1405,
+    "show_name": "3633",
+    "build": 414,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3634",
+    "trade_name": "3633",
+    "trade_desc": "3635",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1406,
+    "show_name": "3636",
+    "build": 414,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3637",
+    "trade_name": "3636",
+    "trade_desc": "3638",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1407,
+    "show_name": "3639",
+    "build": 414,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3640",
+    "trade_name": "3639",
+    "trade_desc": "3641",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1408,
+    "show_name": "3642",
+    "build": 414,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3643",
+    "trade_name": "3642",
+    "trade_desc": "3644",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100013
+      ]
+    ]
+  },
+  {
+    "tid": 1501,
+    "show_name": "3645",
+    "build": 416,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3646",
+    "trade_name": "3645",
+    "trade_desc": "3647",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1502,
+    "show_name": "3648",
+    "build": 416,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3649",
+    "trade_name": "3648",
+    "trade_desc": "3650",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1503,
+    "show_name": "3651",
+    "build": 416,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3652",
+    "trade_name": "3651",
+    "trade_desc": "3653",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1504,
+    "show_name": "3654",
+    "build": 416,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3655",
+    "trade_name": "3654",
+    "trade_desc": "3656",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1505,
+    "show_name": "3657",
+    "build": 416,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3658",
+    "trade_name": "3657",
+    "trade_desc": "3659",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1506,
+    "show_name": "3660",
+    "build": 416,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3661",
+    "trade_name": "3660",
+    "trade_desc": "3662",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1507,
+    "show_name": "3663",
+    "build": 416,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3664",
+    "trade_name": "3663",
+    "trade_desc": "3665",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1508,
+    "show_name": "3666",
+    "build": 416,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3667",
+    "trade_name": "3666",
+    "trade_desc": "3668",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100023
+      ]
+    ]
+  },
+  {
+    "tid": 1601,
+    "show_name": "3669",
+    "build": 415,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3670",
+    "trade_name": "3669",
+    "trade_desc": "3671",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1602,
+    "show_name": "3672",
+    "build": 415,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3673",
+    "trade_name": "3672",
+    "trade_desc": "3674",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1603,
+    "show_name": "3675",
+    "build": 415,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3676",
+    "trade_name": "3675",
+    "trade_desc": "3677",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1604,
+    "show_name": "3678",
+    "build": 415,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3679",
+    "trade_name": "3678",
+    "trade_desc": "3680",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1605,
+    "show_name": "3681",
+    "build": 415,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3682",
+    "trade_name": "3681",
+    "trade_desc": "3683",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1606,
+    "show_name": "3684",
+    "build": 415,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3685",
+    "trade_name": "3684",
+    "trade_desc": "3686",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1607,
+    "show_name": "3687",
+    "build": 415,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3688",
+    "trade_name": "3687",
+    "trade_desc": "3689",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1608,
+    "show_name": "3690",
+    "build": 415,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3691",
+    "trade_name": "3690",
+    "trade_desc": "3692",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100018
+      ]
+    ]
+  },
+  {
+    "tid": 1701,
+    "show_name": "3693",
+    "build": 417,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3694",
+    "trade_name": "3693",
+    "trade_desc": "3695",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1702,
+    "show_name": "3696",
+    "build": 417,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3697",
+    "trade_name": "3696",
+    "trade_desc": "3698",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1703,
+    "show_name": "3699",
+    "build": 417,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3700",
+    "trade_name": "3699",
+    "trade_desc": "3701",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1704,
+    "show_name": "3702",
+    "build": 417,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3703",
+    "trade_name": "3702",
+    "trade_desc": "3704",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1705,
+    "show_name": "3705",
+    "build": 417,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3706",
+    "trade_name": "3705",
+    "trade_desc": "3707",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1706,
+    "show_name": "3708",
+    "build": 417,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3709",
+    "trade_name": "3708",
+    "trade_desc": "3710",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1707,
+    "show_name": "3711",
+    "build": 417,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3712",
+    "trade_name": "3711",
+    "trade_desc": "3713",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1708,
+    "show_name": "3714",
+    "build": 417,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3715",
+    "trade_name": "3714",
+    "trade_desc": "3716",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100029
+      ]
+    ]
+  },
+  {
+    "tid": 1801,
+    "show_name": "3717",
+    "build": 418,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3718",
+    "trade_name": "3717",
+    "trade_desc": "3719",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1802,
+    "show_name": "3720",
+    "build": 418,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3721",
+    "trade_name": "3720",
+    "trade_desc": "3722",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1803,
+    "show_name": "3723",
+    "build": 418,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3724",
+    "trade_name": "3723",
+    "trade_desc": "3725",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1804,
+    "show_name": "3726",
+    "build": 418,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3727",
+    "trade_name": "3726",
+    "trade_desc": "3728",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1805,
+    "show_name": "3729",
+    "build": 418,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3730",
+    "trade_name": "3729",
+    "trade_desc": "3731",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1806,
+    "show_name": "3732",
+    "build": 418,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3733",
+    "trade_name": "3732",
+    "trade_desc": "3734",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1807,
+    "show_name": "3735",
+    "build": 418,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3736",
+    "trade_name": "3735",
+    "trade_desc": "3737",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1808,
+    "show_name": "3738",
+    "build": 418,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3739",
+    "trade_name": "3738",
+    "trade_desc": "3740",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100030
+      ]
+    ]
+  },
+  {
+    "tid": 1901,
+    "show_name": "3741",
+    "build": 419,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3742",
+    "trade_name": "3741",
+    "trade_desc": "3743",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1902,
+    "show_name": "3744",
+    "build": 419,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3745",
+    "trade_name": "3744",
+    "trade_desc": "3746",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1903,
+    "show_name": "3747",
+    "build": 419,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3748",
+    "trade_name": "3747",
+    "trade_desc": "3749",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1904,
+    "show_name": "3750",
+    "build": 419,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3751",
+    "trade_name": "3750",
+    "trade_desc": "3752",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1905,
+    "show_name": "3753",
+    "build": 419,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3754",
+    "trade_name": "3753",
+    "trade_desc": "3755",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1906,
+    "show_name": "3756",
+    "build": 419,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3757",
+    "trade_name": "3756",
+    "trade_desc": "3758",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1907,
+    "show_name": "3759",
+    "build": 419,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3760",
+    "trade_name": "3759",
+    "trade_desc": "3761",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 1908,
+    "show_name": "3762",
+    "build": 419,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3763",
+    "trade_name": "3762",
+    "trade_desc": "3764",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100031
+      ]
+    ]
+  },
+  {
+    "tid": 2001,
+    "show_name": "3765",
+    "build": 420,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3766",
+    "trade_name": "3765",
+    "trade_desc": "3767",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2002,
+    "show_name": "3768",
+    "build": 420,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3769",
+    "trade_name": "3768",
+    "trade_desc": "3770",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2003,
+    "show_name": "3771",
+    "build": 420,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3772",
+    "trade_name": "3771",
+    "trade_desc": "3773",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2004,
+    "show_name": "3774",
+    "build": 420,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3775",
+    "trade_name": "3774",
+    "trade_desc": "3776",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2005,
+    "show_name": "3777",
+    "build": 420,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3778",
+    "trade_name": "3777",
+    "trade_desc": "3779",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2006,
+    "show_name": "3780",
+    "build": 420,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3781",
+    "trade_name": "3780",
+    "trade_desc": "3782",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2007,
+    "show_name": "3783",
+    "build": 420,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3784",
+    "trade_name": "3783",
+    "trade_desc": "3785",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2008,
+    "show_name": "3786",
+    "build": 420,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3787",
+    "trade_name": "3786",
+    "trade_desc": "3788",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100032
+      ]
+    ]
+  },
+  {
+    "tid": 2101,
+    "show_name": "3789",
+    "build": 425,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3790",
+    "trade_name": "3789",
+    "trade_desc": "3791",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2102,
+    "show_name": "3792",
+    "build": 425,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3793",
+    "trade_name": "3792",
+    "trade_desc": "3794",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2103,
+    "show_name": "3795",
+    "build": 425,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3796",
+    "trade_name": "3795",
+    "trade_desc": "3797",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2104,
+    "show_name": "3798",
+    "build": 425,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3799",
+    "trade_name": "3798",
+    "trade_desc": "3800",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2105,
+    "show_name": "3801",
+    "build": 425,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3802",
+    "trade_name": "3801",
+    "trade_desc": "3803",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2106,
+    "show_name": "3804",
+    "build": 425,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3805",
+    "trade_name": "3804",
+    "trade_desc": "3806",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2107,
+    "show_name": "3807",
+    "build": 425,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3808",
+    "trade_name": "3807",
+    "trade_desc": "3809",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2108,
+    "show_name": "3810",
+    "build": 425,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3811",
+    "trade_name": "3810",
+    "trade_desc": "3812",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100033
+      ]
+    ]
+  },
+  {
+    "tid": 2201,
+    "show_name": "3813",
+    "build": 426,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3814",
+    "trade_name": "3813",
+    "trade_desc": "3815",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2202,
+    "show_name": "3816",
+    "build": 426,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3817",
+    "trade_name": "3816",
+    "trade_desc": "3818",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2203,
+    "show_name": "3819",
+    "build": 426,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3820",
+    "trade_name": "3819",
+    "trade_desc": "3821",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2204,
+    "show_name": "3822",
+    "build": 426,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3823",
+    "trade_name": "3822",
+    "trade_desc": "3824",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2205,
+    "show_name": "3825",
+    "build": 426,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3826",
+    "trade_name": "3825",
+    "trade_desc": "3827",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2206,
+    "show_name": "3828",
+    "build": 426,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3829",
+    "trade_name": "3828",
+    "trade_desc": "3830",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2207,
+    "show_name": "3831",
+    "build": 426,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3832",
+    "trade_name": "3831",
+    "trade_desc": "3833",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2208,
+    "show_name": "3834",
+    "build": 426,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3835",
+    "trade_name": "3834",
+    "trade_desc": "3836",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100034
+      ]
+    ]
+  },
+  {
+    "tid": 2301,
+    "show_name": "3837",
+    "build": 427,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3838",
+    "trade_name": "3837",
+    "trade_desc": "3839",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2302,
+    "show_name": "3840",
+    "build": 427,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3841",
+    "trade_name": "3840",
+    "trade_desc": "3842",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2303,
+    "show_name": "3843",
+    "build": 427,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3844",
+    "trade_name": "3843",
+    "trade_desc": "3845",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2304,
+    "show_name": "3846",
+    "build": 427,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3847",
+    "trade_name": "3846",
+    "trade_desc": "3848",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2305,
+    "show_name": "3849",
+    "build": 427,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3850",
+    "trade_name": "3849",
+    "trade_desc": "3851",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2306,
+    "show_name": "3852",
+    "build": 427,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3853",
+    "trade_name": "3852",
+    "trade_desc": "3854",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2307,
+    "show_name": "3855",
+    "build": 427,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3856",
+    "trade_name": "3855",
+    "trade_desc": "3857",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2308,
+    "show_name": "3858",
+    "build": 427,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3859",
+    "trade_name": "3858",
+    "trade_desc": "3860",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100035
+      ]
+    ]
+  },
+  {
+    "tid": 2401,
+    "show_name": "3861",
+    "build": 428,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3862",
+    "trade_name": "3861",
+    "trade_desc": "3863",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2402,
+    "show_name": "3864",
+    "build": 428,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3865",
+    "trade_name": "3864",
+    "trade_desc": "3866",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2403,
+    "show_name": "3867",
+    "build": 428,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3868",
+    "trade_name": "3867",
+    "trade_desc": "3869",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2404,
+    "show_name": "3870",
+    "build": 428,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3871",
+    "trade_name": "3870",
+    "trade_desc": "3872",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2405,
+    "show_name": "3873",
+    "build": 428,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3874",
+    "trade_name": "3873",
+    "trade_desc": "3875",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2406,
+    "show_name": "3876",
+    "build": 428,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3877",
+    "trade_name": "3876",
+    "trade_desc": "3878",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2407,
+    "show_name": "3879",
+    "build": 428,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3880",
+    "trade_name": "3879",
+    "trade_desc": "3881",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2408,
+    "show_name": "3882",
+    "build": 428,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3883",
+    "trade_name": "3882",
+    "trade_desc": "3884",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100036
+      ]
+    ]
+  },
+  {
+    "tid": 2501,
+    "show_name": "3885",
+    "build": 429,
+    "need_lv": 1,
+    "work_count": 10,
+    "desc": "3886",
+    "trade_name": "3885",
+    "trade_desc": "3887",
+    "market_sale_con": [
+      335,
+      [
+        1,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2502,
+    "show_name": "3888",
+    "build": 429,
+    "need_lv": 5,
+    "work_count": 50,
+    "desc": "3889",
+    "trade_name": "3888",
+    "trade_desc": "3890",
+    "market_sale_con": [
+      335,
+      [
+        2,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2503,
+    "show_name": "3891",
+    "build": 429,
+    "need_lv": 14,
+    "work_count": 100,
+    "desc": "3892",
+    "trade_name": "3891",
+    "trade_desc": "3893",
+    "market_sale_con": [
+      335,
+      [
+        3,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2504,
+    "show_name": "3894",
+    "build": 429,
+    "need_lv": 29,
+    "work_count": 200,
+    "desc": "3895",
+    "trade_name": "3894",
+    "trade_desc": "3896",
+    "market_sale_con": [
+      335,
+      [
+        9,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2505,
+    "show_name": "3897",
+    "build": 429,
+    "need_lv": 56,
+    "work_count": 300,
+    "desc": "3898",
+    "trade_name": "3897",
+    "trade_desc": "3899",
+    "market_sale_con": [
+      335,
+      [
+        18,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2506,
+    "show_name": "3900",
+    "build": 429,
+    "need_lv": 101,
+    "work_count": 400,
+    "desc": "3901",
+    "trade_name": "3900",
+    "trade_desc": "3902",
+    "market_sale_con": [
+      335,
+      [
+        27,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2507,
+    "show_name": "3903",
+    "build": 429,
+    "need_lv": 161,
+    "work_count": 500,
+    "desc": "3904",
+    "trade_name": "3903",
+    "trade_desc": "3905",
+    "market_sale_con": [
+      335,
+      [
+        36,
+        100037
+      ]
+    ]
+  },
+  {
+    "tid": 2508,
+    "show_name": "3906",
+    "build": 429,
+    "need_lv": 251,
+    "work_count": 600,
+    "desc": "3907",
+    "trade_name": "3906",
+    "trade_desc": "3908",
+    "market_sale_con": [
+      335,
+      [
+        46,
+        100037
+      ]
+    ]
+  }
+]

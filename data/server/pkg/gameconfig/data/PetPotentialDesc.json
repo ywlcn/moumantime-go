@@ -1,0 +1,37 @@
+[
+  {
+    "tid": 1201,
+    "desc": [
+      "27118"
+    ],
+    "show_icon": "pet/icons/command"
+  },
+  {
+    "tid": 1502,
+    "desc": [
+      "27119"
+    ],
+    "show_icon": "pet/icons/fire"
+  },
+  {
+    "tid": 1602,
+    "desc": [
+      "27120"
+    ],
+    "show_icon": "pet/icons/armor"
+  },
+  {
+    "tid": 1012,
+    "desc": [
+      "27121"
+    ],
+    "show_icon": "pet/icons/attack"
+  },
+  {
+    "tid": 1112,
+    "desc": [
+      "27122"
+    ],
+    "show_icon": "pet/icons/health"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "tid": 1,
+    "level": 1,
+    "icon": "battleZhuoLu/home_icon1",
+    "style": 0
+  },
+  {
+    "tid": 2,
+    "level": 10,
+    "icon": "battleZhuoLu/home_icon2",
+    "style": 1
+  },
+  {
+    "tid": 3,
+    "level": 20,
+    "icon": "battleZhuoLu/home_icon3",
+    "style": 2
+  },
+  {
+    "tid": 4,
+    "level": 30,
+    "icon": "battleZhuoLu/home_icon4",
+    "style": 3
+  },
+  {
+    "tid": 5,
+    "level": 40,
+    "icon": "battleZhuoLu/home_icon5",
+    "style": 4
+  },
+  {
+    "tid": 6,
+    "level": 50,
+    "icon": "battleZhuoLu/home_icon6",
+    "style": 5
+  }
+]

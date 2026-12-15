@@ -1,0 +1,103 @@
+[
+  {
+    "tid": 1,
+    "spine": "skels/fight/giant_skill_effect/giant_orange",
+    "texture_list": [
+      "fight/giant_skill_effect/200001",
+      "fight/giant_skill_shout_name/200001"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 2,
+    "spine": "skels/fight/ploy_stop",
+    "texture_list": [
+      "fight/morale_effect_icon/ploy_stop_1",
+      "fight/morale_effect_icon/ploy_stop_2"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 3,
+    "spine": "skels/fight/mate_morale_effect",
+    "texture_list": [
+      "fight/morale_effect_icon/10300806",
+      "fight/morale_effect_icon/103008_1",
+      "fight/morale_effect_icon/103008_2"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 4,
+    "spine": "skels/fight/boss_shout",
+    "texture_list": [
+      "fight/boss_skill/skill_name_anls",
+      "fight/boss_skill/boss_anls"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 5,
+    "spine": "skels/fight/boss_shout",
+    "texture_list": [
+      "fight/boss_skill/skill_name_dongz",
+      "fight/boss_skill/boss_dongz"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 6,
+    "spine": "skels/fight/boss_shout",
+    "texture_list": [
+      "fight/boss_skill/skill_name_zhouw",
+      "fight/boss_skill/boss_zhouw"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 7,
+    "spine": "skels/fight/holy_pet_shout/qinglong",
+    "texture_list": [
+      "fight/holy_pet_shout_name/qinglong"
+    ],
+    "y_offset": -300
+  },
+  {
+    "tid": 8,
+    "spine": "skels/fight/mate_morale_effect",
+    "texture_list": [
+      "fight/morale_effect_icon/10302606",
+      "fight/morale_effect_icon/103026_1",
+      "fight/morale_effect_icon/103026_2"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 9,
+    "spine": "skels/fight/mate_morale_effect",
+    "texture_list": [
+      "fight/morale_effect_icon/10300106",
+      "fight/morale_effect_icon/103001_1",
+      "fight/morale_effect_icon/103001_2"
+    ],
+    "y_offset": 0
+  },
+  {
+    "tid": 10,
+    "spine": "skels/fight/holy_pet_shout/zhuque",
+    "texture_list": [
+      "fight/holy_pet_shout_name/zhuque"
+    ],
+    "y_offset": -300
+  },
+  {
+    "tid": 11,
+    "spine": "skels/fight/mate_morale_effect",
+    "texture_list": [
+      "fight/morale_effect_icon/10300206",
+      "fight/morale_effect_icon/103002_1",
+      "fight/morale_effect_icon/103002_2"
+    ],
+    "y_offset": 0
+  }
+]

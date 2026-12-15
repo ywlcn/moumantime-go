@@ -1,0 +1,102 @@
+[
+  {
+    "tid": 100002,
+    "unlock_round": 0,
+    "res": 2
+  },
+  {
+    "tid": 100001,
+    "unlock_round": 0,
+    "res": 3
+  },
+  {
+    "tid": 100003,
+    "unlock_round": 0,
+    "res": 4
+  },
+  {
+    "tid": 100004,
+    "unlock_round": 0,
+    "res": 5
+  },
+  {
+    "tid": 100005,
+    "unlock_round": 0,
+    "res": 6
+  },
+  {
+    "tid": 100006,
+    "unlock_round": 0,
+    "res": 7
+  },
+  {
+    "tid": 100007,
+    "unlock_round": 0,
+    "res": 8
+  },
+  {
+    "tid": 100008,
+    "unlock_round": 2,
+    "res": 9
+  },
+  {
+    "tid": 100009,
+    "unlock_round": 2,
+    "res": 10
+  },
+  {
+    "tid": 100010,
+    "unlock_round": 2,
+    "res": 11
+  },
+  {
+    "tid": 100016,
+    "unlock_round": 2,
+    "res": 12
+  },
+  {
+    "tid": 100015,
+    "unlock_round": 3,
+    "res": 13
+  },
+  {
+    "tid": 100014,
+    "unlock_round": 5,
+    "res": 14
+  },
+  {
+    "tid": 100013,
+    "unlock_round": 6,
+    "res": 15
+  },
+  {
+    "tid": 100023,
+    "unlock_round": 14,
+    "res": 16
+  },
+  {
+    "tid": 100018,
+    "unlock_round": 20,
+    "res": 17
+  },
+  {
+    "tid": 100029,
+    "unlock_round": 34,
+    "res": 18
+  },
+  {
+    "tid": 100030,
+    "unlock_round": 46,
+    "res": 19
+  },
+  {
+    "tid": 100031,
+    "unlock_round": 73,
+    "res": 20
+  },
+  {
+    "tid": 100032,
+    "unlock_round": 92,
+    "res": 21
+  }
+]

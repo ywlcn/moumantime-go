@@ -1,0 +1,678 @@
+[
+  {
+    "tid": 101,
+    "giant": 102088,
+    "mod": 0,
+    "entrance": 400,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020880308
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/100_up",
+    "tab_select": "godGift/btn/100_down",
+    "title": "16787",
+    "title_icon": "godGift/icon2",
+    "desc": "16788",
+    "bg": "godGift/bg1",
+    "item_list": []
+  },
+  {
+    "tid": 102,
+    "giant": 102088,
+    "mod": 0,
+    "entrance": 400,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020880510
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/101_up",
+    "tab_select": "godGift/btn/101_down",
+    "title": "16789",
+    "title_icon": "godGift/icon2",
+    "desc": "16788",
+    "bg": "godGift/bg1",
+    "item_list": []
+  },
+  {
+    "tid": 103,
+    "giant": 102088,
+    "mod": 0,
+    "entrance": 400,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020880615
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/102_up",
+    "tab_select": "godGift/btn/102_down",
+    "title": "16790",
+    "title_icon": "godGift/icon2",
+    "desc": "16788",
+    "bg": "godGift/bg1",
+    "item_list": []
+  },
+  {
+    "tid": 104,
+    "giant": 102088,
+    "mod": 0,
+    "entrance": 400,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020880717
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/103_up",
+    "tab_select": "godGift/btn/103_down",
+    "title": "613",
+    "title_icon": "godGift/icon2",
+    "desc": "16788",
+    "bg": "godGift/bg1",
+    "item_list": []
+  },
+  {
+    "tid": 105,
+    "giant": 102088,
+    "mod": 0,
+    "entrance": 400,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020880818
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/104_up",
+    "tab_select": "godGift/btn/104_down",
+    "title": "16791",
+    "title_icon": "godGift/icon2",
+    "desc": "16792",
+    "bg": "godGift/bg1",
+    "item_list": []
+  },
+  {
+    "tid": 201,
+    "giant": 0,
+    "mod": 6120,
+    "entrance": 401,
+    "condition_type": 320,
+    "condition": [
+      320,
+      [
+        4
+      ]
+    ],
+    "duration": 86400,
+    "tab": "",
+    "tab_select": "",
+    "title": "0",
+    "title_icon": "godGift/house_icon1",
+    "desc": "0",
+    "bg": "godGift/house_bg1",
+    "item_list": [
+      163179,
+      163180,
+      163144,
+      163145
+    ]
+  },
+  {
+    "tid": 202,
+    "giant": 0,
+    "mod": 6120,
+    "entrance": 401,
+    "condition_type": 320,
+    "condition": [
+      320,
+      [
+        5
+      ]
+    ],
+    "duration": 86400,
+    "tab": "",
+    "tab_select": "",
+    "title": "0",
+    "title_icon": "godGift/house_icon2",
+    "desc": "0",
+    "bg": "godGift/house_bg2",
+    "item_list": [
+      163182,
+      163183,
+      163150,
+      163151
+    ]
+  },
+  {
+    "tid": 203,
+    "giant": 0,
+    "mod": 6120,
+    "entrance": 401,
+    "condition_type": 320,
+    "condition": [
+      320,
+      [
+        3
+      ]
+    ],
+    "duration": 86400,
+    "tab": "",
+    "tab_select": "",
+    "title": "0",
+    "title_icon": "godGift/house_icon3",
+    "desc": "0",
+    "bg": "godGift/house_bg3",
+    "item_list": [
+      163172,
+      163174,
+      163139,
+      163141
+    ]
+  },
+  {
+    "tid": 204,
+    "giant": 0,
+    "mod": 6120,
+    "entrance": 401,
+    "condition_type": 320,
+    "condition": [
+      320,
+      [
+        6
+      ]
+    ],
+    "duration": 86400,
+    "tab": "",
+    "tab_select": "",
+    "title": "0",
+    "title_icon": "godGift/house_icon4",
+    "desc": "0",
+    "bg": "godGift/house_bg4",
+    "item_list": [
+      163189,
+      163192,
+      163152,
+      163151
+    ]
+  },
+  {
+    "tid": 301,
+    "giant": 102098,
+    "mod": 0,
+    "entrance": 402,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020980308
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/100_up",
+    "tab_select": "godGift/btn/100_down",
+    "title": "16787",
+    "title_icon": "godGift/icon1",
+    "desc": "16793",
+    "bg": "godGift/bg2",
+    "item_list": []
+  },
+  {
+    "tid": 302,
+    "giant": 102098,
+    "mod": 0,
+    "entrance": 402,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020980510
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/101_up",
+    "tab_select": "godGift/btn/101_down",
+    "title": "16789",
+    "title_icon": "godGift/icon1",
+    "desc": "16793",
+    "bg": "godGift/bg2",
+    "item_list": []
+  },
+  {
+    "tid": 303,
+    "giant": 102098,
+    "mod": 0,
+    "entrance": 402,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020980615
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/102_up",
+    "tab_select": "godGift/btn/102_down",
+    "title": "16790",
+    "title_icon": "godGift/icon1",
+    "desc": "16793",
+    "bg": "godGift/bg2",
+    "item_list": []
+  },
+  {
+    "tid": 304,
+    "giant": 102098,
+    "mod": 0,
+    "entrance": 402,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020980717
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/103_up",
+    "tab_select": "godGift/btn/103_down",
+    "title": "613",
+    "title_icon": "godGift/icon1",
+    "desc": "16793",
+    "bg": "godGift/bg2",
+    "item_list": []
+  },
+  {
+    "tid": 305,
+    "giant": 102098,
+    "mod": 0,
+    "entrance": 402,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1020980818
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/104_up",
+    "tab_select": "godGift/btn/104_down",
+    "title": "16791",
+    "title_icon": "godGift/icon1",
+    "desc": "16794",
+    "bg": "godGift/bg2",
+    "item_list": []
+  },
+  {
+    "tid": 401,
+    "giant": 0,
+    "mod": 8011,
+    "entrance": 403,
+    "condition_type": 324,
+    "condition": [
+      324,
+      [
+        202,
+        8,
+        8011
+      ]
+    ],
+    "duration": 14400,
+    "tab": "",
+    "tab_select": "",
+    "title": "0",
+    "title_icon": "",
+    "desc": "0",
+    "bg": "",
+    "item_list": []
+  },
+  {
+    "tid": 402,
+    "giant": 0,
+    "mod": 8011,
+    "entrance": 403,
+    "condition_type": 325,
+    "condition": [
+      325,
+      [
+        10465,
+        302,
+        20,
+        8011
+      ]
+    ],
+    "duration": 14400,
+    "tab": "",
+    "tab_select": "",
+    "title": "0",
+    "title_icon": "",
+    "desc": "0",
+    "bg": "",
+    "item_list": []
+  },
+  {
+    "tid": 501,
+    "giant": 102099,
+    "mod": 0,
+    "entrance": 404,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021080308
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/100_up",
+    "tab_select": "godGift/btn/100_down",
+    "title": "16787",
+    "title_icon": "godGift/icon1",
+    "desc": "16795",
+    "bg": "godGift/bg3",
+    "item_list": []
+  },
+  {
+    "tid": 502,
+    "giant": 102099,
+    "mod": 0,
+    "entrance": 404,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021080510
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/101_up",
+    "tab_select": "godGift/btn/101_down",
+    "title": "16789",
+    "title_icon": "godGift/icon1",
+    "desc": "16795",
+    "bg": "godGift/bg3",
+    "item_list": []
+  },
+  {
+    "tid": 503,
+    "giant": 102099,
+    "mod": 0,
+    "entrance": 404,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021080615
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/102_up",
+    "tab_select": "godGift/btn/102_down",
+    "title": "16790",
+    "title_icon": "godGift/icon1",
+    "desc": "16795",
+    "bg": "godGift/bg3",
+    "item_list": []
+  },
+  {
+    "tid": 504,
+    "giant": 102099,
+    "mod": 0,
+    "entrance": 404,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021080717
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/103_up",
+    "tab_select": "godGift/btn/103_down",
+    "title": "613",
+    "title_icon": "godGift/icon1",
+    "desc": "16795",
+    "bg": "godGift/bg3",
+    "item_list": []
+  },
+  {
+    "tid": 505,
+    "giant": 102099,
+    "mod": 0,
+    "entrance": 404,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021080818
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/104_up",
+    "tab_select": "godGift/btn/104_down",
+    "title": "16791",
+    "title_icon": "godGift/icon1",
+    "desc": "16796",
+    "bg": "godGift/bg3",
+    "item_list": []
+  },
+  {
+    "tid": 601,
+    "giant": 102102,
+    "mod": 0,
+    "entrance": 405,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021180308
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/100_up",
+    "tab_select": "godGift/btn/100_down",
+    "title": "16787",
+    "title_icon": "godGift/icon1",
+    "desc": "16797",
+    "bg": "godGift/bg4",
+    "item_list": []
+  },
+  {
+    "tid": 602,
+    "giant": 102102,
+    "mod": 0,
+    "entrance": 405,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021180510
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/101_up",
+    "tab_select": "godGift/btn/101_down",
+    "title": "16789",
+    "title_icon": "godGift/icon1",
+    "desc": "16797",
+    "bg": "godGift/bg4",
+    "item_list": []
+  },
+  {
+    "tid": 603,
+    "giant": 102102,
+    "mod": 0,
+    "entrance": 405,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021180615
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/102_up",
+    "tab_select": "godGift/btn/102_down",
+    "title": "16790",
+    "title_icon": "godGift/icon1",
+    "desc": "16797",
+    "bg": "godGift/bg4",
+    "item_list": []
+  },
+  {
+    "tid": 604,
+    "giant": 102102,
+    "mod": 0,
+    "entrance": 405,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021180717
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/103_up",
+    "tab_select": "godGift/btn/103_down",
+    "title": "613",
+    "title_icon": "godGift/icon1",
+    "desc": "16797",
+    "bg": "godGift/bg4",
+    "item_list": []
+  },
+  {
+    "tid": 605,
+    "giant": 102102,
+    "mod": 0,
+    "entrance": 405,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021180818
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/104_up",
+    "tab_select": "godGift/btn/104_down",
+    "title": "16791",
+    "title_icon": "godGift/icon1",
+    "desc": "16798",
+    "bg": "godGift/bg4",
+    "item_list": []
+  },
+  {
+    "tid": 701,
+    "giant": 102104,
+    "mod": 0,
+    "entrance": 406,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021190308
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/100_up",
+    "tab_select": "godGift/btn/100_down",
+    "title": "16787",
+    "title_icon": "godGift/icon1",
+    "desc": "16799",
+    "bg": "godGift/bg5",
+    "item_list": []
+  },
+  {
+    "tid": 702,
+    "giant": 102104,
+    "mod": 0,
+    "entrance": 406,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021190510
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/101_up",
+    "tab_select": "godGift/btn/101_down",
+    "title": "16789",
+    "title_icon": "godGift/icon1",
+    "desc": "16799",
+    "bg": "godGift/bg5",
+    "item_list": []
+  },
+  {
+    "tid": 703,
+    "giant": 102104,
+    "mod": 0,
+    "entrance": 406,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021190615
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/102_up",
+    "tab_select": "godGift/btn/102_down",
+    "title": "16790",
+    "title_icon": "godGift/icon1",
+    "desc": "16799",
+    "bg": "godGift/bg5",
+    "item_list": []
+  },
+  {
+    "tid": 704,
+    "giant": 102104,
+    "mod": 0,
+    "entrance": 406,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021190717
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/103_up",
+    "tab_select": "godGift/btn/103_down",
+    "title": "613",
+    "title_icon": "godGift/icon1",
+    "desc": "16799",
+    "bg": "godGift/bg5",
+    "item_list": []
+  },
+  {
+    "tid": 705,
+    "giant": 102104,
+    "mod": 0,
+    "entrance": 406,
+    "condition_type": 283,
+    "condition": [
+      283,
+      [
+        1021190818
+      ]
+    ],
+    "duration": 86400,
+    "tab": "godGift/btn/104_up",
+    "tab_select": "godGift/btn/104_down",
+    "title": "16791",
+    "title_icon": "godGift/icon1",
+    "desc": "16799",
+    "bg": "godGift/bg5",
+    "item_list": []
+  }
+]

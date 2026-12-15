@@ -1,0 +1,592 @@
+[
+  {
+    "tid": 270,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_chaos_journey"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        345,
+        222
+      ]
+    ]
+  },
+  {
+    "tid": 223,
+    "title": [
+      "activity/gift/title/gift_title_evergrande"
+    ],
+    "icon_pos": [
+      [
+        355,
+        112
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_evergrande"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        310,
+        187
+      ]
+    ]
+  },
+  {
+    "tid": 262,
+    "title": [
+      "activity/gift/title/gift_title_feast"
+    ],
+    "icon_pos": [
+      [
+        348,
+        117
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_feast"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        302,
+        190
+      ]
+    ]
+  },
+  {
+    "tid": 260,
+    "title": [
+      "activity/gift/title/gift_title_fightDong"
+    ],
+    "icon_pos": [
+      [
+        49,
+        113
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_fightDong"
+    ],
+    "count_down_type": [
+      1
+    ],
+    "count_down_pos": [
+      [
+        22,
+        212
+      ]
+    ]
+  },
+  {
+    "tid": 161,
+    "title": [
+      "activity/gift/title/gift_bg_title_fiveHill"
+    ],
+    "icon_pos": [
+      [
+        352,
+        132
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_fiveHill"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        310,
+        214
+      ]
+    ]
+  },
+  {
+    "tid": 264,
+    "title": [
+      "activity/gift/title/gift_title_guanDu"
+    ],
+    "icon_pos": [
+      [
+        49,
+        113
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_guanDu"
+    ],
+    "count_down_type": [
+      1
+    ],
+    "count_down_pos": [
+      [
+        22,
+        206
+      ]
+    ]
+  },
+  {
+    "tid": 240,
+    "title": [
+      "activity/gift/title/gift_title_lychee"
+    ],
+    "icon_pos": [
+      [
+        339,
+        144
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_lychee"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        310,
+        189
+      ]
+    ]
+  },
+  {
+    "tid": 181,
+    "title": [
+      "activity/gift/title/gift_title_mobei"
+    ],
+    "icon_pos": [
+      [
+        352,
+        111
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_mobei"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        294,
+        188
+      ]
+    ]
+  },
+  {
+    "tid": 230,
+    "title": [
+      "activity/gift/title/gift_title_redCliff"
+    ],
+    "icon_pos": [
+      [
+        49,
+        113
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_redCliff"
+    ],
+    "count_down_type": [
+      1
+    ],
+    "count_down_pos": [
+      [
+        22,
+        212
+      ]
+    ]
+  },
+  {
+    "tid": 147,
+    "title": [
+      "activity/gift/title/gift_title_sixcamp"
+    ],
+    "icon_pos": [
+      [
+        49,
+        113
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_sixcamp"
+    ],
+    "count_down_type": [
+      1
+    ],
+    "count_down_pos": [
+      [
+        22,
+        212
+      ]
+    ]
+  },
+  {
+    "tid": 227,
+    "title": [
+      "activity/gift/title/gift_bg_title_sixCampPeak"
+    ],
+    "icon_pos": [
+      [
+        49,
+        113
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_sixCampPeak"
+    ],
+    "count_down_type": [
+      1
+    ],
+    "count_down_pos": [
+      [
+        22,
+        212
+      ]
+    ]
+  },
+  {
+    "tid": 129,
+    "title": [
+      "activity/gift/title/gift_title_warstate"
+    ],
+    "icon_pos": [
+      [
+        352,
+        111
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_warstate"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        309,
+        188
+      ]
+    ]
+  },
+  {
+    "tid": 251,
+    "title": [
+      "activity/gift/title/gift_title_wonderland"
+    ],
+    "icon_pos": [
+      [
+        359,
+        106
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_wonderland"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        315,
+        189
+      ]
+    ]
+  },
+  {
+    "tid": 229,
+    "title": [
+      "activity/gift/title/gift_title_yanfire"
+    ],
+    "icon_pos": [
+      [
+        37,
+        104
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_yanfire"
+    ],
+    "count_down_type": [
+      1
+    ],
+    "count_down_pos": [
+      [
+        21,
+        218
+      ]
+    ]
+  },
+  {
+    "tid": 232,
+    "title": [
+      "activity/gift/title/gift_title_zhuolu"
+    ],
+    "icon_pos": [
+      [
+        42,
+        86
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_zhuolu"
+    ],
+    "count_down_type": [
+      0
+    ],
+    "count_down_pos": [
+      [
+        21,
+        205
+      ]
+    ]
+  },
+  {
+    "tid": 265,
+    "title": [
+      "activity/gift/title/gift_title_zhuolu"
+    ],
+    "icon_pos": [
+      [
+        42,
+        86
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_zhuolu"
+    ],
+    "count_down_type": [
+      0
+    ],
+    "count_down_pos": [
+      [
+        21,
+        205
+      ]
+    ]
+  },
+  {
+    "tid": 278,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_2048",
+      "activity/gift/gift_bg_2048_single"
+    ],
+    "count_down_type": [
+      2,
+      2
+    ],
+    "count_down_pos": [
+      [
+        341,
+        215
+      ],
+      [
+        350,
+        220
+      ]
+    ]
+  },
+  {
+    "tid": 163,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_songRank"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 159,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_idol"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 172,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_treasureHunting"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 221,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_kyoto"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 173,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_eraEvolution"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 225,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_loveForever"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 135,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_fourSea"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        306,
+        211
+      ]
+    ]
+  },
+  {
+    "tid": 149,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_shachang"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 277,
+    "title": [
+      "activity/gift/title/gift_title_teamWestLand"
+    ],
+    "icon_pos": [
+      [
+        353,
+        110
+      ]
+    ],
+    "bg": [
+      "activity/gift/gift_bg_teamWestLand"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        312,
+        194
+      ]
+    ]
+  },
+  {
+    "tid": 175,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_dragonBoat"
+    ],
+    "count_down_type": [],
+    "count_down_pos": []
+  },
+  {
+    "tid": 275,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_sea_treasure"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        309,
+        222
+      ]
+    ]
+  },
+  {
+    "tid": 280,
+    "title": [
+      "activity/gift/title/gift_bg_title_rocketMake",
+      "activity/gift/title/gift_bg_title_rocketExplore2"
+    ],
+    "icon_pos": [
+      [
+        350,
+        112
+      ],
+      [
+        353,
+        110
+      ]
+    ],
+    "bg": [
+      "activity/gift/gitf_bg_rocketMake",
+      "activity/gift/gift_bg_rockerExplore2"
+    ],
+    "count_down_type": [
+      2,
+      1
+    ],
+    "count_down_pos": [
+      [
+        312,
+        212
+      ],
+      [
+        309,
+        222
+      ]
+    ]
+  },
+  {
+    "tid": 281,
+    "title": [],
+    "icon_pos": [],
+    "bg": [
+      "activity/gift/gift_bg_fairy_rabbit"
+    ],
+    "count_down_type": [
+      2
+    ],
+    "count_down_pos": [
+      [
+        309,
+        222
+      ]
+    ]
+  }
+]

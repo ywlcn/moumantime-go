@@ -1,0 +1,990 @@
+[
+  {
+    "tid": 1,
+    "quality": 5,
+    "lv": 1,
+    "add_power": 20000,
+    "rise_lv": 1,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      1,
+      0
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 2,
+    "quality": 5,
+    "lv": 2,
+    "add_power": 50000,
+    "rise_lv": 2,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 3,
+    "quality": 5,
+    "lv": 3,
+    "add_power": 90000,
+    "rise_lv": 3,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      2,
+      1
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 4,
+    "quality": 5,
+    "lv": 4,
+    "add_power": 140000,
+    "rise_lv": 4,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      2,
+      2
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 5,
+    "quality": 5,
+    "lv": 5,
+    "add_power": 200000,
+    "rise_lv": 5,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      3,
+      2
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 6,
+    "quality": 5,
+    "lv": 6,
+    "add_power": 340000,
+    "rise_lv": 7,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      3,
+      3
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 7,
+    "quality": 5,
+    "lv": 7,
+    "add_power": 540000,
+    "rise_lv": 9,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      4,
+      3
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 8,
+    "quality": 5,
+    "lv": 8,
+    "add_power": 740000,
+    "rise_lv": 11,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      4,
+      4
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 9,
+    "quality": 5,
+    "lv": 9,
+    "add_power": 940000,
+    "rise_lv": 13,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      5,
+      4
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 10,
+    "quality": 5,
+    "lv": 10,
+    "add_power": 1140000,
+    "rise_lv": 15,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      5,
+      5
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 11,
+    "quality": 5,
+    "lv": 11,
+    "add_power": 1540000,
+    "rise_lv": 18,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      6,
+      5
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 12,
+    "quality": 5,
+    "lv": 12,
+    "add_power": 1990000,
+    "rise_lv": 21,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      6,
+      6
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 13,
+    "quality": 5,
+    "lv": 13,
+    "add_power": 2590000,
+    "rise_lv": 24,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      7,
+      6
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 14,
+    "quality": 5,
+    "lv": 14,
+    "add_power": 3290000,
+    "rise_lv": 27,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      7,
+      7
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 15,
+    "quality": 5,
+    "lv": 15,
+    "add_power": 4190000,
+    "rise_lv": 30,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      8,
+      7
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 16,
+    "quality": 5,
+    "lv": 16,
+    "add_power": 5690000,
+    "rise_lv": 34,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      8,
+      8
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 17,
+    "quality": 5,
+    "lv": 17,
+    "add_power": 7490000,
+    "rise_lv": 38,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      9,
+      8
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 18,
+    "quality": 5,
+    "lv": 18,
+    "add_power": 9590000,
+    "rise_lv": 42,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      9,
+      9
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 19,
+    "quality": 5,
+    "lv": 19,
+    "add_power": 11990000,
+    "rise_lv": 46,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      10,
+      9
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 20,
+    "quality": 5,
+    "lv": 20,
+    "add_power": 14790000,
+    "rise_lv": 50,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      10,
+      10
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 21,
+    "quality": 5,
+    "lv": 21,
+    "add_power": 17890000,
+    "rise_lv": 54,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      11,
+      10
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 22,
+    "quality": 5,
+    "lv": 22,
+    "add_power": 22190000,
+    "rise_lv": 59,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      11,
+      11
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 23,
+    "quality": 5,
+    "lv": 23,
+    "add_power": 26990000,
+    "rise_lv": 64,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      12,
+      11
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 24,
+    "quality": 5,
+    "lv": 24,
+    "add_power": 32290000,
+    "rise_lv": 69,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      12,
+      12
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 25,
+    "quality": 5,
+    "lv": 25,
+    "add_power": 38090000,
+    "rise_lv": 74,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      13,
+      12
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 26,
+    "quality": 5,
+    "lv": 26,
+    "add_power": 45690000,
+    "rise_lv": 80,
+    "skills": [
+      85001,
+      85002
+    ],
+    "skill_lvs": [
+      13,
+      13
+    ],
+    "skills_fake": [
+      85033,
+      85034
+    ]
+  },
+  {
+    "tid": 27,
+    "quality": 6,
+    "lv": 1,
+    "add_power": 40000,
+    "rise_lv": 1,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      1,
+      0
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 28,
+    "quality": 6,
+    "lv": 2,
+    "add_power": 100000,
+    "rise_lv": 2,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 29,
+    "quality": 6,
+    "lv": 3,
+    "add_power": 180000,
+    "rise_lv": 3,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      2,
+      1
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 30,
+    "quality": 6,
+    "lv": 4,
+    "add_power": 280000,
+    "rise_lv": 4,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      2,
+      2
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 31,
+    "quality": 6,
+    "lv": 5,
+    "add_power": 400000,
+    "rise_lv": 5,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      3,
+      2
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 32,
+    "quality": 6,
+    "lv": 6,
+    "add_power": 680000,
+    "rise_lv": 7,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      3,
+      3
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 33,
+    "quality": 6,
+    "lv": 7,
+    "add_power": 1080000,
+    "rise_lv": 9,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      4,
+      3
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 34,
+    "quality": 6,
+    "lv": 8,
+    "add_power": 1480000,
+    "rise_lv": 11,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      4,
+      4
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 35,
+    "quality": 6,
+    "lv": 9,
+    "add_power": 1880000,
+    "rise_lv": 13,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      5,
+      4
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 36,
+    "quality": 6,
+    "lv": 10,
+    "add_power": 2280000,
+    "rise_lv": 15,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      5,
+      5
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 37,
+    "quality": 6,
+    "lv": 11,
+    "add_power": 3080000,
+    "rise_lv": 18,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      6,
+      5
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 38,
+    "quality": 6,
+    "lv": 12,
+    "add_power": 3980000,
+    "rise_lv": 21,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      6,
+      6
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 39,
+    "quality": 6,
+    "lv": 13,
+    "add_power": 5180000,
+    "rise_lv": 24,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      7,
+      6
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 40,
+    "quality": 6,
+    "lv": 14,
+    "add_power": 6580000,
+    "rise_lv": 27,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      7,
+      7
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 41,
+    "quality": 6,
+    "lv": 15,
+    "add_power": 8380000,
+    "rise_lv": 30,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      8,
+      7
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 42,
+    "quality": 6,
+    "lv": 16,
+    "add_power": 11380000,
+    "rise_lv": 34,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      8,
+      8
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 43,
+    "quality": 6,
+    "lv": 17,
+    "add_power": 14980000,
+    "rise_lv": 38,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      9,
+      8
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 44,
+    "quality": 6,
+    "lv": 18,
+    "add_power": 19180000,
+    "rise_lv": 42,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      9,
+      9
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 45,
+    "quality": 6,
+    "lv": 19,
+    "add_power": 23980000,
+    "rise_lv": 46,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      10,
+      9
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 46,
+    "quality": 6,
+    "lv": 20,
+    "add_power": 29580000,
+    "rise_lv": 50,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      10,
+      10
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 47,
+    "quality": 6,
+    "lv": 21,
+    "add_power": 35780000,
+    "rise_lv": 54,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      11,
+      10
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 48,
+    "quality": 6,
+    "lv": 22,
+    "add_power": 44380000,
+    "rise_lv": 59,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      11,
+      11
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 49,
+    "quality": 6,
+    "lv": 23,
+    "add_power": 53980000,
+    "rise_lv": 64,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      12,
+      11
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 50,
+    "quality": 6,
+    "lv": 24,
+    "add_power": 64580000,
+    "rise_lv": 69,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      12,
+      12
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 51,
+    "quality": 6,
+    "lv": 25,
+    "add_power": 76180000,
+    "rise_lv": 74,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      13,
+      12
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  },
+  {
+    "tid": 52,
+    "quality": 6,
+    "lv": 26,
+    "add_power": 91380000,
+    "rise_lv": 80,
+    "skills": [
+      85005,
+      85006
+    ],
+    "skill_lvs": [
+      13,
+      13
+    ],
+    "skills_fake": [
+      85035,
+      85036
+    ]
+  }
+]

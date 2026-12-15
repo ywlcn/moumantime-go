@@ -1,0 +1,56 @@
+[
+  {
+    "tid": 1,
+    "show_name": "38959",
+    "show_desc": "38960",
+    "icon": "wonderlandMap/icon_buff1",
+    "type": 1,
+    "param": [
+      0
+    ],
+    "times": 2,
+    "weight": 250
+  },
+  {
+    "tid": 2,
+    "show_name": "38961",
+    "show_desc": "38962",
+    "icon": "wonderlandMap/icon_buff4",
+    "type": 2,
+    "param": [
+      0,
+      2000,
+      0
+    ],
+    "times": 2,
+    "weight": 350
+  },
+  {
+    "tid": 3,
+    "show_name": "38963",
+    "show_desc": "38964",
+    "icon": "wonderlandMap/icon_buff3",
+    "type": 2,
+    "param": [
+      2000,
+      0,
+      0
+    ],
+    "times": 3,
+    "weight": 100
+  },
+  {
+    "tid": 4,
+    "show_name": "38965",
+    "show_desc": "38966",
+    "icon": "wonderlandMap/icon_buff2",
+    "type": 2,
+    "param": [
+      0,
+      0,
+      2000
+    ],
+    "times": 3,
+    "weight": 300
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "tid": 1,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/wei1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/wei1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 2,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/han1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/han1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 3,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/chu1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/chu1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 4,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/qi1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/qi1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 5,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/yan1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/yan1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 6,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/zhao1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/zhao1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 7,
+    "show_name": "4221",
+    "danger": false,
+    "card": "chaosJourney/event_card/qin1",
+    "desc": [
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226"
+    ],
+    "figure": "chaosJourney/figure/qin1",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/1_small",
+    "event_desc": "4210"
+  },
+  {
+    "tid": 11,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/wei2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/wei2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 12,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/han2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/han2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 13,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/chu2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/chu2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 14,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/qi2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/qi2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 15,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/yan2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/yan2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 16,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/zhao2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/zhao2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 17,
+    "show_name": "4227",
+    "danger": false,
+    "card": "chaosJourney/event_card/qin2",
+    "desc": [
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232"
+    ],
+    "figure": "chaosJourney/figure/qin2",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/2_small",
+    "event_desc": "4233"
+  },
+  {
+    "tid": 21,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/wei3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/wei3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 22,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/han3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/han3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 23,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/chu3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/chu3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 24,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/qi3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/qi3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 25,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/yan3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/yan3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 26,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/zhao3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/zhao3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 27,
+    "show_name": "4234",
+    "danger": false,
+    "card": "chaosJourney/event_card/qin3",
+    "desc": [
+      "4235",
+      "4236",
+      "4237",
+      "4238",
+      "4239"
+    ],
+    "figure": "chaosJourney/figure/qin3",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/3_small",
+    "event_desc": "4240"
+  },
+  {
+    "tid": 31,
+    "show_name": "4241",
+    "danger": false,
+    "card": "chaosJourney/event_card/wei_boss",
+    "desc": [
+      "4242",
+      "4243",
+      "4244",
+      "4245",
+      "4246"
+    ],
+    "figure": "chaosJourney/figure/wei_boss",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4247"
+  },
+  {
+    "tid": 32,
+    "show_name": "4248",
+    "danger": false,
+    "card": "chaosJourney/event_card/han_boss",
+    "desc": [
+      "4242",
+      "4243",
+      "4244",
+      "4245",
+      "4249"
+    ],
+    "figure": "chaosJourney/figure/han_boss",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4250"
+  },
+  {
+    "tid": 33,
+    "show_name": "4251",
+    "danger": false,
+    "card": "chaosJourney/event_card/chu_boss",
+    "desc": [
+      "4242",
+      "4243",
+      "4244",
+      "4245",
+      "4252"
+    ],
+    "figure": "chaosJourney/figure/chu_boss",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4253"
+  },
+  {
+    "tid": 34,
+    "show_name": "4254",
+    "danger": false,
+    "card": "chaosJourney/event_card/qi_boss",
+    "desc": [
+      "4242",
+      "4243",
+      "4244",
+      "4245",
+      "4255"
+    ],
+    "figure": "chaosJourney/figure/qi_boss",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4256"
+  },
+  {
+    "tid": 35,
+    "show_name": "4257",
+    "danger": false,
+    "card": "chaosJourney/event_card/yan_boss",
+    "desc": [
+      "4242",
+      "4243",
+      "4244",
+      "4245",
+      "4258"
+    ],
+    "figure": "chaosJourney/figure/yan_boss",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4259"
+  },
+  {
+    "tid": 36,
+    "show_name": "4260",
+    "danger": false,
+    "card": "chaosJourney/event_card/zhao_boss",
+    "desc": [
+      "4242",
+      "4243",
+      "4244",
+      "4245",
+      "4261"
+    ],
+    "figure": "chaosJourney/figure/zhao_boss",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4262"
+  },
+  {
+    "tid": 37,
+    "show_name": "4263",
+    "danger": false,
+    "card": "",
+    "desc": [
+      "4264",
+      "4265",
+      "4266",
+      "4267",
+      "4268"
+    ],
+    "figure": "chaosJourney/figure/test",
+    "figure_small": "",
+    "skel": "",
+    "skel_small": "chaosJourney/npc/99_small",
+    "event_desc": "4269"
+  }
+]

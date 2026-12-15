@@ -1,0 +1,263 @@
+[
+  {
+    "tid": 1,
+    "show_name": "28890",
+    "npc_res": [
+      "jieWang"
+    ],
+    "npc_pos": [
+      [
+        110,
+        58
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      145,
+      83
+    ],
+    "npc_bubble": [
+      "28891",
+      "28892"
+    ],
+    "ability": "0",
+    "ability_desc": "0",
+    "lock_desc": "28893",
+    "unlock_desc": "28893"
+  },
+  {
+    "tid": 2,
+    "show_name": "28894",
+    "npc_res": [
+      "pengZhi"
+    ],
+    "npc_pos": [
+      [
+        117,
+        116
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28895",
+      "28896"
+    ],
+    "ability": "28897",
+    "ability_desc": "28898",
+    "lock_desc": "28899",
+    "unlock_desc": "28900"
+  },
+  {
+    "tid": 3,
+    "show_name": "28901",
+    "npc_res": [
+      "wenZi"
+    ],
+    "npc_pos": [
+      [
+        58,
+        56
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28902",
+      "28903"
+    ],
+    "ability": "28904",
+    "ability_desc": "28905",
+    "lock_desc": "28906",
+    "unlock_desc": "28907"
+  },
+  {
+    "tid": 4,
+    "show_name": "28908",
+    "npc_res": [
+      "zhenJiu"
+    ],
+    "npc_pos": [
+      [
+        54,
+        66
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28909",
+      "28910"
+    ],
+    "ability": "28911",
+    "ability_desc": "28912",
+    "lock_desc": "28913",
+    "unlock_desc": "28914"
+  },
+  {
+    "tid": 5,
+    "show_name": "28915",
+    "npc_res": [
+      "yueLi"
+    ],
+    "npc_pos": [
+      [
+        104,
+        66
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28916",
+      "28917"
+    ],
+    "ability": "28918",
+    "ability_desc": "28919",
+    "lock_desc": "28920",
+    "unlock_desc": "28921"
+  },
+  {
+    "tid": 6,
+    "show_name": "28922",
+    "npc_res": [
+      "guanXing"
+    ],
+    "npc_pos": [
+      [
+        42,
+        80
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28923",
+      "28924"
+    ],
+    "ability": "28925",
+    "ability_desc": "28926",
+    "lock_desc": "28927",
+    "unlock_desc": "28928"
+  },
+  {
+    "tid": 7,
+    "show_name": "28929",
+    "npc_res": [
+      "baGua"
+    ],
+    "npc_pos": [
+      [
+        161,
+        22
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28930",
+      "28931"
+    ],
+    "ability": "28932",
+    "ability_desc": "28933",
+    "lock_desc": "28934",
+    "unlock_desc": "28935"
+  },
+  {
+    "tid": 8,
+    "show_name": "28936",
+    "npc_res": [
+      "tuiYan"
+    ],
+    "npc_pos": [
+      [
+        88,
+        63
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28937",
+      "28938"
+    ],
+    "ability": "4428",
+    "ability_desc": "28939",
+    "lock_desc": "28940",
+    "unlock_desc": "28941"
+  },
+  {
+    "tid": 9,
+    "show_name": "28942",
+    "npc_res": [
+      "buTian"
+    ],
+    "npc_pos": [
+      [
+        -22,
+        66
+      ]
+    ],
+    "lock_build_pos": [
+      150,
+      125
+    ],
+    "build_pos": [
+      150,
+      125
+    ],
+    "npc_bubble": [
+      "28943",
+      "28944"
+    ],
+    "ability": "28945",
+    "ability_desc": "28946",
+    "lock_desc": "28947",
+    "unlock_desc": "28948"
+  }
+]

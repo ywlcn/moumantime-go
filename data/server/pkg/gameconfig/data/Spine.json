@@ -1,0 +1,3538 @@
+[
+  {
+    "tid": 1,
+    "skel": "map/skel/wolf",
+    "dir": 1,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 2,
+    "skel": "map/skel/human1",
+    "dir": 1,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 3,
+    "skel": "hunt/hunter",
+    "dir": 2,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 4,
+    "skel": "skels/building",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 5,
+    "skel": "skepkg/collect/food1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 6,
+    "skel": "skepkg/collect/food2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 7,
+    "skel": "skepkg/collect/wood1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 8,
+    "skel": "skepkg/collect/wood2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 9,
+    "skel": "skepkg/collect/stone1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 10,
+    "skel": "skepkg/collect/stone2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 11,
+    "skel": "skepkg/mapmans/farmer1",
+    "dir": 0,
+    "init_ani": "cut",
+    "init_loop": true,
+    "init_speed": 1.6
+  },
+  {
+    "tid": 12,
+    "skel": "skepkg/mapmans/farmer2",
+    "dir": 0,
+    "init_ani": "cut",
+    "init_loop": true,
+    "init_speed": 1.167
+  },
+  {
+    "tid": 13,
+    "skel": "skepkg/mapmans/farmer3",
+    "dir": 0,
+    "init_ani": "cut",
+    "init_loop": true,
+    "init_speed": 1.4
+  },
+  {
+    "tid": 14,
+    "skel": "build/skel/forestworker1",
+    "dir": 0,
+    "init_ani": "cut",
+    "init_loop": true,
+    "init_speed": 1.167
+  },
+  {
+    "tid": 15,
+    "skel": "build/skel/forestworker2",
+    "dir": 0,
+    "init_ani": "cut",
+    "init_loop": true,
+    "init_speed": 1.167
+  },
+  {
+    "tid": 16,
+    "skel": "skepkg/mapmans/hillworker1",
+    "dir": 0,
+    "init_ani": "cut",
+    "init_loop": true,
+    "init_speed": 1.167
+  },
+  {
+    "tid": 17,
+    "skel": "skepkg/mapmans/hillworker2",
+    "dir": 0,
+    "init_ani": "mine",
+    "init_loop": true,
+    "init_speed": 1.167
+  },
+  {
+    "tid": 18,
+    "skel": "skepkg/mapmans/flamen",
+    "dir": 1,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 19,
+    "skel": "skepkg/mapmans/pikeman1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 20,
+    "skel": "skepkg/mapmans/pikeman2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 21,
+    "skel": "skepkg/mapmans/pikeman3",
+    "dir": 0,
+    "init_ani": "train",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 22,
+    "skel": "skepkg/mapmans/villager",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 23,
+    "skel": "skepkg/mapmans/shieldman1",
+    "dir": 0,
+    "init_ani": "train",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 24,
+    "skel": "skepkg/mapmans/shieldman2",
+    "dir": 0,
+    "init_ani": "train",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 25,
+    "skel": "skepkg/mapmans/bowman",
+    "dir": 0,
+    "init_ani": "train",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 26,
+    "skel": "skepkg/mapmans/miner",
+    "dir": 0,
+    "init_ani": "mine",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 27,
+    "skel": "skepkg/mapmans/town_donkey",
+    "dir": 0,
+    "init_ani": "walk",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 28,
+    "skel": "build/skel/cavalry_green",
+    "dir": 0,
+    "init_ani": "walk",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 29,
+    "skel": "skepkg/mapmans/medicine",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 30,
+    "skel": "skepkg/mapmans/townman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 31,
+    "skel": "skepkg/mapmans/cityman1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 32,
+    "skel": "skepkg/mapmans/cityman2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 33,
+    "skel": "skepkg/mapmans/cityman3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 34,
+    "skel": "skepkg/mapmans/capitalman1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 35,
+    "skel": "skepkg/mapmans/capitalman2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 36,
+    "skel": "skepkg/mapmans/barman1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 37,
+    "skel": "skepkg/mapmans/barman2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 38,
+    "skel": "skepkg/mapmans/silkman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 39,
+    "skel": "skepkg/mapmans/porcelainman1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 40,
+    "skel": "skepkg/mapmans/porcelainman2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 41,
+    "skel": "skepkg/mapmans/forageman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 42,
+    "skel": "skepkg/mapmans/spiceman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 43,
+    "skel": "skepkg/mapmans/paperman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 44,
+    "skel": "skepkg/mapmans/horse1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 45,
+    "skel": "skepkg/mapmans/horse2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 46,
+    "skel": "skepkg/mapmans/groom",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 47,
+    "skel": "skepkg/mapmans/sandman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 48,
+    "skel": "skepkg/mapmans/npc1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 49,
+    "skel": "skepkg/mapmans/npc2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 50,
+    "skel": "skepkg/mapmans/npc3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 51,
+    "skel": "skepkg/mapmans/npc4",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 52,
+    "skel": "skepkg/mapmans/npc5",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 53,
+    "skel": "skepkg/mapmans/npc6",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 54,
+    "skel": "skepkg/mapmans/npc7",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 55,
+    "skel": "skepkg/mapmans/lantern",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 56,
+    "skel": "build/skel/fishlantern",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 57,
+    "skel": "build/skel/tinydragon",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 58,
+    "skel": "build/skel/firearmsage/torch",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 59,
+    "skel": "build/skel/firearmsage/ship",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 60,
+    "skel": "build/skel/firearmsage/lighthouse",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 61,
+    "skel": "build/skel/firearmsage/nest",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 62,
+    "skel": "build/skel/firearmsage/npc/musketeers",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 63,
+    "skel": "build/skel/firearmsage/npc/modaoworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 64,
+    "skel": "build/skel/firearmsage/npc/tulouworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 65,
+    "skel": "build/skel/firearmsage/npc/steelworker1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 66,
+    "skel": "build/skel/firearmsage/npc/steelworker2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 67,
+    "skel": "build/skel/firearmsage/npc/firearmsworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 68,
+    "skel": "build/skel/firearmsage/npc/teaworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 69,
+    "skel": "build/skel/firearmsage/npc/paladinworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 70,
+    "skel": "build/skel/firearmsage/npc/armorworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 71,
+    "skel": "build/skel/navigation/npc/coalworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 72,
+    "skel": "build/skel/navigation/npc/glassworker1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 73,
+    "skel": "build/skel/navigation/npc/glassworker2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 74,
+    "skel": "build/skel/navigation/npc/arcadeworker",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 75,
+    "skel": "build/skel/navigation/npc/crab",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 76,
+    "skel": "build/skel/navigation/npc/matouworker1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 77,
+    "skel": "build/skel/navigation/npc/matouworker2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 78,
+    "skel": "build/skel/egypt/npc/wmgr",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 79,
+    "skel": "build/skel/egypt/npc/hm",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 80,
+    "skel": "build/skel/egypt/npc/nm1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 81,
+    "skel": "build/skel/egypt/npc/nm2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 82,
+    "skel": "build/skel/egypt/npc/stg",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 83,
+    "skel": "build/skel/egypt/npc/wtg",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 84,
+    "skel": "build/skel/egypt/npc/ym",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 85,
+    "skel": "build/skel/egypt/npc/zg1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 86,
+    "skel": "build/skel/egypt/npc/zg2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 87,
+    "skel": "build/skel/egypt/npc/zlg1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 88,
+    "skel": "build/skel/egypt/npc/zlg2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 89,
+    "skel": "build/skel/egypt/npc/nr",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 90,
+    "skel": "build/skel/egypt/npc/woman1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 91,
+    "skel": "build/skel/egypt/npc/man1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 92,
+    "skel": "skepkg/collect/icefood",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 93,
+    "skel": "skepkg/collect/icewood",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 94,
+    "skel": "skepkg/collect/food",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 95,
+    "skel": "skepkg/collect/wood",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 96,
+    "skel": "skepkg/collect/stone",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 97,
+    "skel": "skepkg/collect/copper",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 98,
+    "skel": "skepkg/collect/iron",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 99,
+    "skel": "build/skel/fire",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 100,
+    "skel": "build/skel/forest",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 101,
+    "skel": "build/skel/hill",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 102,
+    "skel": "build/skel/house",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 103,
+    "skel": "build/skel/farm",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 104,
+    "skel": "build/skel/barrack",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 105,
+    "skel": "build/skel/bowbarrack",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 106,
+    "skel": "build/skel/cavalry",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 107,
+    "skel": "build/skel/town",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 108,
+    "skel": "build/skel/spice",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 109,
+    "skel": "build/skel/silk",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 110,
+    "skel": "build/skel/capital",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 111,
+    "skel": "build/skel/distillery",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 112,
+    "skel": "build/skel/iron",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 113,
+    "skel": "build/skel/city",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 114,
+    "skel": "build/skel/copper",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 115,
+    "skel": "build/skel/paper",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 116,
+    "skel": "build/skel/pasture",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 117,
+    "skel": "build/skel/sand",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 118,
+    "skel": "build/skel/palace",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 119,
+    "skel": "build/skel/tea",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 120,
+    "skel": "build/skel/lingdimatou",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 121,
+    "skel": "build/skel/timerTransfer",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 122,
+    "skel": "build/skel/firearmsage/armor",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 123,
+    "skel": "build/skel/firearmsage/paladin",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 124,
+    "skel": "build/skel/firearmsage/musket",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 125,
+    "skel": "build/skel/firearmsage/modao",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 126,
+    "skel": "build/skel/firearmsage/tulou",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 127,
+    "skel": "build/skel/firearmsage/steel",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 128,
+    "skel": "build/skel/firearmsage/firearm",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 129,
+    "skel": "build/skel/navigation/coal",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 130,
+    "skel": "build/skel/navigation/arcade",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 131,
+    "skel": "wonder/figure/worksite",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 132,
+    "skel": "wonder/figure/wonder1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 133,
+    "skel": "wonder/figure/wonder2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 134,
+    "skel": "wonder/figure/bigtree2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 135,
+    "skel": "wonder/figure/bigtree1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 136,
+    "skel": "skels/tasteGrass/people",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 137,
+    "skel": "skels/tasteGrass/mushroom",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 138,
+    "skel": "skels/tasteGrass/bird",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 139,
+    "skel": "skepkg/market/worker",
+    "dir": 0,
+    "init_ani": "fish2",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 140,
+    "skel": "skepkg/market/duck",
+    "dir": 0,
+    "init_ani": "fish2",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 141,
+    "skel": "skepkg/market/neddy",
+    "dir": 0,
+    "init_ani": "fish2",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 142,
+    "skel": "skepkg/market/rabbit",
+    "dir": 0,
+    "init_ani": "move",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 143,
+    "skel": "skepkg/market/deer",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 144,
+    "skel": "skels/monster/dun",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 145,
+    "skel": "skels/monster/gong",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 146,
+    "skel": "skels/monster/qi",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 147,
+    "skel": "skels/monster/mao",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 148,
+    "skel": "skels/unionBoss/Boss",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 149,
+    "skel": "skels/unionBoss/BossOne",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 150,
+    "skel": "egypt/temple/effect/prayEffect",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 151,
+    "skel": "build/skel/zzbj/bingjia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 152,
+    "skel": "build/skel/zzbj/daojia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 153,
+    "skel": "build/skel/zzbj/fajia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 154,
+    "skel": "build/skel/zzbj/mojia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 155,
+    "skel": "build/skel/zzbj/nongjia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 156,
+    "skel": "build/skel/zzbj/sishu",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 157,
+    "skel": "build/skel/zzbj/xiaoshuojia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 158,
+    "skel": "build/skel/zzbj/yijia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 159,
+    "skel": "build/skel/zzbj/yingyangjia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 160,
+    "skel": "build/skel/zzbj/zajia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 161,
+    "skel": "build/skel/zzbj/zonghengjia",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 162,
+    "skel": "egypt/minigame/Knockbrick",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 163,
+    "skel": "skels/petFight",
+    "dir": 0,
+    "init_ani": "fight",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 164,
+    "skel": "skels/newAge",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 165,
+    "skel": "wonder/skel/stageNow",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 166,
+    "skel": "wonder/skel/stageNext",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 167,
+    "skel": "skels/egypt/breadTree",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 168,
+    "skel": "skels/egypt/carryStone",
+    "dir": 0,
+    "init_ani": "move",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 169,
+    "skel": "build/skel/egypt/mingj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 170,
+    "skel": "build/skel/egypt/nongt",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 171,
+    "skel": "build/skel/egypt/nik",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 172,
+    "skel": "build/skel/egypt/shif",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 173,
+    "skel": "build/skel/egypt/maj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 174,
+    "skel": "build/skel/egypt/zhongll",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 175,
+    "skel": "build/skel/egypt/buyc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 176,
+    "skel": "build/skel/egypt/zhiscc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 177,
+    "skel": "build/skel/egypt/zhancy",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 178,
+    "skel": "build/skel/egypt/daoby",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 179,
+    "skel": "build/skel/egypt/gongby",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 180,
+    "skel": "build/skel/egypt/shenm",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 181,
+    "skel": "build/skel/egypt/jusjgc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 182,
+    "skel": "build/skel/egypt/chuan",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 183,
+    "skel": "build/skel/egypt/buyc_gj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 184,
+    "skel": "build/skel/egypt/buyc_byc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 185,
+    "skel": "wonder/figure/wonder5",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 186,
+    "skel": "wonder/figure/wonder3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 187,
+    "skel": "wonder/figure/wonder4",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 188,
+    "skel": "wonder/figure/wonder6",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 189,
+    "skel": "wonder/figure/wonder7",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 190,
+    "skel": "wonder/figure/wonder8",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 191,
+    "skel": "tower/effect/yanwu",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 192,
+    "skel": "tower/effect/yun",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 193,
+    "skel": "tower/effect/guang",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 194,
+    "skel": "tower/effect/fly",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 195,
+    "skel": "tower/effect/destroy",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 196,
+    "skel": "teamPve/figureSp/elite/1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 197,
+    "skel": "teamPve/figureSp/elite/6",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 198,
+    "skel": "teamPve/figureSp/elite/2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 199,
+    "skel": "teamPve/figureSp/elite/7",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 200,
+    "skel": "teamPve/figureSp/elite/8",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 201,
+    "skel": "teamPve/figureSp/elite/4",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 202,
+    "skel": "teamPve/figureSp/elite/3",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 203,
+    "skel": "teamPve/figureSp/elite/5",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 204,
+    "skel": "teamPve/figureSp/elite/25",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 205,
+    "skel": "teamPve/figureSp/elite/16",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 206,
+    "skel": "teamPve/figureSp/elite/19",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 207,
+    "skel": "teamPve/figureSp/elite/17",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 208,
+    "skel": "teamPve/figureSp/elite/11",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 209,
+    "skel": "teamPve/figureSp/elite/24",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 210,
+    "skel": "teamPve/figureSp/elite/21",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 211,
+    "skel": "teamPve/figureSp/elite/18",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 212,
+    "skel": "teamPve/figureSp/elite/9",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 213,
+    "skel": "teamPve/figureSp/elite/20",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 214,
+    "skel": "teamPve/figureSp/elite/22",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 215,
+    "skel": "teamPve/figureSp/elite/10",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 216,
+    "skel": "teamPve/figureSp/elite/13",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 217,
+    "skel": "teamPve/figureSp/elite/12",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 218,
+    "skel": "teamPve/figureSp/boss/3",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 219,
+    "skel": "teamPve/figureSp/boss/2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 220,
+    "skel": "teamPve/figureSp/boss/1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 221,
+    "skel": "skels/warState/chariot",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 222,
+    "skel": "skels/warState/evolutionBg",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 223,
+    "skel": "trade/effect/chapter_fight_1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 224,
+    "skel": "trade/effect/chapter_women",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 225,
+    "skel": "trade/effect/user_stand",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 226,
+    "skel": "trade/effect/user_ride",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 227,
+    "skel": "unionExpedition/spine/bird",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 228,
+    "skel": "skels/npc/chihou",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 229,
+    "skel": "unionExpedition/spine/carriage",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 230,
+    "skel": "build/skel/banner",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 231,
+    "skel": "skels/everyDayAd/tv",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 232,
+    "skel": "skels/everyDayAd/tvWang",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 233,
+    "skel": "build/skel/tang/hqc",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 234,
+    "skel": "build/skel/tang/pyxy",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 235,
+    "skel": "build/skel/tang/xy",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 236,
+    "skel": "build/skel/tang/dces",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 237,
+    "skel": "build/skel/tang/hc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 238,
+    "skel": "build/skel/tang/gcwz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 239,
+    "skel": "build/skel/tang/dmqsr",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 240,
+    "skel": "build/skel/tang/thwj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 241,
+    "skel": "build/skel/tang/wqwj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 242,
+    "skel": "build/skel/tang/budwn",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 243,
+    "skel": "build/skel/tang/gongysf",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 244,
+    "skel": "build/skel/tang/jiuswz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 245,
+    "skel": "build/skel/tang/jiuswz_onlygirl",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 246,
+    "skel": "build/skel/tang/laofz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 247,
+    "skel": "build/skel/tang/piyxgz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 248,
+    "skel": "build/skel/tang/tanz1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 249,
+    "skel": "build/skel/tang/tanz2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 250,
+    "skel": "build/skel/tang/tanz3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 251,
+    "skel": "build/skel/tang/tanz4",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 252,
+    "skel": "build/skel/tang/tiej",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 253,
+    "skel": "build/skel/tang/xiaosm",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 254,
+    "skel": "build/skel/tang/denglc1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 255,
+    "skel": "build/skel/tang/denglc2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 256,
+    "skel": "build/skel/tang/dengz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 257,
+    "skel": "build/skel/tang/kongmd",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 258,
+    "skel": "build/skel/tang/tanw1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 259,
+    "skel": "build/skel/tang/tanw2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 260,
+    "skel": "build/skel/tang/tanw3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 261,
+    "skel": "build/skel/tang/tanw4",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 262,
+    "skel": "build/skel/tang/tanw5",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 263,
+    "skel": "build/skel/tang/tanw6",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 264,
+    "skel": "build/skel/tang/tanw7",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 265,
+    "skel": "build/skel/tang/tanw8",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 266,
+    "skel": "build/skel/tang/tanw9",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 267,
+    "skel": "build/skel/tang/tanw10",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 268,
+    "skel": "build/skel/tang/tanw11",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 269,
+    "skel": "build/skel/tang/tanw12",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 270,
+    "skel": "build/skel/tang/tanw13",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 271,
+    "skel": "build/skel/tang/tanw14",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 272,
+    "skel": "build/skel/tang/yud",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 273,
+    "skel": "skels/npc/shusheng",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 274,
+    "skel": "build/skel/tang/wushi",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 275,
+    "skel": "build/skel/tang/shangren",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 276,
+    "skel": "skels/npc/shizhe",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 277,
+    "skel": "build/skel/tang/xz1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 278,
+    "skel": "build/skel/tang/xz2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 279,
+    "skel": "build/skel/tang/xz3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 280,
+    "skel": "build/skel/tang/xz4",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 281,
+    "skel": "build/skel/tang/dushu1",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 282,
+    "skel": "build/skel/tang/yanhua",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 283,
+    "skel": "skels/sixCamp/ship_attack",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 284,
+    "skel": "skels/sixCamp/ship_defend",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 285,
+    "skel": "skels/sixCamp/resident",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 286,
+    "skel": "skels/sixCamp/beggar",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 287,
+    "skel": "skels/sixCamp/man1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 288,
+    "skel": "skels/sixCamp/man2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 289,
+    "skel": "skels/sixCamp/chapter_1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 290,
+    "skel": "skels/sixCamp/chapter_2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 291,
+    "skel": "skels/sixCamp/chapter_3",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 292,
+    "skel": "skels/sixCamp/vote_hero_bg",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 293,
+    "skel": "skels/sixCamp/pig",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 294,
+    "skel": "skels/sixCamp/yuanShao",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 295,
+    "skel": "build/skel/steam/hngc",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 296,
+    "skel": "build/skel/steam/hcz",
+    "dir": 0,
+    "init_ani": "idle3",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 297,
+    "skel": "build/skel/steam/zzy",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 298,
+    "skel": "build/skel/steam/fljq",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 299,
+    "skel": "build/skel/steam/decorate/ft",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 300,
+    "skel": "build/skel/steam/decorate/gkdb",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 301,
+    "skel": "build/skel/steam/decorate/gdc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 302,
+    "skel": "build/skel/steam/decorate/sbw",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 303,
+    "skel": "build/skel/steam/decorate/gcyw",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 304,
+    "skel": "build/skel/steam/decorate/zqhc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 305,
+    "skel": "build/skel/steam/decorate/hc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 306,
+    "skel": "build/skel/steam/decorate/hczpj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 307,
+    "skel": "build/skel/steam/decorate/kks",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 308,
+    "skel": "build/skel/steam/decorate/lmd",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 309,
+    "skel": "build/skel/steam/decorate/wsg",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 310,
+    "skel": "build/skel/steam/decorate/yc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 311,
+    "skel": "build/skel/steam/decorate/zc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 312,
+    "skel": "build/skel/steam/npc/hngcnpc1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 313,
+    "skel": "build/skel/steam/npc/hngcnpc2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 314,
+    "skel": "skepkg/ageman/a9w1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 315,
+    "skel": "skepkg/ageman/a9w2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 316,
+    "skel": "skepkg/ageman/a9m1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 317,
+    "skel": "skepkg/ageman/a9m2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 318,
+    "skel": "build/skel/steam/decorate/sbw2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 319,
+    "skel": "build/skel/steam/decorate/gcyw2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 320,
+    "skel": "build/skel/dianqi/buby",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 321,
+    "skel": "build/skel/dianqi/paoby",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 322,
+    "skel": "build/skel/dianqi/zhancgc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 323,
+    "skel": "build/skel/dianqi/jic",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 324,
+    "skel": "build/skel/dianqi/jixgc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 325,
+    "skel": "build/skel/dianqi/youj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 326,
+    "skel": "build/skel/dianqi/bingy_zs_damen",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 327,
+    "skel": "build/skel/dianqi/fenglfdj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 328,
+    "skel": "build/skel/dianqi/haohgy_zs_zuo",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 329,
+    "skel": "build/skel/dianqi/haohgy_zs_you",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 330,
+    "skel": "build/skel/dianqi/haohgy_zs_you2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 331,
+    "skel": "build/skel/dianqi/haohgy_zs_motl",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 332,
+    "skel": "build/skel/dianqi/fadc_zs_reqq",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 333,
+    "skel": "build/skel/dianqi/youj_zs_wur",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 334,
+    "skel": "build/skel/dianqi/haohgy_zs_boat",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 335,
+    "skel": "build/skel/dianqi/haohgy_zs_car",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 336,
+    "skel": "skepkg/mapmans/youjingman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 337,
+    "skel": "skepkg/mapmans/jixgcman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 338,
+    "skel": "skepkg/mapmans/haohgy1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 339,
+    "skel": "skepkg/mapmans/haohgy2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 340,
+    "skel": "skepkg/mapmans/haohgy3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 341,
+    "skel": "skepkg/mapmans/bubyman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 342,
+    "skel": "skepkg/mapmans/jicman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 343,
+    "skel": "skepkg/mapmans/zhancgcman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 344,
+    "skel": "skepkg/mapmans/paobyman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 345,
+    "skel": "build/skel/yuanzi/bingy_zs_damen",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 346,
+    "skel": "build/skel/yuanzi/fenglfdj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 347,
+    "skel": "build/skel/yuanzi/haohgy_zs_boat",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 348,
+    "skel": "build/skel/yuanzi/hejgc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 349,
+    "skel": "skepkg/mapmans/hejgc_man",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 350,
+    "skel": "build/skel/yuanzi/jinglc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 351,
+    "skel": "skepkg/mapmans/jinglc_man",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 352,
+    "skel": "build/skel/yuanzi/hedz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 353,
+    "skel": "build/skel/yuanzi/weix",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 354,
+    "skel": "build/skel/yuanzi/motdl",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 355,
+    "skel": "skepkg/mapmans/hedz_man",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 356,
+    "skel": "build/skel/yuanzi/motdl_zs_1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 357,
+    "skel": "build/skel/yuanzi/zhisj",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 358,
+    "skel": "skepkg/mapmans/motdl_man",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 359,
+    "skel": "skepkg/mapmans/motdl_man2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 360,
+    "skel": "skepkg/mapmans/motdl_man3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 361,
+    "skel": "build/skel/xinxi/haijbs",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 362,
+    "skel": "build/skel/xinxi/yezs_zs_1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 363,
+    "skel": "build/skel/xinxi/yezs_zs_2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 364,
+    "skel": "build/skel/xinxi/yezs_zs_3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 365,
+    "skel": "build/skel/xinxi/yezs_zs_4",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 366,
+    "skel": "build/skel/xinxi/ruanjy",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 367,
+    "skel": "build/skel/xinxi/dianzc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 368,
+    "skel": "build/skel/xinxi/zhanjzs",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 369,
+    "skel": "build/skel/xinxi/hejbfdc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 370,
+    "skel": "build/skel/xinxi/feinzs",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 371,
+    "skel": "build/skel/xinxi/fadjzs",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 372,
+    "skel": "skepkg/mapmans/sandladyman",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 373,
+    "skel": "skepkg/mapmans/volleyballman",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 374,
+    "skel": "skepkg/mapmans/sandchairman",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 375,
+    "skel": "skepkg/mapmans/kongfuman",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 376,
+    "skel": "skepkg/mapmans/wuchenman",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 377,
+    "skel": "skepkg/mapmans/businessman",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 378,
+    "skel": "skepkg/mapmans/businessman2",
+    "dir": 0,
+    "init_ani": "idle1",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 379,
+    "skel": "build/skel/zhineng/suanlzx",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 380,
+    "skel": "build/skel/zhineng/taikdt",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 381,
+    "skel": "build/skel/zhineng/yuzfc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 382,
+    "skel": "build/skel/zhineng/chongdz",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 383,
+    "skel": "build/skel/zhineng/car",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 384,
+    "skel": "build/skel/zhineng/suanlzx_zs_1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 385,
+    "skel": "build/skel/zhineng/suanlzx_zs_2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 386,
+    "skel": "skels/egyptRank/rankGuang",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 387,
+    "skel": "skels/budo/main",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 388,
+    "skel": "skels/budo/melee",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 389,
+    "skel": "skels/budo/eliminator",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 390,
+    "skel": "skels/budo/finals",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 391,
+    "skel": "skels/budo/fightIcon",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 392,
+    "skel": "skels/budo/eliminator2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 393,
+    "skel": "skels/major/xuanzhixiaoman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 394,
+    "skel": "skels/krSpeakMan",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 395,
+    "skel": "skels/wangLinkNpc",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 396,
+    "skel": "giantCombination/fourSage/sp/levelUp",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 397,
+    "skel": "skels/petPotential/levelUp",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 398,
+    "skel": "skels/petPotential/unlock",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 399,
+    "skel": "skels/evergrande/skels/muscleman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 400,
+    "skel": "skels/evergrande/skels/xiaoman",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 401,
+    "skel": "skels/joyLife/mapRole/wait",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 402,
+    "skel": "skels/joyLife/mapRole/sleep",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 403,
+    "skel": "skels/joyLife/drawAnim/draw",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 404,
+    "skel": "skels/joyLife/pvpMain",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 405,
+    "skel": "skels/redCliff/huntingShip",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 406,
+    "skel": "skels/redCliff/chapter_1",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 407,
+    "skel": "skels/redCliff/chapter_2",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 408,
+    "skel": "skels/redCliff/chapter_3",
+    "dir": 0,
+    "init_ani": "",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 409,
+    "skel": "skels/redCliff/bigShip",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 410,
+    "skel": "skels/redCliff/ship",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 411,
+    "skel": "battleZhuoLu/effect/boss",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 412,
+    "skel": "skels/lychee/horseSmall",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 413,
+    "skel": "skels/lychee/speedUp",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 414,
+    "skel": "skels/lychee/horseBig",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 415,
+    "skel": "skels/lychee/speedUpBlue",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 416,
+    "skel": "skels/lychee/speedUpPurple",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 417,
+    "skel": "skels/lychee/speedUpOrange",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 418,
+    "skel": "skels/lychee/speedUpRed",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 419,
+    "skel": "skels/lychee/yun",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 420,
+    "skel": "skels/lychee/box",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 421,
+    "skel": "giant/effect/level_up",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 422,
+    "skel": "skels/dragonLight/boom1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 423,
+    "skel": "skels/dragonLight/boom2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 424,
+    "skel": "skels/dragonLight/continue",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 425,
+    "skel": "skels/dragonLight/worship",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 426,
+    "skel": "skels/dragonLight/rewardLiang",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 427,
+    "skel": "skels/dragonLight/bigReward",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 428,
+    "skel": "skels/dragonLight/bag",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 429,
+    "skel": "skels/dragonLight/light",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 430,
+    "skel": "skels/dragonLight/dragonBallLight",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 431,
+    "skel": "skels/fightDong/chapter_1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 432,
+    "skel": "skels/fightDong/chapter_2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 433,
+    "skel": "skels/fightDong/chapter_3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 434,
+    "skel": "wonder/figure/wonder9",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 435,
+    "skel": "wonder/figure/wonder10",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 436,
+    "skel": "wonder/figure/wonder11",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 437,
+    "skel": "wonder/figure/wonder12",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 438,
+    "skel": "chaosJourney/npc/99_small",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 439,
+    "skel": "chaosJourney/npc/99",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": false,
+    "init_speed": 0
+  },
+  {
+    "tid": 440,
+    "skel": "skels/rocketExplore/astronaut1",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 441,
+    "skel": "skels/rocketExplore/astronaut2",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  },
+  {
+    "tid": 442,
+    "skel": "skels/rocketExplore/astronaut3",
+    "dir": 0,
+    "init_ani": "idle",
+    "init_loop": true,
+    "init_speed": 0
+  }
+]

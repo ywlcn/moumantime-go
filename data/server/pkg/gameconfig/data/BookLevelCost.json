@@ -1,0 +1,1602 @@
+[
+  {
+    "tid": 1,
+    "quality": 3,
+    "level": 1,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 0
+  },
+  {
+    "tid": 2,
+    "quality": 3,
+    "level": 2,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 20000
+  },
+  {
+    "tid": 3,
+    "quality": 3,
+    "level": 3,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 40000
+  },
+  {
+    "tid": 4,
+    "quality": 3,
+    "level": 4,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 60000
+  },
+  {
+    "tid": 5,
+    "quality": 3,
+    "level": 5,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 80000
+  },
+  {
+    "tid": 6,
+    "quality": 3,
+    "level": 6,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 100000
+  },
+  {
+    "tid": 7,
+    "quality": 3,
+    "level": 7,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 140000
+  },
+  {
+    "tid": 8,
+    "quality": 3,
+    "level": 8,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 180000
+  },
+  {
+    "tid": 9,
+    "quality": 3,
+    "level": 9,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 220000
+  },
+  {
+    "tid": 10,
+    "quality": 3,
+    "level": 10,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 260000
+  },
+  {
+    "tid": 11,
+    "quality": 3,
+    "level": 11,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 300000
+  },
+  {
+    "tid": 12,
+    "quality": 3,
+    "level": 12,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 340000
+  },
+  {
+    "tid": 13,
+    "quality": 3,
+    "level": 13,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 380000
+  },
+  {
+    "tid": 14,
+    "quality": 3,
+    "level": 14,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 420000
+  },
+  {
+    "tid": 15,
+    "quality": 3,
+    "level": 15,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 460000
+  },
+  {
+    "tid": 16,
+    "quality": 3,
+    "level": 16,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 500000
+  },
+  {
+    "tid": 17,
+    "quality": 3,
+    "level": 17,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 580000
+  },
+  {
+    "tid": 18,
+    "quality": 3,
+    "level": 18,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 660000
+  },
+  {
+    "tid": 19,
+    "quality": 3,
+    "level": 19,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 740000
+  },
+  {
+    "tid": 20,
+    "quality": 3,
+    "level": 20,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 820000
+  },
+  {
+    "tid": 21,
+    "quality": 3,
+    "level": 21,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 900000
+  },
+  {
+    "tid": 22,
+    "quality": 3,
+    "level": 22,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 980000
+  },
+  {
+    "tid": 23,
+    "quality": 3,
+    "level": 23,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1060000
+  },
+  {
+    "tid": 24,
+    "quality": 3,
+    "level": 24,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1140000
+  },
+  {
+    "tid": 25,
+    "quality": 3,
+    "level": 25,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1220000
+  },
+  {
+    "tid": 26,
+    "quality": 3,
+    "level": 26,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1300000
+  },
+  {
+    "tid": 27,
+    "quality": 3,
+    "level": 27,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1460000
+  },
+  {
+    "tid": 28,
+    "quality": 3,
+    "level": 28,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1620000
+  },
+  {
+    "tid": 29,
+    "quality": 3,
+    "level": 29,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1780000
+  },
+  {
+    "tid": 30,
+    "quality": 3,
+    "level": 30,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1940000
+  },
+  {
+    "tid": 31,
+    "quality": 3,
+    "level": 31,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2100000
+  },
+  {
+    "tid": 32,
+    "quality": 3,
+    "level": 32,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2260000
+  },
+  {
+    "tid": 33,
+    "quality": 3,
+    "level": 33,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2420000
+  },
+  {
+    "tid": 34,
+    "quality": 3,
+    "level": 34,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2580000
+  },
+  {
+    "tid": 35,
+    "quality": 3,
+    "level": 35,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2740000
+  },
+  {
+    "tid": 36,
+    "quality": 3,
+    "level": 36,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 2900000
+  },
+  {
+    "tid": 37,
+    "quality": 3,
+    "level": 37,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3220000
+  },
+  {
+    "tid": 38,
+    "quality": 3,
+    "level": 38,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3540000
+  },
+  {
+    "tid": 39,
+    "quality": 3,
+    "level": 39,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3860000
+  },
+  {
+    "tid": 40,
+    "quality": 3,
+    "level": 40,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 4180000
+  },
+  {
+    "tid": 41,
+    "quality": 3,
+    "level": 41,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4500000
+  },
+  {
+    "tid": 42,
+    "quality": 3,
+    "level": 42,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4980000
+  },
+  {
+    "tid": 43,
+    "quality": 3,
+    "level": 43,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5460000
+  },
+  {
+    "tid": 44,
+    "quality": 3,
+    "level": 44,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5940000
+  },
+  {
+    "tid": 45,
+    "quality": 3,
+    "level": 45,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 6420000
+  },
+  {
+    "tid": 46,
+    "quality": 3,
+    "level": 46,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 6900000
+  },
+  {
+    "tid": 47,
+    "quality": 3,
+    "level": 47,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 7540000
+  },
+  {
+    "tid": 48,
+    "quality": 3,
+    "level": 48,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8180000
+  },
+  {
+    "tid": 49,
+    "quality": 3,
+    "level": 49,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8820000
+  },
+  {
+    "tid": 50,
+    "quality": 3,
+    "level": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 9460000
+  },
+  {
+    "tid": 51,
+    "quality": 4,
+    "level": 1,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 0
+  },
+  {
+    "tid": 52,
+    "quality": 4,
+    "level": 2,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 20000
+  },
+  {
+    "tid": 53,
+    "quality": 4,
+    "level": 3,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 40000
+  },
+  {
+    "tid": 54,
+    "quality": 4,
+    "level": 4,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 60000
+  },
+  {
+    "tid": 55,
+    "quality": 4,
+    "level": 5,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 80000
+  },
+  {
+    "tid": 56,
+    "quality": 4,
+    "level": 6,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 100000
+  },
+  {
+    "tid": 57,
+    "quality": 4,
+    "level": 7,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 140000
+  },
+  {
+    "tid": 58,
+    "quality": 4,
+    "level": 8,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 180000
+  },
+  {
+    "tid": 59,
+    "quality": 4,
+    "level": 9,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 220000
+  },
+  {
+    "tid": 60,
+    "quality": 4,
+    "level": 10,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 260000
+  },
+  {
+    "tid": 61,
+    "quality": 4,
+    "level": 11,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 300000
+  },
+  {
+    "tid": 62,
+    "quality": 4,
+    "level": 12,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 340000
+  },
+  {
+    "tid": 63,
+    "quality": 4,
+    "level": 13,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 380000
+  },
+  {
+    "tid": 64,
+    "quality": 4,
+    "level": 14,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 420000
+  },
+  {
+    "tid": 65,
+    "quality": 4,
+    "level": 15,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 460000
+  },
+  {
+    "tid": 66,
+    "quality": 4,
+    "level": 16,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 500000
+  },
+  {
+    "tid": 67,
+    "quality": 4,
+    "level": 17,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 580000
+  },
+  {
+    "tid": 68,
+    "quality": 4,
+    "level": 18,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 660000
+  },
+  {
+    "tid": 69,
+    "quality": 4,
+    "level": 19,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 740000
+  },
+  {
+    "tid": 70,
+    "quality": 4,
+    "level": 20,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 820000
+  },
+  {
+    "tid": 71,
+    "quality": 4,
+    "level": 21,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 900000
+  },
+  {
+    "tid": 72,
+    "quality": 4,
+    "level": 22,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 980000
+  },
+  {
+    "tid": 73,
+    "quality": 4,
+    "level": 23,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1060000
+  },
+  {
+    "tid": 74,
+    "quality": 4,
+    "level": 24,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1140000
+  },
+  {
+    "tid": 75,
+    "quality": 4,
+    "level": 25,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1220000
+  },
+  {
+    "tid": 76,
+    "quality": 4,
+    "level": 26,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1300000
+  },
+  {
+    "tid": 77,
+    "quality": 4,
+    "level": 27,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1460000
+  },
+  {
+    "tid": 78,
+    "quality": 4,
+    "level": 28,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1620000
+  },
+  {
+    "tid": 79,
+    "quality": 4,
+    "level": 29,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1780000
+  },
+  {
+    "tid": 80,
+    "quality": 4,
+    "level": 30,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1940000
+  },
+  {
+    "tid": 81,
+    "quality": 4,
+    "level": 31,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2100000
+  },
+  {
+    "tid": 82,
+    "quality": 4,
+    "level": 32,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2260000
+  },
+  {
+    "tid": 83,
+    "quality": 4,
+    "level": 33,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2420000
+  },
+  {
+    "tid": 84,
+    "quality": 4,
+    "level": 34,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2580000
+  },
+  {
+    "tid": 85,
+    "quality": 4,
+    "level": 35,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2740000
+  },
+  {
+    "tid": 86,
+    "quality": 4,
+    "level": 36,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 2900000
+  },
+  {
+    "tid": 87,
+    "quality": 4,
+    "level": 37,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3220000
+  },
+  {
+    "tid": 88,
+    "quality": 4,
+    "level": 38,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3540000
+  },
+  {
+    "tid": 89,
+    "quality": 4,
+    "level": 39,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3860000
+  },
+  {
+    "tid": 90,
+    "quality": 4,
+    "level": 40,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 4180000
+  },
+  {
+    "tid": 91,
+    "quality": 4,
+    "level": 41,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4500000
+  },
+  {
+    "tid": 92,
+    "quality": 4,
+    "level": 42,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4980000
+  },
+  {
+    "tid": 93,
+    "quality": 4,
+    "level": 43,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5460000
+  },
+  {
+    "tid": 94,
+    "quality": 4,
+    "level": 44,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5940000
+  },
+  {
+    "tid": 95,
+    "quality": 4,
+    "level": 45,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 6420000
+  },
+  {
+    "tid": 96,
+    "quality": 4,
+    "level": 46,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 6900000
+  },
+  {
+    "tid": 97,
+    "quality": 4,
+    "level": 47,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 7540000
+  },
+  {
+    "tid": 98,
+    "quality": 4,
+    "level": 48,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8180000
+  },
+  {
+    "tid": 99,
+    "quality": 4,
+    "level": 49,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8820000
+  },
+  {
+    "tid": 100,
+    "quality": 4,
+    "level": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 9460000
+  },
+  {
+    "tid": 101,
+    "quality": 5,
+    "level": 1,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 0
+  },
+  {
+    "tid": 102,
+    "quality": 5,
+    "level": 2,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 20000
+  },
+  {
+    "tid": 103,
+    "quality": 5,
+    "level": 3,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 40000
+  },
+  {
+    "tid": 104,
+    "quality": 5,
+    "level": 4,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 60000
+  },
+  {
+    "tid": 105,
+    "quality": 5,
+    "level": 5,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 80000
+  },
+  {
+    "tid": 106,
+    "quality": 5,
+    "level": 6,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 100000
+  },
+  {
+    "tid": 107,
+    "quality": 5,
+    "level": 7,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 140000
+  },
+  {
+    "tid": 108,
+    "quality": 5,
+    "level": 8,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 180000
+  },
+  {
+    "tid": 109,
+    "quality": 5,
+    "level": 9,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 220000
+  },
+  {
+    "tid": 110,
+    "quality": 5,
+    "level": 10,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 260000
+  },
+  {
+    "tid": 111,
+    "quality": 5,
+    "level": 11,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 300000
+  },
+  {
+    "tid": 112,
+    "quality": 5,
+    "level": 12,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 340000
+  },
+  {
+    "tid": 113,
+    "quality": 5,
+    "level": 13,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 380000
+  },
+  {
+    "tid": 114,
+    "quality": 5,
+    "level": 14,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 420000
+  },
+  {
+    "tid": 115,
+    "quality": 5,
+    "level": 15,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 460000
+  },
+  {
+    "tid": 116,
+    "quality": 5,
+    "level": 16,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 500000
+  },
+  {
+    "tid": 117,
+    "quality": 5,
+    "level": 17,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 580000
+  },
+  {
+    "tid": 118,
+    "quality": 5,
+    "level": 18,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 660000
+  },
+  {
+    "tid": 119,
+    "quality": 5,
+    "level": 19,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 740000
+  },
+  {
+    "tid": 120,
+    "quality": 5,
+    "level": 20,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 820000
+  },
+  {
+    "tid": 121,
+    "quality": 5,
+    "level": 21,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 900000
+  },
+  {
+    "tid": 122,
+    "quality": 5,
+    "level": 22,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 980000
+  },
+  {
+    "tid": 123,
+    "quality": 5,
+    "level": 23,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1060000
+  },
+  {
+    "tid": 124,
+    "quality": 5,
+    "level": 24,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1140000
+  },
+  {
+    "tid": 125,
+    "quality": 5,
+    "level": 25,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1220000
+  },
+  {
+    "tid": 126,
+    "quality": 5,
+    "level": 26,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1300000
+  },
+  {
+    "tid": 127,
+    "quality": 5,
+    "level": 27,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1460000
+  },
+  {
+    "tid": 128,
+    "quality": 5,
+    "level": 28,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1620000
+  },
+  {
+    "tid": 129,
+    "quality": 5,
+    "level": 29,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1780000
+  },
+  {
+    "tid": 130,
+    "quality": 5,
+    "level": 30,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1940000
+  },
+  {
+    "tid": 131,
+    "quality": 5,
+    "level": 31,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2100000
+  },
+  {
+    "tid": 132,
+    "quality": 5,
+    "level": 32,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2260000
+  },
+  {
+    "tid": 133,
+    "quality": 5,
+    "level": 33,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2420000
+  },
+  {
+    "tid": 134,
+    "quality": 5,
+    "level": 34,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2580000
+  },
+  {
+    "tid": 135,
+    "quality": 5,
+    "level": 35,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2740000
+  },
+  {
+    "tid": 136,
+    "quality": 5,
+    "level": 36,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 2900000
+  },
+  {
+    "tid": 137,
+    "quality": 5,
+    "level": 37,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3220000
+  },
+  {
+    "tid": 138,
+    "quality": 5,
+    "level": 38,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3540000
+  },
+  {
+    "tid": 139,
+    "quality": 5,
+    "level": 39,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3860000
+  },
+  {
+    "tid": 140,
+    "quality": 5,
+    "level": 40,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 4180000
+  },
+  {
+    "tid": 141,
+    "quality": 5,
+    "level": 41,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4500000
+  },
+  {
+    "tid": 142,
+    "quality": 5,
+    "level": 42,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4980000
+  },
+  {
+    "tid": 143,
+    "quality": 5,
+    "level": 43,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5460000
+  },
+  {
+    "tid": 144,
+    "quality": 5,
+    "level": 44,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5940000
+  },
+  {
+    "tid": 145,
+    "quality": 5,
+    "level": 45,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 6420000
+  },
+  {
+    "tid": 146,
+    "quality": 5,
+    "level": 46,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 6900000
+  },
+  {
+    "tid": 147,
+    "quality": 5,
+    "level": 47,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 7540000
+  },
+  {
+    "tid": 148,
+    "quality": 5,
+    "level": 48,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8180000
+  },
+  {
+    "tid": 149,
+    "quality": 5,
+    "level": 49,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8820000
+  },
+  {
+    "tid": 150,
+    "quality": 5,
+    "level": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 9460000
+  },
+  {
+    "tid": 151,
+    "quality": 6,
+    "level": 1,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 0
+  },
+  {
+    "tid": 152,
+    "quality": 6,
+    "level": 2,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 20000
+  },
+  {
+    "tid": 153,
+    "quality": 6,
+    "level": 3,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 40000
+  },
+  {
+    "tid": 154,
+    "quality": 6,
+    "level": 4,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 60000
+  },
+  {
+    "tid": 155,
+    "quality": 6,
+    "level": 5,
+    "cost_item": 110320,
+    "cost_count": 40,
+    "power": 80000
+  },
+  {
+    "tid": 156,
+    "quality": 6,
+    "level": 6,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 100000
+  },
+  {
+    "tid": 157,
+    "quality": 6,
+    "level": 7,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 140000
+  },
+  {
+    "tid": 158,
+    "quality": 6,
+    "level": 8,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 180000
+  },
+  {
+    "tid": 159,
+    "quality": 6,
+    "level": 9,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 220000
+  },
+  {
+    "tid": 160,
+    "quality": 6,
+    "level": 10,
+    "cost_item": 110320,
+    "cost_count": 80,
+    "power": 260000
+  },
+  {
+    "tid": 161,
+    "quality": 6,
+    "level": 11,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 300000
+  },
+  {
+    "tid": 162,
+    "quality": 6,
+    "level": 12,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 340000
+  },
+  {
+    "tid": 163,
+    "quality": 6,
+    "level": 13,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 380000
+  },
+  {
+    "tid": 164,
+    "quality": 6,
+    "level": 14,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 420000
+  },
+  {
+    "tid": 165,
+    "quality": 6,
+    "level": 15,
+    "cost_item": 110321,
+    "cost_count": 40,
+    "power": 460000
+  },
+  {
+    "tid": 166,
+    "quality": 6,
+    "level": 16,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 500000
+  },
+  {
+    "tid": 167,
+    "quality": 6,
+    "level": 17,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 580000
+  },
+  {
+    "tid": 168,
+    "quality": 6,
+    "level": 18,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 660000
+  },
+  {
+    "tid": 169,
+    "quality": 6,
+    "level": 19,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 740000
+  },
+  {
+    "tid": 170,
+    "quality": 6,
+    "level": 20,
+    "cost_item": 110321,
+    "cost_count": 80,
+    "power": 820000
+  },
+  {
+    "tid": 171,
+    "quality": 6,
+    "level": 21,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 900000
+  },
+  {
+    "tid": 172,
+    "quality": 6,
+    "level": 22,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 980000
+  },
+  {
+    "tid": 173,
+    "quality": 6,
+    "level": 23,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1060000
+  },
+  {
+    "tid": 174,
+    "quality": 6,
+    "level": 24,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1140000
+  },
+  {
+    "tid": 175,
+    "quality": 6,
+    "level": 25,
+    "cost_item": 110322,
+    "cost_count": 40,
+    "power": 1220000
+  },
+  {
+    "tid": 176,
+    "quality": 6,
+    "level": 26,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1300000
+  },
+  {
+    "tid": 177,
+    "quality": 6,
+    "level": 27,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1460000
+  },
+  {
+    "tid": 178,
+    "quality": 6,
+    "level": 28,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1620000
+  },
+  {
+    "tid": 179,
+    "quality": 6,
+    "level": 29,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1780000
+  },
+  {
+    "tid": 180,
+    "quality": 6,
+    "level": 30,
+    "cost_item": 110322,
+    "cost_count": 80,
+    "power": 1940000
+  },
+  {
+    "tid": 181,
+    "quality": 6,
+    "level": 31,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2100000
+  },
+  {
+    "tid": 182,
+    "quality": 6,
+    "level": 32,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2260000
+  },
+  {
+    "tid": 183,
+    "quality": 6,
+    "level": 33,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2420000
+  },
+  {
+    "tid": 184,
+    "quality": 6,
+    "level": 34,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2580000
+  },
+  {
+    "tid": 185,
+    "quality": 6,
+    "level": 35,
+    "cost_item": 110323,
+    "cost_count": 40,
+    "power": 2740000
+  },
+  {
+    "tid": 186,
+    "quality": 6,
+    "level": 36,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 2900000
+  },
+  {
+    "tid": 187,
+    "quality": 6,
+    "level": 37,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3220000
+  },
+  {
+    "tid": 188,
+    "quality": 6,
+    "level": 38,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3540000
+  },
+  {
+    "tid": 189,
+    "quality": 6,
+    "level": 39,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 3860000
+  },
+  {
+    "tid": 190,
+    "quality": 6,
+    "level": 40,
+    "cost_item": 110323,
+    "cost_count": 80,
+    "power": 4180000
+  },
+  {
+    "tid": 191,
+    "quality": 6,
+    "level": 41,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4500000
+  },
+  {
+    "tid": 192,
+    "quality": 6,
+    "level": 42,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 4980000
+  },
+  {
+    "tid": 193,
+    "quality": 6,
+    "level": 43,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5460000
+  },
+  {
+    "tid": 194,
+    "quality": 6,
+    "level": 44,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 5940000
+  },
+  {
+    "tid": 195,
+    "quality": 6,
+    "level": 45,
+    "cost_item": 110323,
+    "cost_count": 120,
+    "power": 6420000
+  },
+  {
+    "tid": 196,
+    "quality": 6,
+    "level": 46,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 6900000
+  },
+  {
+    "tid": 197,
+    "quality": 6,
+    "level": 47,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 7540000
+  },
+  {
+    "tid": 198,
+    "quality": 6,
+    "level": 48,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8180000
+  },
+  {
+    "tid": 199,
+    "quality": 6,
+    "level": 49,
+    "cost_item": 110323,
+    "cost_count": 160,
+    "power": 8820000
+  },
+  {
+    "tid": 200,
+    "quality": 6,
+    "level": 50,
+    "cost_item": 0,
+    "cost_count": 0,
+    "power": 9460000
+  }
+]

@@ -1,0 +1,6870 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "lv": 0,
+    "cost_count": 2000,
+    "power": 0,
+    "market_share": 0,
+    "dividend_value": 0,
+    "reputation": 0,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      0
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "lv": 1,
+    "cost_count": 2500,
+    "power": 309000,
+    "market_share": 10,
+    "dividend_value": 200,
+    "reputation": 10,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      40
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "lv": 2,
+    "cost_count": 3000,
+    "power": 621000,
+    "market_share": 20,
+    "dividend_value": 230,
+    "reputation": 20,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      44
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "lv": 3,
+    "cost_count": 4000,
+    "power": 935000,
+    "market_share": 30,
+    "dividend_value": 260,
+    "reputation": 30,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      48
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "lv": 4,
+    "cost_count": 5000,
+    "power": 1250000,
+    "market_share": 40,
+    "dividend_value": 290,
+    "reputation": 40,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      52
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "lv": 5,
+    "cost_count": 6000,
+    "power": 1570000,
+    "market_share": 50,
+    "dividend_value": 320,
+    "reputation": 50,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      56
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 7,
+    "type": 1,
+    "lv": 6,
+    "cost_count": 9000,
+    "power": 1890000,
+    "market_share": 60,
+    "dividend_value": 350,
+    "reputation": 60,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      60
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 8,
+    "type": 1,
+    "lv": 7,
+    "cost_count": 13500,
+    "power": 2220000,
+    "market_share": 70,
+    "dividend_value": 380,
+    "reputation": 70,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      66
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 9,
+    "type": 1,
+    "lv": 8,
+    "cost_count": 20300,
+    "power": 2540000,
+    "market_share": 80,
+    "dividend_value": 410,
+    "reputation": 80,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      72
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 10,
+    "type": 1,
+    "lv": 9,
+    "cost_count": 30500,
+    "power": 2870000,
+    "market_share": 90,
+    "dividend_value": 440,
+    "reputation": 90,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      78
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "lv": 10,
+    "cost_count": 45800,
+    "power": 3200000,
+    "market_share": 100,
+    "dividend_value": 470,
+    "reputation": 100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      84
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 12,
+    "type": 1,
+    "lv": 11,
+    "cost_count": 68700,
+    "power": 3890000,
+    "market_share": 110,
+    "dividend_value": 500,
+    "reputation": 110,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      92
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 13,
+    "type": 1,
+    "lv": 12,
+    "cost_count": 103000,
+    "power": 4650000,
+    "market_share": 120,
+    "dividend_value": 530,
+    "reputation": 120,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      100
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 14,
+    "type": 1,
+    "lv": 13,
+    "cost_count": 155000,
+    "power": 5480000,
+    "market_share": 130,
+    "dividend_value": 560,
+    "reputation": 130,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      110
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 15,
+    "type": 1,
+    "lv": 14,
+    "cost_count": 232000,
+    "power": 6380000,
+    "market_share": 140,
+    "dividend_value": 590,
+    "reputation": 140,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 16,
+    "type": 1,
+    "lv": 15,
+    "cost_count": 348000,
+    "power": 7350000,
+    "market_share": 150,
+    "dividend_value": 620,
+    "reputation": 150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      132
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 17,
+    "type": 1,
+    "lv": 16,
+    "cost_count": 522000,
+    "power": 8390000,
+    "market_share": 160,
+    "dividend_value": 650,
+    "reputation": 160,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      144
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 18,
+    "type": 1,
+    "lv": 17,
+    "cost_count": 679000,
+    "power": 9510000,
+    "market_share": 170,
+    "dividend_value": 680,
+    "reputation": 170,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      158
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 19,
+    "type": 1,
+    "lv": 18,
+    "cost_count": 883000,
+    "power": 10700000,
+    "market_share": 180,
+    "dividend_value": 710,
+    "reputation": 180,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      172
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 20,
+    "type": 1,
+    "lv": 19,
+    "cost_count": 1150000,
+    "power": 12000000,
+    "market_share": 190,
+    "dividend_value": 740,
+    "reputation": 190,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      188
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 21,
+    "type": 1,
+    "lv": 20,
+    "cost_count": 1490000,
+    "power": 13300000,
+    "market_share": 200,
+    "dividend_value": 770,
+    "reputation": 200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 22,
+    "type": 1,
+    "lv": 21,
+    "cost_count": 1940000,
+    "power": 14100000,
+    "market_share": 210,
+    "dividend_value": 800,
+    "reputation": 210,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      220
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 23,
+    "type": 1,
+    "lv": 22,
+    "cost_count": 2130000,
+    "power": 14900000,
+    "market_share": 220,
+    "dividend_value": 830,
+    "reputation": 220,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 24,
+    "type": 1,
+    "lv": 23,
+    "cost_count": 2350000,
+    "power": 15700000,
+    "market_share": 230,
+    "dividend_value": 860,
+    "reputation": 230,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      260
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 25,
+    "type": 1,
+    "lv": 24,
+    "cost_count": 2580000,
+    "power": 16300000,
+    "market_share": 240,
+    "dividend_value": 890,
+    "reputation": 240,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 26,
+    "type": 1,
+    "lv": 25,
+    "cost_count": 2840000,
+    "power": 17200000,
+    "market_share": 250,
+    "dividend_value": 920,
+    "reputation": 250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      300
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 27,
+    "type": 1,
+    "lv": 26,
+    "cost_count": 3120000,
+    "power": 17900000,
+    "market_share": 260,
+    "dividend_value": 950,
+    "reputation": 260,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 28,
+    "type": 1,
+    "lv": 27,
+    "cost_count": 3440000,
+    "power": 18700000,
+    "market_share": 270,
+    "dividend_value": 980,
+    "reputation": 270,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      340
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 29,
+    "type": 1,
+    "lv": 28,
+    "cost_count": 3780000,
+    "power": 19300000,
+    "market_share": 280,
+    "dividend_value": 1010,
+    "reputation": 280,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 30,
+    "type": 1,
+    "lv": 29,
+    "cost_count": 3940000,
+    "power": 20200000,
+    "market_share": 290,
+    "dividend_value": 1040,
+    "reputation": 290,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      380
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 31,
+    "type": 1,
+    "lv": 30,
+    "cost_count": 4130000,
+    "power": 21100000,
+    "market_share": 300,
+    "dividend_value": 1070,
+    "reputation": 300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 32,
+    "type": 1,
+    "lv": 31,
+    "cost_count": 5400000,
+    "power": 22000000,
+    "market_share": 310,
+    "dividend_value": 1100,
+    "reputation": 310,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      420
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 33,
+    "type": 1,
+    "lv": 32,
+    "cost_count": 5640000,
+    "power": 22800000,
+    "market_share": 320,
+    "dividend_value": 1130,
+    "reputation": 320,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 34,
+    "type": 1,
+    "lv": 33,
+    "cost_count": 5890000,
+    "power": 23500000,
+    "market_share": 330,
+    "dividend_value": 1160,
+    "reputation": 330,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      460
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 35,
+    "type": 1,
+    "lv": 34,
+    "cost_count": 6140000,
+    "power": 24700000,
+    "market_share": 340,
+    "dividend_value": 1190,
+    "reputation": 340,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 36,
+    "type": 1,
+    "lv": 35,
+    "cost_count": 7680000,
+    "power": 25800000,
+    "market_share": 350,
+    "dividend_value": 1220,
+    "reputation": 350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      500
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 37,
+    "type": 1,
+    "lv": 36,
+    "cost_count": 8000000,
+    "power": 27400000,
+    "market_share": 360,
+    "dividend_value": 1250,
+    "reputation": 360,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 38,
+    "type": 1,
+    "lv": 37,
+    "cost_count": 8320000,
+    "power": 29000000,
+    "market_share": 370,
+    "dividend_value": 1280,
+    "reputation": 370,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      540
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 39,
+    "type": 1,
+    "lv": 38,
+    "cost_count": 10100000,
+    "power": 30700000,
+    "market_share": 380,
+    "dividend_value": 1310,
+    "reputation": 380,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 40,
+    "type": 1,
+    "lv": 39,
+    "cost_count": 9900000,
+    "power": 32500000,
+    "market_share": 390,
+    "dividend_value": 1340,
+    "reputation": 390,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      580
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 41,
+    "type": 1,
+    "lv": 40,
+    "cost_count": 12000000,
+    "power": 34300000,
+    "market_share": 400,
+    "dividend_value": 1370,
+    "reputation": 400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 42,
+    "type": 1,
+    "lv": 41,
+    "cost_count": 14200000,
+    "power": 36200000,
+    "market_share": 410,
+    "dividend_value": 1400,
+    "reputation": 410,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      620
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 43,
+    "type": 1,
+    "lv": 42,
+    "cost_count": 12900000,
+    "power": 38100000,
+    "market_share": 420,
+    "dividend_value": 1430,
+    "reputation": 420,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 44,
+    "type": 1,
+    "lv": 43,
+    "cost_count": 17200000,
+    "power": 40000000,
+    "market_share": 430,
+    "dividend_value": 1460,
+    "reputation": 430,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      660
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 45,
+    "type": 1,
+    "lv": 44,
+    "cost_count": 15900000,
+    "power": 42100000,
+    "market_share": 440,
+    "dividend_value": 1490,
+    "reputation": 440,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 46,
+    "type": 1,
+    "lv": 45,
+    "cost_count": 18500000,
+    "power": 44200000,
+    "market_share": 450,
+    "dividend_value": 1520,
+    "reputation": 450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      700
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 47,
+    "type": 1,
+    "lv": 46,
+    "cost_count": 21300000,
+    "power": 46300000,
+    "market_share": 460,
+    "dividend_value": 1550,
+    "reputation": 460,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 48,
+    "type": 1,
+    "lv": 47,
+    "cost_count": 19800000,
+    "power": 48500000,
+    "market_share": 470,
+    "dividend_value": 1580,
+    "reputation": 470,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      740
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 49,
+    "type": 1,
+    "lv": 48,
+    "cost_count": 22800000,
+    "power": 50800000,
+    "market_share": 480,
+    "dividend_value": 1610,
+    "reputation": 480,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      760
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 50,
+    "type": 1,
+    "lv": 49,
+    "cost_count": 28600000,
+    "power": 53100000,
+    "market_share": 490,
+    "dividend_value": 1640,
+    "reputation": 490,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      780
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 51,
+    "type": 1,
+    "lv": 50,
+    "cost_count": 29500000,
+    "power": 55400000,
+    "market_share": 500,
+    "dividend_value": 1670,
+    "reputation": 500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 52,
+    "type": 1,
+    "lv": 51,
+    "cost_count": 30500000,
+    "power": 57900000,
+    "market_share": 510,
+    "dividend_value": 1700,
+    "reputation": 510,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      820
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 53,
+    "type": 1,
+    "lv": 52,
+    "cost_count": 33900000,
+    "power": 60400000,
+    "market_share": 520,
+    "dividend_value": 1730,
+    "reputation": 520,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 54,
+    "type": 1,
+    "lv": 53,
+    "cost_count": 37300000,
+    "power": 62900000,
+    "market_share": 530,
+    "dividend_value": 1760,
+    "reputation": 530,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      860
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 55,
+    "type": 1,
+    "lv": 54,
+    "cost_count": 37900000,
+    "power": 65500000,
+    "market_share": 540,
+    "dividend_value": 1790,
+    "reputation": 540,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      880
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 56,
+    "type": 1,
+    "lv": 55,
+    "cost_count": 38600000,
+    "power": 68200000,
+    "market_share": 550,
+    "dividend_value": 1820,
+    "reputation": 550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      900
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 57,
+    "type": 1,
+    "lv": 56,
+    "cost_count": 42200000,
+    "power": 70900000,
+    "market_share": 560,
+    "dividend_value": 1850,
+    "reputation": 560,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 58,
+    "type": 1,
+    "lv": 57,
+    "cost_count": 43000000,
+    "power": 73800000,
+    "market_share": 570,
+    "dividend_value": 1880,
+    "reputation": 570,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      940
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 59,
+    "type": 1,
+    "lv": 58,
+    "cost_count": 46800000,
+    "power": 76600000,
+    "market_share": 580,
+    "dividend_value": 1910,
+    "reputation": 580,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 60,
+    "type": 1,
+    "lv": 59,
+    "cost_count": 51500000,
+    "power": 79500000,
+    "market_share": 590,
+    "dividend_value": 1940,
+    "reputation": 590,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      980
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 61,
+    "type": 1,
+    "lv": 60,
+    "cost_count": 56600000,
+    "power": 82500000,
+    "market_share": 600,
+    "dividend_value": 1970,
+    "reputation": 600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1000
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 62,
+    "type": 1,
+    "lv": 61,
+    "cost_count": 62300000,
+    "power": 87000000,
+    "market_share": 610,
+    "dividend_value": 2000,
+    "reputation": 610,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1020
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 63,
+    "type": 1,
+    "lv": 62,
+    "cost_count": 68500000,
+    "power": 91600000,
+    "market_share": 620,
+    "dividend_value": 2030,
+    "reputation": 620,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 64,
+    "type": 1,
+    "lv": 63,
+    "cost_count": 75400000,
+    "power": 96400000,
+    "market_share": 630,
+    "dividend_value": 2060,
+    "reputation": 630,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1060
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 65,
+    "type": 1,
+    "lv": 64,
+    "cost_count": 82900000,
+    "power": 101400000,
+    "market_share": 640,
+    "dividend_value": 2090,
+    "reputation": 640,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 66,
+    "type": 1,
+    "lv": 65,
+    "cost_count": 91200000,
+    "power": 106600000,
+    "market_share": 650,
+    "dividend_value": 2120,
+    "reputation": 650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1100
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 67,
+    "type": 1,
+    "lv": 66,
+    "cost_count": 100000000,
+    "power": 112000000,
+    "market_share": 660,
+    "dividend_value": 2150,
+    "reputation": 660,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 68,
+    "type": 1,
+    "lv": 67,
+    "cost_count": 99700000,
+    "power": 117500000,
+    "market_share": 670,
+    "dividend_value": 2180,
+    "reputation": 670,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1140
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 69,
+    "type": 1,
+    "lv": 68,
+    "cost_count": 99900000,
+    "power": 123200000,
+    "market_share": 680,
+    "dividend_value": 2210,
+    "reputation": 680,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 70,
+    "type": 1,
+    "lv": 69,
+    "cost_count": 105000000,
+    "power": 129000000,
+    "market_share": 690,
+    "dividend_value": 2240,
+    "reputation": 690,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1180
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 71,
+    "type": 1,
+    "lv": 70,
+    "cost_count": 105000000,
+    "power": 135000000,
+    "market_share": 700,
+    "dividend_value": 2270,
+    "reputation": 700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 72,
+    "type": 1,
+    "lv": 71,
+    "cost_count": 110000000,
+    "power": 142000000,
+    "market_share": 710,
+    "dividend_value": 2300,
+    "reputation": 710,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1220
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 73,
+    "type": 1,
+    "lv": 72,
+    "cost_count": 116000000,
+    "power": 148000000,
+    "market_share": 720,
+    "dividend_value": 2330,
+    "reputation": 720,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 74,
+    "type": 1,
+    "lv": 73,
+    "cost_count": 121000000,
+    "power": 155000000,
+    "market_share": 730,
+    "dividend_value": 2360,
+    "reputation": 730,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1260
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 75,
+    "type": 1,
+    "lv": 74,
+    "cost_count": 121000000,
+    "power": 162000000,
+    "market_share": 740,
+    "dividend_value": 2390,
+    "reputation": 740,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 76,
+    "type": 1,
+    "lv": 75,
+    "cost_count": 121000000,
+    "power": 169000000,
+    "market_share": 750,
+    "dividend_value": 2420,
+    "reputation": 750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1300
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 77,
+    "type": 1,
+    "lv": 76,
+    "cost_count": 127000000,
+    "power": 176000000,
+    "market_share": 760,
+    "dividend_value": 2450,
+    "reputation": 760,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 78,
+    "type": 1,
+    "lv": 77,
+    "cost_count": 132000000,
+    "power": 184000000,
+    "market_share": 770,
+    "dividend_value": 2480,
+    "reputation": 770,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1340
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 79,
+    "type": 1,
+    "lv": 78,
+    "cost_count": 137000000,
+    "power": 192000000,
+    "market_share": 780,
+    "dividend_value": 2510,
+    "reputation": 780,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 80,
+    "type": 1,
+    "lv": 79,
+    "cost_count": 151000000,
+    "power": 200000000,
+    "market_share": 790,
+    "dividend_value": 2540,
+    "reputation": 790,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1380
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 81,
+    "type": 1,
+    "lv": 80,
+    "cost_count": 156000000,
+    "power": 208000000,
+    "market_share": 800,
+    "dividend_value": 2570,
+    "reputation": 800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 82,
+    "type": 1,
+    "lv": 81,
+    "cost_count": 162000000,
+    "power": 217000000,
+    "market_share": 810,
+    "dividend_value": 2600,
+    "reputation": 810,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1420
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 83,
+    "type": 1,
+    "lv": 82,
+    "cost_count": 162000000,
+    "power": 226000000,
+    "market_share": 820,
+    "dividend_value": 2630,
+    "reputation": 820,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 84,
+    "type": 1,
+    "lv": 83,
+    "cost_count": 169000000,
+    "power": 235000000,
+    "market_share": 830,
+    "dividend_value": 2660,
+    "reputation": 830,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1460
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 85,
+    "type": 1,
+    "lv": 84,
+    "cost_count": 175000000,
+    "power": 244000000,
+    "market_share": 840,
+    "dividend_value": 2690,
+    "reputation": 840,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 86,
+    "type": 1,
+    "lv": 85,
+    "cost_count": 180000000,
+    "power": 253000000,
+    "market_share": 850,
+    "dividend_value": 2720,
+    "reputation": 850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1500
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 87,
+    "type": 1,
+    "lv": 86,
+    "cost_count": 180000000,
+    "power": 263000000,
+    "market_share": 860,
+    "dividend_value": 2750,
+    "reputation": 860,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 88,
+    "type": 1,
+    "lv": 87,
+    "cost_count": 186000000,
+    "power": 273000000,
+    "market_share": 870,
+    "dividend_value": 2780,
+    "reputation": 870,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1540
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 89,
+    "type": 1,
+    "lv": 88,
+    "cost_count": 193000000,
+    "power": 284000000,
+    "market_share": 880,
+    "dividend_value": 2810,
+    "reputation": 880,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 90,
+    "type": 1,
+    "lv": 89,
+    "cost_count": 199000000,
+    "power": 294000000,
+    "market_share": 890,
+    "dividend_value": 2840,
+    "reputation": 890,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1580
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 91,
+    "type": 1,
+    "lv": 90,
+    "cost_count": 199000000,
+    "power": 305000000,
+    "market_share": 900,
+    "dividend_value": 2870,
+    "reputation": 900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 92,
+    "type": 1,
+    "lv": 91,
+    "cost_count": 204000000,
+    "power": 317000000,
+    "market_share": 910,
+    "dividend_value": 2900,
+    "reputation": 910,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1620
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 93,
+    "type": 1,
+    "lv": 92,
+    "cost_count": 211000000,
+    "power": 328000000,
+    "market_share": 920,
+    "dividend_value": 2930,
+    "reputation": 920,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 94,
+    "type": 1,
+    "lv": 93,
+    "cost_count": 217000000,
+    "power": 340000000,
+    "market_share": 930,
+    "dividend_value": 2960,
+    "reputation": 930,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1660
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 95,
+    "type": 1,
+    "lv": 94,
+    "cost_count": 223000000,
+    "power": 352000000,
+    "market_share": 940,
+    "dividend_value": 2990,
+    "reputation": 940,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 96,
+    "type": 1,
+    "lv": 95,
+    "cost_count": 224000000,
+    "power": 364000000,
+    "market_share": 950,
+    "dividend_value": 3020,
+    "reputation": 950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1700
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 97,
+    "type": 1,
+    "lv": 96,
+    "cost_count": 230000000,
+    "power": 377000000,
+    "market_share": 960,
+    "dividend_value": 3050,
+    "reputation": 960,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 98,
+    "type": 1,
+    "lv": 97,
+    "cost_count": 235000000,
+    "power": 390000000,
+    "market_share": 970,
+    "dividend_value": 3080,
+    "reputation": 970,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1740
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 99,
+    "type": 1,
+    "lv": 98,
+    "cost_count": 242000000,
+    "power": 404000000,
+    "market_share": 980,
+    "dividend_value": 3110,
+    "reputation": 980,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1760
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 100,
+    "type": 1,
+    "lv": 99,
+    "cost_count": 270000000,
+    "power": 417000000,
+    "market_share": 990,
+    "dividend_value": 3140,
+    "reputation": 990,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1780
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 101,
+    "type": 1,
+    "lv": 100,
+    "cost_count": 0,
+    "power": 431000000,
+    "market_share": 1000,
+    "dividend_value": 3170,
+    "reputation": 1000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 102,
+    "type": 2,
+    "lv": 0,
+    "cost_count": 3000,
+    "power": 0,
+    "market_share": 0,
+    "dividend_value": 0,
+    "reputation": 0,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      0
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 103,
+    "type": 2,
+    "lv": 1,
+    "cost_count": 3750,
+    "power": 464000,
+    "market_share": 10,
+    "dividend_value": 300,
+    "reputation": 20,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      60
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 104,
+    "type": 2,
+    "lv": 2,
+    "cost_count": 4500,
+    "power": 931000,
+    "market_share": 20,
+    "dividend_value": 345,
+    "reputation": 40,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      66
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 105,
+    "type": 2,
+    "lv": 3,
+    "cost_count": 6000,
+    "power": 1400000,
+    "market_share": 30,
+    "dividend_value": 390,
+    "reputation": 60,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      72
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 106,
+    "type": 2,
+    "lv": 4,
+    "cost_count": 7500,
+    "power": 1880000,
+    "market_share": 40,
+    "dividend_value": 435,
+    "reputation": 80,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      78
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 107,
+    "type": 2,
+    "lv": 5,
+    "cost_count": 9000,
+    "power": 2360000,
+    "market_share": 50,
+    "dividend_value": 480,
+    "reputation": 100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      84
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 108,
+    "type": 2,
+    "lv": 6,
+    "cost_count": 13500,
+    "power": 2840000,
+    "market_share": 60,
+    "dividend_value": 525,
+    "reputation": 120,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      90
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 109,
+    "type": 2,
+    "lv": 7,
+    "cost_count": 20300,
+    "power": 3320000,
+    "market_share": 70,
+    "dividend_value": 570,
+    "reputation": 140,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      99
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 110,
+    "type": 2,
+    "lv": 8,
+    "cost_count": 30500,
+    "power": 3810000,
+    "market_share": 80,
+    "dividend_value": 615,
+    "reputation": 160,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      108
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 111,
+    "type": 2,
+    "lv": 9,
+    "cost_count": 45800,
+    "power": 4310000,
+    "market_share": 90,
+    "dividend_value": 660,
+    "reputation": 180,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      117
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 112,
+    "type": 2,
+    "lv": 10,
+    "cost_count": 68700,
+    "power": 4800000,
+    "market_share": 100,
+    "dividend_value": 705,
+    "reputation": 200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      126
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 113,
+    "type": 2,
+    "lv": 11,
+    "cost_count": 103000,
+    "power": 5840000,
+    "market_share": 110,
+    "dividend_value": 750,
+    "reputation": 220,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      138
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 114,
+    "type": 2,
+    "lv": 12,
+    "cost_count": 155000,
+    "power": 6970000,
+    "market_share": 120,
+    "dividend_value": 795,
+    "reputation": 240,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      150
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 115,
+    "type": 2,
+    "lv": 13,
+    "cost_count": 233000,
+    "power": 8210000,
+    "market_share": 130,
+    "dividend_value": 840,
+    "reputation": 260,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      165
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 116,
+    "type": 2,
+    "lv": 14,
+    "cost_count": 348000,
+    "power": 9560000,
+    "market_share": 140,
+    "dividend_value": 885,
+    "reputation": 280,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      180
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 117,
+    "type": 2,
+    "lv": 15,
+    "cost_count": 522000,
+    "power": 11000000,
+    "market_share": 150,
+    "dividend_value": 930,
+    "reputation": 300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      198
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 118,
+    "type": 2,
+    "lv": 16,
+    "cost_count": 783000,
+    "power": 12600000,
+    "market_share": 160,
+    "dividend_value": 975,
+    "reputation": 320,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      216
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 119,
+    "type": 2,
+    "lv": 17,
+    "cost_count": 1020000,
+    "power": 14300000,
+    "market_share": 170,
+    "dividend_value": 1020,
+    "reputation": 340,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      237
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 120,
+    "type": 2,
+    "lv": 18,
+    "cost_count": 1320000,
+    "power": 16000000,
+    "market_share": 180,
+    "dividend_value": 1065,
+    "reputation": 360,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      258
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 121,
+    "type": 2,
+    "lv": 19,
+    "cost_count": 1730000,
+    "power": 17900000,
+    "market_share": 190,
+    "dividend_value": 1110,
+    "reputation": 380,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      282
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 122,
+    "type": 2,
+    "lv": 20,
+    "cost_count": 2240000,
+    "power": 20000000,
+    "market_share": 200,
+    "dividend_value": 1155,
+    "reputation": 400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      300
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 123,
+    "type": 2,
+    "lv": 21,
+    "cost_count": 2910000,
+    "power": 21200000,
+    "market_share": 210,
+    "dividend_value": 1200,
+    "reputation": 420,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      330
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 124,
+    "type": 2,
+    "lv": 22,
+    "cost_count": 3200000,
+    "power": 22400000,
+    "market_share": 220,
+    "dividend_value": 1245,
+    "reputation": 440,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 125,
+    "type": 2,
+    "lv": 23,
+    "cost_count": 3530000,
+    "power": 23500000,
+    "market_share": 230,
+    "dividend_value": 1290,
+    "reputation": 460,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      390
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 126,
+    "type": 2,
+    "lv": 24,
+    "cost_count": 3870000,
+    "power": 24500000,
+    "market_share": 240,
+    "dividend_value": 1335,
+    "reputation": 480,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      420
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 127,
+    "type": 2,
+    "lv": 25,
+    "cost_count": 4260000,
+    "power": 25700000,
+    "market_share": 250,
+    "dividend_value": 1380,
+    "reputation": 500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      450
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 128,
+    "type": 2,
+    "lv": 26,
+    "cost_count": 4680000,
+    "power": 26900000,
+    "market_share": 260,
+    "dividend_value": 1425,
+    "reputation": 520,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 129,
+    "type": 2,
+    "lv": 27,
+    "cost_count": 5160000,
+    "power": 28000000,
+    "market_share": 270,
+    "dividend_value": 1470,
+    "reputation": 540,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      510
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 130,
+    "type": 2,
+    "lv": 28,
+    "cost_count": 5670000,
+    "power": 29000000,
+    "market_share": 280,
+    "dividend_value": 1515,
+    "reputation": 560,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      540
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 131,
+    "type": 2,
+    "lv": 29,
+    "cost_count": 5910000,
+    "power": 30300000,
+    "market_share": 290,
+    "dividend_value": 1560,
+    "reputation": 580,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      570
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 132,
+    "type": 2,
+    "lv": 30,
+    "cost_count": 6200000,
+    "power": 31700000,
+    "market_share": 300,
+    "dividend_value": 1605,
+    "reputation": 600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 133,
+    "type": 2,
+    "lv": 31,
+    "cost_count": 8100000,
+    "power": 32900000,
+    "market_share": 310,
+    "dividend_value": 1650,
+    "reputation": 620,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      630
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 134,
+    "type": 2,
+    "lv": 32,
+    "cost_count": 8460000,
+    "power": 34200000,
+    "market_share": 320,
+    "dividend_value": 1695,
+    "reputation": 640,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      660
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 135,
+    "type": 2,
+    "lv": 33,
+    "cost_count": 8840000,
+    "power": 35300000,
+    "market_share": 330,
+    "dividend_value": 1740,
+    "reputation": 660,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      690
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 136,
+    "type": 2,
+    "lv": 34,
+    "cost_count": 9210000,
+    "power": 37000000,
+    "market_share": 340,
+    "dividend_value": 1785,
+    "reputation": 680,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 137,
+    "type": 2,
+    "lv": 35,
+    "cost_count": 11500000,
+    "power": 38700000,
+    "market_share": 350,
+    "dividend_value": 1830,
+    "reputation": 700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      750
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 138,
+    "type": 2,
+    "lv": 36,
+    "cost_count": 12000000,
+    "power": 40400000,
+    "market_share": 360,
+    "dividend_value": 1875,
+    "reputation": 720,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      780
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 139,
+    "type": 2,
+    "lv": 37,
+    "cost_count": 12500000,
+    "power": 42100000,
+    "market_share": 370,
+    "dividend_value": 1920,
+    "reputation": 740,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      810
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 140,
+    "type": 2,
+    "lv": 38,
+    "cost_count": 15200000,
+    "power": 43800000,
+    "market_share": 380,
+    "dividend_value": 1965,
+    "reputation": 760,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 141,
+    "type": 2,
+    "lv": 39,
+    "cost_count": 14900000,
+    "power": 45500000,
+    "market_share": 390,
+    "dividend_value": 2010,
+    "reputation": 780,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      870
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 142,
+    "type": 2,
+    "lv": 40,
+    "cost_count": 18000000,
+    "power": 47200000,
+    "market_share": 400,
+    "dividend_value": 2055,
+    "reputation": 800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      900
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 143,
+    "type": 2,
+    "lv": 41,
+    "cost_count": 21300000,
+    "power": 48800000,
+    "market_share": 410,
+    "dividend_value": 2100,
+    "reputation": 820,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      930
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 144,
+    "type": 2,
+    "lv": 42,
+    "cost_count": 19400000,
+    "power": 50400000,
+    "market_share": 420,
+    "dividend_value": 2145,
+    "reputation": 840,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 145,
+    "type": 2,
+    "lv": 43,
+    "cost_count": 25800000,
+    "power": 52100000,
+    "market_share": 430,
+    "dividend_value": 2190,
+    "reputation": 860,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      990
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 146,
+    "type": 2,
+    "lv": 44,
+    "cost_count": 23900000,
+    "power": 53600000,
+    "market_share": 440,
+    "dividend_value": 2235,
+    "reputation": 880,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1020
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 147,
+    "type": 2,
+    "lv": 45,
+    "cost_count": 27800000,
+    "power": 55200000,
+    "market_share": 450,
+    "dividend_value": 2280,
+    "reputation": 900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1050
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 148,
+    "type": 2,
+    "lv": 46,
+    "cost_count": 32000000,
+    "power": 57900000,
+    "market_share": 460,
+    "dividend_value": 2325,
+    "reputation": 920,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 149,
+    "type": 2,
+    "lv": 47,
+    "cost_count": 29700000,
+    "power": 60600000,
+    "market_share": 470,
+    "dividend_value": 2370,
+    "reputation": 940,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1110
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 150,
+    "type": 2,
+    "lv": 48,
+    "cost_count": 34200000,
+    "power": 63400000,
+    "market_share": 480,
+    "dividend_value": 2415,
+    "reputation": 960,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1140
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 151,
+    "type": 2,
+    "lv": 49,
+    "cost_count": 42900000,
+    "power": 66300000,
+    "market_share": 490,
+    "dividend_value": 2460,
+    "reputation": 980,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1170
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 152,
+    "type": 2,
+    "lv": 50,
+    "cost_count": 44300000,
+    "power": 69300000,
+    "market_share": 500,
+    "dividend_value": 2505,
+    "reputation": 1000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 153,
+    "type": 2,
+    "lv": 51,
+    "cost_count": 45800000,
+    "power": 72300000,
+    "market_share": 510,
+    "dividend_value": 2550,
+    "reputation": 1020,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1230
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 154,
+    "type": 2,
+    "lv": 52,
+    "cost_count": 50900000,
+    "power": 78500000,
+    "market_share": 520,
+    "dividend_value": 2595,
+    "reputation": 1040,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1260
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 155,
+    "type": 2,
+    "lv": 53,
+    "cost_count": 56000000,
+    "power": 83400000,
+    "market_share": 530,
+    "dividend_value": 2640,
+    "reputation": 1060,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1290
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 156,
+    "type": 2,
+    "lv": 54,
+    "cost_count": 56900000,
+    "power": 88500000,
+    "market_share": 540,
+    "dividend_value": 2685,
+    "reputation": 1080,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 157,
+    "type": 2,
+    "lv": 55,
+    "cost_count": 57900000,
+    "power": 93800000,
+    "market_share": 550,
+    "dividend_value": 2730,
+    "reputation": 1100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1350
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 158,
+    "type": 2,
+    "lv": 56,
+    "cost_count": 63300000,
+    "power": 99300000,
+    "market_share": 560,
+    "dividend_value": 2775,
+    "reputation": 1120,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1380
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 159,
+    "type": 2,
+    "lv": 57,
+    "cost_count": 64500000,
+    "power": 105100000,
+    "market_share": 570,
+    "dividend_value": 2820,
+    "reputation": 1140,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1410
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 160,
+    "type": 2,
+    "lv": 58,
+    "cost_count": 70200000,
+    "power": 111000000,
+    "market_share": 580,
+    "dividend_value": 2865,
+    "reputation": 1160,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 161,
+    "type": 2,
+    "lv": 59,
+    "cost_count": 77300000,
+    "power": 117300000,
+    "market_share": 590,
+    "dividend_value": 2910,
+    "reputation": 1180,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1470
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 162,
+    "type": 2,
+    "lv": 60,
+    "cost_count": 84900000,
+    "power": 123800000,
+    "market_share": 600,
+    "dividend_value": 2955,
+    "reputation": 1200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1500
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 163,
+    "type": 2,
+    "lv": 61,
+    "cost_count": 93500000,
+    "power": 130000000,
+    "market_share": 610,
+    "dividend_value": 3000,
+    "reputation": 1220,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1530
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 164,
+    "type": 2,
+    "lv": 62,
+    "cost_count": 103000000,
+    "power": 137000000,
+    "market_share": 620,
+    "dividend_value": 3045,
+    "reputation": 1240,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 165,
+    "type": 2,
+    "lv": 63,
+    "cost_count": 113000000,
+    "power": 145000000,
+    "market_share": 630,
+    "dividend_value": 3090,
+    "reputation": 1260,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1590
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 166,
+    "type": 2,
+    "lv": 64,
+    "cost_count": 124000000,
+    "power": 152000000,
+    "market_share": 640,
+    "dividend_value": 3135,
+    "reputation": 1280,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1620
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 167,
+    "type": 2,
+    "lv": 65,
+    "cost_count": 137000000,
+    "power": 160000000,
+    "market_share": 650,
+    "dividend_value": 3180,
+    "reputation": 1300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1650
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 168,
+    "type": 2,
+    "lv": 66,
+    "cost_count": 150000000,
+    "power": 168000000,
+    "market_share": 660,
+    "dividend_value": 3225,
+    "reputation": 1320,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 169,
+    "type": 2,
+    "lv": 67,
+    "cost_count": 150000000,
+    "power": 176000000,
+    "market_share": 670,
+    "dividend_value": 3270,
+    "reputation": 1340,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1710
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 170,
+    "type": 2,
+    "lv": 68,
+    "cost_count": 150000000,
+    "power": 185000000,
+    "market_share": 680,
+    "dividend_value": 3315,
+    "reputation": 1360,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1740
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 171,
+    "type": 2,
+    "lv": 69,
+    "cost_count": 158000000,
+    "power": 194000000,
+    "market_share": 690,
+    "dividend_value": 3360,
+    "reputation": 1380,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1770
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 172,
+    "type": 2,
+    "lv": 70,
+    "cost_count": 158000000,
+    "power": 203000000,
+    "market_share": 700,
+    "dividend_value": 3405,
+    "reputation": 1400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 173,
+    "type": 2,
+    "lv": 71,
+    "cost_count": 165000000,
+    "power": 212000000,
+    "market_share": 710,
+    "dividend_value": 3450,
+    "reputation": 1420,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1830
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 174,
+    "type": 2,
+    "lv": 72,
+    "cost_count": 174000000,
+    "power": 222000000,
+    "market_share": 720,
+    "dividend_value": 3495,
+    "reputation": 1440,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1860
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 175,
+    "type": 2,
+    "lv": 73,
+    "cost_count": 182000000,
+    "power": 232000000,
+    "market_share": 730,
+    "dividend_value": 3540,
+    "reputation": 1460,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1890
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 176,
+    "type": 2,
+    "lv": 74,
+    "cost_count": 182000000,
+    "power": 243000000,
+    "market_share": 740,
+    "dividend_value": 3585,
+    "reputation": 1480,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 177,
+    "type": 2,
+    "lv": 75,
+    "cost_count": 182000000,
+    "power": 253000000,
+    "market_share": 750,
+    "dividend_value": 3630,
+    "reputation": 1500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1950
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 178,
+    "type": 2,
+    "lv": 76,
+    "cost_count": 191000000,
+    "power": 264000000,
+    "market_share": 760,
+    "dividend_value": 3675,
+    "reputation": 1520,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1980
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 179,
+    "type": 2,
+    "lv": 77,
+    "cost_count": 198000000,
+    "power": 276000000,
+    "market_share": 770,
+    "dividend_value": 3720,
+    "reputation": 1540,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2010
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 180,
+    "type": 2,
+    "lv": 78,
+    "cost_count": 206000000,
+    "power": 288000000,
+    "market_share": 780,
+    "dividend_value": 3765,
+    "reputation": 1560,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 181,
+    "type": 2,
+    "lv": 79,
+    "cost_count": 227000000,
+    "power": 300000000,
+    "market_share": 790,
+    "dividend_value": 3810,
+    "reputation": 1580,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2070
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 182,
+    "type": 2,
+    "lv": 80,
+    "cost_count": 234000000,
+    "power": 312000000,
+    "market_share": 800,
+    "dividend_value": 3855,
+    "reputation": 1600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2100
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 183,
+    "type": 2,
+    "lv": 81,
+    "cost_count": 243000000,
+    "power": 325000000,
+    "market_share": 810,
+    "dividend_value": 3900,
+    "reputation": 1620,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2130
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 184,
+    "type": 2,
+    "lv": 82,
+    "cost_count": 243000000,
+    "power": 338000000,
+    "market_share": 820,
+    "dividend_value": 3945,
+    "reputation": 1640,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 185,
+    "type": 2,
+    "lv": 83,
+    "cost_count": 254000000,
+    "power": 352000000,
+    "market_share": 830,
+    "dividend_value": 3990,
+    "reputation": 1660,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2190
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 186,
+    "type": 2,
+    "lv": 84,
+    "cost_count": 263000000,
+    "power": 366000000,
+    "market_share": 840,
+    "dividend_value": 4035,
+    "reputation": 1680,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2220
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 187,
+    "type": 2,
+    "lv": 85,
+    "cost_count": 270000000,
+    "power": 380000000,
+    "market_share": 850,
+    "dividend_value": 4080,
+    "reputation": 1700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2250
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 188,
+    "type": 2,
+    "lv": 86,
+    "cost_count": 270000000,
+    "power": 395000000,
+    "market_share": 860,
+    "dividend_value": 4125,
+    "reputation": 1720,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 189,
+    "type": 2,
+    "lv": 87,
+    "cost_count": 279000000,
+    "power": 410000000,
+    "market_share": 870,
+    "dividend_value": 4170,
+    "reputation": 1740,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2310
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 190,
+    "type": 2,
+    "lv": 88,
+    "cost_count": 290000000,
+    "power": 426000000,
+    "market_share": 880,
+    "dividend_value": 4215,
+    "reputation": 1760,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2340
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 191,
+    "type": 2,
+    "lv": 89,
+    "cost_count": 299000000,
+    "power": 442000000,
+    "market_share": 890,
+    "dividend_value": 4260,
+    "reputation": 1780,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2370
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 192,
+    "type": 2,
+    "lv": 90,
+    "cost_count": 299000000,
+    "power": 458000000,
+    "market_share": 900,
+    "dividend_value": 4305,
+    "reputation": 1800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 193,
+    "type": 2,
+    "lv": 91,
+    "cost_count": 306000000,
+    "power": 475000000,
+    "market_share": 910,
+    "dividend_value": 4350,
+    "reputation": 1820,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2430
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 194,
+    "type": 2,
+    "lv": 92,
+    "cost_count": 317000000,
+    "power": 492000000,
+    "market_share": 920,
+    "dividend_value": 4395,
+    "reputation": 1840,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2460
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 195,
+    "type": 2,
+    "lv": 93,
+    "cost_count": 326000000,
+    "power": 510000000,
+    "market_share": 930,
+    "dividend_value": 4440,
+    "reputation": 1860,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2490
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 196,
+    "type": 2,
+    "lv": 94,
+    "cost_count": 335000000,
+    "power": 528000000,
+    "market_share": 940,
+    "dividend_value": 4485,
+    "reputation": 1880,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 197,
+    "type": 2,
+    "lv": 95,
+    "cost_count": 336000000,
+    "power": 547000000,
+    "market_share": 950,
+    "dividend_value": 4530,
+    "reputation": 1900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2550
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 198,
+    "type": 2,
+    "lv": 96,
+    "cost_count": 345000000,
+    "power": 566000000,
+    "market_share": 960,
+    "dividend_value": 4575,
+    "reputation": 1920,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2580
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 199,
+    "type": 2,
+    "lv": 97,
+    "cost_count": 353000000,
+    "power": 585000000,
+    "market_share": 970,
+    "dividend_value": 4620,
+    "reputation": 1940,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2610
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 200,
+    "type": 2,
+    "lv": 98,
+    "cost_count": 363000000,
+    "power": 605000000,
+    "market_share": 980,
+    "dividend_value": 4665,
+    "reputation": 1960,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 201,
+    "type": 2,
+    "lv": 99,
+    "cost_count": 405000000,
+    "power": 626000000,
+    "market_share": 990,
+    "dividend_value": 4710,
+    "reputation": 1980,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2670
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 202,
+    "type": 2,
+    "lv": 100,
+    "cost_count": 0,
+    "power": 647000000,
+    "market_share": 1000,
+    "dividend_value": 4755,
+    "reputation": 2000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2700
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 203,
+    "type": 3,
+    "lv": 0,
+    "cost_count": 4000,
+    "power": 0,
+    "market_share": 0,
+    "dividend_value": 0,
+    "reputation": 0,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      0
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 204,
+    "type": 3,
+    "lv": 1,
+    "cost_count": 5000,
+    "power": 618000,
+    "market_share": 10,
+    "dividend_value": 400,
+    "reputation": 30,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      80
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 205,
+    "type": 3,
+    "lv": 2,
+    "cost_count": 6000,
+    "power": 1240000,
+    "market_share": 20,
+    "dividend_value": 460,
+    "reputation": 60,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      88
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 206,
+    "type": 3,
+    "lv": 3,
+    "cost_count": 8000,
+    "power": 1870000,
+    "market_share": 30,
+    "dividend_value": 520,
+    "reputation": 90,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      96
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 207,
+    "type": 3,
+    "lv": 4,
+    "cost_count": 10000,
+    "power": 2500000,
+    "market_share": 40,
+    "dividend_value": 580,
+    "reputation": 120,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      104
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 208,
+    "type": 3,
+    "lv": 5,
+    "cost_count": 12000,
+    "power": 3140000,
+    "market_share": 50,
+    "dividend_value": 640,
+    "reputation": 150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      112
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 209,
+    "type": 3,
+    "lv": 6,
+    "cost_count": 18000,
+    "power": 3780000,
+    "market_share": 60,
+    "dividend_value": 700,
+    "reputation": 180,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 210,
+    "type": 3,
+    "lv": 7,
+    "cost_count": 27000,
+    "power": 4430000,
+    "market_share": 70,
+    "dividend_value": 760,
+    "reputation": 210,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      132
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 211,
+    "type": 3,
+    "lv": 8,
+    "cost_count": 40600,
+    "power": 5090000,
+    "market_share": 80,
+    "dividend_value": 820,
+    "reputation": 240,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      144
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 212,
+    "type": 3,
+    "lv": 9,
+    "cost_count": 61000,
+    "power": 5740000,
+    "market_share": 90,
+    "dividend_value": 880,
+    "reputation": 270,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      156
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 213,
+    "type": 3,
+    "lv": 10,
+    "cost_count": 91600,
+    "power": 6410000,
+    "market_share": 100,
+    "dividend_value": 940,
+    "reputation": 300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      168
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 214,
+    "type": 3,
+    "lv": 11,
+    "cost_count": 137000,
+    "power": 7780000,
+    "market_share": 110,
+    "dividend_value": 1000,
+    "reputation": 330,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      184
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 215,
+    "type": 3,
+    "lv": 12,
+    "cost_count": 206000,
+    "power": 9300000,
+    "market_share": 120,
+    "dividend_value": 1060,
+    "reputation": 360,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 216,
+    "type": 3,
+    "lv": 13,
+    "cost_count": 310000,
+    "power": 11000000,
+    "market_share": 130,
+    "dividend_value": 1120,
+    "reputation": 390,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      220
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 217,
+    "type": 3,
+    "lv": 14,
+    "cost_count": 464000,
+    "power": 12800000,
+    "market_share": 140,
+    "dividend_value": 1180,
+    "reputation": 420,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 218,
+    "type": 3,
+    "lv": 15,
+    "cost_count": 696000,
+    "power": 14700000,
+    "market_share": 150,
+    "dividend_value": 1240,
+    "reputation": 450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      264
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 219,
+    "type": 3,
+    "lv": 16,
+    "cost_count": 1040000,
+    "power": 16800000,
+    "market_share": 160,
+    "dividend_value": 1300,
+    "reputation": 480,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      288
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 220,
+    "type": 3,
+    "lv": 17,
+    "cost_count": 1360000,
+    "power": 19000000,
+    "market_share": 170,
+    "dividend_value": 1360,
+    "reputation": 510,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      316
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 221,
+    "type": 3,
+    "lv": 18,
+    "cost_count": 1770000,
+    "power": 21400000,
+    "market_share": 180,
+    "dividend_value": 1420,
+    "reputation": 540,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      344
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 222,
+    "type": 3,
+    "lv": 19,
+    "cost_count": 2300000,
+    "power": 23900000,
+    "market_share": 190,
+    "dividend_value": 1480,
+    "reputation": 570,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      376
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 223,
+    "type": 3,
+    "lv": 20,
+    "cost_count": 2980000,
+    "power": 26600000,
+    "market_share": 200,
+    "dividend_value": 1540,
+    "reputation": 600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 224,
+    "type": 3,
+    "lv": 21,
+    "cost_count": 3880000,
+    "power": 28300000,
+    "market_share": 210,
+    "dividend_value": 1600,
+    "reputation": 630,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 225,
+    "type": 3,
+    "lv": 22,
+    "cost_count": 4260000,
+    "power": 29800000,
+    "market_share": 220,
+    "dividend_value": 1660,
+    "reputation": 660,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 226,
+    "type": 3,
+    "lv": 23,
+    "cost_count": 4700000,
+    "power": 31300000,
+    "market_share": 230,
+    "dividend_value": 1720,
+    "reputation": 690,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 227,
+    "type": 3,
+    "lv": 24,
+    "cost_count": 5160000,
+    "power": 32700000,
+    "market_share": 240,
+    "dividend_value": 1780,
+    "reputation": 720,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 228,
+    "type": 3,
+    "lv": 25,
+    "cost_count": 5680000,
+    "power": 34300000,
+    "market_share": 250,
+    "dividend_value": 1840,
+    "reputation": 750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 229,
+    "type": 3,
+    "lv": 26,
+    "cost_count": 6240000,
+    "power": 35900000,
+    "market_share": 260,
+    "dividend_value": 1900,
+    "reputation": 780,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 230,
+    "type": 3,
+    "lv": 27,
+    "cost_count": 6880000,
+    "power": 37300000,
+    "market_share": 270,
+    "dividend_value": 1960,
+    "reputation": 810,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 231,
+    "type": 3,
+    "lv": 28,
+    "cost_count": 7560000,
+    "power": 38700000,
+    "market_share": 280,
+    "dividend_value": 2020,
+    "reputation": 840,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 232,
+    "type": 3,
+    "lv": 29,
+    "cost_count": 7880000,
+    "power": 40500000,
+    "market_share": 290,
+    "dividend_value": 2080,
+    "reputation": 870,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      760
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 233,
+    "type": 3,
+    "lv": 30,
+    "cost_count": 8260000,
+    "power": 42200000,
+    "market_share": 300,
+    "dividend_value": 2140,
+    "reputation": 900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 234,
+    "type": 3,
+    "lv": 31,
+    "cost_count": 10800000,
+    "power": 43900000,
+    "market_share": 310,
+    "dividend_value": 2200,
+    "reputation": 930,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 235,
+    "type": 3,
+    "lv": 32,
+    "cost_count": 11300000,
+    "power": 45500000,
+    "market_share": 320,
+    "dividend_value": 2260,
+    "reputation": 960,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      880
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 236,
+    "type": 3,
+    "lv": 33,
+    "cost_count": 11800000,
+    "power": 47100000,
+    "market_share": 330,
+    "dividend_value": 2320,
+    "reputation": 990,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 237,
+    "type": 3,
+    "lv": 34,
+    "cost_count": 12300000,
+    "power": 49300000,
+    "market_share": 340,
+    "dividend_value": 2380,
+    "reputation": 1020,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 238,
+    "type": 3,
+    "lv": 35,
+    "cost_count": 15400000,
+    "power": 51600000,
+    "market_share": 350,
+    "dividend_value": 2440,
+    "reputation": 1050,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1000
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 239,
+    "type": 3,
+    "lv": 36,
+    "cost_count": 16000000,
+    "power": 54800000,
+    "market_share": 360,
+    "dividend_value": 2500,
+    "reputation": 1080,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 240,
+    "type": 3,
+    "lv": 37,
+    "cost_count": 16600000,
+    "power": 58100000,
+    "market_share": 370,
+    "dividend_value": 2560,
+    "reputation": 1110,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 241,
+    "type": 3,
+    "lv": 38,
+    "cost_count": 20200000,
+    "power": 61500000,
+    "market_share": 380,
+    "dividend_value": 2620,
+    "reputation": 1140,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 242,
+    "type": 3,
+    "lv": 39,
+    "cost_count": 19800000,
+    "power": 65000000,
+    "market_share": 390,
+    "dividend_value": 2680,
+    "reputation": 1170,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 243,
+    "type": 3,
+    "lv": 40,
+    "cost_count": 24000000,
+    "power": 68600000,
+    "market_share": 400,
+    "dividend_value": 2740,
+    "reputation": 1200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 244,
+    "type": 3,
+    "lv": 41,
+    "cost_count": 28400000,
+    "power": 72300000,
+    "market_share": 410,
+    "dividend_value": 2800,
+    "reputation": 1230,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 245,
+    "type": 3,
+    "lv": 42,
+    "cost_count": 25800000,
+    "power": 76100000,
+    "market_share": 420,
+    "dividend_value": 2860,
+    "reputation": 1260,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 246,
+    "type": 3,
+    "lv": 43,
+    "cost_count": 34400000,
+    "power": 80100000,
+    "market_share": 430,
+    "dividend_value": 2920,
+    "reputation": 1290,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 247,
+    "type": 3,
+    "lv": 44,
+    "cost_count": 31800000,
+    "power": 84100000,
+    "market_share": 440,
+    "dividend_value": 2980,
+    "reputation": 1320,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 248,
+    "type": 3,
+    "lv": 45,
+    "cost_count": 37000000,
+    "power": 88300000,
+    "market_share": 450,
+    "dividend_value": 3040,
+    "reputation": 1350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 249,
+    "type": 3,
+    "lv": 46,
+    "cost_count": 42600000,
+    "power": 92600000,
+    "market_share": 460,
+    "dividend_value": 3100,
+    "reputation": 1380,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 250,
+    "type": 3,
+    "lv": 47,
+    "cost_count": 39600000,
+    "power": 97000000,
+    "market_share": 470,
+    "dividend_value": 3160,
+    "reputation": 1410,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 251,
+    "type": 3,
+    "lv": 48,
+    "cost_count": 45600000,
+    "power": 101500000,
+    "market_share": 480,
+    "dividend_value": 3220,
+    "reputation": 1440,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 252,
+    "type": 3,
+    "lv": 49,
+    "cost_count": 57200000,
+    "power": 106100000,
+    "market_share": 490,
+    "dividend_value": 3280,
+    "reputation": 1470,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 253,
+    "type": 3,
+    "lv": 50,
+    "cost_count": 59000000,
+    "power": 110900000,
+    "market_share": 500,
+    "dividend_value": 3340,
+    "reputation": 1500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 254,
+    "type": 3,
+    "lv": 51,
+    "cost_count": 61000000,
+    "power": 115700000,
+    "market_share": 510,
+    "dividend_value": 3400,
+    "reputation": 1530,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 255,
+    "type": 3,
+    "lv": 52,
+    "cost_count": 67800000,
+    "power": 120700000,
+    "market_share": 520,
+    "dividend_value": 3460,
+    "reputation": 1560,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 256,
+    "type": 3,
+    "lv": 53,
+    "cost_count": 74600000,
+    "power": 126000000,
+    "market_share": 530,
+    "dividend_value": 3520,
+    "reputation": 1590,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 257,
+    "type": 3,
+    "lv": 54,
+    "cost_count": 75800000,
+    "power": 131000000,
+    "market_share": 540,
+    "dividend_value": 3580,
+    "reputation": 1620,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1760
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 258,
+    "type": 3,
+    "lv": 55,
+    "cost_count": 77200000,
+    "power": 136000000,
+    "market_share": 550,
+    "dividend_value": 3640,
+    "reputation": 1650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 259,
+    "type": 3,
+    "lv": 56,
+    "cost_count": 84400000,
+    "power": 142000000,
+    "market_share": 560,
+    "dividend_value": 3700,
+    "reputation": 1680,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 260,
+    "type": 3,
+    "lv": 57,
+    "cost_count": 86000000,
+    "power": 148000000,
+    "market_share": 570,
+    "dividend_value": 3760,
+    "reputation": 1710,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1880
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 261,
+    "type": 3,
+    "lv": 58,
+    "cost_count": 93600000,
+    "power": 153000000,
+    "market_share": 580,
+    "dividend_value": 3820,
+    "reputation": 1740,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 262,
+    "type": 3,
+    "lv": 59,
+    "cost_count": 103000000,
+    "power": 159000000,
+    "market_share": 590,
+    "dividend_value": 3880,
+    "reputation": 1770,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 263,
+    "type": 3,
+    "lv": 60,
+    "cost_count": 113000000,
+    "power": 165000000,
+    "market_share": 600,
+    "dividend_value": 3940,
+    "reputation": 1800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2000
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 264,
+    "type": 3,
+    "lv": 61,
+    "cost_count": 125000000,
+    "power": 174000000,
+    "market_share": 610,
+    "dividend_value": 4000,
+    "reputation": 1830,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 265,
+    "type": 3,
+    "lv": 62,
+    "cost_count": 137000000,
+    "power": 183000000,
+    "market_share": 620,
+    "dividend_value": 4060,
+    "reputation": 1860,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 266,
+    "type": 3,
+    "lv": 63,
+    "cost_count": 151000000,
+    "power": 193000000,
+    "market_share": 630,
+    "dividend_value": 4120,
+    "reputation": 1890,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 267,
+    "type": 3,
+    "lv": 64,
+    "cost_count": 166000000,
+    "power": 203000000,
+    "market_share": 640,
+    "dividend_value": 4180,
+    "reputation": 1920,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 268,
+    "type": 3,
+    "lv": 65,
+    "cost_count": 182000000,
+    "power": 213000000,
+    "market_share": 650,
+    "dividend_value": 4240,
+    "reputation": 1950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 269,
+    "type": 3,
+    "lv": 66,
+    "cost_count": 200000000,
+    "power": 224000000,
+    "market_share": 660,
+    "dividend_value": 4300,
+    "reputation": 1980,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 270,
+    "type": 3,
+    "lv": 67,
+    "cost_count": 199000000,
+    "power": 235000000,
+    "market_share": 670,
+    "dividend_value": 4360,
+    "reputation": 2010,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 271,
+    "type": 3,
+    "lv": 68,
+    "cost_count": 200000000,
+    "power": 246000000,
+    "market_share": 680,
+    "dividend_value": 4420,
+    "reputation": 2040,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 272,
+    "type": 3,
+    "lv": 69,
+    "cost_count": 210000000,
+    "power": 258000000,
+    "market_share": 690,
+    "dividend_value": 4480,
+    "reputation": 2070,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 273,
+    "type": 3,
+    "lv": 70,
+    "cost_count": 210000000,
+    "power": 270000000,
+    "market_share": 700,
+    "dividend_value": 4540,
+    "reputation": 2100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 274,
+    "type": 3,
+    "lv": 71,
+    "cost_count": 220000000,
+    "power": 283000000,
+    "market_share": 710,
+    "dividend_value": 4600,
+    "reputation": 2130,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 275,
+    "type": 3,
+    "lv": 72,
+    "cost_count": 232000000,
+    "power": 296000000,
+    "market_share": 720,
+    "dividend_value": 4660,
+    "reputation": 2160,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 276,
+    "type": 3,
+    "lv": 73,
+    "cost_count": 242000000,
+    "power": 310000000,
+    "market_share": 730,
+    "dividend_value": 4720,
+    "reputation": 2190,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 277,
+    "type": 3,
+    "lv": 74,
+    "cost_count": 242000000,
+    "power": 324000000,
+    "market_share": 740,
+    "dividend_value": 4780,
+    "reputation": 2220,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 278,
+    "type": 3,
+    "lv": 75,
+    "cost_count": 242000000,
+    "power": 338000000,
+    "market_share": 750,
+    "dividend_value": 4840,
+    "reputation": 2250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 279,
+    "type": 3,
+    "lv": 76,
+    "cost_count": 254000000,
+    "power": 353000000,
+    "market_share": 760,
+    "dividend_value": 4900,
+    "reputation": 2280,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 280,
+    "type": 3,
+    "lv": 77,
+    "cost_count": 264000000,
+    "power": 368000000,
+    "market_share": 770,
+    "dividend_value": 4960,
+    "reputation": 2310,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 281,
+    "type": 3,
+    "lv": 78,
+    "cost_count": 274000000,
+    "power": 384000000,
+    "market_share": 780,
+    "dividend_value": 5020,
+    "reputation": 2340,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 282,
+    "type": 3,
+    "lv": 79,
+    "cost_count": 302000000,
+    "power": 400000000,
+    "market_share": 790,
+    "dividend_value": 5080,
+    "reputation": 2370,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2760
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 283,
+    "type": 3,
+    "lv": 80,
+    "cost_count": 312000000,
+    "power": 416000000,
+    "market_share": 800,
+    "dividend_value": 5140,
+    "reputation": 2400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 284,
+    "type": 3,
+    "lv": 81,
+    "cost_count": 324000000,
+    "power": 433000000,
+    "market_share": 810,
+    "dividend_value": 5200,
+    "reputation": 2430,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 285,
+    "type": 3,
+    "lv": 82,
+    "cost_count": 324000000,
+    "power": 451000000,
+    "market_share": 820,
+    "dividend_value": 5260,
+    "reputation": 2460,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2880
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 286,
+    "type": 3,
+    "lv": 83,
+    "cost_count": 338000000,
+    "power": 469000000,
+    "market_share": 830,
+    "dividend_value": 5320,
+    "reputation": 2490,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 287,
+    "type": 3,
+    "lv": 84,
+    "cost_count": 350000000,
+    "power": 488000000,
+    "market_share": 840,
+    "dividend_value": 5380,
+    "reputation": 2520,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 288,
+    "type": 3,
+    "lv": 85,
+    "cost_count": 360000000,
+    "power": 507000000,
+    "market_share": 850,
+    "dividend_value": 5440,
+    "reputation": 2550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3000
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 289,
+    "type": 3,
+    "lv": 86,
+    "cost_count": 360000000,
+    "power": 527000000,
+    "market_share": 860,
+    "dividend_value": 5500,
+    "reputation": 2580,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 290,
+    "type": 3,
+    "lv": 87,
+    "cost_count": 372000000,
+    "power": 547000000,
+    "market_share": 870,
+    "dividend_value": 5560,
+    "reputation": 2610,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 291,
+    "type": 3,
+    "lv": 88,
+    "cost_count": 386000000,
+    "power": 568000000,
+    "market_share": 880,
+    "dividend_value": 5620,
+    "reputation": 2640,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 292,
+    "type": 3,
+    "lv": 89,
+    "cost_count": 398000000,
+    "power": 589000000,
+    "market_share": 890,
+    "dividend_value": 5680,
+    "reputation": 2670,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 293,
+    "type": 3,
+    "lv": 90,
+    "cost_count": 398000000,
+    "power": 611000000,
+    "market_share": 900,
+    "dividend_value": 5740,
+    "reputation": 2700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 294,
+    "type": 3,
+    "lv": 91,
+    "cost_count": 408000000,
+    "power": 633000000,
+    "market_share": 910,
+    "dividend_value": 5800,
+    "reputation": 2730,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 295,
+    "type": 3,
+    "lv": 92,
+    "cost_count": 422000000,
+    "power": 656000000,
+    "market_share": 920,
+    "dividend_value": 5860,
+    "reputation": 2760,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 296,
+    "type": 3,
+    "lv": 93,
+    "cost_count": 434000000,
+    "power": 680000000,
+    "market_share": 930,
+    "dividend_value": 5920,
+    "reputation": 2790,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 297,
+    "type": 3,
+    "lv": 94,
+    "cost_count": 446000000,
+    "power": 704000000,
+    "market_share": 940,
+    "dividend_value": 5980,
+    "reputation": 2820,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 298,
+    "type": 3,
+    "lv": 95,
+    "cost_count": 448000000,
+    "power": 729000000,
+    "market_share": 950,
+    "dividend_value": 6040,
+    "reputation": 2850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 299,
+    "type": 3,
+    "lv": 96,
+    "cost_count": 460000000,
+    "power": 754000000,
+    "market_share": 960,
+    "dividend_value": 6100,
+    "reputation": 2880,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 300,
+    "type": 3,
+    "lv": 97,
+    "cost_count": 470000000,
+    "power": 780000000,
+    "market_share": 970,
+    "dividend_value": 6160,
+    "reputation": 2910,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 301,
+    "type": 3,
+    "lv": 98,
+    "cost_count": 484000000,
+    "power": 807000000,
+    "market_share": 980,
+    "dividend_value": 6220,
+    "reputation": 2940,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 302,
+    "type": 3,
+    "lv": 99,
+    "cost_count": 540000000,
+    "power": 834000000,
+    "market_share": 990,
+    "dividend_value": 6280,
+    "reputation": 2970,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 303,
+    "type": 3,
+    "lv": 100,
+    "cost_count": 0,
+    "power": 862000000,
+    "market_share": 1000,
+    "dividend_value": 6340,
+    "reputation": 3000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 304,
+    "type": 4,
+    "lv": 0,
+    "cost_count": 6000,
+    "power": 0,
+    "market_share": 0,
+    "dividend_value": 0,
+    "reputation": 0,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      0
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 305,
+    "type": 4,
+    "lv": 1,
+    "cost_count": 7500,
+    "power": 928000,
+    "market_share": 10,
+    "dividend_value": 600,
+    "reputation": 50,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 306,
+    "type": 4,
+    "lv": 2,
+    "cost_count": 9000,
+    "power": 1860000,
+    "market_share": 20,
+    "dividend_value": 690,
+    "reputation": 100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      132
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 307,
+    "type": 4,
+    "lv": 3,
+    "cost_count": 12000,
+    "power": 2810000,
+    "market_share": 30,
+    "dividend_value": 780,
+    "reputation": 150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      144
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 308,
+    "type": 4,
+    "lv": 4,
+    "cost_count": 15000,
+    "power": 3760000,
+    "market_share": 40,
+    "dividend_value": 870,
+    "reputation": 200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      156
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 309,
+    "type": 4,
+    "lv": 5,
+    "cost_count": 18000,
+    "power": 4710000,
+    "market_share": 50,
+    "dividend_value": 960,
+    "reputation": 250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      168
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 310,
+    "type": 4,
+    "lv": 6,
+    "cost_count": 27000,
+    "power": 5680000,
+    "market_share": 60,
+    "dividend_value": 1050,
+    "reputation": 300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      180
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 311,
+    "type": 4,
+    "lv": 7,
+    "cost_count": 40500,
+    "power": 6650000,
+    "market_share": 70,
+    "dividend_value": 1140,
+    "reputation": 350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      198
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 312,
+    "type": 4,
+    "lv": 8,
+    "cost_count": 60900,
+    "power": 7630000,
+    "market_share": 80,
+    "dividend_value": 1230,
+    "reputation": 400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      216
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 313,
+    "type": 4,
+    "lv": 9,
+    "cost_count": 91500,
+    "power": 8620000,
+    "market_share": 90,
+    "dividend_value": 1320,
+    "reputation": 450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      234
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 314,
+    "type": 4,
+    "lv": 10,
+    "cost_count": 137000,
+    "power": 9610000,
+    "market_share": 100,
+    "dividend_value": 1410,
+    "reputation": 500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      252
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 315,
+    "type": 4,
+    "lv": 11,
+    "cost_count": 206000,
+    "power": 11700000,
+    "market_share": 110,
+    "dividend_value": 1500,
+    "reputation": 550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      276
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 316,
+    "type": 4,
+    "lv": 12,
+    "cost_count": 309000,
+    "power": 13900000,
+    "market_share": 120,
+    "dividend_value": 1590,
+    "reputation": 600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      300
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 317,
+    "type": 4,
+    "lv": 13,
+    "cost_count": 465000,
+    "power": 16400000,
+    "market_share": 130,
+    "dividend_value": 1680,
+    "reputation": 650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      330
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 318,
+    "type": 4,
+    "lv": 14,
+    "cost_count": 696000,
+    "power": 19100000,
+    "market_share": 140,
+    "dividend_value": 1770,
+    "reputation": 700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 319,
+    "type": 4,
+    "lv": 15,
+    "cost_count": 1040000,
+    "power": 22000000,
+    "market_share": 150,
+    "dividend_value": 1860,
+    "reputation": 750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      396
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 320,
+    "type": 4,
+    "lv": 16,
+    "cost_count": 1570000,
+    "power": 25200000,
+    "market_share": 160,
+    "dividend_value": 1950,
+    "reputation": 800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      432
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 321,
+    "type": 4,
+    "lv": 17,
+    "cost_count": 2040000,
+    "power": 28500000,
+    "market_share": 170,
+    "dividend_value": 2040,
+    "reputation": 850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      474
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 322,
+    "type": 4,
+    "lv": 18,
+    "cost_count": 2650000,
+    "power": 32100000,
+    "market_share": 180,
+    "dividend_value": 2130,
+    "reputation": 900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      516
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 323,
+    "type": 4,
+    "lv": 19,
+    "cost_count": 3450000,
+    "power": 35900000,
+    "market_share": 190,
+    "dividend_value": 2220,
+    "reputation": 950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      564
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 324,
+    "type": 4,
+    "lv": 20,
+    "cost_count": 4470000,
+    "power": 39900000,
+    "market_share": 200,
+    "dividend_value": 2310,
+    "reputation": 1000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 325,
+    "type": 4,
+    "lv": 21,
+    "cost_count": 5820000,
+    "power": 42400000,
+    "market_share": 210,
+    "dividend_value": 2400,
+    "reputation": 1050,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      660
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 326,
+    "type": 4,
+    "lv": 22,
+    "cost_count": 6390000,
+    "power": 44800000,
+    "market_share": 220,
+    "dividend_value": 2490,
+    "reputation": 1100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 327,
+    "type": 4,
+    "lv": 23,
+    "cost_count": 7050000,
+    "power": 47000000,
+    "market_share": 230,
+    "dividend_value": 2580,
+    "reputation": 1150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      780
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 328,
+    "type": 4,
+    "lv": 24,
+    "cost_count": 7740000,
+    "power": 49000000,
+    "market_share": 240,
+    "dividend_value": 2670,
+    "reputation": 1200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 329,
+    "type": 4,
+    "lv": 25,
+    "cost_count": 8520000,
+    "power": 51500000,
+    "market_share": 250,
+    "dividend_value": 2760,
+    "reputation": 1250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      900
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 330,
+    "type": 4,
+    "lv": 26,
+    "cost_count": 9360000,
+    "power": 53800000,
+    "market_share": 260,
+    "dividend_value": 2850,
+    "reputation": 1300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 331,
+    "type": 4,
+    "lv": 27,
+    "cost_count": 10300000,
+    "power": 56000000,
+    "market_share": 270,
+    "dividend_value": 2940,
+    "reputation": 1350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1020
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 332,
+    "type": 4,
+    "lv": 28,
+    "cost_count": 11300000,
+    "power": 58000000,
+    "market_share": 280,
+    "dividend_value": 3030,
+    "reputation": 1400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 333,
+    "type": 4,
+    "lv": 29,
+    "cost_count": 11800000,
+    "power": 60700000,
+    "market_share": 290,
+    "dividend_value": 3120,
+    "reputation": 1450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1140
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 334,
+    "type": 4,
+    "lv": 30,
+    "cost_count": 12400000,
+    "power": 63300000,
+    "market_share": 300,
+    "dividend_value": 3210,
+    "reputation": 1500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 335,
+    "type": 4,
+    "lv": 31,
+    "cost_count": 16200000,
+    "power": 65900000,
+    "market_share": 310,
+    "dividend_value": 3300,
+    "reputation": 1550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1260
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 336,
+    "type": 4,
+    "lv": 32,
+    "cost_count": 16900000,
+    "power": 68300000,
+    "market_share": 320,
+    "dividend_value": 3390,
+    "reputation": 1600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 337,
+    "type": 4,
+    "lv": 33,
+    "cost_count": 17700000,
+    "power": 70600000,
+    "market_share": 330,
+    "dividend_value": 3480,
+    "reputation": 1650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1380
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 338,
+    "type": 4,
+    "lv": 34,
+    "cost_count": 18400000,
+    "power": 74000000,
+    "market_share": 340,
+    "dividend_value": 3570,
+    "reputation": 1700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 339,
+    "type": 4,
+    "lv": 35,
+    "cost_count": 23000000,
+    "power": 77400000,
+    "market_share": 350,
+    "dividend_value": 3660,
+    "reputation": 1750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1500
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 340,
+    "type": 4,
+    "lv": 36,
+    "cost_count": 24000000,
+    "power": 82200000,
+    "market_share": 360,
+    "dividend_value": 3750,
+    "reputation": 1800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 341,
+    "type": 4,
+    "lv": 37,
+    "cost_count": 25000000,
+    "power": 87100000,
+    "market_share": 370,
+    "dividend_value": 3840,
+    "reputation": 1850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1620
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 342,
+    "type": 4,
+    "lv": 38,
+    "cost_count": 30300000,
+    "power": 92200000,
+    "market_share": 380,
+    "dividend_value": 3930,
+    "reputation": 1900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 343,
+    "type": 4,
+    "lv": 39,
+    "cost_count": 29700000,
+    "power": 97500000,
+    "market_share": 390,
+    "dividend_value": 4020,
+    "reputation": 1950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1740
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 344,
+    "type": 4,
+    "lv": 40,
+    "cost_count": 36000000,
+    "power": 102900000,
+    "market_share": 400,
+    "dividend_value": 4110,
+    "reputation": 2000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 345,
+    "type": 4,
+    "lv": 41,
+    "cost_count": 42600000,
+    "power": 108500000,
+    "market_share": 410,
+    "dividend_value": 4200,
+    "reputation": 2050,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1860
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 346,
+    "type": 4,
+    "lv": 42,
+    "cost_count": 38700000,
+    "power": 114200000,
+    "market_share": 420,
+    "dividend_value": 4290,
+    "reputation": 2100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 347,
+    "type": 4,
+    "lv": 43,
+    "cost_count": 51600000,
+    "power": 120000000,
+    "market_share": 430,
+    "dividend_value": 4380,
+    "reputation": 2150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      1980
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 348,
+    "type": 4,
+    "lv": 44,
+    "cost_count": 47700000,
+    "power": 126000000,
+    "market_share": 440,
+    "dividend_value": 4470,
+    "reputation": 2200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 349,
+    "type": 4,
+    "lv": 45,
+    "cost_count": 55500000,
+    "power": 132000000,
+    "market_share": 450,
+    "dividend_value": 4560,
+    "reputation": 2250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2100
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 350,
+    "type": 4,
+    "lv": 46,
+    "cost_count": 63900000,
+    "power": 139000000,
+    "market_share": 460,
+    "dividend_value": 4650,
+    "reputation": 2300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 351,
+    "type": 4,
+    "lv": 47,
+    "cost_count": 59400000,
+    "power": 145000000,
+    "market_share": 470,
+    "dividend_value": 4740,
+    "reputation": 2350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2220
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 352,
+    "type": 4,
+    "lv": 48,
+    "cost_count": 68400000,
+    "power": 152000000,
+    "market_share": 480,
+    "dividend_value": 4830,
+    "reputation": 2400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 353,
+    "type": 4,
+    "lv": 49,
+    "cost_count": 85800000,
+    "power": 159000000,
+    "market_share": 490,
+    "dividend_value": 4920,
+    "reputation": 2450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2340
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 354,
+    "type": 4,
+    "lv": 50,
+    "cost_count": 88500000,
+    "power": 166000000,
+    "market_share": 500,
+    "dividend_value": 5010,
+    "reputation": 2500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2400
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 355,
+    "type": 4,
+    "lv": 51,
+    "cost_count": 91500000,
+    "power": 174000000,
+    "market_share": 510,
+    "dividend_value": 5100,
+    "reputation": 2550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2460
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 356,
+    "type": 4,
+    "lv": 52,
+    "cost_count": 102000000,
+    "power": 181000000,
+    "market_share": 520,
+    "dividend_value": 5190,
+    "reputation": 2600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2520
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 357,
+    "type": 4,
+    "lv": 53,
+    "cost_count": 112000000,
+    "power": 189000000,
+    "market_share": 530,
+    "dividend_value": 5280,
+    "reputation": 2650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2580
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 358,
+    "type": 4,
+    "lv": 54,
+    "cost_count": 114000000,
+    "power": 197000000,
+    "market_share": 540,
+    "dividend_value": 5370,
+    "reputation": 2700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2640
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 359,
+    "type": 4,
+    "lv": 55,
+    "cost_count": 116000000,
+    "power": 205000000,
+    "market_share": 550,
+    "dividend_value": 5460,
+    "reputation": 2750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2700
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 360,
+    "type": 4,
+    "lv": 56,
+    "cost_count": 127000000,
+    "power": 213000000,
+    "market_share": 560,
+    "dividend_value": 5550,
+    "reputation": 2800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2760
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 361,
+    "type": 4,
+    "lv": 57,
+    "cost_count": 129000000,
+    "power": 221000000,
+    "market_share": 570,
+    "dividend_value": 5640,
+    "reputation": 2850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2820
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 362,
+    "type": 4,
+    "lv": 58,
+    "cost_count": 140000000,
+    "power": 230000000,
+    "market_share": 580,
+    "dividend_value": 5730,
+    "reputation": 2900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2880
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 363,
+    "type": 4,
+    "lv": 59,
+    "cost_count": 155000000,
+    "power": 238000000,
+    "market_share": 590,
+    "dividend_value": 5820,
+    "reputation": 2950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      2940
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 364,
+    "type": 4,
+    "lv": 60,
+    "cost_count": 170000000,
+    "power": 248000000,
+    "market_share": 600,
+    "dividend_value": 5910,
+    "reputation": 3000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3000
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 365,
+    "type": 4,
+    "lv": 61,
+    "cost_count": 187000000,
+    "power": 261000000,
+    "market_share": 610,
+    "dividend_value": 6000,
+    "reputation": 3050,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3060
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 366,
+    "type": 4,
+    "lv": 62,
+    "cost_count": 206000000,
+    "power": 275000000,
+    "market_share": 620,
+    "dividend_value": 6090,
+    "reputation": 3100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3120
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 367,
+    "type": 4,
+    "lv": 63,
+    "cost_count": 226000000,
+    "power": 289000000,
+    "market_share": 630,
+    "dividend_value": 6180,
+    "reputation": 3150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3180
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 368,
+    "type": 4,
+    "lv": 64,
+    "cost_count": 249000000,
+    "power": 304000000,
+    "market_share": 640,
+    "dividend_value": 6270,
+    "reputation": 3200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3240
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 369,
+    "type": 4,
+    "lv": 65,
+    "cost_count": 274000000,
+    "power": 320000000,
+    "market_share": 650,
+    "dividend_value": 6360,
+    "reputation": 3250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3300
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 370,
+    "type": 4,
+    "lv": 66,
+    "cost_count": 300000000,
+    "power": 336000000,
+    "market_share": 660,
+    "dividend_value": 6450,
+    "reputation": 3300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3360
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 371,
+    "type": 4,
+    "lv": 67,
+    "cost_count": 299000000,
+    "power": 352000000,
+    "market_share": 670,
+    "dividend_value": 6540,
+    "reputation": 3350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3420
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 372,
+    "type": 4,
+    "lv": 68,
+    "cost_count": 300000000,
+    "power": 370000000,
+    "market_share": 680,
+    "dividend_value": 6630,
+    "reputation": 3400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3480
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 373,
+    "type": 4,
+    "lv": 69,
+    "cost_count": 315000000,
+    "power": 387000000,
+    "market_share": 690,
+    "dividend_value": 6720,
+    "reputation": 3450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3540
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 374,
+    "type": 4,
+    "lv": 70,
+    "cost_count": 315000000,
+    "power": 406000000,
+    "market_share": 700,
+    "dividend_value": 6810,
+    "reputation": 3500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3600
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 375,
+    "type": 4,
+    "lv": 71,
+    "cost_count": 330000000,
+    "power": 425000000,
+    "market_share": 710,
+    "dividend_value": 6900,
+    "reputation": 3550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3660
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 376,
+    "type": 4,
+    "lv": 72,
+    "cost_count": 348000000,
+    "power": 444000000,
+    "market_share": 720,
+    "dividend_value": 6990,
+    "reputation": 3600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3720
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 377,
+    "type": 4,
+    "lv": 73,
+    "cost_count": 363000000,
+    "power": 464000000,
+    "market_share": 730,
+    "dividend_value": 7080,
+    "reputation": 3650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3780
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 378,
+    "type": 4,
+    "lv": 74,
+    "cost_count": 363000000,
+    "power": 485000000,
+    "market_share": 740,
+    "dividend_value": 7170,
+    "reputation": 3700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3840
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 379,
+    "type": 4,
+    "lv": 75,
+    "cost_count": 363000000,
+    "power": 507000000,
+    "market_share": 750,
+    "dividend_value": 7260,
+    "reputation": 3750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3900
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 380,
+    "type": 4,
+    "lv": 76,
+    "cost_count": 381000000,
+    "power": 529000000,
+    "market_share": 760,
+    "dividend_value": 7350,
+    "reputation": 3800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      3960
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 381,
+    "type": 4,
+    "lv": 77,
+    "cost_count": 396000000,
+    "power": 552000000,
+    "market_share": 770,
+    "dividend_value": 7440,
+    "reputation": 3850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4020
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 382,
+    "type": 4,
+    "lv": 78,
+    "cost_count": 411000000,
+    "power": 575000000,
+    "market_share": 780,
+    "dividend_value": 7530,
+    "reputation": 3900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4080
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 383,
+    "type": 4,
+    "lv": 79,
+    "cost_count": 453000000,
+    "power": 599000000,
+    "market_share": 790,
+    "dividend_value": 7620,
+    "reputation": 3950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4140
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 384,
+    "type": 4,
+    "lv": 80,
+    "cost_count": 468000000,
+    "power": 624000000,
+    "market_share": 800,
+    "dividend_value": 7710,
+    "reputation": 4000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4200
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 385,
+    "type": 4,
+    "lv": 81,
+    "cost_count": 486000000,
+    "power": 650000000,
+    "market_share": 810,
+    "dividend_value": 7800,
+    "reputation": 4050,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4260
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 386,
+    "type": 4,
+    "lv": 82,
+    "cost_count": 486000000,
+    "power": 677000000,
+    "market_share": 820,
+    "dividend_value": 7890,
+    "reputation": 4100,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4320
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 387,
+    "type": 4,
+    "lv": 83,
+    "cost_count": 507000000,
+    "power": 704000000,
+    "market_share": 830,
+    "dividend_value": 7980,
+    "reputation": 4150,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4380
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 388,
+    "type": 4,
+    "lv": 84,
+    "cost_count": 525000000,
+    "power": 732000000,
+    "market_share": 840,
+    "dividend_value": 8070,
+    "reputation": 4200,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4440
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 389,
+    "type": 4,
+    "lv": 85,
+    "cost_count": 540000000,
+    "power": 760000000,
+    "market_share": 850,
+    "dividend_value": 8160,
+    "reputation": 4250,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4500
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 390,
+    "type": 4,
+    "lv": 86,
+    "cost_count": 540000000,
+    "power": 790000000,
+    "market_share": 860,
+    "dividend_value": 8250,
+    "reputation": 4300,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4560
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 391,
+    "type": 4,
+    "lv": 87,
+    "cost_count": 558000000,
+    "power": 820000000,
+    "market_share": 870,
+    "dividend_value": 8340,
+    "reputation": 4350,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4620
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 392,
+    "type": 4,
+    "lv": 88,
+    "cost_count": 579000000,
+    "power": 851000000,
+    "market_share": 880,
+    "dividend_value": 8430,
+    "reputation": 4400,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4680
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 393,
+    "type": 4,
+    "lv": 89,
+    "cost_count": 597000000,
+    "power": 883000000,
+    "market_share": 890,
+    "dividend_value": 8520,
+    "reputation": 4450,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4740
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 394,
+    "type": 4,
+    "lv": 90,
+    "cost_count": 597000000,
+    "power": 916000000,
+    "market_share": 900,
+    "dividend_value": 8610,
+    "reputation": 4500,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4800
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 395,
+    "type": 4,
+    "lv": 91,
+    "cost_count": 612000000,
+    "power": 950000000,
+    "market_share": 910,
+    "dividend_value": 8700,
+    "reputation": 4550,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4860
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 396,
+    "type": 4,
+    "lv": 92,
+    "cost_count": 633000000,
+    "power": 984000000,
+    "market_share": 920,
+    "dividend_value": 8790,
+    "reputation": 4600,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4920
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 397,
+    "type": 4,
+    "lv": 93,
+    "cost_count": 651000000,
+    "power": 1020000000,
+    "market_share": 930,
+    "dividend_value": 8880,
+    "reputation": 4650,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      4980
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 398,
+    "type": 4,
+    "lv": 94,
+    "cost_count": 669000000,
+    "power": 1056000000,
+    "market_share": 940,
+    "dividend_value": 8970,
+    "reputation": 4700,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5040
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 399,
+    "type": 4,
+    "lv": 95,
+    "cost_count": 672000000,
+    "power": 1093000000,
+    "market_share": 950,
+    "dividend_value": 9060,
+    "reputation": 4750,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5100
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 400,
+    "type": 4,
+    "lv": 96,
+    "cost_count": 690000000,
+    "power": 1132000000,
+    "market_share": 960,
+    "dividend_value": 9150,
+    "reputation": 4800,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5160
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 401,
+    "type": 4,
+    "lv": 97,
+    "cost_count": 705000000,
+    "power": 1171000000,
+    "market_share": 970,
+    "dividend_value": 9240,
+    "reputation": 4850,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5220
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 402,
+    "type": 4,
+    "lv": 98,
+    "cost_count": 726000000,
+    "power": 1211000000,
+    "market_share": 980,
+    "dividend_value": 9330,
+    "reputation": 4900,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5280
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 403,
+    "type": 4,
+    "lv": 99,
+    "cost_count": 810000000,
+    "power": 1252000000,
+    "market_share": 990,
+    "dividend_value": 9420,
+    "reputation": 4950,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5340
+    ],
+    "upgrade_con": []
+  },
+  {
+    "tid": 404,
+    "type": 4,
+    "lv": 100,
+    "cost_count": 0,
+    "power": 1294000000,
+    "market_share": 1000,
+    "dividend_value": 9510,
+    "reputation": 5000,
+    "skill": [
+      251115
+    ],
+    "skill_lv": [
+      5400
+    ],
+    "upgrade_con": []
+  }
+]

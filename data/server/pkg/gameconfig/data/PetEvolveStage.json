@@ -1,0 +1,92 @@
+[
+  {
+    "tid": 0,
+    "stage_type": 0,
+    "reset_star": 26,
+    "sub_show": "0",
+    "tag_show": "27081",
+    "evolve_title_y": 0,
+    "max_star": 26,
+    "card_evolve_title": ""
+  },
+  {
+    "tid": 1,
+    "stage_type": 0,
+    "reset_star": 26,
+    "sub_show": "27082",
+    "tag_show": "27083",
+    "evolve_title_y": 0,
+    "max_star": 26,
+    "card_evolve_title": "pet/evolveTitleBg/card_1"
+  },
+  {
+    "tid": 2,
+    "stage_type": 0,
+    "reset_star": 26,
+    "sub_show": "27084",
+    "tag_show": "27085",
+    "evolve_title_y": 0,
+    "max_star": 26,
+    "card_evolve_title": "pet/evolveTitleBg/card_1"
+  },
+  {
+    "tid": 3,
+    "stage_type": 0,
+    "reset_star": 26,
+    "sub_show": "27086",
+    "tag_show": "27087",
+    "evolve_title_y": 0,
+    "max_star": 26,
+    "card_evolve_title": "pet/evolveTitleBg/card_1"
+  },
+  {
+    "tid": 4,
+    "stage_type": 1,
+    "reset_star": 26,
+    "sub_show": "0",
+    "tag_show": "27088",
+    "evolve_title_y": -6,
+    "max_star": 53,
+    "card_evolve_title": "pet/evolveTitleBg/card_2"
+  },
+  {
+    "tid": 5,
+    "stage_type": 1,
+    "reset_star": 26,
+    "sub_show": "27089",
+    "tag_show": "27090",
+    "evolve_title_y": -6,
+    "max_star": 53,
+    "card_evolve_title": "pet/evolveTitleBg/card_2"
+  },
+  {
+    "tid": 6,
+    "stage_type": 1,
+    "reset_star": 26,
+    "sub_show": "27091",
+    "tag_show": "27092",
+    "evolve_title_y": -6,
+    "max_star": 53,
+    "card_evolve_title": "pet/evolveTitleBg/card_2"
+  },
+  {
+    "tid": 7,
+    "stage_type": 2,
+    "reset_star": 26,
+    "sub_show": "0",
+    "tag_show": "27093",
+    "evolve_title_y": -13,
+    "max_star": 80,
+    "card_evolve_title": "pet/evolveTitleBg/card_3"
+  },
+  {
+    "tid": 8,
+    "stage_type": 2,
+    "reset_star": 26,
+    "sub_show": "0",
+    "tag_show": "27093",
+    "evolve_title_y": -13,
+    "max_star": 80,
+    "card_evolve_title": "pet/evolveTitleBg/card_3"
+  }
+]

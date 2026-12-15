@@ -1,0 +1,8608 @@
+[
+  {
+    "tid": 1,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "平房点击",
+    "type": 2
+  },
+  {
+    "tid": 2,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      700,
+      208
+    ],
+    "show_name": "磨坊点击",
+    "type": 2
+  },
+  {
+    "tid": 3,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "捕鱼场点击",
+    "type": 2
+  },
+  {
+    "tid": 4,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "纸莎草场点击",
+    "type": 2
+  },
+  {
+    "tid": 5,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "棕榈林点击",
+    "type": 2
+  },
+  {
+    "tid": 6,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "石坊点击",
+    "type": 2
+  },
+  {
+    "tid": 7,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "泥窟点击",
+    "type": 2
+  },
+  {
+    "tid": 8,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "埃及马场点击",
+    "type": 2
+  },
+  {
+    "tid": 9,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "埃及战车营点击",
+    "type": 2
+  },
+  {
+    "tid": 10,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "埃及刀兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 11,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "埃及弓兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 12,
+    "offset": [
+      -127,
+      -112
+    ],
+    "click_size": [
+      500,
+      300
+    ],
+    "show_name": "金字塔点击",
+    "type": 2
+  },
+  {
+    "tid": 13,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "巨石加工场点击",
+    "type": 2
+  },
+  {
+    "tid": 14,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "神庙点击",
+    "type": 2
+  },
+  {
+    "tid": 15,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "平房建造",
+    "type": 9
+  },
+  {
+    "tid": 16,
+    "offset": [
+      0,
+      -318
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "磨坊建造",
+    "type": 9
+  },
+  {
+    "tid": 17,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "捕鱼场建造",
+    "type": 9
+  },
+  {
+    "tid": 18,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纸莎草场建造",
+    "type": 9
+  },
+  {
+    "tid": 19,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "棕榈林建造",
+    "type": 9
+  },
+  {
+    "tid": 20,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "石坊建造",
+    "type": 9
+  },
+  {
+    "tid": 21,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "泥窟建造",
+    "type": 9
+  },
+  {
+    "tid": 22,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及马场建造",
+    "type": 9
+  },
+  {
+    "tid": 23,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及战车营建造",
+    "type": 9
+  },
+  {
+    "tid": 24,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及刀兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 25,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及弓兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 26,
+    "offset": [
+      -138,
+      -299
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "金字塔建造",
+    "type": 9
+  },
+  {
+    "tid": 27,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "巨石加工场建造",
+    "type": 9
+  },
+  {
+    "tid": 28,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "神庙建造",
+    "type": 9
+  },
+  {
+    "tid": 29,
+    "offset": [
+      16,
+      -115
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "平房建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 30,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "磨坊建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 31,
+    "offset": [
+      33,
+      -144
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "捕鱼场建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 32,
+    "offset": [
+      9,
+      -125
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纸莎草场建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 33,
+    "offset": [
+      -18,
+      -113
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "棕榈林建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 34,
+    "offset": [
+      6,
+      -133
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "石坊建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 35,
+    "offset": [
+      -17,
+      -142
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "泥窟建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 36,
+    "offset": [
+      -20,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及马场建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 37,
+    "offset": [
+      -8,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及战车营建筑状态1",
+    "type": 1
+  },
+  {
+    "tid": 38,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及战车营建筑状态2",
+    "type": 1
+  },
+  {
+    "tid": 39,
+    "offset": [
+      0,
+      -109
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及刀兵营建筑状态1",
+    "type": 1
+  },
+  {
+    "tid": 40,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及刀兵营建筑状态2",
+    "type": 1
+  },
+  {
+    "tid": 41,
+    "offset": [
+      -27,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "埃及弓兵营建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 42,
+    "offset": [
+      -157,
+      -196
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "金字塔建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 43,
+    "offset": [
+      -26,
+      -175
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "巨石加工场建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 44,
+    "offset": [
+      -43,
+      -205
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "神庙建筑状态",
+    "type": 1
+  },
+  {
+    "tid": 45,
+    "offset": [
+      -40,
+      -185
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "枪兵营人口",
+    "type": 4
+  },
+  {
+    "tid": 46,
+    "offset": [
+      -45,
+      -180
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "弓兵营人口",
+    "type": 4
+  },
+  {
+    "tid": 47,
+    "offset": [
+      -35,
+      -137
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "盾兵营人口",
+    "type": 4
+  },
+  {
+    "tid": 48,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑兵营人口",
+    "type": 4
+  },
+  {
+    "tid": 49,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火枪营人口",
+    "type": 4
+  },
+  {
+    "tid": 50,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "戟刀营人口",
+    "type": 4
+  },
+  {
+    "tid": 51,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "重甲营人口",
+    "type": 4
+  },
+  {
+    "tid": 52,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "圣骑营人口",
+    "type": 4
+  },
+  {
+    "tid": 53,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炮兵营人口",
+    "type": 4
+  },
+  {
+    "tid": 54,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "步兵营人口",
+    "type": 4
+  },
+  {
+    "tid": 55,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机场人口",
+    "type": 4
+  },
+  {
+    "tid": 56,
+    "offset": [
+      -45,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "战车工厂人口",
+    "type": 4
+  },
+  {
+    "tid": 57,
+    "offset": [
+      61,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "村庄招募",
+    "type": 5
+  },
+  {
+    "tid": 58,
+    "offset": [
+      19,
+      -138
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "城镇招募",
+    "type": 5
+  },
+  {
+    "tid": 59,
+    "offset": [
+      80,
+      -195
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "院落招募",
+    "type": 5
+  },
+  {
+    "tid": 60,
+    "offset": [
+      111,
+      -218
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "王都招募",
+    "type": 5
+  },
+  {
+    "tid": 61,
+    "offset": [
+      111,
+      -218
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪门招募",
+    "type": 5
+  },
+  {
+    "tid": 62,
+    "offset": [
+      111,
+      -218
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "土楼招募",
+    "type": 5
+  },
+  {
+    "tid": 63,
+    "offset": [
+      111,
+      -218
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑楼招募",
+    "type": 5
+  },
+  {
+    "tid": 64,
+    "offset": [
+      111,
+      -218
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "富丽街区招募",
+    "type": 5
+  },
+  {
+    "tid": 65,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      160
+    ],
+    "show_name": "木材点击",
+    "type": 3
+  },
+  {
+    "tid": 66,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      170,
+      110
+    ],
+    "show_name": "食物点击",
+    "type": 3
+  },
+  {
+    "tid": 67,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      170
+    ],
+    "show_name": "石材点击",
+    "type": 3
+  },
+  {
+    "tid": 68,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      170
+    ],
+    "show_name": "铜矿点击",
+    "type": 3
+  },
+  {
+    "tid": 69,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      180
+    ],
+    "show_name": "铁矿点击",
+    "type": 3
+  },
+  {
+    "tid": 70,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      253,
+      239
+    ],
+    "show_name": "祭坛点击",
+    "type": 2
+  },
+  {
+    "tid": 71,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      100,
+      80
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 72,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      169,
+      127
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 73,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      169,
+      127
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 74,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      138,
+      107
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 75,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      195,
+      107
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 76,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      196,
+      200
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 77,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      192,
+      135
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 78,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      256,
+      135
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 79,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      256,
+      135
+    ],
+    "show_name": "村庄点击",
+    "type": 2
+  },
+  {
+    "tid": 80,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      150,
+      80
+    ],
+    "show_name": "乡镇点击",
+    "type": 2
+  },
+  {
+    "tid": 81,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      238,
+      160
+    ],
+    "show_name": "乡镇点击",
+    "type": 2
+  },
+  {
+    "tid": 82,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      238,
+      160
+    ],
+    "show_name": "乡镇点击",
+    "type": 2
+  },
+  {
+    "tid": 83,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "城市点击",
+    "type": 2
+  },
+  {
+    "tid": 84,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      170
+    ],
+    "show_name": "城市点击",
+    "type": 2
+  },
+  {
+    "tid": 85,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      295,
+      180
+    ],
+    "show_name": "城市点击",
+    "type": 2
+  },
+  {
+    "tid": 86,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      480,
+      180
+    ],
+    "show_name": "城市点击",
+    "type": 2
+  },
+  {
+    "tid": 87,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "王都点击",
+    "type": 2
+  },
+  {
+    "tid": 88,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      600,
+      208
+    ],
+    "show_name": "王都点击",
+    "type": 2
+  },
+  {
+    "tid": 89,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      600,
+      208
+    ],
+    "show_name": "王都点击",
+    "type": 2
+  },
+  {
+    "tid": 90,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      600,
+      208
+    ],
+    "show_name": "王都点击",
+    "type": 2
+  },
+  {
+    "tid": 91,
+    "offset": [
+      0,
+      14
+    ],
+    "click_size": [
+      600,
+      300
+    ],
+    "show_name": "豪门点击",
+    "type": 2
+  },
+  {
+    "tid": 92,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      600,
+      300
+    ],
+    "show_name": "豪门点击",
+    "type": 2
+  },
+  {
+    "tid": 93,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      600,
+      300
+    ],
+    "show_name": "豪门点击",
+    "type": 2
+  },
+  {
+    "tid": 94,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      600,
+      300
+    ],
+    "show_name": "豪门点击",
+    "type": 2
+  },
+  {
+    "tid": 95,
+    "offset": [
+      -41,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "土楼点击",
+    "type": 2
+  },
+  {
+    "tid": 96,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "骑楼点击",
+    "type": 2
+  },
+  {
+    "tid": 97,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "富丽街区点击",
+    "type": 2
+  },
+  {
+    "tid": 98,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      210
+    ],
+    "show_name": "豪华公寓点击",
+    "type": 2
+  },
+  {
+    "tid": 99,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "领地码头点击",
+    "type": 2
+  },
+  {
+    "tid": 100,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "海国码头点击",
+    "type": 2
+  },
+  {
+    "tid": 101,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "海国火车站点击",
+    "type": 2
+  },
+  {
+    "tid": 102,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      211,
+      138
+    ],
+    "show_name": "农场点击",
+    "type": 2
+  },
+  {
+    "tid": 103,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "伐木场点击",
+    "type": 2
+  },
+  {
+    "tid": 104,
+    "offset": [
+      -44,
+      0
+    ],
+    "click_size": [
+      300,
+      160
+    ],
+    "show_name": "伐木场点击",
+    "type": 2
+  },
+  {
+    "tid": 105,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      150
+    ],
+    "show_name": "铜矿场点击",
+    "type": 2
+  },
+  {
+    "tid": 106,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      350,
+      208
+    ],
+    "show_name": "铜矿场点击",
+    "type": 2
+  },
+  {
+    "tid": 107,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      350,
+      208
+    ],
+    "show_name": "铜矿场点击",
+    "type": 2
+  },
+  {
+    "tid": 108,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      350,
+      208
+    ],
+    "show_name": "铜矿场点击",
+    "type": 2
+  },
+  {
+    "tid": 109,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      150,
+      100
+    ],
+    "show_name": "采石场点击",
+    "type": 2
+  },
+  {
+    "tid": 110,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "采石场点击",
+    "type": 2
+  },
+  {
+    "tid": 111,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "酒坊点击",
+    "type": 2
+  },
+  {
+    "tid": 112,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      160,
+      170
+    ],
+    "show_name": "酒坊点击",
+    "type": 2
+  },
+  {
+    "tid": 113,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "冶铁场点击",
+    "type": 2
+  },
+  {
+    "tid": 114,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "冶铁场点击",
+    "type": 2
+  },
+  {
+    "tid": 115,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "牧场点击",
+    "type": 2
+  },
+  {
+    "tid": 116,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      175,
+      104
+    ],
+    "show_name": "牧场点击",
+    "type": 2
+  },
+  {
+    "tid": 117,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      177,
+      105
+    ],
+    "show_name": "牧场点击",
+    "type": 2
+  },
+  {
+    "tid": 118,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      228,
+      129
+    ],
+    "show_name": "牧场点击",
+    "type": 2
+  },
+  {
+    "tid": 119,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "丝绸坊点击",
+    "type": 2
+  },
+  {
+    "tid": 120,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "丝绸坊点击",
+    "type": 2
+  },
+  {
+    "tid": 121,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "造纸厂点击",
+    "type": 2
+  },
+  {
+    "tid": 122,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "造纸厂点击",
+    "type": 2
+  },
+  {
+    "tid": 123,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "造纸厂点击",
+    "type": 2
+  },
+  {
+    "tid": 124,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "造纸厂点击",
+    "type": 2
+  },
+  {
+    "tid": 125,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "瓷器坊点击",
+    "type": 2
+  },
+  {
+    "tid": 126,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      296,
+      162
+    ],
+    "show_name": "瓷器坊点击",
+    "type": 2
+  },
+  {
+    "tid": 127,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      296,
+      216
+    ],
+    "show_name": "瓷器坊点击",
+    "type": 2
+  },
+  {
+    "tid": 128,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      294,
+      215
+    ],
+    "show_name": "瓷器坊点击",
+    "type": 2
+  },
+  {
+    "tid": 129,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "采沙场点击",
+    "type": 2
+  },
+  {
+    "tid": 130,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      296,
+      162
+    ],
+    "show_name": "采沙场点击",
+    "type": 2
+  },
+  {
+    "tid": 131,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      296,
+      216
+    ],
+    "show_name": "采沙场点击",
+    "type": 2
+  },
+  {
+    "tid": 132,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      294,
+      215
+    ],
+    "show_name": "采沙场点击",
+    "type": 2
+  },
+  {
+    "tid": 133,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "茶庄点击",
+    "type": 2
+  },
+  {
+    "tid": 134,
+    "offset": [
+      6,
+      39
+    ],
+    "click_size": [
+      296,
+      162
+    ],
+    "show_name": "茶庄点击",
+    "type": 2
+  },
+  {
+    "tid": 135,
+    "offset": [
+      6,
+      39
+    ],
+    "click_size": [
+      296,
+      216
+    ],
+    "show_name": "茶庄点击",
+    "type": 2
+  },
+  {
+    "tid": 136,
+    "offset": [
+      6,
+      39
+    ],
+    "click_size": [
+      294,
+      215
+    ],
+    "show_name": "茶庄点击",
+    "type": 2
+  },
+  {
+    "tid": 137,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "火器工坊点击",
+    "type": 2
+  },
+  {
+    "tid": 138,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      140
+    ],
+    "show_name": "炼钢厂点击",
+    "type": 2
+  },
+  {
+    "tid": 139,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "茶园点击",
+    "type": 2
+  },
+  {
+    "tid": 140,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "侍马场点击",
+    "type": 2
+  },
+  {
+    "tid": 141,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "铁匠铺点击",
+    "type": 2
+  },
+  {
+    "tid": 142,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "煤矿场点击",
+    "type": 2
+  },
+  {
+    "tid": 143,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "玻璃厂点击",
+    "type": 2
+  },
+  {
+    "tid": 144,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      150
+    ],
+    "show_name": "混凝工厂点击",
+    "type": 2
+  },
+  {
+    "tid": 145,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "种植园点击",
+    "type": 2
+  },
+  {
+    "tid": 146,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "铁路点击",
+    "type": 2
+  },
+  {
+    "tid": 147,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "造船厂点击",
+    "type": 2
+  },
+  {
+    "tid": 148,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "机械工厂点击",
+    "type": 2
+  },
+  {
+    "tid": 149,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "油井点击",
+    "type": 2
+  },
+  {
+    "tid": 150,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "发电厂点击",
+    "type": 2
+  },
+  {
+    "tid": 151,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      230,
+      160
+    ],
+    "show_name": "合金工厂点击",
+    "type": 2
+  },
+  {
+    "tid": 152,
+    "offset": [
+      -6,
+      -1
+    ],
+    "click_size": [
+      230,
+      160
+    ],
+    "show_name": "精炼厂点击",
+    "type": 2
+  },
+  {
+    "tid": 153,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      230,
+      160
+    ],
+    "show_name": "摩天大楼点击",
+    "type": 2
+  },
+  {
+    "tid": 154,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      230,
+      160
+    ],
+    "show_name": "海景别墅点击",
+    "type": 2
+  },
+  {
+    "tid": 155,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      300,
+      180
+    ],
+    "show_name": "电子厂点击",
+    "type": 2
+  },
+  {
+    "tid": 156,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "软件园点击",
+    "type": 2
+  },
+  {
+    "tid": 157,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "智慧都市点击",
+    "type": 2
+  },
+  {
+    "tid": 158,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      160
+    ],
+    "show_name": "算力中心点击",
+    "type": 2
+  },
+  {
+    "tid": 159,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "弓兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 160,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      187
+    ],
+    "show_name": "弓兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 161,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "枪兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 162,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      187
+    ],
+    "show_name": "枪兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 163,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      187
+    ],
+    "show_name": "枪兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 164,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      50
+    ],
+    "show_name": "盾兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 165,
+    "offset": [
+      3,
+      35
+    ],
+    "click_size": [
+      313,
+      187
+    ],
+    "show_name": "盾兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 166,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      200,
+      80
+    ],
+    "show_name": "骑兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 167,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      187
+    ],
+    "show_name": "骑兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 168,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      155
+    ],
+    "show_name": "火枪营点击",
+    "type": 2
+  },
+  {
+    "tid": 169,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      190
+    ],
+    "show_name": "戟刀营点击",
+    "type": 2
+  },
+  {
+    "tid": 170,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      190
+    ],
+    "show_name": "重甲营点击",
+    "type": 2
+  },
+  {
+    "tid": 171,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      313,
+      190
+    ],
+    "show_name": "圣骑营点击",
+    "type": 2
+  },
+  {
+    "tid": 172,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      220,
+      150
+    ],
+    "show_name": "炮兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 173,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      220,
+      150
+    ],
+    "show_name": "步兵营点击",
+    "type": 2
+  },
+  {
+    "tid": 174,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      220,
+      150
+    ],
+    "show_name": "机场点击",
+    "type": 2
+  },
+  {
+    "tid": 175,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      220,
+      150
+    ],
+    "show_name": "战车工厂点击",
+    "type": 2
+  },
+  {
+    "tid": 176,
+    "offset": [
+      120,
+      -377
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "奇观状态按钮",
+    "type": 16
+  },
+  {
+    "tid": 177,
+    "offset": [
+      0,
+      -227
+    ],
+    "click_size": [
+      450,
+      200
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 178,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 179,
+    "offset": [
+      0,
+      -196
+    ],
+    "click_size": [
+      350,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 180,
+    "offset": [
+      59,
+      -161
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 181,
+    "offset": [
+      30,
+      -143
+    ],
+    "click_size": [
+      300,
+      380
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 182,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 183,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 184,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 185,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 186,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 187,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 188,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 189,
+    "offset": [
+      90,
+      -159
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 190,
+    "offset": [
+      120,
+      -377
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海国奇观状态按钮",
+    "type": 16
+  },
+  {
+    "tid": 191,
+    "offset": [
+      -130,
+      -151
+    ],
+    "click_size": [
+      550,
+      230
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 192,
+    "offset": [
+      -110,
+      -121
+    ],
+    "click_size": [
+      550,
+      230
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 193,
+    "offset": [
+      -5,
+      -72
+    ],
+    "click_size": [
+      300,
+      250
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 194,
+    "offset": [
+      -36,
+      -69
+    ],
+    "click_size": [
+      430,
+      250
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 195,
+    "offset": [
+      -16,
+      -69
+    ],
+    "click_size": [
+      350,
+      350
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 196,
+    "offset": [
+      -18,
+      -111
+    ],
+    "click_size": [
+      300,
+      400
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 197,
+    "offset": [
+      -13,
+      -100
+    ],
+    "click_size": [
+      450,
+      400
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 198,
+    "offset": [
+      -16,
+      -69
+    ],
+    "click_size": [
+      450,
+      450
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 199,
+    "offset": [
+      -16,
+      -69
+    ],
+    "click_size": [
+      450,
+      450
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 200,
+    "offset": [
+      -28,
+      -111
+    ],
+    "click_size": [
+      400,
+      400
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 201,
+    "offset": [
+      -13,
+      -100
+    ],
+    "click_size": [
+      450,
+      300
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 202,
+    "offset": [
+      -16,
+      -69
+    ],
+    "click_size": [
+      450,
+      400
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 203,
+    "offset": [
+      -16,
+      -69
+    ],
+    "click_size": [
+      450,
+      400
+    ],
+    "show_name": "海国奇观点击",
+    "type": 2
+  },
+  {
+    "tid": 204,
+    "offset": [
+      80,
+      -377
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "新世界奇观状态按钮",
+    "type": 16
+  },
+  {
+    "tid": 205,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "村庄标签",
+    "type": 6
+  },
+  {
+    "tid": 206,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "乡镇标签",
+    "type": 6
+  },
+  {
+    "tid": 207,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "城市标签",
+    "type": 6
+  },
+  {
+    "tid": 208,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "王都标签",
+    "type": 6
+  },
+  {
+    "tid": 209,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪门标签",
+    "type": 6
+  },
+  {
+    "tid": 210,
+    "offset": [
+      -181,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "土楼标签",
+    "type": 6
+  },
+  {
+    "tid": 211,
+    "offset": [
+      -137,
+      -172
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑楼标签",
+    "type": 6
+  },
+  {
+    "tid": 212,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "富丽街区标签",
+    "type": 6
+  },
+  {
+    "tid": 213,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪华公寓标签",
+    "type": 6
+  },
+  {
+    "tid": 214,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "伐木场标签",
+    "type": 6
+  },
+  {
+    "tid": 215,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采石场标签",
+    "type": 6
+  },
+  {
+    "tid": 216,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农场标签",
+    "type": 6
+  },
+  {
+    "tid": 217,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "枪兵营标签",
+    "type": 6
+  },
+  {
+    "tid": 218,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "盾兵营标签",
+    "type": 6
+  },
+  {
+    "tid": 219,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑兵营标签",
+    "type": 6
+  },
+  {
+    "tid": 220,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "弓兵营标签",
+    "type": 6
+  },
+  {
+    "tid": 221,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火枪营标签",
+    "type": 6
+  },
+  {
+    "tid": 222,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "戟刀营标签",
+    "type": 6
+  },
+  {
+    "tid": 223,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "重甲营标签",
+    "type": 6
+  },
+  {
+    "tid": 224,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "圣骑营标签",
+    "type": 6
+  },
+  {
+    "tid": 225,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炮兵营标签",
+    "type": 6
+  },
+  {
+    "tid": 226,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "步兵营标签",
+    "type": 6
+  },
+  {
+    "tid": 227,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机场标签",
+    "type": 6
+  },
+  {
+    "tid": 228,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "战车工厂标签",
+    "type": 6
+  },
+  {
+    "tid": 229,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "酒坊标签",
+    "type": 6
+  },
+  {
+    "tid": 230,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铜矿场标签",
+    "type": 6
+  },
+  {
+    "tid": 231,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "冶铁场标签",
+    "type": 6
+  },
+  {
+    "tid": 232,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "造纸厂标签",
+    "type": 6
+  },
+  {
+    "tid": 233,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "牧场标签",
+    "type": 6
+  },
+  {
+    "tid": 234,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "丝绸坊标签",
+    "type": 6
+  },
+  {
+    "tid": 235,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "瓷器坊标签",
+    "type": 6
+  },
+  {
+    "tid": 236,
+    "offset": [
+      -150,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采沙场标签",
+    "type": 6
+  },
+  {
+    "tid": 237,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "茶庄标签",
+    "type": 6
+  },
+  {
+    "tid": 238,
+    "offset": [
+      -140,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火器工坊标签",
+    "type": 6
+  },
+  {
+    "tid": 239,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炼钢厂标签",
+    "type": 6
+  },
+  {
+    "tid": 240,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "煤矿场标签",
+    "type": 6
+  },
+  {
+    "tid": 241,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "玻璃厂标签",
+    "type": 6
+  },
+  {
+    "tid": 242,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "混凝工厂标签",
+    "type": 6
+  },
+  {
+    "tid": 243,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "种植园标签",
+    "type": 6
+  },
+  {
+    "tid": 244,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铁路标签",
+    "type": 6
+  },
+  {
+    "tid": 245,
+    "offset": [
+      -120,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机械工厂标签",
+    "type": 6
+  },
+  {
+    "tid": 246,
+    "offset": [
+      -106,
+      -222
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "油井标签",
+    "type": 6
+  },
+  {
+    "tid": 247,
+    "offset": [
+      -211,
+      -176
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "发电厂标签",
+    "type": 6
+  },
+  {
+    "tid": 248,
+    "offset": [
+      -145,
+      -208
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "合金工厂标签",
+    "type": 6
+  },
+  {
+    "tid": 249,
+    "offset": [
+      -137,
+      -145
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "精炼厂标签",
+    "type": 6
+  },
+  {
+    "tid": 250,
+    "offset": [
+      -153,
+      -207
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "发电厂2标签",
+    "type": 6
+  },
+  {
+    "tid": 251,
+    "offset": [
+      -153,
+      -207
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "摩天大楼标签",
+    "type": 6
+  },
+  {
+    "tid": 252,
+    "offset": [
+      -153,
+      -207
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海景别墅标签",
+    "type": 6
+  },
+  {
+    "tid": 253,
+    "offset": [
+      -172,
+      -223
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "电子厂标签",
+    "type": 6
+  },
+  {
+    "tid": 254,
+    "offset": [
+      -151,
+      -180
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "软件园标签",
+    "type": 6
+  },
+  {
+    "tid": 255,
+    "offset": [
+      -153,
+      -207
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "发电厂3标签",
+    "type": 6
+  },
+  {
+    "tid": 256,
+    "offset": [
+      -153,
+      -207
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "智慧都市标签",
+    "type": 6
+  },
+  {
+    "tid": 257,
+    "offset": [
+      -153,
+      -207
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "算力中心标签",
+    "type": 6
+  },
+  {
+    "tid": 258,
+    "offset": [
+      0,
+      -102
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "村庄建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 259,
+    "offset": [
+      0,
+      -60
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "乡镇建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 260,
+    "offset": [
+      0,
+      -106
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "城市建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 261,
+    "offset": [
+      60,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "王都建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 262,
+    "offset": [
+      172,
+      -198
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪门建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 263,
+    "offset": [
+      -34,
+      -98
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "土楼建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 264,
+    "offset": [
+      0,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑楼建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 265,
+    "offset": [
+      -22,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "富丽街区建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 266,
+    "offset": [
+      -22,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪华公寓建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 267,
+    "offset": [
+      0,
+      -89
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "伐木场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 268,
+    "offset": [
+      0,
+      -113
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采石场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 269,
+    "offset": [
+      0,
+      -72
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 270,
+    "offset": [
+      0,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "枪兵营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 271,
+    "offset": [
+      0,
+      -101
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "盾兵营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 272,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑兵营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 273,
+    "offset": [
+      0,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "弓兵营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 274,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火枪营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 275,
+    "offset": [
+      0,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "戟刀营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 276,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "重甲营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 277,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "圣骑营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 278,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炮兵营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 279,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "步兵营建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 280,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 281,
+    "offset": [
+      -14,
+      -106
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "战车工厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 282,
+    "offset": [
+      13,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "酒坊建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 283,
+    "offset": [
+      -16,
+      -97
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铜矿场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 284,
+    "offset": [
+      -16,
+      -176
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铜矿场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 285,
+    "offset": [
+      0,
+      -85
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "冶铁场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 286,
+    "offset": [
+      14,
+      -70
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "造纸厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 287,
+    "offset": [
+      -8,
+      -79
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "牧场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 288,
+    "offset": [
+      0,
+      -105
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "丝绸坊建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 289,
+    "offset": [
+      0,
+      -76
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "瓷器坊建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 290,
+    "offset": [
+      -63,
+      -114
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采沙场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 291,
+    "offset": [
+      10,
+      -80
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "茶庄建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 292,
+    "offset": [
+      -36,
+      -105
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火器工坊建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 293,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炼钢厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 294,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "煤矿场建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 295,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "玻璃厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 296,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "混凝工厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 297,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "种植园建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 298,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铁路建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 299,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机械工厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 300,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "油井建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 301,
+    "offset": [
+      0,
+      -90
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "发电厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 302,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "合金工厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 303,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "精炼厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 304,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "摩天大楼建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 305,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海景别墅建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 306,
+    "offset": [
+      -47,
+      -88
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "电子厂建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 307,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "软件园建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 308,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "智慧都市建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 309,
+    "offset": [
+      -18,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "算力中心建筑状态",
+    "type": 8
+  },
+  {
+    "tid": 310,
+    "offset": [
+      0,
+      -96
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "村庄建造",
+    "type": 9
+  },
+  {
+    "tid": 311,
+    "offset": [
+      0,
+      -141
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "乡镇建造",
+    "type": 9
+  },
+  {
+    "tid": 312,
+    "offset": [
+      0,
+      -115
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "城市建造",
+    "type": 9
+  },
+  {
+    "tid": 313,
+    "offset": [
+      0,
+      -158
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "王都建造",
+    "type": 9
+  },
+  {
+    "tid": 314,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪门建造",
+    "type": 9
+  },
+  {
+    "tid": 315,
+    "offset": [
+      -42,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "土楼建造",
+    "type": 9
+  },
+  {
+    "tid": 316,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑楼建造",
+    "type": 9
+  },
+  {
+    "tid": 317,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "富丽街区建造",
+    "type": 9
+  },
+  {
+    "tid": 318,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "豪华公寓建造",
+    "type": 9
+  },
+  {
+    "tid": 319,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "伐木场建造",
+    "type": 9
+  },
+  {
+    "tid": 320,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采石场建造",
+    "type": 9
+  },
+  {
+    "tid": 321,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农场建造",
+    "type": 9
+  },
+  {
+    "tid": 322,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "枪兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 323,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "盾兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 324,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 325,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "弓兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 326,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "酒坊建造",
+    "type": 9
+  },
+  {
+    "tid": 327,
+    "offset": [
+      0,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铜矿场建造",
+    "type": 9
+  },
+  {
+    "tid": 328,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "冶铁场建造",
+    "type": 9
+  },
+  {
+    "tid": 329,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "造纸厂建造",
+    "type": 9
+  },
+  {
+    "tid": 330,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "牧场建造",
+    "type": 9
+  },
+  {
+    "tid": 331,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "丝绸坊建造",
+    "type": 9
+  },
+  {
+    "tid": 332,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "瓷器坊建造",
+    "type": 9
+  },
+  {
+    "tid": 333,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采沙场建造",
+    "type": 9
+  },
+  {
+    "tid": 334,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "茶庄建造",
+    "type": 9
+  },
+  {
+    "tid": 335,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火器工坊建造",
+    "type": 9
+  },
+  {
+    "tid": 336,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炼钢厂建造",
+    "type": 9
+  },
+  {
+    "tid": 337,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "茶园建造",
+    "type": 9
+  },
+  {
+    "tid": 338,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "侍马场建造",
+    "type": 9
+  },
+  {
+    "tid": 339,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铁匠铺建造",
+    "type": 9
+  },
+  {
+    "tid": 340,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "煤矿场建造",
+    "type": 9
+  },
+  {
+    "tid": 341,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "玻璃厂建造",
+    "type": 9
+  },
+  {
+    "tid": 342,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "混凝工厂建造",
+    "type": 9
+  },
+  {
+    "tid": 343,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "种植园建造",
+    "type": 9
+  },
+  {
+    "tid": 344,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铁路建造",
+    "type": 9
+  },
+  {
+    "tid": 345,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "造船厂建造",
+    "type": 9
+  },
+  {
+    "tid": 346,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火枪营建造",
+    "type": 9
+  },
+  {
+    "tid": 347,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "戟刀营建造",
+    "type": 9
+  },
+  {
+    "tid": 348,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "重甲营建造",
+    "type": 9
+  },
+  {
+    "tid": 349,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "圣骑营建造",
+    "type": 9
+  },
+  {
+    "tid": 350,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "领地码头建造",
+    "type": 9
+  },
+  {
+    "tid": 351,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海国码头建造",
+    "type": 9
+  },
+  {
+    "tid": 352,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海国火车站建造",
+    "type": 9
+  },
+  {
+    "tid": 353,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机械工厂建造",
+    "type": 9
+  },
+  {
+    "tid": 354,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "油井建造",
+    "type": 9
+  },
+  {
+    "tid": 355,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "发电厂建造",
+    "type": 9
+  },
+  {
+    "tid": 356,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炮兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 357,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "步兵营建造",
+    "type": 9
+  },
+  {
+    "tid": 358,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机场建造",
+    "type": 9
+  },
+  {
+    "tid": 359,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "战车工厂建造",
+    "type": 9
+  },
+  {
+    "tid": 360,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "合金工厂建造",
+    "type": 9
+  },
+  {
+    "tid": 361,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "精炼厂建造",
+    "type": 9
+  },
+  {
+    "tid": 362,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "摩天大楼建造",
+    "type": 9
+  },
+  {
+    "tid": 363,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海景别墅建造",
+    "type": 9
+  },
+  {
+    "tid": 364,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "电子厂建造",
+    "type": 9
+  },
+  {
+    "tid": 365,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "软件园建造",
+    "type": 9
+  },
+  {
+    "tid": 366,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "智慧都市建造",
+    "type": 9
+  },
+  {
+    "tid": 367,
+    "offset": [
+      0,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "算力中心建造",
+    "type": 9
+  },
+  {
+    "tid": 368,
+    "offset": [
+      0,
+      71
+    ],
+    "click_size": [
+      130,
+      150
+    ],
+    "show_name": "领地时代传送门点击",
+    "type": 2
+  },
+  {
+    "tid": 369,
+    "offset": [
+      21,
+      -53
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "领地时代传送门红点",
+    "type": 10
+  },
+  {
+    "tid": 370,
+    "offset": [
+      0,
+      71
+    ],
+    "click_size": [
+      130,
+      150
+    ],
+    "show_name": "海国时代传送门点击",
+    "type": 2
+  },
+  {
+    "tid": 371,
+    "offset": [
+      21,
+      -53
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海国时代传送门红点",
+    "type": 10
+  },
+  {
+    "tid": 372,
+    "offset": [
+      0,
+      71
+    ],
+    "click_size": [
+      130,
+      150
+    ],
+    "show_name": "新世界时代传送门点击",
+    "type": 2
+  },
+  {
+    "tid": 373,
+    "offset": [
+      21,
+      -53
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "新世界时代传送门红点",
+    "type": 10
+  },
+  {
+    "tid": 374,
+    "offset": [
+      6,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海国火车站红点",
+    "type": 8
+  },
+  {
+    "tid": 375,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采集助手",
+    "type": 7
+  },
+  {
+    "tid": 376,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "民意告示牌建造",
+    "type": 9
+  },
+  {
+    "tid": 377,
+    "offset": [
+      -2,
+      17
+    ],
+    "click_size": [
+      160,
+      160
+    ],
+    "show_name": "民意告示牌点击",
+    "type": 2
+  },
+  {
+    "tid": 378,
+    "offset": [
+      26,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "民意告示牌红点",
+    "type": 10
+  },
+  {
+    "tid": 379,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "民意废墟显隐",
+    "type": 13
+  },
+  {
+    "tid": 380,
+    "offset": [
+      -100,
+      -153
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "伐木场气泡",
+    "type": 11
+  },
+  {
+    "tid": 381,
+    "offset": [
+      6,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农场气泡",
+    "type": 11
+  },
+  {
+    "tid": 382,
+    "offset": [
+      33,
+      -195
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采石场气泡",
+    "type": 11
+  },
+  {
+    "tid": 383,
+    "offset": [
+      -93,
+      -161
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "青铜采石场气泡",
+    "type": 11
+  },
+  {
+    "tid": 384,
+    "offset": [
+      -184,
+      -159
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铜矿场气泡",
+    "type": 11
+  },
+  {
+    "tid": 385,
+    "offset": [
+      -22,
+      -162
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "冶铁场气泡",
+    "type": 11
+  },
+  {
+    "tid": 386,
+    "offset": [
+      8,
+      -131
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "酒坊气泡",
+    "type": 11
+  },
+  {
+    "tid": 387,
+    "offset": [
+      126,
+      -138
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "牧场气泡",
+    "type": 11
+  },
+  {
+    "tid": 388,
+    "offset": [
+      6,
+      -136
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "造纸厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 389,
+    "offset": [
+      -25,
+      -164
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "丝绸坊气泡",
+    "type": 11
+  },
+  {
+    "tid": 390,
+    "offset": [
+      -120,
+      -160
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "瓷器坊气泡",
+    "type": 11
+  },
+  {
+    "tid": 391,
+    "offset": [
+      -146,
+      -130
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采沙场气泡",
+    "type": 11
+  },
+  {
+    "tid": 392,
+    "offset": [
+      -116,
+      -162
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "茶庄气泡",
+    "type": 11
+  },
+  {
+    "tid": 393,
+    "offset": [
+      -34,
+      -147
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炼钢厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 394,
+    "offset": [
+      -66,
+      -147
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火器工坊气泡",
+    "type": 11
+  },
+  {
+    "tid": 395,
+    "offset": [
+      -47,
+      -144
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "玻璃厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 396,
+    "offset": [
+      -125,
+      -151
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "煤矿场气泡",
+    "type": 11
+  },
+  {
+    "tid": 397,
+    "offset": [
+      13,
+      -131
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "混凝工厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 398,
+    "offset": [
+      19,
+      -198
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "种植园气泡",
+    "type": 11
+  },
+  {
+    "tid": 399,
+    "offset": [
+      -17,
+      -123
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机械工厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 400,
+    "offset": [
+      19,
+      -159
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "油井气泡",
+    "type": 11
+  },
+  {
+    "tid": 401,
+    "offset": [
+      -69,
+      -134
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "合金工厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 402,
+    "offset": [
+      -40,
+      -73
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "精炼厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 403,
+    "offset": [
+      -40,
+      -73
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "摩天大楼气泡",
+    "type": 11
+  },
+  {
+    "tid": 404,
+    "offset": [
+      -40,
+      -73
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "海景别墅气泡",
+    "type": 11
+  },
+  {
+    "tid": 405,
+    "offset": [
+      24,
+      -202
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "电子厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 406,
+    "offset": [
+      -40,
+      -73
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "软件园气泡",
+    "type": 11
+  },
+  {
+    "tid": 407,
+    "offset": [
+      -40,
+      -73
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "算力中心气泡",
+    "type": 11
+  },
+  {
+    "tid": 408,
+    "offset": [
+      -82,
+      -176
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "矛兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 409,
+    "offset": [
+      -105,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "矛兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 410,
+    "offset": [
+      15,
+      -164
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "弓兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 411,
+    "offset": [
+      -76,
+      -146
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "盾兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 412,
+    "offset": [
+      -7,
+      -140
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "骑兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 413,
+    "offset": [
+      -15,
+      -113
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火枪营气泡",
+    "type": 11
+  },
+  {
+    "tid": 414,
+    "offset": [
+      56,
+      -122
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "戟刀营气泡",
+    "type": 11
+  },
+  {
+    "tid": 415,
+    "offset": [
+      -37,
+      -147
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "重甲营气泡",
+    "type": 11
+  },
+  {
+    "tid": 416,
+    "offset": [
+      12,
+      -156
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "圣骑营气泡",
+    "type": 11
+  },
+  {
+    "tid": 417,
+    "offset": [
+      -43,
+      -129
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炮兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 418,
+    "offset": [
+      -53,
+      -125
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "步兵营气泡",
+    "type": 11
+  },
+  {
+    "tid": 419,
+    "offset": [
+      -41,
+      -78
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机场气泡",
+    "type": 11
+  },
+  {
+    "tid": 420,
+    "offset": [
+      65,
+      -141
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "战车工厂气泡",
+    "type": 11
+  },
+  {
+    "tid": 421,
+    "offset": [
+      89,
+      -117
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 422,
+    "offset": [
+      45,
+      -141
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采石场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 423,
+    "offset": [
+      115,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "伐木场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 424,
+    "offset": [
+      101,
+      -205
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "铜矿场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 425,
+    "offset": [
+      73,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "冶铁场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 426,
+    "offset": [
+      60,
+      -119
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "酒坊冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 427,
+    "offset": [
+      68,
+      -118
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "牧场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 428,
+    "offset": [
+      93,
+      -112
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "造纸厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 429,
+    "offset": [
+      40,
+      -108
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "丝绸坊冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 430,
+    "offset": [
+      95,
+      -157
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "瓷器坊冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 431,
+    "offset": [
+      -23,
+      -141
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "采沙场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 432,
+    "offset": [
+      130,
+      -104
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "茶庄冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 433,
+    "offset": [
+      92,
+      -118
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "炼钢厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 434,
+    "offset": [
+      73,
+      -138
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "火器工坊冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 435,
+    "offset": [
+      104,
+      -137
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "煤矿场冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 436,
+    "offset": [
+      92,
+      -118
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "玻璃厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 437,
+    "offset": [
+      56,
+      -118
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "混凝工坊冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 438,
+    "offset": [
+      75,
+      -121
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "种植园冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 439,
+    "offset": [
+      75,
+      -121
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "机械工厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 440,
+    "offset": [
+      75,
+      -121
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "油井冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 441,
+    "offset": [
+      62,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "合金工厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 442,
+    "offset": [
+      62,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "精炼厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 443,
+    "offset": [
+      62,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "电子厂冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 444,
+    "offset": [
+      62,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "软件园冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 445,
+    "offset": [
+      62,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "算力中心冲榜气泡",
+    "type": 12
+  },
+  {
+    "tid": 446,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      120,
+      60
+    ],
+    "show_name": "每日广告电视机点击",
+    "type": 2
+  },
+  {
+    "tid": 447,
+    "offset": [
+      0,
+      -20
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "每日广告电视机气泡",
+    "type": 8
+  },
+  {
+    "tid": 448,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      120,
+      60
+    ],
+    "show_name": "每日广告电视机点击",
+    "type": 2
+  },
+  {
+    "tid": 449,
+    "offset": [
+      0,
+      -20
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "每日广告电视机气泡",
+    "type": 8
+  },
+  {
+    "tid": 450,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      120,
+      60
+    ],
+    "show_name": "每日广告电视机点击",
+    "type": 2
+  },
+  {
+    "tid": 451,
+    "offset": [
+      0,
+      -20
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "每日广告电视机气泡",
+    "type": 8
+  },
+  {
+    "tid": 452,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "韩国代言人组件",
+    "type": 14
+  },
+  {
+    "tid": 453,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "王老吉联动NPC",
+    "type": 15
+  },
+  {
+    "tid": 454,
+    "offset": [
+      165,
+      111
+    ],
+    "click_size": [
+      4400,
+      200
+    ],
+    "show_name": "朱雀大街点击",
+    "type": 2
+  },
+  {
+    "tid": 455,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "胡姬酒肆点击",
+    "type": 2
+  },
+  {
+    "tid": 456,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "皮影戏院点击",
+    "type": 2
+  },
+  {
+    "tid": 457,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "华清池点击",
+    "type": 2
+  },
+  {
+    "tid": 458,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "雁塔广场点击",
+    "type": 2
+  },
+  {
+    "tid": 459,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "大慈恩寺点击",
+    "type": 2
+  },
+  {
+    "tid": 460,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "杏园点击",
+    "type": 2
+  },
+  {
+    "tid": 461,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      500,
+      400
+    ],
+    "show_name": "游艺楼点击",
+    "type": 2
+  },
+  {
+    "tid": 462,
+    "offset": [
+      165,
+      111
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街建造",
+    "type": 9
+  },
+  {
+    "tid": 463,
+    "offset": [
+      0,
+      -250
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆建造",
+    "type": 9
+  },
+  {
+    "tid": 464,
+    "offset": [
+      0,
+      -250
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院建造",
+    "type": 9
+  },
+  {
+    "tid": 465,
+    "offset": [
+      0,
+      -250
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池建造",
+    "type": 9
+  },
+  {
+    "tid": 466,
+    "offset": [
+      -54,
+      -464
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场建造",
+    "type": 9
+  },
+  {
+    "tid": 467,
+    "offset": [
+      0,
+      -250
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺建造",
+    "type": 9
+  },
+  {
+    "tid": 468,
+    "offset": [
+      0,
+      -250
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园建造",
+    "type": 9
+  },
+  {
+    "tid": 469,
+    "offset": [
+      0,
+      -250
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼建造",
+    "type": 9
+  },
+  {
+    "tid": 470,
+    "offset": [
+      165,
+      80
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街状态1",
+    "type": 17
+  },
+  {
+    "tid": 471,
+    "offset": [
+      165,
+      80
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街状态2",
+    "type": 17
+  },
+  {
+    "tid": 472,
+    "offset": [
+      165,
+      80
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街状态3",
+    "type": 17
+  },
+  {
+    "tid": 473,
+    "offset": [
+      219,
+      -400
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆状态1",
+    "type": 17
+  },
+  {
+    "tid": 474,
+    "offset": [
+      219,
+      -400
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆状态2",
+    "type": 17
+  },
+  {
+    "tid": 475,
+    "offset": [
+      219,
+      -400
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆状态3",
+    "type": 17
+  },
+  {
+    "tid": 476,
+    "offset": [
+      165,
+      -351
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院状态1",
+    "type": 17
+  },
+  {
+    "tid": 477,
+    "offset": [
+      165,
+      -351
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院状态2",
+    "type": 17
+  },
+  {
+    "tid": 478,
+    "offset": [
+      165,
+      -351
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院状态3",
+    "type": 17
+  },
+  {
+    "tid": 479,
+    "offset": [
+      8,
+      -362
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池状态1",
+    "type": 17
+  },
+  {
+    "tid": 480,
+    "offset": [
+      8,
+      -362
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池状态2",
+    "type": 17
+  },
+  {
+    "tid": 481,
+    "offset": [
+      8,
+      -362
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池状态3",
+    "type": 17
+  },
+  {
+    "tid": 482,
+    "offset": [
+      54,
+      -447
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场状态1",
+    "type": 17
+  },
+  {
+    "tid": 483,
+    "offset": [
+      54,
+      -447
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场状态2",
+    "type": 17
+  },
+  {
+    "tid": 484,
+    "offset": [
+      54,
+      -447
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场状态3",
+    "type": 17
+  },
+  {
+    "tid": 485,
+    "offset": [
+      110,
+      -382
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺状态1",
+    "type": 17
+  },
+  {
+    "tid": 486,
+    "offset": [
+      110,
+      -382
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺状态2",
+    "type": 17
+  },
+  {
+    "tid": 487,
+    "offset": [
+      110,
+      -382
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺状态3",
+    "type": 17
+  },
+  {
+    "tid": 488,
+    "offset": [
+      -62,
+      -324
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园状态1",
+    "type": 17
+  },
+  {
+    "tid": 489,
+    "offset": [
+      -62,
+      -324
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园状态2",
+    "type": 17
+  },
+  {
+    "tid": 490,
+    "offset": [
+      -62,
+      -324
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园状态3",
+    "type": 17
+  },
+  {
+    "tid": 491,
+    "offset": [
+      139,
+      -269
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼状态1",
+    "type": 17
+  },
+  {
+    "tid": 492,
+    "offset": [
+      139,
+      -269
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼状态2",
+    "type": 17
+  },
+  {
+    "tid": 493,
+    "offset": [
+      139,
+      -269
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼状态3",
+    "type": 17
+  },
+  {
+    "tid": 494,
+    "offset": [
+      -18,
+      62
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街收取1",
+    "type": 19
+  },
+  {
+    "tid": 495,
+    "offset": [
+      -18,
+      62
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街收取2",
+    "type": 19
+  },
+  {
+    "tid": 496,
+    "offset": [
+      -18,
+      62
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街收取3",
+    "type": 19
+  },
+  {
+    "tid": 497,
+    "offset": [
+      -239,
+      -124
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆收取1",
+    "type": 19
+  },
+  {
+    "tid": 498,
+    "offset": [
+      -239,
+      -124
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆收取2",
+    "type": 19
+  },
+  {
+    "tid": 499,
+    "offset": [
+      -239,
+      -124
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆收取3",
+    "type": 19
+  },
+  {
+    "tid": 500,
+    "offset": [
+      -201,
+      -99
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院收取1",
+    "type": 19
+  },
+  {
+    "tid": 501,
+    "offset": [
+      -201,
+      -99
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院收取2",
+    "type": 19
+  },
+  {
+    "tid": 502,
+    "offset": [
+      -201,
+      -99
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院收取3",
+    "type": 19
+  },
+  {
+    "tid": 503,
+    "offset": [
+      -173,
+      -106
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池收取1",
+    "type": 19
+  },
+  {
+    "tid": 504,
+    "offset": [
+      -173,
+      -106
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池收取2",
+    "type": 19
+  },
+  {
+    "tid": 505,
+    "offset": [
+      -173,
+      -106
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池收取3",
+    "type": 19
+  },
+  {
+    "tid": 506,
+    "offset": [
+      -333,
+      -150
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场收取1",
+    "type": 19
+  },
+  {
+    "tid": 507,
+    "offset": [
+      -333,
+      -150
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场收取2",
+    "type": 19
+  },
+  {
+    "tid": 508,
+    "offset": [
+      -333,
+      -150
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场收取3",
+    "type": 19
+  },
+  {
+    "tid": 509,
+    "offset": [
+      -185,
+      -105
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺收取1",
+    "type": 19
+  },
+  {
+    "tid": 510,
+    "offset": [
+      -185,
+      -105
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺收取2",
+    "type": 19
+  },
+  {
+    "tid": 511,
+    "offset": [
+      -185,
+      -105
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺收取3",
+    "type": 19
+  },
+  {
+    "tid": 512,
+    "offset": [
+      -368,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园收取1",
+    "type": 19
+  },
+  {
+    "tid": 513,
+    "offset": [
+      -368,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园收取2",
+    "type": 19
+  },
+  {
+    "tid": 514,
+    "offset": [
+      -368,
+      -100
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园收取3",
+    "type": 19
+  },
+  {
+    "tid": 515,
+    "offset": [
+      -220,
+      -88
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼收取1",
+    "type": 19
+  },
+  {
+    "tid": 516,
+    "offset": [
+      -220,
+      -88
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼收取2",
+    "type": 19
+  },
+  {
+    "tid": 517,
+    "offset": [
+      -220,
+      -88
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼收取3",
+    "type": 19
+  },
+  {
+    "tid": 518,
+    "offset": [
+      165,
+      111
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "朱雀大街标签",
+    "type": 18
+  },
+  {
+    "tid": 519,
+    "offset": [
+      244,
+      -332
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "胡姬酒肆标签",
+    "type": 18
+  },
+  {
+    "tid": 520,
+    "offset": [
+      214,
+      -306
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "皮影戏院标签",
+    "type": 18
+  },
+  {
+    "tid": 521,
+    "offset": [
+      234,
+      -325
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "华清池标签",
+    "type": 18
+  },
+  {
+    "tid": 522,
+    "offset": [
+      171,
+      -449
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "雁塔广场标签",
+    "type": 18
+  },
+  {
+    "tid": 523,
+    "offset": [
+      303,
+      -445
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "大慈恩寺标签",
+    "type": 18
+  },
+  {
+    "tid": 524,
+    "offset": [
+      323,
+      -338
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杏园标签",
+    "type": 18
+  },
+  {
+    "tid": 525,
+    "offset": [
+      207,
+      -328
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "游艺楼标签",
+    "type": 18
+  },
+  {
+    "tid": 526,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "私塾建造",
+    "type": 9
+  },
+  {
+    "tid": 527,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家建造",
+    "type": 9
+  },
+  {
+    "tid": 528,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家建造",
+    "type": 9
+  },
+  {
+    "tid": 529,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家建造",
+    "type": 9
+  },
+  {
+    "tid": 530,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家建造",
+    "type": 9
+  },
+  {
+    "tid": 531,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家建造",
+    "type": 9
+  },
+  {
+    "tid": 532,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家建造",
+    "type": 9
+  },
+  {
+    "tid": 533,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家建造",
+    "type": 9
+  },
+  {
+    "tid": 534,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家建造",
+    "type": 9
+  },
+  {
+    "tid": 535,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家建造",
+    "type": 9
+  },
+  {
+    "tid": 536,
+    "offset": [
+      71,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家建造",
+    "type": 9
+  },
+  {
+    "tid": 537,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家建造",
+    "type": 9
+  },
+  {
+    "tid": 538,
+    "offset": [
+      0,
+      -184
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家建造",
+    "type": 9
+  },
+  {
+    "tid": 539,
+    "offset": [
+      14,
+      -112
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "私塾建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 540,
+    "offset": [
+      14,
+      -112
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "私塾建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 541,
+    "offset": [
+      -18,
+      -113
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "私塾建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 542,
+    "offset": [
+      17,
+      -164
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 543,
+    "offset": [
+      17,
+      -164
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 544,
+    "offset": [
+      17,
+      -164
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 545,
+    "offset": [
+      21,
+      -112
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 546,
+    "offset": [
+      21,
+      -112
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 547,
+    "offset": [
+      21,
+      -112
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 548,
+    "offset": [
+      3,
+      -122
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 549,
+    "offset": [
+      3,
+      -122
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 550,
+    "offset": [
+      3,
+      -122
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 551,
+    "offset": [
+      -7,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 552,
+    "offset": [
+      -7,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 553,
+    "offset": [
+      -7,
+      -139
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 554,
+    "offset": [
+      -14,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 555,
+    "offset": [
+      -36,
+      -154
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 556,
+    "offset": [
+      -36,
+      -154
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 557,
+    "offset": [
+      63,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 558,
+    "offset": [
+      63,
+      -120
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 559,
+    "offset": [
+      63,
+      -130
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 560,
+    "offset": [
+      15,
+      -131
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 561,
+    "offset": [
+      15,
+      -131
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 562,
+    "offset": [
+      15,
+      -131
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 563,
+    "offset": [
+      15,
+      -171
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 564,
+    "offset": [
+      15,
+      -171
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 565,
+    "offset": [
+      15,
+      -171
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 566,
+    "offset": [
+      0,
+      -159
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 567,
+    "offset": [
+      0,
+      -159
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 568,
+    "offset": [
+      0,
+      -159
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 569,
+    "offset": [
+      63,
+      -111
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 570,
+    "offset": [
+      63,
+      -141
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 571,
+    "offset": [
+      63,
+      -141
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 572,
+    "offset": [
+      -39,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 573,
+    "offset": [
+      -39,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 574,
+    "offset": [
+      -39,
+      -116
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 575,
+    "offset": [
+      -20,
+      -127
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 576,
+    "offset": [
+      -20,
+      -127
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 577,
+    "offset": [
+      -20,
+      -127
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家建筑状态",
+    "type": 24
+  },
+  {
+    "tid": 578,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "私塾点击",
+    "type": 2
+  },
+  {
+    "tid": 579,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "儒家点击",
+    "type": 2
+  },
+  {
+    "tid": 580,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "墨家点击",
+    "type": 2
+  },
+  {
+    "tid": 581,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "道家点击",
+    "type": 2
+  },
+  {
+    "tid": 582,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "法家点击",
+    "type": 2
+  },
+  {
+    "tid": 583,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "兵家点击",
+    "type": 2
+  },
+  {
+    "tid": 584,
+    "offset": [
+      63,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "阴阳家点击",
+    "type": 2
+  },
+  {
+    "tid": 585,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "纵横家点击",
+    "type": 2
+  },
+  {
+    "tid": 586,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "名家点击",
+    "type": 2
+  },
+  {
+    "tid": 587,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "杂家点击",
+    "type": 2
+  },
+  {
+    "tid": 588,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "农家点击",
+    "type": 2
+  },
+  {
+    "tid": 589,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "医家点击",
+    "type": 2
+  },
+  {
+    "tid": 590,
+    "offset": [
+      0,
+      0
+    ],
+    "click_size": [
+      286,
+      208
+    ],
+    "show_name": "小说家点击",
+    "type": 2
+  },
+  {
+    "tid": 591,
+    "offset": [
+      -77,
+      -52
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 592,
+    "offset": [
+      -176,
+      -68
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 593,
+    "offset": [
+      -116,
+      -59
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 594,
+    "offset": [
+      -178,
+      -61
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 595,
+    "offset": [
+      -228,
+      -37
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 596,
+    "offset": [
+      -56,
+      -39
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 597,
+    "offset": [
+      -140,
+      -70
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 598,
+    "offset": [
+      -126,
+      -48
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 599,
+    "offset": [
+      -128,
+      -54
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 600,
+    "offset": [
+      -129,
+      -60
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 601,
+    "offset": [
+      -126,
+      -48
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 602,
+    "offset": [
+      -104,
+      -48
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家学生学习",
+    "type": 21
+  },
+  {
+    "tid": 603,
+    "offset": [
+      326,
+      -27
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 604,
+    "offset": [
+      -162,
+      40
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 605,
+    "offset": [
+      241,
+      36
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 606,
+    "offset": [
+      -194,
+      56
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 607,
+    "offset": [
+      -259,
+      -81
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 608,
+    "offset": [
+      149,
+      43
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 609,
+    "offset": [
+      53,
+      -33
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 610,
+    "offset": [
+      185,
+      3
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 611,
+    "offset": [
+      -195,
+      28
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 612,
+    "offset": [
+      180,
+      76
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 613,
+    "offset": [
+      -190,
+      21
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 614,
+    "offset": [
+      -53,
+      38
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家排队标签",
+    "type": 22
+  },
+  {
+    "tid": 615,
+    "offset": [
+      -134,
+      -163
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 616,
+    "offset": [
+      -150,
+      -177
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 617,
+    "offset": [
+      -160,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 618,
+    "offset": [
+      -126,
+      -167
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 619,
+    "offset": [
+      -160,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 620,
+    "offset": [
+      -160,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 621,
+    "offset": [
+      -122,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 622,
+    "offset": [
+      -118,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 623,
+    "offset": [
+      -133,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 624,
+    "offset": [
+      -133,
+      -185
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 625,
+    "offset": [
+      -146,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 626,
+    "offset": [
+      -146,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 627,
+    "offset": [
+      -155,
+      -176
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 628,
+    "offset": [
+      -160,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 629,
+    "offset": [
+      -160,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 630,
+    "offset": [
+      -80,
+      -156
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 631,
+    "offset": [
+      -80,
+      -156
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 632,
+    "offset": [
+      -80,
+      -156
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 633,
+    "offset": [
+      -113,
+      -195
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 634,
+    "offset": [
+      -113,
+      -195
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 635,
+    "offset": [
+      -113,
+      -195
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 636,
+    "offset": [
+      -117,
+      -234
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 637,
+    "offset": [
+      -117,
+      -234
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 638,
+    "offset": [
+      -117,
+      -234
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 639,
+    "offset": [
+      -124,
+      -202
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 640,
+    "offset": [
+      -124,
+      -202
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 641,
+    "offset": [
+      -124,
+      -202
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 642,
+    "offset": [
+      -69,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 643,
+    "offset": [
+      -53,
+      -191
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 644,
+    "offset": [
+      -69,
+      -152
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 645,
+    "offset": [
+      -190,
+      -188
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 646,
+    "offset": [
+      -190,
+      -188
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 647,
+    "offset": [
+      -190,
+      -188
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 648,
+    "offset": [
+      -127,
+      -175
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 649,
+    "offset": [
+      -128,
+      -194
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 650,
+    "offset": [
+      -128,
+      -194
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家收取按钮",
+    "type": 23
+  },
+  {
+    "tid": 651,
+    "offset": [
+      115,
+      -167
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "儒家标签",
+    "type": 20
+  },
+  {
+    "tid": 652,
+    "offset": [
+      132,
+      -154
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "墨家标签",
+    "type": 20
+  },
+  {
+    "tid": 653,
+    "offset": [
+      100,
+      -150
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "道家标签",
+    "type": 20
+  },
+  {
+    "tid": 654,
+    "offset": [
+      134,
+      -136
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "法家标签",
+    "type": 20
+  },
+  {
+    "tid": 655,
+    "offset": [
+      95,
+      -146
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "兵家标签",
+    "type": 20
+  },
+  {
+    "tid": 656,
+    "offset": [
+      183,
+      -154
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "阴阳家标签",
+    "type": 20
+  },
+  {
+    "tid": 657,
+    "offset": [
+      103,
+      -193
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "纵横家标签",
+    "type": 20
+  },
+  {
+    "tid": 658,
+    "offset": [
+      100,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "名家标签",
+    "type": 20
+  },
+  {
+    "tid": 659,
+    "offset": [
+      100,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "杂家标签",
+    "type": 20
+  },
+  {
+    "tid": 660,
+    "offset": [
+      154,
+      -142
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "农家标签",
+    "type": 20
+  },
+  {
+    "tid": 661,
+    "offset": [
+      66,
+      -131
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "医家标签",
+    "type": 20
+  },
+  {
+    "tid": 662,
+    "offset": [
+      100,
+      -200
+    ],
+    "click_size": [
+      0,
+      0
+    ],
+    "show_name": "小说家标签",
+    "type": 20
+  }
+]

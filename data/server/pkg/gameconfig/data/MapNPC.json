@@ -1,0 +1,2886 @@
+[
+  {
+    "tid": 1,
+    "group": 1,
+    "skel": "skepkg/ageman/fm1",
+    "scale": 0.8,
+    "base_direct": -1
+  },
+  {
+    "tid": 2,
+    "group": 1,
+    "skel": "skepkg/ageman/fm2",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 3,
+    "group": 1,
+    "skel": "skepkg/ageman/fm3",
+    "scale": 0.8,
+    "base_direct": -1
+  },
+  {
+    "tid": 4,
+    "group": 1,
+    "skel": "skepkg/ageman/fw1",
+    "scale": 0.8,
+    "base_direct": -1
+  },
+  {
+    "tid": 5,
+    "group": 1,
+    "skel": "skels/npc/laoren",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 6,
+    "group": 1,
+    "skel": "skels/npc/jianke",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 7,
+    "group": 1,
+    "skel": "skels/npc/girl_q1",
+    "scale": 0.6,
+    "base_direct": -1
+  },
+  {
+    "tid": 8,
+    "group": 1,
+    "skel": "skels/npc/boy_q1",
+    "scale": 0.6,
+    "base_direct": -1
+  },
+  {
+    "tid": 9,
+    "group": 1,
+    "skel": "skels/npc/pingmin",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 10,
+    "group": 1,
+    "skel": "skels/npc/shangren",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 11,
+    "group": 1,
+    "skel": "skels/npc/chihou",
+    "scale": 0.75,
+    "base_direct": 1
+  },
+  {
+    "tid": 12,
+    "group": 1,
+    "skel": "skels/npc/dibing",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 13,
+    "group": 1,
+    "skel": "skels/npc/qiangdao",
+    "scale": 0.75,
+    "base_direct": 1
+  },
+  {
+    "tid": 14,
+    "group": 1,
+    "skel": "skels/npc/qigai",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 15,
+    "group": 1,
+    "skel": "skels/npc/shizhe",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 16,
+    "group": 1,
+    "skel": "skels/npc/shusheng",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 17,
+    "group": 1,
+    "skel": "skepkg/school/1",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 18,
+    "group": 1,
+    "skel": "skepkg/school/2",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 19,
+    "group": 1,
+    "skel": "skepkg/school/3",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 20,
+    "group": 1,
+    "skel": "skepkg/school/4",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 21,
+    "group": 1,
+    "skel": "skepkg/school/5",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 22,
+    "group": 1,
+    "skel": "skepkg/school/6",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 23,
+    "group": 1,
+    "skel": "skepkg/school/7",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 24,
+    "group": 1,
+    "skel": "skepkg/school/8",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 25,
+    "group": 1,
+    "skel": "skepkg/school/9",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 26,
+    "group": 1,
+    "skel": "skepkg/school/10",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 27,
+    "group": 1,
+    "skel": "skepkg/school/11",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 28,
+    "group": 1,
+    "skel": "skepkg/school/12",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 29,
+    "group": 1,
+    "skel": "skepkg/school/13",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 30,
+    "group": 1,
+    "skel": "skepkg/school/14",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 31,
+    "group": 1,
+    "skel": "skepkg/school/15",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 32,
+    "group": 1,
+    "skel": "skepkg/school/16",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 33,
+    "group": 1,
+    "skel": "skepkg/school/17",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 34,
+    "group": 1,
+    "skel": "skepkg/school/18",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 35,
+    "group": 1,
+    "skel": "skepkg/school/19",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 36,
+    "group": 1,
+    "skel": "skepkg/school/20",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 37,
+    "group": 1,
+    "skel": "skepkg/school/21",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 38,
+    "group": 1,
+    "skel": "skepkg/school/22",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 39,
+    "group": 1,
+    "skel": "skepkg/school/23",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 40,
+    "group": 1,
+    "skel": "skepkg/school/24",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 41,
+    "group": 1,
+    "skel": "skepkg/school/25",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 42,
+    "group": 1,
+    "skel": "giant/skel_small/suir",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 43,
+    "group": 1,
+    "skel": "giant/skel_small/shenn",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 44,
+    "group": 1,
+    "skel": "giant/skel_small/day",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 45,
+    "group": 1,
+    "skel": "giant/skel_small/jif",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 46,
+    "group": 1,
+    "skel": "giant/skel_small/zhoug",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 47,
+    "group": 1,
+    "skel": "giant/skel_small/xuany",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 48,
+    "group": 1,
+    "skel": "giant/skel_small/tianj",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 49,
+    "group": 1,
+    "skel": "giant/skel_small/lianp",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 50,
+    "group": 1,
+    "skel": "giant/skel_small/gouj",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 51,
+    "group": 1,
+    "skel": "giant/skel_small/jingk",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 52,
+    "group": 1,
+    "skel": "giant/skel_small/zhangl",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 53,
+    "group": 1,
+    "skel": "giant/skel_small/lis",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 54,
+    "group": 1,
+    "skel": "giant/skel_small/bianq",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 55,
+    "group": 1,
+    "skel": "giant/skel_small/fank",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 56,
+    "group": 1,
+    "skel": "giant/skel_small/boyzq",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 57,
+    "group": 1,
+    "skel": "giant/skel_small/xiangy",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 58,
+    "group": 1,
+    "skel": "giant/skel_small/jiangzy",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 59,
+    "group": 1,
+    "skel": "giant/skel_small/baiq",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 60,
+    "group": 1,
+    "skel": "giant/skel_small/hanx",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 61,
+    "group": 1,
+    "skel": "giant/skel_small/kongz",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 62,
+    "group": 1,
+    "skel": "giant/skel_small/moz",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 63,
+    "group": 1,
+    "skel": "giant/skel_small/chiy",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 64,
+    "group": 1,
+    "skel": "giant/skel_small/zhugl",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 65,
+    "group": 1,
+    "skel": "giant/skel_small/qinsh",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 66,
+    "group": 1,
+    "skel": "giant/skel_small/fuh",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 67,
+    "group": 1,
+    "skel": "giant/skel_small/bol",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 68,
+    "group": 1,
+    "skel": "giant/skel_small/chengyj",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 69,
+    "group": 1,
+    "skel": "giant/skel_small/lib",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 70,
+    "group": 1,
+    "skel": "giant/skel_small/xuanz",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 71,
+    "group": 1,
+    "skel": "giant/skel_small/wuzt",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 72,
+    "group": 1,
+    "skel": "giant/skel_small/shaobl",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 73,
+    "group": 1,
+    "skel": "giant/skel_small/lindz",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 74,
+    "group": 1,
+    "skel": "giant/skel_small/gaos",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 75,
+    "group": 1,
+    "skel": "giant/skel_small/ningss",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 76,
+    "group": 1,
+    "skel": "giant/skel_small/zhaocj",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 77,
+    "group": 1,
+    "skel": "giant/skel_small/huoqb",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 78,
+    "group": 1,
+    "skel": "giant/skel_small/yug",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 79,
+    "group": 1,
+    "skel": "giant/skel_small/zhis",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 80,
+    "group": 1,
+    "skel": "giant/skel_small/wug",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 81,
+    "group": 1,
+    "skel": "giant/skel_small/chaods",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 82,
+    "group": 1,
+    "skel": "giant/skel_small/lumj",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 83,
+    "group": 1,
+    "skel": "giant/skel_small/yangdx",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 84,
+    "group": 1,
+    "skel": "giant/skel_small/baoen",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 85,
+    "group": 1,
+    "skel": "giant/skel_small/decjk",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 86,
+    "group": 1,
+    "skel": "giant/skel_small/caoxq",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 87,
+    "group": 1,
+    "skel": "giant/skel_small/simg",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 88,
+    "group": 1,
+    "skel": "giant/skel_small/makbl",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 89,
+    "group": 1,
+    "skel": "giant/skel_small/sus",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 90,
+    "group": 1,
+    "skel": "giant/skel_small/qijg",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 91,
+    "group": 1,
+    "skel": "giant/skel_small/baoz",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 92,
+    "group": 1,
+    "skel": "giant/skel_small/wat",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 93,
+    "group": 1,
+    "skel": "giant/skel_small/zhengh",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 94,
+    "group": 1,
+    "skel": "giant/skel_small/linzx",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 95,
+    "group": 1,
+    "skel": "giant/skel_small/songj",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 96,
+    "group": 1,
+    "skel": "giant/skel_small/gelb",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 97,
+    "group": 1,
+    "skel": "giant/skel_small/niud",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 98,
+    "group": 1,
+    "skel": "giant/skel_small/dafq",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 99,
+    "group": 1,
+    "skel": "giant/skel_small/yuef",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 100,
+    "group": 1,
+    "skel": "giant/skel_small/napl",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 101,
+    "group": 1,
+    "skel": "giant/skel_small/guany",
+    "scale": 0.8,
+    "base_direct": 1
+  },
+  {
+    "tid": 102,
+    "group": 2,
+    "skel": "skepkg/ageman/fm1",
+    "scale": 0.8,
+    "base_direct": -1
+  },
+  {
+    "tid": 103,
+    "group": 2,
+    "skel": "skepkg/ageman/fm2",
+    "scale": 0.75,
+    "base_direct": -1
+  },
+  {
+    "tid": 104,
+    "group": 2,
+    "skel": "skepkg/ageman/fm3",
+    "scale": 0.8,
+    "base_direct": -1
+  },
+  {
+    "tid": 105,
+    "group": 2,
+    "skel": "skepkg/ageman/fw1",
+    "scale": 0.8,
+    "base_direct": -1
+  },
+  {
+    "tid": 106,
+    "group": 3,
+    "skel": "skepkg/ageman/fm1",
+    "scale": 0.5,
+    "base_direct": -1
+  },
+  {
+    "tid": 107,
+    "group": 3,
+    "skel": "skepkg/ageman/fm2",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 108,
+    "group": 3,
+    "skel": "skepkg/ageman/fm3",
+    "scale": 0.5,
+    "base_direct": -1
+  },
+  {
+    "tid": 109,
+    "group": 3,
+    "skel": "skepkg/ageman/fw1",
+    "scale": 0.5,
+    "base_direct": -1
+  },
+  {
+    "tid": 110,
+    "group": 3,
+    "skel": "skels/npc/laoren",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 111,
+    "group": 3,
+    "skel": "skels/npc/jianke",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 112,
+    "group": 3,
+    "skel": "skels/npc/girl_q1",
+    "scale": 0.38,
+    "base_direct": -1
+  },
+  {
+    "tid": 113,
+    "group": 3,
+    "skel": "skels/npc/boy_q1",
+    "scale": 0.38,
+    "base_direct": -1
+  },
+  {
+    "tid": 114,
+    "group": 3,
+    "skel": "skels/npc/pingmin",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 115,
+    "group": 3,
+    "skel": "skels/npc/shangren",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 116,
+    "group": 3,
+    "skel": "skels/npc/chihou",
+    "scale": 0.47,
+    "base_direct": 1
+  },
+  {
+    "tid": 117,
+    "group": 3,
+    "skel": "skels/npc/dibing",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 118,
+    "group": 3,
+    "skel": "skels/npc/shizhe",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 119,
+    "group": 3,
+    "skel": "skels/npc/shusheng",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 120,
+    "group": 3,
+    "skel": "skepkg/school/1",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 121,
+    "group": 3,
+    "skel": "skepkg/school/2",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 122,
+    "group": 3,
+    "skel": "skepkg/school/3",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 123,
+    "group": 3,
+    "skel": "skepkg/school/4",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 124,
+    "group": 3,
+    "skel": "skepkg/school/5",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 125,
+    "group": 3,
+    "skel": "skepkg/school/6",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 126,
+    "group": 3,
+    "skel": "skepkg/school/7",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 127,
+    "group": 3,
+    "skel": "skepkg/school/8",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 128,
+    "group": 3,
+    "skel": "skepkg/school/9",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 129,
+    "group": 3,
+    "skel": "skepkg/school/10",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 130,
+    "group": 3,
+    "skel": "skepkg/school/11",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 131,
+    "group": 3,
+    "skel": "skepkg/school/12",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 132,
+    "group": 3,
+    "skel": "skepkg/school/13",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 133,
+    "group": 3,
+    "skel": "skepkg/school/14",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 134,
+    "group": 3,
+    "skel": "skepkg/school/15",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 135,
+    "group": 3,
+    "skel": "skepkg/school/16",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 136,
+    "group": 3,
+    "skel": "skepkg/school/17",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 137,
+    "group": 3,
+    "skel": "skepkg/school/18",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 138,
+    "group": 3,
+    "skel": "skepkg/school/19",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 139,
+    "group": 3,
+    "skel": "skepkg/school/20",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 140,
+    "group": 3,
+    "skel": "skepkg/school/21",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 141,
+    "group": 3,
+    "skel": "skepkg/school/22",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 142,
+    "group": 3,
+    "skel": "skepkg/school/23",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 143,
+    "group": 3,
+    "skel": "skepkg/school/24",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 144,
+    "group": 3,
+    "skel": "skepkg/school/25",
+    "scale": 0.47,
+    "base_direct": -1
+  },
+  {
+    "tid": 145,
+    "group": 3,
+    "skel": "giant/skel_small/suir",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 146,
+    "group": 3,
+    "skel": "giant/skel_small/shenn",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 147,
+    "group": 3,
+    "skel": "giant/skel_small/day",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 148,
+    "group": 3,
+    "skel": "giant/skel_small/jif",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 149,
+    "group": 3,
+    "skel": "giant/skel_small/zhoug",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 150,
+    "group": 3,
+    "skel": "giant/skel_small/xuany",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 151,
+    "group": 3,
+    "skel": "giant/skel_small/tianj",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 152,
+    "group": 3,
+    "skel": "giant/skel_small/lianp",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 153,
+    "group": 3,
+    "skel": "giant/skel_small/gouj",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 154,
+    "group": 3,
+    "skel": "giant/skel_small/jingk",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 155,
+    "group": 3,
+    "skel": "giant/skel_small/zhangl",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 156,
+    "group": 3,
+    "skel": "giant/skel_small/lis",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 157,
+    "group": 3,
+    "skel": "giant/skel_small/bianq",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 158,
+    "group": 3,
+    "skel": "giant/skel_small/fank",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 159,
+    "group": 3,
+    "skel": "giant/skel_small/boyzq",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 160,
+    "group": 3,
+    "skel": "giant/skel_small/xiangy",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 161,
+    "group": 3,
+    "skel": "giant/skel_small/jiangzy",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 162,
+    "group": 3,
+    "skel": "giant/skel_small/baiq",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 163,
+    "group": 3,
+    "skel": "giant/skel_small/hanx",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 164,
+    "group": 3,
+    "skel": "giant/skel_small/kongz",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 165,
+    "group": 3,
+    "skel": "giant/skel_small/moz",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 166,
+    "group": 3,
+    "skel": "giant/skel_small/chiy",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 167,
+    "group": 3,
+    "skel": "giant/skel_small/zhugl",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 168,
+    "group": 3,
+    "skel": "giant/skel_small/qinsh",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 169,
+    "group": 3,
+    "skel": "giant/skel_small/fuh",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 170,
+    "group": 3,
+    "skel": "giant/skel_small/bol",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 171,
+    "group": 3,
+    "skel": "giant/skel_small/chengyj",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 172,
+    "group": 3,
+    "skel": "giant/skel_small/lib",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 173,
+    "group": 3,
+    "skel": "giant/skel_small/xuanz",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 174,
+    "group": 3,
+    "skel": "giant/skel_small/wuzt",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 175,
+    "group": 3,
+    "skel": "giant/skel_small/shaobl",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 176,
+    "group": 3,
+    "skel": "giant/skel_small/lindz",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 177,
+    "group": 3,
+    "skel": "giant/skel_small/gaos",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 178,
+    "group": 3,
+    "skel": "giant/skel_small/ningss",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 179,
+    "group": 3,
+    "skel": "giant/skel_small/zhaocj",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 180,
+    "group": 3,
+    "skel": "giant/skel_small/huoqb",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 181,
+    "group": 3,
+    "skel": "giant/skel_small/yug",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 182,
+    "group": 3,
+    "skel": "giant/skel_small/zhis",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 183,
+    "group": 3,
+    "skel": "giant/skel_small/wug",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 184,
+    "group": 3,
+    "skel": "giant/skel_small/chaods",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 185,
+    "group": 3,
+    "skel": "giant/skel_small/lumj",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 186,
+    "group": 3,
+    "skel": "giant/skel_small/yangdx",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 187,
+    "group": 3,
+    "skel": "giant/skel_small/baoen",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 188,
+    "group": 3,
+    "skel": "giant/skel_small/decjk",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 189,
+    "group": 3,
+    "skel": "giant/skel_small/caoxq",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 190,
+    "group": 3,
+    "skel": "giant/skel_small/simg",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 191,
+    "group": 3,
+    "skel": "giant/skel_small/makbl",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 192,
+    "group": 3,
+    "skel": "giant/skel_small/sus",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 193,
+    "group": 3,
+    "skel": "giant/skel_small/qijg",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 194,
+    "group": 3,
+    "skel": "giant/skel_small/baoz",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 195,
+    "group": 3,
+    "skel": "giant/skel_small/wat",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 196,
+    "group": 3,
+    "skel": "giant/skel_small/zhengh",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 197,
+    "group": 3,
+    "skel": "giant/skel_small/linzx",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 198,
+    "group": 3,
+    "skel": "giant/skel_small/songj",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 199,
+    "group": 3,
+    "skel": "giant/skel_small/gelb",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 200,
+    "group": 3,
+    "skel": "giant/skel_small/niud",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 201,
+    "group": 3,
+    "skel": "giant/skel_small/dafq",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 202,
+    "group": 3,
+    "skel": "giant/skel_small/yuef",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 203,
+    "group": 3,
+    "skel": "giant/skel_small/napl",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 204,
+    "group": 3,
+    "skel": "giant/skel_small/guany",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 205,
+    "group": 3,
+    "skel": "giant/skel_small/caoc",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 206,
+    "group": 3,
+    "skel": "giant/skel_small/tangtz",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 207,
+    "group": 3,
+    "skel": "giant/skel_small/tangbh",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 208,
+    "group": 3,
+    "skel": "giant/skel_small/sunw",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 209,
+    "group": 3,
+    "skel": "giant/skel_small/sunq",
+    "scale": 0.5,
+    "base_direct": 1
+  },
+  {
+    "tid": 210,
+    "group": 6,
+    "skel": "skepkg/ageman/fm1",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 211,
+    "group": 7,
+    "skel": "skepkg/ageman/fm2",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 212,
+    "group": 8,
+    "skel": "skepkg/ageman/fm3",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 213,
+    "group": 6,
+    "skel": "skepkg/ageman/fw1",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 214,
+    "group": 7,
+    "skel": "skels/npc/laoren",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 215,
+    "group": 6,
+    "skel": "skels/npc/girl_q1",
+    "scale": 0.58,
+    "base_direct": -1
+  },
+  {
+    "tid": 216,
+    "group": 7,
+    "skel": "skels/npc/boy_q1",
+    "scale": 0.78,
+    "base_direct": -1
+  },
+  {
+    "tid": 217,
+    "group": 8,
+    "skel": "skels/npc/pingmin",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 218,
+    "group": 6,
+    "skel": "skels/npc/shangren",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 219,
+    "group": 7,
+    "skel": "skels/npc/chihou",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 220,
+    "group": 6,
+    "skel": "skels/npc/shizhe",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 221,
+    "group": 7,
+    "skel": "skels/npc/shusheng",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 222,
+    "group": 8,
+    "skel": "skepkg/school/1",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 223,
+    "group": 6,
+    "skel": "skepkg/school/2",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 224,
+    "group": 7,
+    "skel": "skepkg/school/3",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 225,
+    "group": 8,
+    "skel": "skepkg/school/4",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 226,
+    "group": 6,
+    "skel": "skepkg/school/5",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 227,
+    "group": 7,
+    "skel": "skepkg/school/6",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 228,
+    "group": 8,
+    "skel": "skepkg/school/7",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 229,
+    "group": 6,
+    "skel": "skepkg/school/8",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 230,
+    "group": 7,
+    "skel": "skepkg/school/9",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 231,
+    "group": 8,
+    "skel": "skepkg/school/10",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 232,
+    "group": 6,
+    "skel": "skepkg/school/11",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 233,
+    "group": 7,
+    "skel": "skepkg/school/12",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 234,
+    "group": 8,
+    "skel": "skepkg/school/13",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 235,
+    "group": 6,
+    "skel": "skepkg/school/14",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 236,
+    "group": 7,
+    "skel": "skepkg/school/15",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 237,
+    "group": 8,
+    "skel": "skepkg/school/16",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 238,
+    "group": 6,
+    "skel": "skepkg/school/17",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 239,
+    "group": 7,
+    "skel": "skepkg/school/18",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 240,
+    "group": 8,
+    "skel": "skepkg/school/19",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 241,
+    "group": 6,
+    "skel": "skepkg/school/20",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 242,
+    "group": 7,
+    "skel": "skepkg/school/21",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 243,
+    "group": 8,
+    "skel": "skepkg/school/22",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 244,
+    "group": 6,
+    "skel": "skepkg/school/23",
+    "scale": 0.67,
+    "base_direct": -1
+  },
+  {
+    "tid": 245,
+    "group": 7,
+    "skel": "skepkg/school/24",
+    "scale": 0.87,
+    "base_direct": -1
+  },
+  {
+    "tid": 246,
+    "group": 8,
+    "skel": "skepkg/school/25",
+    "scale": 1.07,
+    "base_direct": -1
+  },
+  {
+    "tid": 247,
+    "group": 6,
+    "skel": "giant/skel_small/suir",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 248,
+    "group": 7,
+    "skel": "giant/skel_small/shenn",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 249,
+    "group": 8,
+    "skel": "giant/skel_small/day",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 250,
+    "group": 6,
+    "skel": "giant/skel_small/jif",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 251,
+    "group": 7,
+    "skel": "giant/skel_small/zhoug",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 252,
+    "group": 8,
+    "skel": "giant/skel_small/xuany",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 253,
+    "group": 6,
+    "skel": "giant/skel_small/tianj",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 254,
+    "group": 7,
+    "skel": "giant/skel_small/lianp",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 255,
+    "group": 8,
+    "skel": "giant/skel_small/gouj",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 256,
+    "group": 6,
+    "skel": "giant/skel_small/jingk",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 257,
+    "group": 7,
+    "skel": "giant/skel_small/zhangl",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 258,
+    "group": 8,
+    "skel": "giant/skel_small/lis",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 259,
+    "group": 6,
+    "skel": "giant/skel_small/bianq",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 260,
+    "group": 7,
+    "skel": "giant/skel_small/fank",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 261,
+    "group": 8,
+    "skel": "giant/skel_small/boyzq",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 262,
+    "group": 6,
+    "skel": "giant/skel_small/xiangy",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 263,
+    "group": 7,
+    "skel": "giant/skel_small/jiangzy",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 264,
+    "group": 8,
+    "skel": "giant/skel_small/baiq",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 265,
+    "group": 6,
+    "skel": "giant/skel_small/hanx",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 266,
+    "group": 7,
+    "skel": "giant/skel_small/kongz",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 267,
+    "group": 8,
+    "skel": "giant/skel_small/moz",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 268,
+    "group": 6,
+    "skel": "giant/skel_small/chiy",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 269,
+    "group": 7,
+    "skel": "giant/skel_small/zhugl",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 270,
+    "group": 8,
+    "skel": "giant/skel_small/qinsh",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 271,
+    "group": 6,
+    "skel": "giant/skel_small/fuh",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 272,
+    "group": 7,
+    "skel": "giant/skel_small/bol",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 273,
+    "group": 8,
+    "skel": "giant/skel_small/chengyj",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 274,
+    "group": 6,
+    "skel": "giant/skel_small/lib",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 275,
+    "group": 7,
+    "skel": "giant/skel_small/xuanz",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 276,
+    "group": 8,
+    "skel": "giant/skel_small/wuzt",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 277,
+    "group": 6,
+    "skel": "giant/skel_small/shaobl",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 278,
+    "group": 7,
+    "skel": "giant/skel_small/lindz",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 279,
+    "group": 8,
+    "skel": "giant/skel_small/gaos",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 280,
+    "group": 6,
+    "skel": "giant/skel_small/ningss",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 281,
+    "group": 7,
+    "skel": "giant/skel_small/zhaocj",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 282,
+    "group": 8,
+    "skel": "giant/skel_small/huoqb",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 283,
+    "group": 6,
+    "skel": "giant/skel_small/yug",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 284,
+    "group": 7,
+    "skel": "giant/skel_small/zhis",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 285,
+    "group": 8,
+    "skel": "giant/skel_small/wug",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 286,
+    "group": 6,
+    "skel": "giant/skel_small/chaods",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 287,
+    "group": 7,
+    "skel": "giant/skel_small/lumj",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 288,
+    "group": 8,
+    "skel": "giant/skel_small/yangdx",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 289,
+    "group": 6,
+    "skel": "giant/skel_small/baoen",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 290,
+    "group": 7,
+    "skel": "giant/skel_small/decjk",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 291,
+    "group": 8,
+    "skel": "giant/skel_small/caoxq",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 292,
+    "group": 6,
+    "skel": "giant/skel_small/simg",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 293,
+    "group": 7,
+    "skel": "giant/skel_small/makbl",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 294,
+    "group": 8,
+    "skel": "giant/skel_small/sus",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 295,
+    "group": 6,
+    "skel": "giant/skel_small/qijg",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 296,
+    "group": 7,
+    "skel": "giant/skel_small/baoz",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 297,
+    "group": 8,
+    "skel": "giant/skel_small/wat",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 298,
+    "group": 6,
+    "skel": "giant/skel_small/zhengh",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 299,
+    "group": 7,
+    "skel": "giant/skel_small/linzx",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 300,
+    "group": 8,
+    "skel": "giant/skel_small/songj",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 301,
+    "group": 6,
+    "skel": "giant/skel_small/gelb",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 302,
+    "group": 7,
+    "skel": "giant/skel_small/niud",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 303,
+    "group": 8,
+    "skel": "giant/skel_small/dafq",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 304,
+    "group": 6,
+    "skel": "giant/skel_small/yuef",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 305,
+    "group": 7,
+    "skel": "giant/skel_small/napl",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 306,
+    "group": 8,
+    "skel": "giant/skel_small/guany",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 307,
+    "group": 6,
+    "skel": "giant/skel_small/caoc",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 308,
+    "group": 7,
+    "skel": "giant/skel_small/tangtz",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 309,
+    "group": 8,
+    "skel": "giant/skel_small/tangbh",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 310,
+    "group": 6,
+    "skel": "giant/skel_small/sunw",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 311,
+    "group": 7,
+    "skel": "giant/skel_small/sunq",
+    "scale": 0.9,
+    "base_direct": 1
+  },
+  {
+    "tid": 312,
+    "group": 9,
+    "skel": "skepkg/ageman/fm1",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 313,
+    "group": 10,
+    "skel": "skepkg/ageman/fm2",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 314,
+    "group": 11,
+    "skel": "skepkg/ageman/fm3",
+    "scale": 1.1,
+    "base_direct": 1
+  },
+  {
+    "tid": 315,
+    "group": 9,
+    "skel": "skepkg/ageman/fw1",
+    "scale": 0.7,
+    "base_direct": 1
+  },
+  {
+    "tid": 316,
+    "group": 10,
+    "skel": "skels/npc/laoren",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 317,
+    "group": 9,
+    "skel": "skels/npc/girl_q1",
+    "scale": 0.58,
+    "base_direct": 1
+  },
+  {
+    "tid": 318,
+    "group": 10,
+    "skel": "skels/npc/boy_q1",
+    "scale": 0.78,
+    "base_direct": 1
+  },
+  {
+    "tid": 319,
+    "group": 11,
+    "skel": "skels/npc/pingmin",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 320,
+    "group": 9,
+    "skel": "skels/npc/shangren",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 321,
+    "group": 9,
+    "skel": "skels/npc/shizhe",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 322,
+    "group": 10,
+    "skel": "skels/npc/shusheng",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 323,
+    "group": 11,
+    "skel": "skepkg/school/1",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 324,
+    "group": 9,
+    "skel": "skepkg/school/2",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 325,
+    "group": 10,
+    "skel": "skepkg/school/3",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 326,
+    "group": 11,
+    "skel": "skepkg/school/4",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 327,
+    "group": 9,
+    "skel": "skepkg/school/5",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 328,
+    "group": 10,
+    "skel": "skepkg/school/6",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 329,
+    "group": 11,
+    "skel": "skepkg/school/7",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 330,
+    "group": 9,
+    "skel": "skepkg/school/8",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 331,
+    "group": 10,
+    "skel": "skepkg/school/9",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 332,
+    "group": 11,
+    "skel": "skepkg/school/10",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 333,
+    "group": 9,
+    "skel": "skepkg/school/11",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 334,
+    "group": 10,
+    "skel": "skepkg/school/12",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 335,
+    "group": 11,
+    "skel": "skepkg/school/13",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 336,
+    "group": 9,
+    "skel": "skepkg/school/14",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 337,
+    "group": 10,
+    "skel": "skepkg/school/15",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 338,
+    "group": 11,
+    "skel": "skepkg/school/16",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 339,
+    "group": 9,
+    "skel": "skepkg/school/17",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 340,
+    "group": 10,
+    "skel": "skepkg/school/18",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 341,
+    "group": 11,
+    "skel": "skepkg/school/19",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 342,
+    "group": 9,
+    "skel": "skepkg/school/20",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 343,
+    "group": 10,
+    "skel": "skepkg/school/21",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 344,
+    "group": 11,
+    "skel": "skepkg/school/22",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 345,
+    "group": 9,
+    "skel": "skepkg/school/23",
+    "scale": 0.67,
+    "base_direct": 1
+  },
+  {
+    "tid": 346,
+    "group": 10,
+    "skel": "skepkg/school/24",
+    "scale": 0.87,
+    "base_direct": 1
+  },
+  {
+    "tid": 347,
+    "group": 11,
+    "skel": "skepkg/school/25",
+    "scale": 1.07,
+    "base_direct": 1
+  },
+  {
+    "tid": 348,
+    "group": 9,
+    "skel": "giant/skel_small/suir",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 349,
+    "group": 10,
+    "skel": "giant/skel_small/shenn",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 350,
+    "group": 11,
+    "skel": "giant/skel_small/day",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 351,
+    "group": 9,
+    "skel": "giant/skel_small/jif",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 352,
+    "group": 10,
+    "skel": "giant/skel_small/zhoug",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 353,
+    "group": 11,
+    "skel": "giant/skel_small/xuany",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 354,
+    "group": 9,
+    "skel": "giant/skel_small/tianj",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 355,
+    "group": 10,
+    "skel": "giant/skel_small/lianp",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 356,
+    "group": 11,
+    "skel": "giant/skel_small/gouj",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 357,
+    "group": 9,
+    "skel": "giant/skel_small/jingk",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 358,
+    "group": 10,
+    "skel": "giant/skel_small/zhangl",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 359,
+    "group": 11,
+    "skel": "giant/skel_small/lis",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 360,
+    "group": 9,
+    "skel": "giant/skel_small/bianq",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 361,
+    "group": 10,
+    "skel": "giant/skel_small/fank",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 362,
+    "group": 11,
+    "skel": "giant/skel_small/boyzq",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 363,
+    "group": 9,
+    "skel": "giant/skel_small/xiangy",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 364,
+    "group": 10,
+    "skel": "giant/skel_small/jiangzy",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 365,
+    "group": 11,
+    "skel": "giant/skel_small/baiq",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 366,
+    "group": 9,
+    "skel": "giant/skel_small/hanx",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 367,
+    "group": 10,
+    "skel": "giant/skel_small/kongz",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 368,
+    "group": 11,
+    "skel": "giant/skel_small/moz",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 369,
+    "group": 9,
+    "skel": "giant/skel_small/chiy",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 370,
+    "group": 10,
+    "skel": "giant/skel_small/zhugl",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 371,
+    "group": 11,
+    "skel": "giant/skel_small/qinsh",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 372,
+    "group": 9,
+    "skel": "giant/skel_small/fuh",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 373,
+    "group": 10,
+    "skel": "giant/skel_small/bol",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 374,
+    "group": 11,
+    "skel": "giant/skel_small/chengyj",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 375,
+    "group": 9,
+    "skel": "giant/skel_small/lib",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 376,
+    "group": 10,
+    "skel": "giant/skel_small/xuanz",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 377,
+    "group": 11,
+    "skel": "giant/skel_small/wuzt",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 378,
+    "group": 9,
+    "skel": "giant/skel_small/shaobl",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 379,
+    "group": 10,
+    "skel": "giant/skel_small/lindz",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 380,
+    "group": 11,
+    "skel": "giant/skel_small/gaos",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 381,
+    "group": 9,
+    "skel": "giant/skel_small/ningss",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 382,
+    "group": 10,
+    "skel": "giant/skel_small/zhaocj",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 383,
+    "group": 11,
+    "skel": "giant/skel_small/huoqb",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 384,
+    "group": 9,
+    "skel": "giant/skel_small/yug",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 385,
+    "group": 10,
+    "skel": "giant/skel_small/zhis",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 386,
+    "group": 11,
+    "skel": "giant/skel_small/wug",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 387,
+    "group": 9,
+    "skel": "giant/skel_small/chaods",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 388,
+    "group": 10,
+    "skel": "giant/skel_small/lumj",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 389,
+    "group": 11,
+    "skel": "giant/skel_small/yangdx",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 390,
+    "group": 9,
+    "skel": "giant/skel_small/baoen",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 391,
+    "group": 10,
+    "skel": "giant/skel_small/decjk",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 392,
+    "group": 11,
+    "skel": "giant/skel_small/caoxq",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 393,
+    "group": 9,
+    "skel": "giant/skel_small/simg",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 394,
+    "group": 10,
+    "skel": "giant/skel_small/makbl",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 395,
+    "group": 11,
+    "skel": "giant/skel_small/sus",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 396,
+    "group": 9,
+    "skel": "giant/skel_small/qijg",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 397,
+    "group": 10,
+    "skel": "giant/skel_small/baoz",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 398,
+    "group": 11,
+    "skel": "giant/skel_small/wat",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 399,
+    "group": 9,
+    "skel": "giant/skel_small/zhengh",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 400,
+    "group": 10,
+    "skel": "giant/skel_small/linzx",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 401,
+    "group": 11,
+    "skel": "giant/skel_small/songj",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 402,
+    "group": 9,
+    "skel": "giant/skel_small/gelb",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 403,
+    "group": 10,
+    "skel": "giant/skel_small/niud",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 404,
+    "group": 11,
+    "skel": "giant/skel_small/dafq",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 405,
+    "group": 9,
+    "skel": "giant/skel_small/yuef",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 406,
+    "group": 10,
+    "skel": "giant/skel_small/napl",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 407,
+    "group": 11,
+    "skel": "giant/skel_small/guany",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 408,
+    "group": 9,
+    "skel": "giant/skel_small/caoc",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 409,
+    "group": 10,
+    "skel": "giant/skel_small/tangtz",
+    "scale": 0.9,
+    "base_direct": -1
+  },
+  {
+    "tid": 410,
+    "group": 11,
+    "skel": "giant/skel_small/tangbh",
+    "scale": 1.1,
+    "base_direct": -1
+  },
+  {
+    "tid": 411,
+    "group": 9,
+    "skel": "giant/skel_small/sunw",
+    "scale": 0.7,
+    "base_direct": -1
+  },
+  {
+    "tid": 412,
+    "group": 10,
+    "skel": "giant/skel_small/sunq",
+    "scale": 0.9,
+    "base_direct": -1
+  }
+]

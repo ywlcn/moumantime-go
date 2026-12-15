@@ -1,0 +1,7 @@
+{
+  "Init": 0,
+  "Dead": 1,
+  "Moving": 2,
+  "Stop": 3,
+  "Tired": 4
+}

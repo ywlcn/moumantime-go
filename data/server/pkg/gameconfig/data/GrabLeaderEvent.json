@@ -1,0 +1,2882 @@
+[
+  {
+    "tid": 1,
+    "lv": 1,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 31,
+    "mess_soldier_npc": 31,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      2,
+      4,
+      10,
+      20
+    ],
+    "round": 1
+  },
+  {
+    "tid": 2,
+    "lv": 2,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 33,
+    "mess_soldier_npc": 33,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 1
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 34,
+    "mess_soldier_npc": 34,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 1
+  },
+  {
+    "tid": 4,
+    "lv": 4,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 36,
+    "mess_soldier_npc": 36,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 1
+  },
+  {
+    "tid": 5,
+    "lv": 5,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 38,
+    "mess_soldier_npc": 38,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 1
+  },
+  {
+    "tid": 6,
+    "lv": 6,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 39,
+    "mess_soldier_npc": 39,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      5,
+      10,
+      40
+    ],
+    "round": 1
+  },
+  {
+    "tid": 7,
+    "lv": 7,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 41,
+    "mess_soldier_npc": 41,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 1
+  },
+  {
+    "tid": 8,
+    "lv": 8,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 43,
+    "mess_soldier_npc": 43,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 1
+  },
+  {
+    "tid": 9,
+    "lv": 9,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 44,
+    "mess_soldier_npc": 44,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      7,
+      10,
+      40
+    ],
+    "round": 1
+  },
+  {
+    "tid": 10,
+    "lv": 10,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 46,
+    "mess_soldier_npc": 46,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 1
+  },
+  {
+    "tid": 11,
+    "lv": 11,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 48,
+    "mess_soldier_npc": 48,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 1
+  },
+  {
+    "tid": 12,
+    "lv": 12,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 49,
+    "mess_soldier_npc": 49,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 1
+  },
+  {
+    "tid": 13,
+    "lv": 13,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 51,
+    "mess_soldier_npc": 51,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 1
+  },
+  {
+    "tid": 14,
+    "lv": 14,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 53,
+    "mess_soldier_npc": 53,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      8,
+      10,
+      60
+    ],
+    "round": 1
+  },
+  {
+    "tid": 15,
+    "lv": 15,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 54,
+    "mess_soldier_npc": 54,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 1
+  },
+  {
+    "tid": 16,
+    "lv": 16,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 56,
+    "mess_soldier_npc": 56,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 1
+  },
+  {
+    "tid": 17,
+    "lv": 17,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 58,
+    "mess_soldier_npc": 58,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 1
+  },
+  {
+    "tid": 18,
+    "lv": 18,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 59,
+    "mess_soldier_npc": 59,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 1
+  },
+  {
+    "tid": 19,
+    "lv": 19,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 61,
+    "mess_soldier_npc": 61,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 1
+  },
+  {
+    "tid": 20,
+    "lv": 20,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 63,
+    "mess_soldier_npc": 63,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 1
+  },
+  {
+    "tid": 21,
+    "lv": 21,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 64,
+    "mess_soldier_npc": 64,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 1
+  },
+  {
+    "tid": 22,
+    "lv": 22,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 66,
+    "mess_soldier_npc": 66,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      11,
+      20,
+      80
+    ],
+    "round": 1
+  },
+  {
+    "tid": 23,
+    "lv": 23,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 68,
+    "mess_soldier_npc": 68,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 1
+  },
+  {
+    "tid": 24,
+    "lv": 24,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 69,
+    "mess_soldier_npc": 69,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 1
+  },
+  {
+    "tid": 25,
+    "lv": 25,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 71,
+    "mess_soldier_npc": 71,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 1
+  },
+  {
+    "tid": 26,
+    "lv": 26,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 73,
+    "mess_soldier_npc": 73,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 1
+  },
+  {
+    "tid": 27,
+    "lv": 27,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 74,
+    "mess_soldier_npc": 74,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 1
+  },
+  {
+    "tid": 28,
+    "lv": 28,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 76,
+    "mess_soldier_npc": 76,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 1
+  },
+  {
+    "tid": 29,
+    "lv": 29,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 78,
+    "mess_soldier_npc": 78,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 1
+  },
+  {
+    "tid": 30,
+    "lv": 30,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 79,
+    "mess_soldier_npc": 79,
+    "items": [
+      110130,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      5,
+      10,
+      14,
+      20,
+      100
+    ],
+    "round": 1
+  },
+  {
+    "tid": 31,
+    "lv": 1,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 31,
+    "mess_soldier_npc": 31,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      2,
+      4,
+      10,
+      20
+    ],
+    "round": 9
+  },
+  {
+    "tid": 32,
+    "lv": 2,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 33,
+    "mess_soldier_npc": 33,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 9
+  },
+  {
+    "tid": 33,
+    "lv": 3,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 34,
+    "mess_soldier_npc": 34,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 9
+  },
+  {
+    "tid": 34,
+    "lv": 4,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 36,
+    "mess_soldier_npc": 36,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 9
+  },
+  {
+    "tid": 35,
+    "lv": 5,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 38,
+    "mess_soldier_npc": 38,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 9
+  },
+  {
+    "tid": 36,
+    "lv": 6,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 39,
+    "mess_soldier_npc": 39,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      5,
+      10,
+      40
+    ],
+    "round": 9
+  },
+  {
+    "tid": 37,
+    "lv": 7,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 41,
+    "mess_soldier_npc": 41,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 9
+  },
+  {
+    "tid": 38,
+    "lv": 8,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 43,
+    "mess_soldier_npc": 43,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 9
+  },
+  {
+    "tid": 39,
+    "lv": 9,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 44,
+    "mess_soldier_npc": 44,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      7,
+      10,
+      40
+    ],
+    "round": 9
+  },
+  {
+    "tid": 40,
+    "lv": 10,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 46,
+    "mess_soldier_npc": 46,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 9
+  },
+  {
+    "tid": 41,
+    "lv": 11,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 48,
+    "mess_soldier_npc": 48,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 9
+  },
+  {
+    "tid": 42,
+    "lv": 12,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 49,
+    "mess_soldier_npc": 49,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 9
+  },
+  {
+    "tid": 43,
+    "lv": 13,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 51,
+    "mess_soldier_npc": 51,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 9
+  },
+  {
+    "tid": 44,
+    "lv": 14,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 53,
+    "mess_soldier_npc": 53,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      8,
+      10,
+      60
+    ],
+    "round": 9
+  },
+  {
+    "tid": 45,
+    "lv": 15,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 54,
+    "mess_soldier_npc": 54,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 9
+  },
+  {
+    "tid": 46,
+    "lv": 16,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 56,
+    "mess_soldier_npc": 56,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 9
+  },
+  {
+    "tid": 47,
+    "lv": 17,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 58,
+    "mess_soldier_npc": 58,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 9
+  },
+  {
+    "tid": 48,
+    "lv": 18,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 59,
+    "mess_soldier_npc": 59,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 9
+  },
+  {
+    "tid": 49,
+    "lv": 19,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 61,
+    "mess_soldier_npc": 61,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 9
+  },
+  {
+    "tid": 50,
+    "lv": 20,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 63,
+    "mess_soldier_npc": 63,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 9
+  },
+  {
+    "tid": 51,
+    "lv": 21,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 64,
+    "mess_soldier_npc": 64,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 9
+  },
+  {
+    "tid": 52,
+    "lv": 22,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 66,
+    "mess_soldier_npc": 66,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      11,
+      20,
+      80
+    ],
+    "round": 9
+  },
+  {
+    "tid": 53,
+    "lv": 23,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 68,
+    "mess_soldier_npc": 68,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 9
+  },
+  {
+    "tid": 54,
+    "lv": 24,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 69,
+    "mess_soldier_npc": 69,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 9
+  },
+  {
+    "tid": 55,
+    "lv": 25,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 71,
+    "mess_soldier_npc": 71,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 9
+  },
+  {
+    "tid": 56,
+    "lv": 26,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 73,
+    "mess_soldier_npc": 73,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 9
+  },
+  {
+    "tid": 57,
+    "lv": 27,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 74,
+    "mess_soldier_npc": 74,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 9
+  },
+  {
+    "tid": 58,
+    "lv": 28,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 76,
+    "mess_soldier_npc": 76,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 9
+  },
+  {
+    "tid": 59,
+    "lv": 29,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 78,
+    "mess_soldier_npc": 78,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 9
+  },
+  {
+    "tid": 60,
+    "lv": 30,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 79,
+    "mess_soldier_npc": 79,
+    "items": [
+      110133,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      5,
+      10,
+      14,
+      20,
+      100
+    ],
+    "round": 9
+  },
+  {
+    "tid": 61,
+    "lv": 1,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 31,
+    "mess_soldier_npc": 31,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      2,
+      4,
+      10,
+      20
+    ],
+    "round": 13
+  },
+  {
+    "tid": 62,
+    "lv": 2,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 33,
+    "mess_soldier_npc": 33,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 13
+  },
+  {
+    "tid": 63,
+    "lv": 3,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 34,
+    "mess_soldier_npc": 34,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 13
+  },
+  {
+    "tid": 64,
+    "lv": 4,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 36,
+    "mess_soldier_npc": 36,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 13
+  },
+  {
+    "tid": 65,
+    "lv": 5,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 38,
+    "mess_soldier_npc": 38,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 13
+  },
+  {
+    "tid": 66,
+    "lv": 6,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 39,
+    "mess_soldier_npc": 39,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      5,
+      10,
+      40
+    ],
+    "round": 13
+  },
+  {
+    "tid": 67,
+    "lv": 7,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 41,
+    "mess_soldier_npc": 41,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 13
+  },
+  {
+    "tid": 68,
+    "lv": 8,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 43,
+    "mess_soldier_npc": 43,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 13
+  },
+  {
+    "tid": 69,
+    "lv": 9,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 44,
+    "mess_soldier_npc": 44,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      7,
+      10,
+      40
+    ],
+    "round": 13
+  },
+  {
+    "tid": 70,
+    "lv": 10,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 46,
+    "mess_soldier_npc": 46,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 13
+  },
+  {
+    "tid": 71,
+    "lv": 11,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 48,
+    "mess_soldier_npc": 48,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 13
+  },
+  {
+    "tid": 72,
+    "lv": 12,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 49,
+    "mess_soldier_npc": 49,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 13
+  },
+  {
+    "tid": 73,
+    "lv": 13,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 51,
+    "mess_soldier_npc": 51,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 13
+  },
+  {
+    "tid": 74,
+    "lv": 14,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 53,
+    "mess_soldier_npc": 53,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      8,
+      10,
+      60
+    ],
+    "round": 13
+  },
+  {
+    "tid": 75,
+    "lv": 15,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 54,
+    "mess_soldier_npc": 54,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 13
+  },
+  {
+    "tid": 76,
+    "lv": 16,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 56,
+    "mess_soldier_npc": 56,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 13
+  },
+  {
+    "tid": 77,
+    "lv": 17,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 58,
+    "mess_soldier_npc": 58,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 13
+  },
+  {
+    "tid": 78,
+    "lv": 18,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 59,
+    "mess_soldier_npc": 59,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 13
+  },
+  {
+    "tid": 79,
+    "lv": 19,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 61,
+    "mess_soldier_npc": 61,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 13
+  },
+  {
+    "tid": 80,
+    "lv": 20,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 63,
+    "mess_soldier_npc": 63,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 13
+  },
+  {
+    "tid": 81,
+    "lv": 21,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 64,
+    "mess_soldier_npc": 64,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 13
+  },
+  {
+    "tid": 82,
+    "lv": 22,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 66,
+    "mess_soldier_npc": 66,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      11,
+      20,
+      80
+    ],
+    "round": 13
+  },
+  {
+    "tid": 83,
+    "lv": 23,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 68,
+    "mess_soldier_npc": 68,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 13
+  },
+  {
+    "tid": 84,
+    "lv": 24,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 69,
+    "mess_soldier_npc": 69,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 13
+  },
+  {
+    "tid": 85,
+    "lv": 25,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 71,
+    "mess_soldier_npc": 71,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 13
+  },
+  {
+    "tid": 86,
+    "lv": 26,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 73,
+    "mess_soldier_npc": 73,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 13
+  },
+  {
+    "tid": 87,
+    "lv": 27,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 74,
+    "mess_soldier_npc": 74,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 13
+  },
+  {
+    "tid": 88,
+    "lv": 28,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 76,
+    "mess_soldier_npc": 76,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 13
+  },
+  {
+    "tid": 89,
+    "lv": 29,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 78,
+    "mess_soldier_npc": 78,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 13
+  },
+  {
+    "tid": 90,
+    "lv": 30,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 79,
+    "mess_soldier_npc": 79,
+    "items": [
+      110221,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      5,
+      10,
+      14,
+      20,
+      100
+    ],
+    "round": 13
+  },
+  {
+    "tid": 91,
+    "lv": 1,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 31,
+    "mess_soldier_npc": 31,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      2,
+      4,
+      10,
+      20
+    ],
+    "round": 30
+  },
+  {
+    "tid": 92,
+    "lv": 2,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 33,
+    "mess_soldier_npc": 33,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 30
+  },
+  {
+    "tid": 93,
+    "lv": 3,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 34,
+    "mess_soldier_npc": 34,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      4,
+      10,
+      30
+    ],
+    "round": 30
+  },
+  {
+    "tid": 94,
+    "lv": 4,
+    "open_time": 0,
+    "quality": 2,
+    "npc": 0,
+    "soldier_npc": 36,
+    "mess_soldier_npc": 36,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 30
+  },
+  {
+    "tid": 95,
+    "lv": 5,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 38,
+    "mess_soldier_npc": 38,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      1,
+      3,
+      5,
+      10,
+      30
+    ],
+    "round": 30
+  },
+  {
+    "tid": 96,
+    "lv": 6,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 39,
+    "mess_soldier_npc": 39,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      5,
+      10,
+      40
+    ],
+    "round": 30
+  },
+  {
+    "tid": 97,
+    "lv": 7,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 41,
+    "mess_soldier_npc": 41,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 30
+  },
+  {
+    "tid": 98,
+    "lv": 8,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 43,
+    "mess_soldier_npc": 43,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      6,
+      10,
+      40
+    ],
+    "round": 30
+  },
+  {
+    "tid": 99,
+    "lv": 9,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 44,
+    "mess_soldier_npc": 44,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      4,
+      7,
+      10,
+      40
+    ],
+    "round": 30
+  },
+  {
+    "tid": 100,
+    "lv": 10,
+    "open_time": 0,
+    "quality": 3,
+    "npc": 0,
+    "soldier_npc": 46,
+    "mess_soldier_npc": 46,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 30
+  },
+  {
+    "tid": 101,
+    "lv": 11,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 48,
+    "mess_soldier_npc": 48,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      7,
+      10,
+      50
+    ],
+    "round": 30
+  },
+  {
+    "tid": 102,
+    "lv": 12,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 49,
+    "mess_soldier_npc": 49,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 30
+  },
+  {
+    "tid": 103,
+    "lv": 13,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 51,
+    "mess_soldier_npc": 51,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      2,
+      5,
+      8,
+      10,
+      50
+    ],
+    "round": 30
+  },
+  {
+    "tid": 104,
+    "lv": 14,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 53,
+    "mess_soldier_npc": 53,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      8,
+      10,
+      60
+    ],
+    "round": 30
+  },
+  {
+    "tid": 105,
+    "lv": 15,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 54,
+    "mess_soldier_npc": 54,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 30
+  },
+  {
+    "tid": 106,
+    "lv": 16,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 56,
+    "mess_soldier_npc": 56,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 30
+  },
+  {
+    "tid": 107,
+    "lv": 17,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 58,
+    "mess_soldier_npc": 58,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      6,
+      9,
+      20,
+      60
+    ],
+    "round": 30
+  },
+  {
+    "tid": 108,
+    "lv": 18,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 59,
+    "mess_soldier_npc": 59,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 30
+  },
+  {
+    "tid": 109,
+    "lv": 19,
+    "open_time": 0,
+    "quality": 4,
+    "npc": 0,
+    "soldier_npc": 61,
+    "mess_soldier_npc": 61,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      10,
+      20,
+      70
+    ],
+    "round": 30
+  },
+  {
+    "tid": 110,
+    "lv": 20,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 63,
+    "mess_soldier_npc": 63,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 30
+  },
+  {
+    "tid": 111,
+    "lv": 21,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 64,
+    "mess_soldier_npc": 64,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      3,
+      7,
+      11,
+      20,
+      70
+    ],
+    "round": 30
+  },
+  {
+    "tid": 112,
+    "lv": 22,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 66,
+    "mess_soldier_npc": 66,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      11,
+      20,
+      80
+    ],
+    "round": 30
+  },
+  {
+    "tid": 113,
+    "lv": 23,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 68,
+    "mess_soldier_npc": 68,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 30
+  },
+  {
+    "tid": 114,
+    "lv": 24,
+    "open_time": 0,
+    "quality": 5,
+    "npc": 0,
+    "soldier_npc": 69,
+    "mess_soldier_npc": 69,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 30
+  },
+  {
+    "tid": 115,
+    "lv": 25,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 71,
+    "mess_soldier_npc": 71,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      8,
+      12,
+      20,
+      80
+    ],
+    "round": 30
+  },
+  {
+    "tid": 116,
+    "lv": 26,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 73,
+    "mess_soldier_npc": 73,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 30
+  },
+  {
+    "tid": 117,
+    "lv": 27,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 74,
+    "mess_soldier_npc": 74,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      13,
+      20,
+      90
+    ],
+    "round": 30
+  },
+  {
+    "tid": 118,
+    "lv": 28,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 76,
+    "mess_soldier_npc": 76,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 30
+  },
+  {
+    "tid": 119,
+    "lv": 29,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 78,
+    "mess_soldier_npc": 78,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      4,
+      9,
+      14,
+      20,
+      90
+    ],
+    "round": 30
+  },
+  {
+    "tid": 120,
+    "lv": 30,
+    "open_time": 0,
+    "quality": 6,
+    "npc": 0,
+    "soldier_npc": 79,
+    "mess_soldier_npc": 79,
+    "items": [
+      122390,
+      122203,
+      110131,
+      110389,
+      110193
+    ],
+    "item_counts": [
+      5,
+      10,
+      14,
+      20,
+      100
+    ],
+    "round": 30
+  }
+]

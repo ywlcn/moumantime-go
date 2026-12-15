@@ -1,0 +1,48 @@
+[
+  {
+    "tid": 1,
+    "show_title": "6668",
+    "show_desc": "23590",
+    "show_desc1": "4964",
+    "fn": {
+      "$function": "LeaderNeed/row-0/fn"
+    },
+    "item": 0
+  },
+  {
+    "tid": 2,
+    "show_title": "23591",
+    "show_desc": "23592",
+    "show_desc1": "23593",
+    "fn": {
+      "$function": "LeaderNeed/row-1/fn"
+    },
+    "item": 0
+  },
+  {
+    "tid": 3,
+    "show_title": "23594",
+    "show_desc": "23595",
+    "show_desc1": "23596",
+    "fn": {
+      "$function": "LeaderNeed/row-2/fn"
+    },
+    "item": 0
+  },
+  {
+    "tid": 4,
+    "show_title": "4007",
+    "show_desc": "23597",
+    "show_desc1": "23598",
+    "fn": null,
+    "item": 100000
+  },
+  {
+    "tid": 5,
+    "show_title": "23599",
+    "show_desc": "23600",
+    "show_desc1": "23601",
+    "fn": null,
+    "item": 100021
+  }
+]

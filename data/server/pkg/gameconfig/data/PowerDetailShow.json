@@ -1,0 +1,49 @@
+[
+  {
+    "tid": 1,
+    "title": "5396",
+    "icon": "icons/other/build",
+    "link_prop": [
+      2113
+    ]
+  },
+  {
+    "tid": 2,
+    "title": "27215",
+    "icon": "icons/other/prod_icon",
+    "link_prop": [
+      2107,
+      2108,
+      2117
+    ]
+  },
+  {
+    "tid": 3,
+    "title": "27216",
+    "icon": "icons/other/giant_icon",
+    "link_prop": [
+      2119,
+      2129,
+      2116,
+      2115,
+      2121,
+      2118,
+      2120,
+      2127,
+      2126,
+      2122,
+      2131
+    ]
+  },
+  {
+    "tid": 4,
+    "title": "18012",
+    "icon": "icons/other/age_icon",
+    "link_prop": [
+      2356,
+      2450,
+      2307,
+      2643
+    ]
+  }
+]

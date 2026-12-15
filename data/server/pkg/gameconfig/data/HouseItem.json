@@ -1,0 +1,5822 @@
+[
+  {
+    "tid": 163100,
+    "piece": 164000,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 1,
+    "skill": [
+      270001
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      126,
+      1022
+    ],
+    "main_idx": 100,
+    "list_info": [
+      295,
+      305,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -17,
+      0,
+      252,
+      79
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      21,
+      37,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_1_1",
+    "ui_icon": "house/item/uiIcon/house_1_1_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163101,
+    "piece": 164001,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 2,
+    "skill": [
+      270000
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      215,
+      1355
+    ],
+    "main_idx": 100,
+    "list_info": [
+      329,
+      347,
+      300
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      0,
+      0,
+      239,
+      176
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      -7,
+      20,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_2_1",
+    "ui_icon": "house/item/uiIcon/house_1_2_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163102,
+    "piece": 164002,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 3,
+    "skill": [
+      270001
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      465,
+      1192
+    ],
+    "main_idx": 100,
+    "list_info": [
+      461,
+      314,
+      400
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -2,
+      4,
+      216,
+      70
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      8,
+      17,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_3_1",
+    "ui_icon": "house/item/uiIcon/house_1_3_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163103,
+    "piece": 164003,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 4,
+    "skill": [
+      270002
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      240,
+      888
+    ],
+    "main_idx": 99,
+    "list_info": [
+      237,
+      295,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -3,
+      34,
+      245,
+      106
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_1_1",
+    "ui_icon": "house/item/uiIcon/house_2_1_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163104,
+    "piece": 164004,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 5,
+    "skill": [
+      270003
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      212,
+      1231
+    ],
+    "main_idx": 100,
+    "list_info": [
+      203,
+      350,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      5,
+      8,
+      244,
+      123
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_2_1",
+    "ui_icon": "house/item/uiIcon/house_2_2_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163105,
+    "piece": 164005,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 6,
+    "skill": [
+      270002
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      491,
+      1022
+    ],
+    "main_idx": 100,
+    "list_info": [
+      427,
+      318,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      4,
+      16,
+      211,
+      126
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_3_1",
+    "ui_icon": "house/item/uiIcon/house_2_3_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163106,
+    "piece": 164006,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 7,
+    "skill": [
+      270003
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      766,
+      753
+    ],
+    "main_idx": 100,
+    "list_info": [
+      577,
+      240,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      8,
+      38,
+      166,
+      232
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      -20,
+      -121,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_4_1",
+    "ui_icon": "house/item/uiIcon/house_2_4_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163107,
+    "piece": 164007,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 8,
+    "skill": [
+      270004
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      335,
+      1214
+    ],
+    "main_idx": 100,
+    "list_info": [
+      257,
+      362,
+      400
+    ],
+    "list_idx": 106,
+    "touchArea": [
+      3,
+      -1,
+      343,
+      115
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_1_1",
+    "ui_icon": "house/item/uiIcon/house_3_1_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163108,
+    "piece": 164008,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 9,
+    "skill": [
+      270005
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      884,
+      1082
+    ],
+    "main_idx": 100,
+    "list_info": [
+      451,
+      351,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      1,
+      19,
+      339,
+      95
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      1,
+      29,
+      500
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_2_1",
+    "ui_icon": "house/item/uiIcon/house_3_2_1",
+    "extra_icon": "house/item/extraIcon/house_3_2_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163109,
+    "piece": 164009,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 10,
+    "skill": [
+      270004
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      100,
+      922
+    ],
+    "main_idx": 100,
+    "list_info": [
+      145,
+      312,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -6,
+      -10,
+      152,
+      222
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_3_1",
+    "ui_icon": "house/item/uiIcon/house_3_3_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163110,
+    "piece": 164010,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 11,
+    "skill": [
+      270005
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      334,
+      851
+    ],
+    "main_idx": 100,
+    "list_info": [
+      243,
+      281,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -2,
+      4,
+      144,
+      205
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_4_1",
+    "ui_icon": "house/item/uiIcon/house_3_4_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163111,
+    "piece": 164011,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 12,
+    "skill": [
+      270004
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1000,
+      927
+    ],
+    "main_idx": 100,
+    "list_info": [
+      539,
+      317,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      5,
+      -6,
+      359,
+      135
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_5_1",
+    "ui_icon": "house/item/uiIcon/house_3_5_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163112,
+    "piece": 164012,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 13,
+    "skill": [
+      270006
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      668,
+      977
+    ],
+    "main_idx": 90,
+    "list_info": [
+      379,
+      201,
+      500
+    ],
+    "list_idx": 97,
+    "touchArea": [
+      297,
+      -513,
+      756,
+      191
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      15,
+      -40,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_1_1",
+    "ui_icon": "house/item/uiIcon/house_4_1_1",
+    "extra_icon": "house/item/extraIcon/house_4_1_1",
+    "list_icon": "house/item/listIcon/house_4_1_1",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163113,
+    "piece": 164013,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 14,
+    "skill": [
+      270007
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      112,
+      984
+    ],
+    "main_idx": 101,
+    "list_info": [
+      111,
+      277,
+      320
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      21,
+      29,
+      178,
+      335
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      0,
+      0,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_2_1",
+    "ui_icon": "house/item/uiIcon/house_4_2_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163114,
+    "piece": 164014,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 15,
+    "skill": [
+      270006
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      307,
+      1133
+    ],
+    "main_idx": 102,
+    "list_info": [
+      163,
+      326,
+      260
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      10,
+      51,
+      303,
+      175
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      1,
+      11,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_3_1",
+    "ui_icon": "house/item/uiIcon/house_4_3_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163115,
+    "piece": 164015,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 16,
+    "skill": [
+      270007
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1043,
+      1188
+    ],
+    "main_idx": 101,
+    "list_info": [
+      484,
+      337,
+      200
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      11,
+      18,
+      265,
+      219
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -3,
+      40,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_4_1",
+    "ui_icon": "house/item/uiIcon/house_4_4_1",
+    "extra_icon": "house/item/extraIcon/house_4_4_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163116,
+    "piece": 164016,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 17,
+    "skill": [
+      270006
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      448,
+      919
+    ],
+    "main_idx": 100,
+    "list_info": [
+      209,
+      277,
+      400
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      0,
+      8,
+      216,
+      120
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_5_1",
+    "ui_icon": "house/item/uiIcon/house_4_5_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163117,
+    "piece": 164017,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 18,
+    "skill": [
+      270007
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1003,
+      673
+    ],
+    "main_idx": 80,
+    "list_info": [
+      379,
+      207,
+      310
+    ],
+    "list_idx": 80,
+    "touchArea": [
+      -6,
+      -35,
+      326,
+      349
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -11,
+      -44,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_6_1",
+    "ui_icon": "house/item/uiIcon/house_4_6_1",
+    "extra_icon": "house/item/extraIcon/house_4_6_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163118,
+    "piece": 164018,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 19,
+    "skill": [
+      270008
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1239,
+      974
+    ],
+    "main_idx": 100,
+    "list_info": [
+      391,
+      299,
+      250
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -316,
+      -144,
+      116,
+      310
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      8,
+      -10,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_1_1",
+    "ui_icon": "house/item/uiIcon/house_5_1_1",
+    "extra_icon": "house/item/extraIcon/house_5_1_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163119,
+    "piece": 164019,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 20,
+    "skill": [
+      270009
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1931,
+      947
+    ],
+    "main_idx": 99,
+    "list_info": [
+      576,
+      299,
+      300
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -30,
+      -77,
+      393,
+      203
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      32,
+      57,
+      900
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_2_1",
+    "ui_icon": "house/item/uiIcon/house_5_2_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163120,
+    "piece": 164020,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 21,
+    "skill": [
+      270008
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      626,
+      865
+    ],
+    "main_idx": 98,
+    "list_info": [
+      230,
+      274,
+      300
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -10,
+      15,
+      345,
+      166
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      0,
+      0,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_3_1",
+    "ui_icon": "house/item/uiIcon/house_5_3_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163121,
+    "piece": 164021,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 22,
+    "skill": [
+      270009
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      871,
+      1339
+    ],
+    "main_idx": 100,
+    "list_info": [
+      338,
+      344,
+      200
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -9,
+      -9,
+      247,
+      184
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -9,
+      3,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_4_1",
+    "ui_icon": "house/item/uiIcon/house_5_4_1",
+    "extra_icon": "house/item/extraIcon/house_5_4_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163122,
+    "piece": 164022,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 23,
+    "skill": [
+      270008
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      702,
+      1474
+    ],
+    "main_idx": 110,
+    "list_info": [
+      304,
+      379,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      3,
+      -57,
+      136,
+      135
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      7,
+      68,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_5_1",
+    "ui_icon": "house/item/uiIcon/house_5_5_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163123,
+    "piece": 164023,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 24,
+    "skill": [
+      270009
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      156,
+      1265
+    ],
+    "main_idx": 109,
+    "list_info": [
+      129,
+      349,
+      190
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      13,
+      -31,
+      219,
+      349
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      -44,
+      45,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_6_1",
+    "ui_icon": "house/item/uiIcon/house_5_6_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163124,
+    "piece": 164024,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 25,
+    "skill": [
+      270008
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1776,
+      1369
+    ],
+    "main_idx": 101,
+    "list_info": [
+      499,
+      334,
+      190
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      48,
+      -13,
+      329,
+      323
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      3,
+      60,
+      1100
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_7_1",
+    "ui_icon": "house/item/uiIcon/house_5_7_1",
+    "extra_icon": "house/item/extraIcon/house_5_7_1",
+    "list_icon": "house/item/listIcon/house_5_7_1",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163125,
+    "piece": 164025,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 26,
+    "skill": [
+      270010
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1928,
+      690
+    ],
+    "main_idx": 97,
+    "list_info": [
+      471,
+      196,
+      230
+    ],
+    "list_idx": 94,
+    "touchArea": [
+      60,
+      -55,
+      375,
+      518
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      13,
+      -29,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_1_1",
+    "ui_icon": "house/item/uiIcon/house_6_1_1",
+    "extra_icon": "house/item/extraIcon/house_6_1_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163126,
+    "piece": 164026,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 27,
+    "skill": [
+      270011
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      2293,
+      1088
+    ],
+    "main_idx": 104,
+    "list_info": [
+      508,
+      257,
+      200
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -45,
+      222,
+      515,
+      249
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      9,
+      -63,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_2_1",
+    "ui_icon": "house/item/uiIcon/house_6_2_1",
+    "extra_icon": "house/item/extraIcon/house_6_2_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163127,
+    "piece": 164027,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 28,
+    "skill": [
+      270010
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1175,
+      1235
+    ],
+    "main_idx": 100,
+    "list_info": [
+      233,
+      328,
+      250
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -159,
+      32,
+      351,
+      188
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      7,
+      64,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_3_1",
+    "ui_icon": "house/item/uiIcon/house_6_3_1",
+    "extra_icon": "house/item/extraIcon/house_6_3_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163128,
+    "piece": 164028,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 29,
+    "skill": [
+      270011
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1993,
+      874
+    ],
+    "main_idx": 99,
+    "list_info": [
+      479,
+      236,
+      220
+    ],
+    "list_idx": 93,
+    "touchArea": [
+      -433,
+      -10,
+      140,
+      262
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      -1,
+      -9,
+      500
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_4_1",
+    "ui_icon": "house/item/uiIcon/house_6_4_1",
+    "extra_icon": "house/item/extraIcon/house_6_4_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163129,
+    "piece": 164029,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 30,
+    "skill": [
+      270010
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      772,
+      886
+    ],
+    "main_idx": 97,
+    "list_info": [
+      208,
+      227,
+      260
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -11,
+      -28,
+      219,
+      358
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      0,
+      0,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_5_1",
+    "ui_icon": "house/item/uiIcon/house_6_5_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163130,
+    "piece": 164030,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 31,
+    "skill": [
+      270011
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1290,
+      843
+    ],
+    "main_idx": 98,
+    "list_info": [
+      321,
+      227,
+      230
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -83,
+      17,
+      314,
+      286
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      85,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_6_1",
+    "ui_icon": "house/item/uiIcon/house_6_6_1",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163131,
+    "piece": 164031,
+    "replace_count": 1,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 32,
+    "skill": [
+      270010
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      292,
+      949
+    ],
+    "main_idx": 99,
+    "list_info": [
+      1350,
+      -52,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -1,
+      -8,
+      900
+    ],
+    "layer": 1,
+    "icon": "house/item/sceneIcon/house_6_7_1",
+    "ui_icon": "house/item/uiIcon/house_6_7_1",
+    "extra_icon": "house/item/extraIcon/house_6_7_1",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163132,
+    "piece": 164032,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 1,
+    "skill": [
+      270050,
+      270012
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      131,
+      989
+    ],
+    "main_idx": 100,
+    "list_info": [
+      284,
+      292,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -7,
+      10,
+      331,
+      136
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      20,
+      18,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_1_2",
+    "ui_icon": "house/item/uiIcon/house_1_1_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163133,
+    "piece": 164033,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 2,
+    "skill": [
+      270051,
+      270013
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      212,
+      1342
+    ],
+    "main_idx": 100,
+    "list_info": [
+      326,
+      344,
+      300
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_2_2",
+    "ui_icon": "house/item/uiIcon/house_1_2_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163134,
+    "piece": 164034,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 3,
+    "skill": [
+      270052,
+      270012
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      463,
+      1116
+    ],
+    "main_idx": 100,
+    "list_info": [
+      456,
+      305,
+      380
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      3,
+      62,
+      251,
+      159
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      -3,
+      -27,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_3_2",
+    "ui_icon": "house/item/uiIcon/house_1_3_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163135,
+    "piece": 164035,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 4,
+    "skill": [
+      270053,
+      270014
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      240,
+      882
+    ],
+    "main_idx": 99,
+    "list_info": [
+      235,
+      292,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -8,
+      28,
+      265,
+      129
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_1_2",
+    "ui_icon": "house/item/uiIcon/house_2_1_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163136,
+    "piece": 164036,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 5,
+    "skill": [
+      270054,
+      270015
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      214,
+      1238
+    ],
+    "main_idx": 100,
+    "list_info": [
+      221,
+      343,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_2_2",
+    "ui_icon": "house/item/uiIcon/house_2_2_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163137,
+    "piece": 164037,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 6,
+    "skill": [
+      270055,
+      270014
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      489,
+      1025
+    ],
+    "main_idx": 100,
+    "list_info": [
+      411,
+      158,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -3,
+      -26,
+      186,
+      206
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      3,
+      25,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_3_2",
+    "ui_icon": "house/item/uiIcon/house_2_3_2",
+    "extra_icon": "",
+    "list_icon": "house/item/listIcon/house_2_3_2",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163138,
+    "piece": 164038,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 7,
+    "skill": [
+      270056,
+      270015
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      765,
+      751
+    ],
+    "main_idx": 100,
+    "list_info": [
+      577,
+      236,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      10,
+      38,
+      197,
+      258
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      -1,
+      -61,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_4_2",
+    "ui_icon": "house/item/uiIcon/house_2_4_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163139,
+    "piece": 164039,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 8,
+    "skill": [
+      270057,
+      270016
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      335,
+      1224
+    ],
+    "main_idx": 100,
+    "list_info": [
+      253,
+      372,
+      400
+    ],
+    "list_idx": 106,
+    "touchArea": [
+      -16,
+      -2,
+      338,
+      112
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      1,
+      31,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_1_2",
+    "ui_icon": "house/item/uiIcon/house_3_1_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163140,
+    "piece": 164040,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 9,
+    "skill": [
+      270058,
+      270017
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      889,
+      1091
+    ],
+    "main_idx": 100,
+    "list_info": [
+      469,
+      354,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      -8,
+      18,
+      327,
+      98
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      2,
+      32,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_2_2",
+    "ui_icon": "house/item/uiIcon/house_3_2_2",
+    "extra_icon": "house/item/extraIcon/house_3_2_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163141,
+    "piece": 164041,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 10,
+    "skill": [
+      270059,
+      270016
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      121,
+      911
+    ],
+    "main_idx": 100,
+    "list_info": [
+      144,
+      317,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -22,
+      -8,
+      141,
+      256
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      23,
+      -13,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_3_2",
+    "ui_icon": "house/item/uiIcon/house_3_3_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163142,
+    "piece": 164042,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 11,
+    "skill": [
+      270060,
+      270017
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      336,
+      838
+    ],
+    "main_idx": 100,
+    "list_info": [
+      238,
+      282,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      1,
+      2,
+      148,
+      227
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_4_2",
+    "ui_icon": "house/item/uiIcon/house_3_4_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163143,
+    "piece": 164043,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 12,
+    "skill": [
+      270061,
+      270016
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      977,
+      922
+    ],
+    "main_idx": 100,
+    "list_info": [
+      536,
+      321,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      12,
+      -8,
+      354,
+      139
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_5_2",
+    "ui_icon": "house/item/uiIcon/house_3_5_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163144,
+    "piece": 164044,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 13,
+    "skill": [
+      270050,
+      270018
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      667,
+      905
+    ],
+    "main_idx": 90,
+    "list_info": [
+      380,
+      206,
+      500
+    ],
+    "list_idx": 95,
+    "touchArea": [
+      301,
+      -416,
+      732,
+      216
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -6,
+      -51,
+      1200
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_1_2",
+    "ui_icon": "house/item/uiIcon/house_4_1_2",
+    "extra_icon": "house/item/extraIcon/house_4_1_2",
+    "list_icon": "house/item/listIcon/house_4_1_2",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163145,
+    "piece": 164045,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 14,
+    "skill": [
+      270051,
+      270019
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      141,
+      1012
+    ],
+    "main_idx": 101,
+    "list_info": [
+      113,
+      279,
+      340
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      8,
+      -21,
+      262,
+      291
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      0,
+      0,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_2_2",
+    "ui_icon": "house/item/uiIcon/house_4_2_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163146,
+    "piece": 164046,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 15,
+    "skill": [
+      270052,
+      270018
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      347,
+      1150
+    ],
+    "main_idx": 102,
+    "list_info": [
+      165,
+      329,
+      260
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -28,
+      46,
+      191,
+      278
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      5,
+      25,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_3_2",
+    "ui_icon": "house/item/uiIcon/house_4_3_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163147,
+    "piece": 164047,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 16,
+    "skill": [
+      270053,
+      270019
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1073,
+      1181
+    ],
+    "main_idx": 101,
+    "list_info": [
+      494,
+      335,
+      240
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      36,
+      -7,
+      319,
+      276
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      14,
+      33,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_4_2",
+    "ui_icon": "house/item/uiIcon/house_4_4_2",
+    "extra_icon": "house/item/extraIcon/house_4_4_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163148,
+    "piece": 164048,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 17,
+    "skill": [
+      270054,
+      270018
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      468,
+      857
+    ],
+    "main_idx": 100,
+    "list_info": [
+      210,
+      260,
+      310
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -2,
+      -3,
+      196,
+      260
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      -7,
+      15,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_5_2",
+    "ui_icon": "house/item/uiIcon/house_4_5_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163149,
+    "piece": 164049,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 18,
+    "skill": [
+      270055,
+      270019
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1003,
+      673
+    ],
+    "main_idx": 80,
+    "list_info": [
+      378,
+      207,
+      310
+    ],
+    "list_idx": 80,
+    "touchArea": [
+      0,
+      -25,
+      275,
+      250
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      16,
+      -49,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_6_2",
+    "ui_icon": "house/item/uiIcon/house_4_6_2",
+    "extra_icon": "house/item/extraIcon/house_4_6_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163150,
+    "piece": 164050,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 19,
+    "skill": [
+      270056,
+      270020
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1238,
+      981
+    ],
+    "main_idx": 100,
+    "list_info": [
+      392,
+      299,
+      240
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -314,
+      -127,
+      206,
+      299
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      -6,
+      -22,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_1_2",
+    "ui_icon": "house/item/uiIcon/house_5_1_2",
+    "extra_icon": "house/item/extraIcon/house_5_1_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163151,
+    "piece": 164051,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 20,
+    "skill": [
+      270057,
+      270021
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1912,
+      935
+    ],
+    "main_idx": 99,
+    "list_info": [
+      556,
+      285,
+      350
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -6,
+      -20,
+      470,
+      139
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      0,
+      49,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_2_2",
+    "ui_icon": "house/item/uiIcon/house_5_2_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163152,
+    "piece": 164052,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 21,
+    "skill": [
+      270058,
+      270020
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      622,
+      825
+    ],
+    "main_idx": 98,
+    "list_info": [
+      243,
+      258,
+      290
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -15,
+      13,
+      389,
+      256
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      -10,
+      16,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_3_2",
+    "ui_icon": "house/item/uiIcon/house_5_3_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163153,
+    "piece": 164053,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 22,
+    "skill": [
+      270059,
+      270021
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      878,
+      1325
+    ],
+    "main_idx": 100,
+    "list_info": [
+      342,
+      343,
+      210
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      0,
+      0,
+      247,
+      184
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      7,
+      32,
+      1100
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_4_2",
+    "ui_icon": "house/item/uiIcon/house_5_4_2",
+    "extra_icon": "house/item/extraIcon/house_5_4_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163154,
+    "piece": 164054,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 23,
+    "skill": [
+      270060,
+      270020
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      708,
+      1462
+    ],
+    "main_idx": 110,
+    "list_info": [
+      316,
+      369,
+      320
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      0,
+      -56,
+      248,
+      185
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      -7,
+      49,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_5_2",
+    "ui_icon": "house/item/uiIcon/house_5_5_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163155,
+    "piece": 164055,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 24,
+    "skill": [
+      270061,
+      270021
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      187,
+      1235
+    ],
+    "main_idx": 109,
+    "list_info": [
+      143,
+      341,
+      210
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -26,
+      -10,
+      197,
+      406
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      -9,
+      27,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_6_2",
+    "ui_icon": "house/item/uiIcon/house_5_6_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163156,
+    "piece": 164056,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 25,
+    "skill": [
+      270050,
+      270020
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1798,
+      1262
+    ],
+    "main_idx": 101,
+    "list_info": [
+      508,
+      330,
+      160
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      21,
+      5,
+      416,
+      309
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      -1,
+      30,
+      900
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_7_2",
+    "ui_icon": "house/item/uiIcon/house_5_7_2",
+    "extra_icon": "house/item/extraIcon/house_5_7_2",
+    "list_icon": "house/item/listIcon/house_5_7_2",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163157,
+    "piece": 164057,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 26,
+    "skill": [
+      270051,
+      270022
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1936,
+      708
+    ],
+    "main_idx": 97,
+    "list_info": [
+      471,
+      200,
+      230
+    ],
+    "list_idx": 90,
+    "touchArea": [
+      48,
+      -40,
+      377,
+      449
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      1,
+      -35,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_1_2",
+    "ui_icon": "house/item/uiIcon/house_6_1_2",
+    "extra_icon": "house/item/extraIcon/house_6_1_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163158,
+    "piece": 164058,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 27,
+    "skill": [
+      270052,
+      270023
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      2321,
+      1029
+    ],
+    "main_idx": 104,
+    "list_info": [
+      505,
+      253,
+      190
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -37,
+      248,
+      643,
+      385
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      14,
+      -47,
+      900
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_2_2",
+    "ui_icon": "house/item/uiIcon/house_6_2_2",
+    "extra_icon": "house/item/extraIcon/house_6_2_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163159,
+    "piece": 164059,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 28,
+    "skill": [
+      270053,
+      270022
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1170,
+      1268
+    ],
+    "main_idx": 100,
+    "list_info": [
+      240,
+      342,
+      230
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -87,
+      13,
+      387,
+      225
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -13,
+      59,
+      1200
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_3_2",
+    "ui_icon": "house/item/uiIcon/house_6_3_2",
+    "extra_icon": "house/item/extraIcon/house_6_3_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163160,
+    "piece": 164060,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 29,
+    "skill": [
+      270054,
+      270023
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      2006,
+      829
+    ],
+    "main_idx": 99,
+    "list_info": [
+      483,
+      223,
+      230
+    ],
+    "list_idx": 96,
+    "touchArea": [
+      -427,
+      -21,
+      226,
+      363
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      5,
+      -25,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_4_2",
+    "ui_icon": "house/item/uiIcon/house_6_4_2",
+    "extra_icon": "house/item/extraIcon/house_6_4_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163161,
+    "piece": 164061,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 30,
+    "skill": [
+      270055,
+      270022
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      785,
+      869
+    ],
+    "main_idx": 97,
+    "list_info": [
+      214,
+      225,
+      250
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -56,
+      -51,
+      202,
+      548
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      23,
+      -11,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_5_2",
+    "ui_icon": "house/item/uiIcon/house_6_5_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163162,
+    "piece": 164062,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 31,
+    "skill": [
+      270056,
+      270023
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1300,
+      824
+    ],
+    "main_idx": 98,
+    "list_info": [
+      321,
+      228,
+      220
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -95,
+      -2,
+      398,
+      323
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      68,
+      -6,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_6_2",
+    "ui_icon": "house/item/uiIcon/house_6_6_2",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163163,
+    "piece": 164063,
+    "replace_count": 2,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 32,
+    "skill": [
+      270057,
+      270022
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      309,
+      970
+    ],
+    "main_idx": 99,
+    "list_info": [
+      1334,
+      12,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -14,
+      -18,
+      1050
+    ],
+    "layer": 1,
+    "icon": "house/item/sceneIcon/house_6_7_2",
+    "ui_icon": "house/item/uiIcon/house_6_7_2",
+    "extra_icon": "house/item/extraIcon/house_6_7_2",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163164,
+    "piece": 164064,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 1,
+    "skill": [
+      270070,
+      270024,
+      270025
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      132,
+      1016
+    ],
+    "main_idx": 100,
+    "list_info": [
+      289,
+      302,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -11,
+      -11,
+      314,
+      141
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_1_3",
+    "ui_icon": "house/item/uiIcon/house_1_1_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163165,
+    "piece": 164065,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 2,
+    "skill": [
+      270071,
+      270026,
+      270027
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      224,
+      1332
+    ],
+    "main_idx": 100,
+    "list_info": [
+      330,
+      341,
+      260
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1600,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_2_3",
+    "ui_icon": "house/item/uiIcon/house_1_2_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163166,
+    "piece": 164066,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 1,
+    "slot": 3,
+    "skill": [
+      270072,
+      270024,
+      270025
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      473,
+      1158
+    ],
+    "main_idx": 100,
+    "list_info": [
+      461,
+      300,
+      340
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_1_3_3",
+    "ui_icon": "house/item/uiIcon/house_1_3_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163167,
+    "piece": 164067,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 4,
+    "skill": [
+      270073,
+      270028,
+      270029
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      240,
+      875
+    ],
+    "main_idx": 99,
+    "list_info": [
+      235,
+      288,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      0,
+      0,
+      247,
+      184
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_1_3",
+    "ui_icon": "house/item/uiIcon/house_2_1_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163168,
+    "piece": 164068,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 5,
+    "skill": [
+      270062,
+      270030,
+      270031
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      234,
+      1243
+    ],
+    "main_idx": 100,
+    "list_info": [
+      228,
+      346,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      0,
+      0,
+      247,
+      184
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_2_3",
+    "ui_icon": "house/item/uiIcon/house_2_2_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163169,
+    "piece": 164069,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 6,
+    "skill": [
+      270063,
+      270028,
+      270029
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      491,
+      1029
+    ],
+    "main_idx": 100,
+    "list_info": [
+      423,
+      166,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -28,
+      -19,
+      317,
+      212
+    ],
+    "enlargeScale": 1600,
+    "uiInfo": [
+      17,
+      38,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_3_3",
+    "ui_icon": "house/item/uiIcon/house_2_3_3",
+    "extra_icon": "",
+    "list_icon": "house/item/listIcon/house_2_3_3",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163170,
+    "piece": 164070,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 2,
+    "slot": 7,
+    "skill": [
+      270064,
+      270030,
+      270031
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      764,
+      759
+    ],
+    "main_idx": 100,
+    "list_info": [
+      560,
+      242,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      5,
+      36,
+      255,
+      256
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_2_4_3",
+    "ui_icon": "house/item/uiIcon/house_2_4_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163171,
+    "piece": 164071,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 8,
+    "skill": [
+      270065,
+      270032,
+      270033
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      352,
+      1173
+    ],
+    "main_idx": 100,
+    "list_info": [
+      259,
+      354,
+      400
+    ],
+    "list_idx": 106,
+    "touchArea": [
+      -17,
+      28,
+      431,
+      150
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_1_3",
+    "ui_icon": "house/item/uiIcon/house_3_1_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163172,
+    "piece": 164072,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 9,
+    "skill": [
+      270066,
+      270034,
+      270035
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      906,
+      1076
+    ],
+    "main_idx": 100,
+    "list_info": [
+      475,
+      353,
+      400
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      -27,
+      4,
+      406,
+      98
+    ],
+    "enlargeScale": 1450,
+    "uiInfo": [
+      23,
+      41,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_2_3",
+    "ui_icon": "house/item/uiIcon/house_3_2_3",
+    "extra_icon": "house/item/extraIcon/house_3_2_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163173,
+    "piece": 164073,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 10,
+    "skill": [
+      270067,
+      270032,
+      270033
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      105,
+      801
+    ],
+    "main_idx": 100,
+    "list_info": [
+      130,
+      281,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -31,
+      -18,
+      136,
+      251
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      16,
+      -65,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_3_3",
+    "ui_icon": "house/item/uiIcon/house_3_3_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163174,
+    "piece": 164074,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 11,
+    "skill": [
+      270068,
+      270034,
+      270035
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      360,
+      786
+    ],
+    "main_idx": 100,
+    "list_info": [
+      252,
+      264,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -21,
+      43,
+      166,
+      257
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      17,
+      -81,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_4_3",
+    "ui_icon": "house/item/uiIcon/house_3_4_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163175,
+    "piece": 164075,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 12,
+    "skill": [
+      270069,
+      270032,
+      270033
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      986,
+      907
+    ],
+    "main_idx": 100,
+    "list_info": [
+      531,
+      311,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      0,
+      0,
+      245,
+      182
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_5_3",
+    "ui_icon": "house/item/uiIcon/house_3_5_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163176,
+    "piece": 164076,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 13,
+    "skill": [
+      270070,
+      270036,
+      270037
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      847,
+      895
+    ],
+    "main_idx": 90,
+    "list_info": [
+      379,
+      205,
+      510
+    ],
+    "list_idx": 95,
+    "touchArea": [
+      146,
+      -448,
+      801,
+      165
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      7,
+      -62,
+      1100
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_1_3",
+    "ui_icon": "house/item/uiIcon/house_4_1_3",
+    "extra_icon": "house/item/extraIcon/house_4_1_3",
+    "list_icon": "house/item/listIcon/house_4_1_3",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163177,
+    "piece": 164077,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 14,
+    "skill": [
+      270071,
+      270038,
+      270039
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      145,
+      1035
+    ],
+    "main_idx": 101,
+    "list_info": [
+      110,
+      288,
+      370
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      4,
+      -25,
+      198,
+      327
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      0,
+      0,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_2_3",
+    "ui_icon": "house/item/uiIcon/house_4_2_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163178,
+    "piece": 164078,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 15,
+    "skill": [
+      270072,
+      270036,
+      270037
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      337,
+      1138
+    ],
+    "main_idx": 102,
+    "list_info": [
+      178,
+      326,
+      270
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -20,
+      43,
+      204,
+      269
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      4,
+      2,
+      900
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_3_3",
+    "ui_icon": "house/item/uiIcon/house_4_3_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163179,
+    "piece": 164079,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 16,
+    "skill": [
+      270073,
+      270038,
+      270039
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1078,
+      1198
+    ],
+    "main_idx": 101,
+    "list_info": [
+      501,
+      333,
+      230
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -17,
+      -18,
+      391,
+      372
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -4,
+      28,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_4_3",
+    "ui_icon": "house/item/uiIcon/house_4_4_3",
+    "extra_icon": "house/item/extraIcon/house_4_4_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163180,
+    "piece": 164080,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 17,
+    "skill": [
+      270062,
+      270036,
+      270037
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      441,
+      876
+    ],
+    "main_idx": 100,
+    "list_info": [
+      207,
+      269,
+      310
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      0,
+      0,
+      247,
+      184
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      0,
+      -2,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_5_3",
+    "ui_icon": "house/item/uiIcon/house_4_5_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163181,
+    "piece": 164081,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 18,
+    "skill": [
+      270063,
+      270038,
+      270039
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      939,
+      560
+    ],
+    "main_idx": 80,
+    "list_info": [
+      359,
+      173,
+      310
+    ],
+    "list_idx": 80,
+    "touchArea": [
+      61,
+      78,
+      302,
+      289
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      7,
+      -46,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_6_3",
+    "ui_icon": "house/item/uiIcon/house_4_6_3",
+    "extra_icon": "house/item/extraIcon/house_4_6_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163182,
+    "piece": 164082,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 19,
+    "skill": [
+      270064,
+      270040,
+      270041
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1224,
+      983
+    ],
+    "main_idx": 100,
+    "list_info": [
+      392,
+      296,
+      220
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -303,
+      -165,
+      183,
+      374
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      31,
+      -24,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_1_3",
+    "ui_icon": "house/item/uiIcon/house_5_1_3",
+    "extra_icon": "house/item/extraIcon/house_5_1_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163183,
+    "piece": 164083,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 20,
+    "skill": [
+      270065,
+      270042,
+      270043
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1913,
+      800
+    ],
+    "main_idx": 99,
+    "list_info": [
+      566,
+      262,
+      300
+    ],
+    "list_idx": 97,
+    "touchArea": [
+      -19,
+      -23,
+      510,
+      308
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      0,
+      0,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_2_3",
+    "ui_icon": "house/item/uiIcon/house_5_2_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163184,
+    "piece": 164084,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 21,
+    "skill": [
+      270066,
+      270040,
+      270041
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      626,
+      867
+    ],
+    "main_idx": 98,
+    "list_info": [
+      242,
+      270,
+      270
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -20,
+      -37,
+      469,
+      282
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -1,
+      37,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_3_3",
+    "ui_icon": "house/item/uiIcon/house_5_3_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163185,
+    "piece": 164085,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 22,
+    "skill": [
+      270067,
+      270042,
+      270043
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      914,
+      1292
+    ],
+    "main_idx": 100,
+    "list_info": [
+      343,
+      344,
+      200
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      0,
+      0,
+      248,
+      185
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -4,
+      57,
+      1100
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_4_3",
+    "ui_icon": "house/item/uiIcon/house_5_4_3",
+    "extra_icon": "house/item/extraIcon/house_5_4_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163186,
+    "piece": 164086,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 23,
+    "skill": [
+      270068,
+      270040,
+      270041
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      707,
+      1298
+    ],
+    "main_idx": 110,
+    "list_info": [
+      302,
+      324,
+      300
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      -2,
+      7,
+      63,
+      370
+    ],
+    "enlargeScale": 1500,
+    "uiInfo": [
+      -7,
+      -22,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_5_3",
+    "ui_icon": "house/item/uiIcon/house_5_5_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163187,
+    "piece": 164087,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 24,
+    "skill": [
+      270069,
+      270042,
+      270043
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      149,
+      1084
+    ],
+    "main_idx": 109,
+    "list_info": [
+      129,
+      307,
+      210
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      86,
+      -72,
+      353,
+      483
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      4,
+      -4,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_6_3",
+    "ui_icon": "house/item/uiIcon/house_5_6_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163188,
+    "piece": 164088,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 25,
+    "skill": [
+      270070,
+      270040,
+      270041
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1793,
+      1283
+    ],
+    "main_idx": 101,
+    "list_info": [
+      485,
+      346,
+      330
+    ],
+    "list_idx": 102,
+    "touchArea": [
+      19,
+      40,
+      334,
+      415
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      3,
+      41,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_7_3",
+    "ui_icon": "house/item/uiIcon/house_5_7_3",
+    "extra_icon": "house/item/extraIcon/house_5_7_3",
+    "list_icon": "house/item/listIcon/house_5_7_3",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163189,
+    "piece": 164089,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 26,
+    "skill": [
+      270071,
+      270044,
+      270045
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1914,
+      726
+    ],
+    "main_idx": 97,
+    "list_info": [
+      465,
+      201,
+      230
+    ],
+    "list_idx": 90,
+    "touchArea": [
+      60,
+      -29,
+      406,
+      327
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      -15,
+      -17,
+      1100
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_1_3",
+    "ui_icon": "house/item/uiIcon/house_6_1_3",
+    "extra_icon": "house/item/extraIcon/house_6_1_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163190,
+    "piece": 164090,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 27,
+    "skill": [
+      270072,
+      270046,
+      270047
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      2417,
+      982
+    ],
+    "main_idx": 104,
+    "list_info": [
+      505,
+      263,
+      490
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -56,
+      315,
+      717,
+      372
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      -5,
+      -97,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_2_3",
+    "ui_icon": "house/item/uiIcon/house_6_2_3",
+    "extra_icon": "house/item/extraIcon/house_6_2_3",
+    "list_icon": "house/item/listIcon/house_6_2_3",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163191,
+    "piece": 164091,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 28,
+    "skill": [
+      270073,
+      270044,
+      270045
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1121,
+      1266
+    ],
+    "main_idx": 100,
+    "list_info": [
+      244,
+      332,
+      210
+    ],
+    "list_idx": 102,
+    "touchArea": [
+      -48,
+      12,
+      412,
+      328
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -38,
+      85,
+      1300
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_3_3",
+    "ui_icon": "house/item/uiIcon/house_6_3_3",
+    "extra_icon": "house/item/extraIcon/house_6_3_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163192,
+    "piece": 164092,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 29,
+    "skill": [
+      270062,
+      270046,
+      270047
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      2003,
+      785
+    ],
+    "main_idx": 99,
+    "list_info": [
+      483,
+      216,
+      230
+    ],
+    "list_idx": 94,
+    "touchArea": [
+      -444,
+      -8,
+      165,
+      421
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      -1,
+      -49,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_4_3",
+    "ui_icon": "house/item/uiIcon/house_6_4_3",
+    "extra_icon": "house/item/extraIcon/house_6_4_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163193,
+    "piece": 164093,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 30,
+    "skill": [
+      270063,
+      270044,
+      270045
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      768,
+      896
+    ],
+    "main_idx": 97,
+    "list_info": [
+      208,
+      237,
+      220
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -75,
+      -30,
+      285,
+      560
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      0,
+      0,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_5_3",
+    "ui_icon": "house/item/uiIcon/house_6_5_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163194,
+    "piece": 164094,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 31,
+    "skill": [
+      270064,
+      270046,
+      270047
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1276,
+      828
+    ],
+    "main_idx": 98,
+    "list_info": [
+      317,
+      229,
+      210
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -84,
+      -4,
+      456,
+      416
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      59,
+      22,
+      800
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_6_3",
+    "ui_icon": "house/item/uiIcon/house_6_6_3",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163195,
+    "piece": 164095,
+    "replace_count": 3,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 32,
+    "skill": [
+      270065,
+      270044,
+      270045
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      342,
+      911
+    ],
+    "main_idx": 99,
+    "list_info": [
+      1372,
+      710,
+      400
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -6,
+      35,
+      247,
+      184
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -10,
+      -6,
+      1150
+    ],
+    "layer": 1,
+    "icon": "house/item/sceneIcon/house_6_7_3",
+    "ui_icon": "house/item/uiIcon/house_6_7_3",
+    "extra_icon": "house/item/extraIcon/house_6_7_3",
+    "list_icon": "",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 163196,
+    "piece": 164096,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 14,
+    "skill": [
+      270082,
+      270078,
+      270079
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      147,
+      992
+    ],
+    "main_idx": 100,
+    "list_info": [
+      107,
+      297,
+      270
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -11,
+      -15,
+      442,
+      601
+    ],
+    "enlargeScale": 1600,
+    "uiInfo": [
+      -4,
+      -5,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_2_4",
+    "ui_icon": "house/item/uiIcon/house_4_2_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163197,
+    "piece": 164097,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 15,
+    "skill": [
+      270083,
+      270080,
+      270081
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      291,
+      1176
+    ],
+    "main_idx": 102,
+    "list_info": [
+      161,
+      330,
+      250
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      48,
+      35,
+      499,
+      401
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -17,
+      14,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_3_4",
+    "ui_icon": "house/item/uiIcon/house_4_3_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163198,
+    "piece": 164098,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 27,
+    "skill": [
+      270084,
+      270074,
+      270075
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      2355,
+      1463
+    ],
+    "main_idx": 100,
+    "list_info": [
+      518,
+      264,
+      200
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -38,
+      -258,
+      589,
+      326
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      -3,
+      214,
+      500
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_2_4",
+    "ui_icon": "house/item/uiIcon/house_6_2_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163199,
+    "piece": 164099,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 31,
+    "skill": [
+      270085,
+      270076,
+      270077
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1186,
+      1068
+    ],
+    "main_idx": 100,
+    "list_info": [
+      302,
+      219,
+      230
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -29,
+      -262,
+      581,
+      425
+    ],
+    "enlargeScale": 1400,
+    "uiInfo": [
+      11,
+      178,
+      650
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_6_4",
+    "ui_icon": "house/item/uiIcon/house_6_6_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163200,
+    "piece": 164100,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 8,
+    "skill": [
+      270087,
+      270078,
+      270079
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      286,
+      1472
+    ],
+    "main_idx": 101,
+    "list_info": [
+      256,
+      346,
+      250
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -5,
+      -248,
+      695,
+      486
+    ],
+    "enlargeScale": 1600,
+    "uiInfo": [
+      -9,
+      184,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_1_4",
+    "ui_icon": "house/item/uiIcon/house_3_1_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163201,
+    "piece": 164101,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 33,
+    "skill": [
+      270092,
+      270080,
+      270081
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      882,
+      1502
+    ],
+    "main_idx": 102,
+    "list_info": [
+      396,
+      391,
+      210
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -20,
+      -118,
+      598,
+      240
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      10,
+      118,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_6_4",
+    "ui_icon": "house/item/uiIcon/house_3_6_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163202,
+    "piece": 164102,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 21,
+    "skill": [
+      270086,
+      270078,
+      270079
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      612,
+      994
+    ],
+    "main_idx": 99,
+    "list_info": [
+      228,
+      250,
+      250
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -14,
+      -210,
+      534,
+      392
+    ],
+    "enlargeScale": 1600,
+    "uiInfo": [
+      12,
+      153,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_3_4",
+    "ui_icon": "house/item/uiIcon/house_5_3_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163203,
+    "piece": 164103,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 24,
+    "skill": [
+      270089,
+      270080,
+      270081
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      247,
+      1433
+    ],
+    "main_idx": 102,
+    "list_info": [
+      160,
+      309,
+      210
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -22,
+      -343,
+      588,
+      599
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      4,
+      208,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_6_4",
+    "ui_icon": "house/item/uiIcon/house_5_6_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163206,
+    "piece": 164106,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 20,
+    "skill": [
+      270088,
+      270074,
+      270075
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1879,
+      994
+    ],
+    "main_idx": 101,
+    "list_info": [
+      552,
+      274,
+      220
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      24,
+      -215,
+      594,
+      430
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      -2,
+      100,
+      500
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_2_4",
+    "ui_icon": "house/item/uiIcon/house_5_2_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163207,
+    "piece": 164107,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 23,
+    "skill": [
+      270090,
+      270076,
+      270077
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      690,
+      1566
+    ],
+    "main_idx": 110,
+    "list_info": [
+      309,
+      360,
+      300
+    ],
+    "list_idx": 110,
+    "touchArea": [
+      -12,
+      -249,
+      435,
+      535
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      8,
+      172,
+      650
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_5_4",
+    "ui_icon": "house/item/uiIcon/house_5_5_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163204,
+    "piece": 164104,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 28,
+    "skill": [
+      270091,
+      270078,
+      270079
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1389,
+      1485
+    ],
+    "main_idx": 101,
+    "list_info": [
+      274,
+      325,
+      200
+    ],
+    "list_idx": 101,
+    "touchArea": [
+      -256,
+      -220,
+      770,
+      334
+    ],
+    "enlargeScale": 1000,
+    "uiInfo": [
+      126,
+      139,
+      500
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_3_4",
+    "ui_icon": "house/item/uiIcon/house_6_3_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163205,
+    "piece": 164105,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 29,
+    "skill": [
+      270093,
+      270080,
+      270081
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1960,
+      970
+    ],
+    "main_idx": 99,
+    "list_info": [
+      485,
+      226,
+      230
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      -451,
+      -144,
+      123,
+      289
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      283,
+      108,
+      650
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_4_4",
+    "ui_icon": "house/item/uiIcon/house_6_4_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163208,
+    "piece": 164108,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 17,
+    "skill": [
+      270082,
+      270074,
+      270075
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      417,
+      986
+    ],
+    "main_idx": 99,
+    "list_info": [
+      208,
+      239,
+      310
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      21,
+      -197,
+      237,
+      389
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      -6,
+      104,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_5_4",
+    "ui_icon": "house/item/uiIcon/house_4_5_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163209,
+    "piece": 164109,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 4,
+    "slot": 18,
+    "skill": [
+      270083,
+      270076,
+      270077
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1014,
+      984
+    ],
+    "main_idx": 80,
+    "list_info": [
+      359,
+      173,
+      310
+    ],
+    "list_idx": 80,
+    "touchArea": [
+      2,
+      -362,
+      296,
+      449
+    ],
+    "enlargeScale": 1300,
+    "uiInfo": [
+      17,
+      204,
+      700
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_4_6_4",
+    "ui_icon": "house/item/uiIcon/house_4_6_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163210,
+    "piece": 164110,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 11,
+    "skill": [
+      270084,
+      270078,
+      270079
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      354,
+      952
+    ],
+    "main_idx": 100,
+    "list_info": [
+      249,
+      264,
+      400
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      5,
+      -94,
+      169,
+      167
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      6,
+      108,
+      1100
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_4_4",
+    "ui_icon": "house/item/uiIcon/house_3_4_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163211,
+    "piece": 164111,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 3,
+    "slot": 12,
+    "skill": [
+      270085,
+      270080,
+      270081
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      980,
+      989
+    ],
+    "main_idx": 100,
+    "list_info": [
+      537,
+      298,
+      400
+    ],
+    "list_idx": 99,
+    "touchArea": [
+      2,
+      -113,
+      424,
+      208
+    ],
+    "enlargeScale": 1700,
+    "uiInfo": [
+      6,
+      139,
+      1000
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_3_5_4",
+    "ui_icon": "house/item/uiIcon/house_3_5_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163212,
+    "piece": 164112,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 26,
+    "skill": [
+      270087,
+      270074,
+      270075
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1987,
+      935
+    ],
+    "main_idx": 90,
+    "list_info": [
+      475,
+      190,
+      250
+    ],
+    "list_idx": 90,
+    "touchArea": [
+      3,
+      -256,
+      567,
+      502
+    ],
+    "enlargeScale": 1000,
+    "uiInfo": [
+      4,
+      156,
+      500
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_1_4",
+    "ui_icon": "house/item/uiIcon/house_6_1_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163213,
+    "piece": 164113,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 6,
+    "slot": 30,
+    "skill": [
+      270092,
+      270076,
+      270077
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      758,
+      1107
+    ],
+    "main_idx": 98,
+    "list_info": [
+      198,
+      225,
+      230
+    ],
+    "list_idx": 98,
+    "touchArea": [
+      0,
+      -263,
+      309,
+      541
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      -2,
+      162,
+      650
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_6_5_4",
+    "ui_icon": "house/item/uiIcon/house_6_5_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163214,
+    "piece": 164114,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 22,
+    "skill": [
+      270087,
+      270078,
+      270079
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1068,
+      1402
+    ],
+    "main_idx": 100,
+    "list_info": [
+      323,
+      324,
+      120
+    ],
+    "list_idx": 100,
+    "touchArea": [
+      -31,
+      -141,
+      647,
+      256
+    ],
+    "enlargeScale": 1200,
+    "uiInfo": [
+      9,
+      194,
+      750
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_4_4",
+    "ui_icon": "house/item/uiIcon/house_5_4_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 163215,
+    "piece": 164115,
+    "replace_count": 4,
+    "chapter": 1,
+    "scene": 5,
+    "slot": 25,
+    "skill": [
+      270090,
+      270076,
+      270077
+    ],
+    "shop_weight": 0,
+    "shop_type": 0,
+    "shop_con": [
+      9999,
+      []
+    ],
+    "shop_item": 101000,
+    "shop_cost": 99999,
+    "main_pos": [
+      1835,
+      1505
+    ],
+    "main_idx": 101,
+    "list_info": [
+      465,
+      334,
+      160
+    ],
+    "list_idx": 102,
+    "touchArea": [
+      -44,
+      -206,
+      625,
+      418
+    ],
+    "enlargeScale": 1100,
+    "uiInfo": [
+      45,
+      161,
+      600
+    ],
+    "layer": 0,
+    "icon": "house/item/sceneIcon/house_5_7_4",
+    "ui_icon": "house/item/uiIcon/house_5_7_4",
+    "extra_icon": "",
+    "list_icon": "",
+    "banType": 1,
+    "banValue": 99999
+  }
+]

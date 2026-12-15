@@ -1,0 +1,1110 @@
+[
+  {
+    "tid": 0,
+    "soldier_type": 1,
+    "skill_lv": [],
+    "giant_lv_limit": 0,
+    "cost_count": 5,
+    "upgrade_con": []
+  },
+  {
+    "tid": 1,
+    "soldier_type": 1,
+    "skill_lv": [
+      1,
+      1
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 5,
+    "upgrade_con": []
+  },
+  {
+    "tid": 2,
+    "soldier_type": 1,
+    "skill_lv": [
+      2,
+      2
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 5,
+    "upgrade_con": []
+  },
+  {
+    "tid": 3,
+    "soldier_type": 1,
+    "skill_lv": [
+      3,
+      3
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 5,
+    "upgrade_con": []
+  },
+  {
+    "tid": 4,
+    "soldier_type": 1,
+    "skill_lv": [
+      4,
+      4
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 10,
+    "upgrade_con": []
+  },
+  {
+    "tid": 5,
+    "soldier_type": 1,
+    "skill_lv": [
+      5,
+      5
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 10,
+    "upgrade_con": []
+  },
+  {
+    "tid": 6,
+    "soldier_type": 1,
+    "skill_lv": [
+      6,
+      6
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 10,
+    "upgrade_con": []
+  },
+  {
+    "tid": 7,
+    "soldier_type": 1,
+    "skill_lv": [
+      7,
+      7
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 10,
+    "upgrade_con": []
+  },
+  {
+    "tid": 8,
+    "soldier_type": 1,
+    "skill_lv": [
+      8,
+      8
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 10,
+    "upgrade_con": []
+  },
+  {
+    "tid": 9,
+    "soldier_type": 1,
+    "skill_lv": [
+      9,
+      9
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 10,
+    "upgrade_con": []
+  },
+  {
+    "tid": 10,
+    "soldier_type": 1,
+    "skill_lv": [
+      10,
+      10
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 11,
+    "soldier_type": 1,
+    "skill_lv": [
+      11,
+      11
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 12,
+    "soldier_type": 1,
+    "skill_lv": [
+      12,
+      12
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 13,
+    "soldier_type": 1,
+    "skill_lv": [
+      13,
+      13
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 14,
+    "soldier_type": 1,
+    "skill_lv": [
+      14,
+      14
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 15,
+    "soldier_type": 1,
+    "skill_lv": [
+      15,
+      15
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 16,
+    "soldier_type": 1,
+    "skill_lv": [
+      16,
+      16
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 17,
+    "soldier_type": 1,
+    "skill_lv": [
+      17,
+      17
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 18,
+    "soldier_type": 1,
+    "skill_lv": [
+      18,
+      18
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 19,
+    "soldier_type": 1,
+    "skill_lv": [
+      19,
+      19
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 20,
+    "upgrade_con": []
+  },
+  {
+    "tid": 20,
+    "soldier_type": 1,
+    "skill_lv": [
+      20,
+      20
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 21,
+    "soldier_type": 1,
+    "skill_lv": [
+      21,
+      21
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 22,
+    "soldier_type": 1,
+    "skill_lv": [
+      22,
+      22
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 23,
+    "soldier_type": 1,
+    "skill_lv": [
+      23,
+      23
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 24,
+    "soldier_type": 1,
+    "skill_lv": [
+      24,
+      24
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 25,
+    "soldier_type": 1,
+    "skill_lv": [
+      25,
+      25
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 26,
+    "soldier_type": 1,
+    "skill_lv": [
+      26,
+      26
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 27,
+    "soldier_type": 1,
+    "skill_lv": [
+      27,
+      27
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 28,
+    "soldier_type": 1,
+    "skill_lv": [
+      28,
+      28
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 29,
+    "soldier_type": 1,
+    "skill_lv": [
+      29,
+      29
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 30,
+    "upgrade_con": []
+  },
+  {
+    "tid": 30,
+    "soldier_type": 1,
+    "skill_lv": [
+      30,
+      30
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 31,
+    "soldier_type": 1,
+    "skill_lv": [
+      31,
+      31
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 32,
+    "soldier_type": 1,
+    "skill_lv": [
+      32,
+      32
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 33,
+    "soldier_type": 1,
+    "skill_lv": [
+      33,
+      33
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 34,
+    "soldier_type": 1,
+    "skill_lv": [
+      34,
+      34
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 35,
+    "soldier_type": 1,
+    "skill_lv": [
+      35,
+      35
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 36,
+    "soldier_type": 1,
+    "skill_lv": [
+      36,
+      36
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 37,
+    "soldier_type": 1,
+    "skill_lv": [
+      37,
+      37
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 38,
+    "soldier_type": 1,
+    "skill_lv": [
+      38,
+      38
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 39,
+    "soldier_type": 1,
+    "skill_lv": [
+      39,
+      39
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 40,
+    "upgrade_con": []
+  },
+  {
+    "tid": 40,
+    "soldier_type": 1,
+    "skill_lv": [
+      40,
+      40
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 41,
+    "soldier_type": 1,
+    "skill_lv": [
+      41,
+      41
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 42,
+    "soldier_type": 1,
+    "skill_lv": [
+      42,
+      42
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 43,
+    "soldier_type": 1,
+    "skill_lv": [
+      43,
+      43
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 44,
+    "soldier_type": 1,
+    "skill_lv": [
+      44,
+      44
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 45,
+    "soldier_type": 1,
+    "skill_lv": [
+      45,
+      45
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 46,
+    "soldier_type": 1,
+    "skill_lv": [
+      46,
+      46
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 47,
+    "soldier_type": 1,
+    "skill_lv": [
+      47,
+      47
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 48,
+    "soldier_type": 1,
+    "skill_lv": [
+      48,
+      48
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 49,
+    "soldier_type": 1,
+    "skill_lv": [
+      49,
+      49
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 60,
+    "upgrade_con": []
+  },
+  {
+    "tid": 50,
+    "soldier_type": 1,
+    "skill_lv": [
+      50,
+      50
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 51,
+    "soldier_type": 1,
+    "skill_lv": [
+      51,
+      51
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 52,
+    "soldier_type": 1,
+    "skill_lv": [
+      52,
+      52
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 53,
+    "soldier_type": 1,
+    "skill_lv": [
+      53,
+      53
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 54,
+    "soldier_type": 1,
+    "skill_lv": [
+      54,
+      54
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 55,
+    "soldier_type": 1,
+    "skill_lv": [
+      55,
+      55
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 56,
+    "soldier_type": 1,
+    "skill_lv": [
+      56,
+      56
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 57,
+    "soldier_type": 1,
+    "skill_lv": [
+      57,
+      57
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 58,
+    "soldier_type": 1,
+    "skill_lv": [
+      58,
+      58
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 59,
+    "soldier_type": 1,
+    "skill_lv": [
+      59,
+      59
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 80,
+    "upgrade_con": []
+  },
+  {
+    "tid": 60,
+    "soldier_type": 1,
+    "skill_lv": [
+      60,
+      60
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 61,
+    "soldier_type": 1,
+    "skill_lv": [
+      61,
+      61
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 62,
+    "soldier_type": 1,
+    "skill_lv": [
+      62,
+      62
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 63,
+    "soldier_type": 1,
+    "skill_lv": [
+      63,
+      63
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 64,
+    "soldier_type": 1,
+    "skill_lv": [
+      64,
+      64
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 65,
+    "soldier_type": 1,
+    "skill_lv": [
+      65,
+      65
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 66,
+    "soldier_type": 1,
+    "skill_lv": [
+      66,
+      66
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 67,
+    "soldier_type": 1,
+    "skill_lv": [
+      67,
+      67
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 68,
+    "soldier_type": 1,
+    "skill_lv": [
+      68,
+      68
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 69,
+    "soldier_type": 1,
+    "skill_lv": [
+      69,
+      69
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 100,
+    "upgrade_con": []
+  },
+  {
+    "tid": 70,
+    "soldier_type": 1,
+    "skill_lv": [
+      70,
+      70
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 71,
+    "soldier_type": 1,
+    "skill_lv": [
+      71,
+      71
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 72,
+    "soldier_type": 1,
+    "skill_lv": [
+      72,
+      72
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 73,
+    "soldier_type": 1,
+    "skill_lv": [
+      73,
+      73
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 74,
+    "soldier_type": 1,
+    "skill_lv": [
+      74,
+      74
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 75,
+    "soldier_type": 1,
+    "skill_lv": [
+      75,
+      75
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 76,
+    "soldier_type": 1,
+    "skill_lv": [
+      76,
+      76
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 77,
+    "soldier_type": 1,
+    "skill_lv": [
+      77,
+      77
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 78,
+    "soldier_type": 1,
+    "skill_lv": [
+      78,
+      78
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 79,
+    "soldier_type": 1,
+    "skill_lv": [
+      79,
+      79
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 120,
+    "upgrade_con": []
+  },
+  {
+    "tid": 80,
+    "soldier_type": 1,
+    "skill_lv": [
+      80,
+      80
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 81,
+    "soldier_type": 1,
+    "skill_lv": [
+      81,
+      81
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 82,
+    "soldier_type": 1,
+    "skill_lv": [
+      82,
+      82
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 83,
+    "soldier_type": 1,
+    "skill_lv": [
+      83,
+      83
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 84,
+    "soldier_type": 1,
+    "skill_lv": [
+      84,
+      84
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 85,
+    "soldier_type": 1,
+    "skill_lv": [
+      85,
+      85
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 86,
+    "soldier_type": 1,
+    "skill_lv": [
+      86,
+      86
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 87,
+    "soldier_type": 1,
+    "skill_lv": [
+      87,
+      87
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 88,
+    "soldier_type": 1,
+    "skill_lv": [
+      88,
+      88
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 89,
+    "soldier_type": 1,
+    "skill_lv": [
+      89,
+      89
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 140,
+    "upgrade_con": []
+  },
+  {
+    "tid": 90,
+    "soldier_type": 1,
+    "skill_lv": [
+      90,
+      90
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 91,
+    "soldier_type": 1,
+    "skill_lv": [
+      91,
+      91
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 92,
+    "soldier_type": 1,
+    "skill_lv": [
+      92,
+      92
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 93,
+    "soldier_type": 1,
+    "skill_lv": [
+      93,
+      93
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 94,
+    "soldier_type": 1,
+    "skill_lv": [
+      94,
+      94
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 95,
+    "soldier_type": 1,
+    "skill_lv": [
+      95,
+      95
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 96,
+    "soldier_type": 1,
+    "skill_lv": [
+      96,
+      96
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 97,
+    "soldier_type": 1,
+    "skill_lv": [
+      97,
+      97
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 98,
+    "soldier_type": 1,
+    "skill_lv": [
+      98,
+      98
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 99,
+    "soldier_type": 1,
+    "skill_lv": [
+      99,
+      99
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 160,
+    "upgrade_con": []
+  },
+  {
+    "tid": 100,
+    "soldier_type": 1,
+    "skill_lv": [
+      100,
+      100
+    ],
+    "giant_lv_limit": 0,
+    "cost_count": 0,
+    "upgrade_con": []
+  }
+]

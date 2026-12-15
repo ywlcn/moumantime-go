@@ -1,0 +1,541 @@
+[
+  {
+    "tid": 1,
+    "show_name": "31024",
+    "quality": 1,
+    "spine": "song/car/car1",
+    "in_car": false,
+    "part_max_lv": 2,
+    "upgrade_city": [
+      20
+    ],
+    "power": 0,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cost_item": 154002,
+    "cost_count": 5000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          2
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/1",
+    "axle_icon": "song/caravan_part_icon/axle/1",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/1",
+    "flag_icon": "song/caravan_part_icon/flag/1",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 2,
+    "show_name": "31025",
+    "quality": 2,
+    "spine": "song/car/car2",
+    "in_car": false,
+    "part_max_lv": 5,
+    "upgrade_city": [
+      27
+    ],
+    "power": 1848000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "cost_item": 154002,
+    "cost_count": 10000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          5
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/2",
+    "axle_icon": "song/caravan_part_icon/axle/2",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/2",
+    "flag_icon": "song/caravan_part_icon/flag/2",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 3,
+    "show_name": "31026",
+    "quality": 3,
+    "spine": "song/car/car3",
+    "in_car": false,
+    "part_max_lv": 10,
+    "upgrade_city": [
+      27
+    ],
+    "power": 4620000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "cost_item": 154002,
+    "cost_count": 250000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          10
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/3",
+    "axle_icon": "song/caravan_part_icon/axle/3",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/3",
+    "flag_icon": "song/caravan_part_icon/flag/3",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 4,
+    "show_name": "31027",
+    "quality": 4,
+    "spine": "song/car/car4",
+    "in_car": false,
+    "part_max_lv": 20,
+    "upgrade_city": [
+      11
+    ],
+    "power": 9240000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "cost_item": 154002,
+    "cost_count": 18000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          20
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/4",
+    "axle_icon": "song/caravan_part_icon/axle/4",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/4",
+    "flag_icon": "song/caravan_part_icon/flag/4",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 5,
+    "show_name": "31028",
+    "quality": 5,
+    "spine": "song/car/car5",
+    "in_car": false,
+    "part_max_lv": 30,
+    "upgrade_city": [
+      35
+    ],
+    "power": 20800000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "cost_item": 154002,
+    "cost_count": 63000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          30
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/5",
+    "axle_icon": "song/caravan_part_icon/axle/5",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/5",
+    "flag_icon": "song/caravan_part_icon/flag/5",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 6,
+    "show_name": "31029",
+    "quality": 6,
+    "spine": "song/car/car6",
+    "in_car": false,
+    "part_max_lv": 40,
+    "upgrade_city": [
+      43
+    ],
+    "power": 37000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "cost_item": 154002,
+    "cost_count": 100000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          40
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/6",
+    "axle_icon": "song/caravan_part_icon/axle/6",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/6",
+    "flag_icon": "song/caravan_part_icon/flag/6",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 7,
+    "show_name": "31030",
+    "quality": 7,
+    "spine": "song/car/car7",
+    "in_car": false,
+    "part_max_lv": 50,
+    "upgrade_city": [
+      51
+    ],
+    "power": 46800000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "cost_item": 154002,
+    "cost_count": 160000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          50
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/7",
+    "axle_icon": "song/caravan_part_icon/axle/7",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/7",
+    "flag_icon": "song/caravan_part_icon/flag/7",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 8,
+    "show_name": "31031",
+    "quality": 8,
+    "spine": "song/car/car8",
+    "in_car": false,
+    "part_max_lv": 60,
+    "upgrade_city": [
+      6
+    ],
+    "power": 57000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "cost_item": 154002,
+    "cost_count": 260000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          60
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/8",
+    "axle_icon": "song/caravan_part_icon/axle/8",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/8",
+    "flag_icon": "song/caravan_part_icon/flag/8",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 9,
+    "show_name": "31032",
+    "quality": 9,
+    "spine": "song/car/car9",
+    "in_car": false,
+    "part_max_lv": 70,
+    "upgrade_city": [
+      1
+    ],
+    "power": 68000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "cost_item": 154002,
+    "cost_count": 430000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          70
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/9",
+    "axle_icon": "song/caravan_part_icon/axle/9",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/9",
+    "flag_icon": "song/caravan_part_icon/flag/9",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 10,
+    "show_name": "31033",
+    "quality": 10,
+    "spine": "song/car/car10",
+    "in_car": true,
+    "part_max_lv": 80,
+    "upgrade_city": [
+      1
+    ],
+    "power": 81000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      14,
+      14,
+      14,
+      14
+    ],
+    "cost_item": 154002,
+    "cost_count": 670000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          80
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/10",
+    "axle_icon": "song/caravan_part_icon/axle/10",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/10",
+    "flag_icon": "song/caravan_part_icon/flag/10",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 11,
+    "show_name": "31034",
+    "quality": 10,
+    "spine": "song/car/car10",
+    "in_car": true,
+    "part_max_lv": 90,
+    "upgrade_city": [
+      1
+    ],
+    "power": 94000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      16,
+      16,
+      16,
+      16
+    ],
+    "cost_item": 154002,
+    "cost_count": 1000000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          90
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/10",
+    "axle_icon": "song/caravan_part_icon/axle/10",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/10",
+    "flag_icon": "song/caravan_part_icon/flag/10",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 12,
+    "show_name": "31035",
+    "quality": 10,
+    "spine": "song/car/car10",
+    "in_car": true,
+    "part_max_lv": 100,
+    "upgrade_city": [
+      1
+    ],
+    "power": 116000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "cost_item": 154002,
+    "cost_count": 1300000000,
+    "upgrade_con": [
+      [
+        250,
+        [
+          100
+        ]
+      ]
+    ],
+    "wheel_icon": "song/caravan_part_icon/wheel/10",
+    "axle_icon": "song/caravan_part_icon/axle/10",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/10",
+    "flag_icon": "song/caravan_part_icon/flag/10",
+    "scale_settle": 1000
+  },
+  {
+    "tid": 13,
+    "show_name": "31036",
+    "quality": 10,
+    "spine": "song/car/car10",
+    "in_car": true,
+    "part_max_lv": 100,
+    "upgrade_city": [
+      1
+    ],
+    "power": 154000000,
+    "repair_cost": 154002,
+    "repair_cost_count": 1,
+    "repair_fixed_cost_count": 100,
+    "skill": [
+      251101,
+      251103,
+      251105,
+      251107
+    ],
+    "skill_lv": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "cost_item": 0,
+    "cost_count": 0,
+    "upgrade_con": [],
+    "wheel_icon": "song/caravan_part_icon/wheel/10",
+    "axle_icon": "song/caravan_part_icon/axle/10",
+    "cargo_box_icon": "song/caravan_part_icon/cargo_box/10",
+    "flag_icon": "song/caravan_part_icon/flag/10",
+    "scale_settle": 1000
+  }
+]

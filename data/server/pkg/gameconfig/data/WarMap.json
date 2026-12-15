@@ -1,0 +1,44 @@
+[
+  {
+    "tid": 1,
+    "center_city": 1130,
+    "map_url_type": 0,
+    "map_url": "war/map/map1/main",
+    "map2_url": "",
+    "water_url": "war/map/map1/water",
+    "map_scale": 1.5,
+    "block_width": 300,
+    "small_map": "war/map/map1/smallMap",
+    "line": "war/map/map1/tiny_line",
+    "pre_bg": "war/act/preBg/1",
+    "pre_title": "war/act/preTitle/1"
+  },
+  {
+    "tid": 2,
+    "center_city": 2353,
+    "map_url_type": 0,
+    "map_url": "war/map/map2/main1",
+    "map2_url": "war/map/map2/main2",
+    "water_url": "war/map/map2/water",
+    "map_scale": 1,
+    "block_width": 800,
+    "small_map": "war/map/map2/smallMap",
+    "line": "war/map/map2/tiny_line",
+    "pre_bg": "war/act/preBg/1",
+    "pre_title": "war/act/preTitle/2"
+  },
+  {
+    "tid": 3,
+    "center_city": 3085,
+    "map_url_type": 1,
+    "map_url": "war/map/map3/main",
+    "map2_url": "",
+    "water_url": "",
+    "map_scale": 1.5,
+    "block_width": 300,
+    "small_map": "war/map/map3/smallMap",
+    "line": "war/map/map3/tiny_line",
+    "pre_bg": "war/act/preBg/1",
+    "pre_title": "war/act/preTitle/1"
+  }
+]

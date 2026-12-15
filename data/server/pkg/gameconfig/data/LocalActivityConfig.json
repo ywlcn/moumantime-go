@@ -1,0 +1,1730 @@
+[
+  {
+    "tid": 1,
+    "activity": 145,
+    "childType": 3,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 2,
+    "activity": 145,
+    "childType": 3,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 3,
+    "activity": 145,
+    "childType": 3,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 4,
+    "activity": 145,
+    "childType": 3,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 5,
+    "activity": 145,
+    "childType": 3,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 6,
+    "activity": 145,
+    "childType": 3,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 7,
+    "activity": 145,
+    "childType": 3,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 8,
+    "activity": 145,
+    "childType": 3,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 9,
+    "activity": 145,
+    "childType": 5,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 10,
+    "activity": 145,
+    "childType": 5,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 11,
+    "activity": 145,
+    "childType": 5,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 12,
+    "activity": 145,
+    "childType": 5,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 13,
+    "activity": 145,
+    "childType": 5,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 14,
+    "activity": 145,
+    "childType": 5,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 15,
+    "activity": 145,
+    "childType": 5,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 16,
+    "activity": 145,
+    "childType": 5,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 17,
+    "activity": 145,
+    "childType": 6,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 18,
+    "activity": 145,
+    "childType": 6,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 19,
+    "activity": 145,
+    "childType": 6,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 20,
+    "activity": 145,
+    "childType": 6,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 21,
+    "activity": 145,
+    "childType": 6,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 22,
+    "activity": 145,
+    "childType": 6,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 23,
+    "activity": 145,
+    "childType": 6,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 24,
+    "activity": 145,
+    "childType": 6,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 25,
+    "activity": 145,
+    "childType": 7,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 26,
+    "activity": 145,
+    "childType": 7,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 27,
+    "activity": 145,
+    "childType": 7,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 28,
+    "activity": 145,
+    "childType": 7,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 29,
+    "activity": 145,
+    "childType": 7,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 30,
+    "activity": 145,
+    "childType": 7,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 31,
+    "activity": 145,
+    "childType": 7,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 32,
+    "activity": 145,
+    "childType": 7,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 33,
+    "activity": 145,
+    "childType": 9,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 34,
+    "activity": 145,
+    "childType": 9,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 35,
+    "activity": 145,
+    "childType": 9,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 36,
+    "activity": 145,
+    "childType": 9,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 37,
+    "activity": 145,
+    "childType": 9,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 38,
+    "activity": 145,
+    "childType": 9,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 39,
+    "activity": 145,
+    "childType": 9,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 40,
+    "activity": 145,
+    "childType": 9,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 41,
+    "activity": 145,
+    "childType": 10,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 42,
+    "activity": 145,
+    "childType": 10,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 43,
+    "activity": 145,
+    "childType": 10,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 44,
+    "activity": 145,
+    "childType": 10,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 45,
+    "activity": 145,
+    "childType": 10,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 46,
+    "activity": 145,
+    "childType": 10,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 47,
+    "activity": 145,
+    "childType": 10,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 48,
+    "activity": 145,
+    "childType": 10,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 49,
+    "activity": 145,
+    "childType": 13,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 50,
+    "activity": 145,
+    "childType": 13,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 51,
+    "activity": 145,
+    "childType": 13,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 52,
+    "activity": 145,
+    "childType": 13,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 53,
+    "activity": 145,
+    "childType": 13,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 54,
+    "activity": 145,
+    "childType": 13,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 55,
+    "activity": 145,
+    "childType": 13,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 56,
+    "activity": 145,
+    "childType": 13,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 57,
+    "activity": 145,
+    "childType": 14,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 58,
+    "activity": 145,
+    "childType": 14,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 59,
+    "activity": 145,
+    "childType": 14,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 60,
+    "activity": 145,
+    "childType": 14,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 61,
+    "activity": 145,
+    "childType": 14,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 62,
+    "activity": 145,
+    "childType": 14,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 63,
+    "activity": 145,
+    "childType": 14,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 64,
+    "activity": 145,
+    "childType": 14,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 65,
+    "activity": 145,
+    "childType": 15,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 66,
+    "activity": 145,
+    "childType": 15,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 67,
+    "activity": 145,
+    "childType": 15,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 68,
+    "activity": 145,
+    "childType": 15,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 69,
+    "activity": 145,
+    "childType": 15,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 70,
+    "activity": 145,
+    "childType": 15,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 71,
+    "activity": 145,
+    "childType": 15,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 72,
+    "activity": 145,
+    "childType": 15,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 73,
+    "activity": 145,
+    "childType": 16,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 74,
+    "activity": 145,
+    "childType": 16,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 75,
+    "activity": 145,
+    "childType": 16,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 76,
+    "activity": 145,
+    "childType": 16,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 77,
+    "activity": 145,
+    "childType": 16,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 78,
+    "activity": 145,
+    "childType": 16,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 79,
+    "activity": 145,
+    "childType": 16,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 80,
+    "activity": 145,
+    "childType": 16,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 81,
+    "activity": 145,
+    "childType": 19,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 82,
+    "activity": 145,
+    "childType": 19,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 83,
+    "activity": 145,
+    "childType": 19,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 84,
+    "activity": 145,
+    "childType": 19,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 85,
+    "activity": 145,
+    "childType": 19,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 86,
+    "activity": 145,
+    "childType": 19,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 87,
+    "activity": 145,
+    "childType": 19,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 88,
+    "activity": 145,
+    "childType": 19,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 89,
+    "activity": 145,
+    "childType": 20,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 90,
+    "activity": 145,
+    "childType": 20,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 91,
+    "activity": 145,
+    "childType": 20,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 92,
+    "activity": 145,
+    "childType": 20,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 93,
+    "activity": 145,
+    "childType": 20,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 94,
+    "activity": 145,
+    "childType": 20,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 95,
+    "activity": 145,
+    "childType": 20,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 96,
+    "activity": 145,
+    "childType": 20,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 97,
+    "activity": 145,
+    "childType": 21,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 98,
+    "activity": 145,
+    "childType": 21,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 99,
+    "activity": 145,
+    "childType": 21,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 100,
+    "activity": 145,
+    "childType": 21,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 101,
+    "activity": 145,
+    "childType": 21,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 102,
+    "activity": 145,
+    "childType": 21,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 103,
+    "activity": 145,
+    "childType": 21,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 104,
+    "activity": 145,
+    "childType": 21,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 105,
+    "activity": 145,
+    "childType": 23,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 106,
+    "activity": 145,
+    "childType": 23,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 107,
+    "activity": 145,
+    "childType": 23,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 108,
+    "activity": 145,
+    "childType": 23,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 109,
+    "activity": 145,
+    "childType": 23,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 110,
+    "activity": 145,
+    "childType": 23,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 111,
+    "activity": 145,
+    "childType": 23,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 112,
+    "activity": 145,
+    "childType": 23,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 113,
+    "activity": 145,
+    "childType": 24,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 114,
+    "activity": 145,
+    "childType": 24,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 115,
+    "activity": 145,
+    "childType": 24,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 116,
+    "activity": 145,
+    "childType": 24,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 117,
+    "activity": 145,
+    "childType": 24,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 118,
+    "activity": 145,
+    "childType": 24,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 119,
+    "activity": 145,
+    "childType": 24,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 120,
+    "activity": 145,
+    "childType": 24,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 121,
+    "activity": 145,
+    "childType": 25,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 122,
+    "activity": 145,
+    "childType": 25,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 123,
+    "activity": 145,
+    "childType": 25,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 124,
+    "activity": 145,
+    "childType": 25,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 125,
+    "activity": 145,
+    "childType": 25,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 126,
+    "activity": 145,
+    "childType": 25,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 127,
+    "activity": 145,
+    "childType": 25,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 128,
+    "activity": 145,
+    "childType": 25,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 129,
+    "activity": 145,
+    "childType": 28,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 130,
+    "activity": 145,
+    "childType": 28,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 131,
+    "activity": 145,
+    "childType": 28,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 132,
+    "activity": 145,
+    "childType": 28,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 133,
+    "activity": 145,
+    "childType": 28,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 134,
+    "activity": 145,
+    "childType": 28,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 135,
+    "activity": 145,
+    "childType": 28,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 136,
+    "activity": 145,
+    "childType": 28,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 137,
+    "activity": 145,
+    "childType": 29,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 138,
+    "activity": 145,
+    "childType": 29,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 139,
+    "activity": 145,
+    "childType": 29,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 140,
+    "activity": 145,
+    "childType": 29,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 141,
+    "activity": 145,
+    "childType": 29,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 142,
+    "activity": 145,
+    "childType": 29,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 143,
+    "activity": 145,
+    "childType": 29,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 144,
+    "activity": 145,
+    "childType": 29,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 145,
+    "activity": 145,
+    "childType": 30,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 146,
+    "activity": 145,
+    "childType": 30,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 147,
+    "activity": 145,
+    "childType": 30,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 148,
+    "activity": 145,
+    "childType": 30,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 149,
+    "activity": 145,
+    "childType": 30,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 150,
+    "activity": 145,
+    "childType": 30,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 151,
+    "activity": 145,
+    "childType": 30,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 152,
+    "activity": 145,
+    "childType": 30,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 153,
+    "activity": 145,
+    "childType": 33,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 154,
+    "activity": 145,
+    "childType": 33,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 155,
+    "activity": 145,
+    "childType": 33,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 156,
+    "activity": 145,
+    "childType": 33,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 157,
+    "activity": 145,
+    "childType": 33,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 158,
+    "activity": 145,
+    "childType": 33,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 159,
+    "activity": 145,
+    "childType": 33,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 160,
+    "activity": 145,
+    "childType": 33,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 161,
+    "activity": 145,
+    "childType": 34,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 162,
+    "activity": 145,
+    "childType": 34,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 163,
+    "activity": 145,
+    "childType": 34,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 164,
+    "activity": 145,
+    "childType": 34,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 165,
+    "activity": 145,
+    "childType": 34,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 166,
+    "activity": 145,
+    "childType": 34,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 167,
+    "activity": 145,
+    "childType": 34,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 168,
+    "activity": 145,
+    "childType": 34,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 169,
+    "activity": 145,
+    "childType": 35,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 170,
+    "activity": 145,
+    "childType": 35,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 171,
+    "activity": 145,
+    "childType": 35,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 172,
+    "activity": 145,
+    "childType": 35,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 173,
+    "activity": 145,
+    "childType": 35,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 174,
+    "activity": 145,
+    "childType": 35,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 175,
+    "activity": 145,
+    "childType": 35,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 176,
+    "activity": 145,
+    "childType": 35,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 177,
+    "activity": 145,
+    "childType": 39,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 178,
+    "activity": 145,
+    "childType": 39,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 179,
+    "activity": 145,
+    "childType": 39,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 180,
+    "activity": 145,
+    "childType": 39,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 181,
+    "activity": 145,
+    "childType": 39,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 182,
+    "activity": 145,
+    "childType": 39,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 183,
+    "activity": 145,
+    "childType": 39,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 184,
+    "activity": 145,
+    "childType": 39,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  },
+  {
+    "tid": 185,
+    "activity": 145,
+    "childType": 40,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110247=3150|110271=2040|110319=5900|154001=5901|163001=6124",
+    "houtairound": 4
+  },
+  {
+    "tid": 186,
+    "activity": 145,
+    "childType": 40,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 187,
+    "activity": 145,
+    "childType": 40,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 4
+  },
+  {
+    "tid": 188,
+    "activity": 145,
+    "childType": 40,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 4
+  },
+  {
+    "tid": 189,
+    "activity": 145,
+    "childType": 40,
+    "id": 1,
+    "param": "itemModList",
+    "value": "110271=2040|163001=6124",
+    "houtairound": 2
+  },
+  {
+    "tid": 190,
+    "activity": 145,
+    "childType": 40,
+    "id": 2,
+    "param": "specialItem",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 191,
+    "activity": 145,
+    "childType": 40,
+    "id": 3,
+    "param": "specialList",
+    "value": "",
+    "houtairound": 2
+  },
+  {
+    "tid": 192,
+    "activity": 145,
+    "childType": 40,
+    "id": 4,
+    "param": "specialDesc",
+    "value": "仅限{0}礼包",
+    "houtairound": 2
+  }
+]

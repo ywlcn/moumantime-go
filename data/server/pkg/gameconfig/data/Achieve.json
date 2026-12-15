@@ -1,0 +1,1732 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon1",
+    "show_bg": "achieve/img/sj_bg1",
+    "bg_y": 0,
+    "tag_pos": [
+      362,
+      75
+    ],
+    "age": 1,
+    "cost_item": 110128,
+    "cost_count": 1,
+    "reward_item": [
+      101000,
+      163102
+    ],
+    "reward_value": [
+      10,
+      1
+    ],
+    "show_name": "1",
+    "show_brief": "2",
+    "show_source": "3",
+    "show_desc": "4"
+  },
+  {
+    "tid": 2,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon1",
+    "show_bg": "achieve/img/y_bg1",
+    "bg_y": 0,
+    "tag_pos": [
+      217,
+      216
+    ],
+    "age": 1,
+    "cost_item": 110128,
+    "cost_count": 3,
+    "reward_item": [
+      101000,
+      110124
+    ],
+    "reward_value": [
+      10,
+      1
+    ],
+    "show_name": "5",
+    "show_brief": "6",
+    "show_source": "7",
+    "show_desc": "8"
+  },
+  {
+    "tid": 3,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon1",
+    "show_bg": "achieve/img/s_bg1",
+    "bg_y": 0,
+    "tag_pos": [
+      176,
+      149
+    ],
+    "age": 1,
+    "cost_item": 110128,
+    "cost_count": 3,
+    "reward_item": [
+      101000,
+      110022,
+      163101
+    ],
+    "reward_value": [
+      10,
+      1,
+      1
+    ],
+    "show_name": "9",
+    "show_brief": "10",
+    "show_source": "11",
+    "show_desc": "12"
+  },
+  {
+    "tid": 4,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon1",
+    "show_bg": "achieve/img/z_bg1",
+    "bg_y": 0,
+    "tag_pos": [
+      519,
+      178
+    ],
+    "age": 1,
+    "cost_item": 110128,
+    "cost_count": 3,
+    "reward_item": [
+      101000,
+      110021
+    ],
+    "reward_value": [
+      10,
+      1
+    ],
+    "show_name": "13",
+    "show_brief": "14",
+    "show_source": "15",
+    "show_desc": "16"
+  },
+  {
+    "tid": 5,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon1",
+    "show_bg": "achieve/img/x_bg1",
+    "bg_y": 0,
+    "tag_pos": [
+      146,
+      186
+    ],
+    "age": 1,
+    "cost_item": 110128,
+    "cost_count": 3,
+    "reward_item": [
+      101000,
+      110008
+    ],
+    "reward_value": [
+      10,
+      1
+    ],
+    "show_name": "17",
+    "show_brief": "18",
+    "show_source": "19",
+    "show_desc": "20"
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon2",
+    "show_bg": "achieve/img/sj_bg2",
+    "bg_y": -75,
+    "tag_pos": [
+      212,
+      60
+    ],
+    "age": 2,
+    "cost_item": 110128,
+    "cost_count": 6,
+    "reward_item": [
+      101000,
+      163106
+    ],
+    "reward_value": [
+      20,
+      1
+    ],
+    "show_name": "21",
+    "show_brief": "22",
+    "show_source": "23",
+    "show_desc": "24"
+  },
+  {
+    "tid": 7,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon2",
+    "show_bg": "achieve/img/y_bg2",
+    "bg_y": -85,
+    "tag_pos": [
+      467,
+      135
+    ],
+    "age": 2,
+    "cost_item": 110128,
+    "cost_count": 6,
+    "reward_item": [
+      101000,
+      110124,
+      163104
+    ],
+    "reward_value": [
+      20,
+      1,
+      1
+    ],
+    "show_name": "25",
+    "show_brief": "26",
+    "show_source": "27",
+    "show_desc": "28"
+  },
+  {
+    "tid": 8,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon2",
+    "show_bg": "achieve/img/s_bg2",
+    "bg_y": -27,
+    "tag_pos": [
+      456,
+      197
+    ],
+    "age": 2,
+    "cost_item": 110128,
+    "cost_count": 6,
+    "reward_item": [
+      101000,
+      110022,
+      163105
+    ],
+    "reward_value": [
+      20,
+      5,
+      1
+    ],
+    "show_name": "29",
+    "show_brief": "30",
+    "show_source": "31",
+    "show_desc": "32"
+  },
+  {
+    "tid": 9,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon2",
+    "show_bg": "achieve/img/z_bg2",
+    "bg_y": -159,
+    "tag_pos": [
+      26,
+      175
+    ],
+    "age": 2,
+    "cost_item": 110128,
+    "cost_count": 6,
+    "reward_item": [
+      101000,
+      110021,
+      163103
+    ],
+    "reward_value": [
+      20,
+      2,
+      1
+    ],
+    "show_name": "33",
+    "show_brief": "34",
+    "show_source": "35",
+    "show_desc": "36"
+  },
+  {
+    "tid": 10,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon2",
+    "show_bg": "achieve/img/x_bg2",
+    "bg_y": -75,
+    "tag_pos": [
+      516,
+      172
+    ],
+    "age": 2,
+    "cost_item": 110128,
+    "cost_count": 6,
+    "reward_item": [
+      101000,
+      110008
+    ],
+    "reward_value": [
+      20,
+      2
+    ],
+    "show_name": "37",
+    "show_brief": "38",
+    "show_source": "39",
+    "show_desc": "40"
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon3",
+    "show_bg": "achieve/img/sj_bg3",
+    "bg_y": -210,
+    "tag_pos": [
+      262,
+      60
+    ],
+    "age": 3,
+    "cost_item": 110128,
+    "cost_count": 12,
+    "reward_item": [
+      101000,
+      163107
+    ],
+    "reward_value": [
+      50,
+      1
+    ],
+    "show_name": "41",
+    "show_brief": "42",
+    "show_source": "43",
+    "show_desc": "44"
+  },
+  {
+    "tid": 12,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon3",
+    "show_bg": "achieve/img/y_bg3",
+    "bg_y": -80,
+    "tag_pos": [
+      107,
+      56
+    ],
+    "age": 3,
+    "cost_item": 110128,
+    "cost_count": 12,
+    "reward_item": [
+      101000,
+      110124,
+      163108
+    ],
+    "reward_value": [
+      50,
+      3,
+      1
+    ],
+    "show_name": "45",
+    "show_brief": "46",
+    "show_source": "47",
+    "show_desc": "48"
+  },
+  {
+    "tid": 13,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon3",
+    "show_bg": "achieve/img/s_bg3",
+    "bg_y": -60,
+    "tag_pos": [
+      226,
+      152
+    ],
+    "age": 3,
+    "cost_item": 110128,
+    "cost_count": 12,
+    "reward_item": [
+      101000,
+      110022,
+      163109
+    ],
+    "reward_value": [
+      50,
+      10,
+      1
+    ],
+    "show_name": "49",
+    "show_brief": "50",
+    "show_source": "51",
+    "show_desc": "52"
+  },
+  {
+    "tid": 14,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon3",
+    "show_bg": "achieve/img/z_bg3",
+    "bg_y": -147,
+    "tag_pos": [
+      526,
+      180
+    ],
+    "age": 3,
+    "cost_item": 110128,
+    "cost_count": 12,
+    "reward_item": [
+      101000,
+      110021,
+      163110
+    ],
+    "reward_value": [
+      50,
+      3,
+      1
+    ],
+    "show_name": "53",
+    "show_brief": "54",
+    "show_source": "55",
+    "show_desc": "56"
+  },
+  {
+    "tid": 15,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon3",
+    "show_bg": "achieve/img/x_bg3",
+    "bg_y": -129,
+    "tag_pos": [
+      276,
+      169
+    ],
+    "age": 3,
+    "cost_item": 110128,
+    "cost_count": 12,
+    "reward_item": [
+      101000,
+      110008,
+      163111
+    ],
+    "reward_value": [
+      50,
+      5,
+      1
+    ],
+    "show_name": "57",
+    "show_brief": "58",
+    "show_source": "59",
+    "show_desc": "60"
+  },
+  {
+    "tid": 16,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon4",
+    "show_bg": "achieve/img/sj_bg4",
+    "bg_y": -210,
+    "tag_pos": [
+      475,
+      11
+    ],
+    "age": 4,
+    "cost_item": 110128,
+    "cost_count": 18,
+    "reward_item": [
+      101000,
+      163112
+    ],
+    "reward_value": [
+      100,
+      1
+    ],
+    "show_name": "61",
+    "show_brief": "62",
+    "show_source": "63",
+    "show_desc": "64"
+  },
+  {
+    "tid": 17,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon4",
+    "show_bg": "achieve/img/y_bg4",
+    "bg_y": -25,
+    "tag_pos": [
+      140,
+      26
+    ],
+    "age": 4,
+    "cost_item": 110128,
+    "cost_count": 18,
+    "reward_item": [
+      101000,
+      110124,
+      163113
+    ],
+    "reward_value": [
+      100,
+      5,
+      1
+    ],
+    "show_name": "65",
+    "show_brief": "66",
+    "show_source": "67",
+    "show_desc": "68"
+  },
+  {
+    "tid": 18,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon4",
+    "show_bg": "achieve/img/s_bg4",
+    "bg_y": -45,
+    "tag_pos": [
+      128,
+      75
+    ],
+    "age": 4,
+    "cost_item": 110128,
+    "cost_count": 18,
+    "reward_item": [
+      101000,
+      110022,
+      163114
+    ],
+    "reward_value": [
+      100,
+      20,
+      1
+    ],
+    "show_name": "69",
+    "show_brief": "70",
+    "show_source": "71",
+    "show_desc": "72"
+  },
+  {
+    "tid": 19,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon4",
+    "show_bg": "achieve/img/z_bg4",
+    "bg_y": -80,
+    "tag_pos": [
+      207,
+      73
+    ],
+    "age": 4,
+    "cost_item": 110128,
+    "cost_count": 18,
+    "reward_item": [
+      101000,
+      110021,
+      163115
+    ],
+    "reward_value": [
+      100,
+      5,
+      1
+    ],
+    "show_name": "73",
+    "show_brief": "74",
+    "show_source": "75",
+    "show_desc": "76"
+  },
+  {
+    "tid": 20,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon4",
+    "show_bg": "achieve/img/x_bg4",
+    "bg_y": -40,
+    "tag_pos": [
+      467,
+      82
+    ],
+    "age": 4,
+    "cost_item": 110128,
+    "cost_count": 18,
+    "reward_item": [
+      101000,
+      110008,
+      163116
+    ],
+    "reward_value": [
+      100,
+      10,
+      1
+    ],
+    "show_name": "77",
+    "show_brief": "78",
+    "show_source": "79",
+    "show_desc": "80"
+  },
+  {
+    "tid": 21,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon5",
+    "show_bg": "achieve/img/sj_bg5",
+    "bg_y": -210,
+    "tag_pos": [
+      148,
+      19
+    ],
+    "age": 5,
+    "cost_item": 110128,
+    "cost_count": 25,
+    "reward_item": [
+      101000,
+      163118
+    ],
+    "reward_value": [
+      300,
+      1
+    ],
+    "show_name": "81",
+    "show_brief": "82",
+    "show_source": "83",
+    "show_desc": "84"
+  },
+  {
+    "tid": 22,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon5",
+    "show_bg": "achieve/img/y_bg5",
+    "bg_y": -30,
+    "tag_pos": [
+      378,
+      15
+    ],
+    "age": 5,
+    "cost_item": 110128,
+    "cost_count": 25,
+    "reward_item": [
+      101000,
+      110066,
+      163119
+    ],
+    "reward_value": [
+      300,
+      10,
+      1
+    ],
+    "show_name": "85",
+    "show_brief": "86",
+    "show_source": "87",
+    "show_desc": "88"
+  },
+  {
+    "tid": 23,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon5",
+    "show_bg": "achieve/img/s_bg5",
+    "bg_y": -3,
+    "tag_pos": [
+      388,
+      55
+    ],
+    "age": 5,
+    "cost_item": 110128,
+    "cost_count": 25,
+    "reward_item": [
+      101000,
+      110177,
+      163120
+    ],
+    "reward_value": [
+      300,
+      5,
+      1
+    ],
+    "show_name": "89",
+    "show_brief": "90",
+    "show_source": "91",
+    "show_desc": "92"
+  },
+  {
+    "tid": 24,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon5",
+    "show_bg": "achieve/img/z_bg5",
+    "bg_y": -51,
+    "tag_pos": [
+      447,
+      43
+    ],
+    "age": 5,
+    "cost_item": 110128,
+    "cost_count": 25,
+    "reward_item": [
+      101000,
+      116001,
+      163121
+    ],
+    "reward_value": [
+      300,
+      30,
+      1
+    ],
+    "show_name": "93",
+    "show_brief": "94",
+    "show_source": "95",
+    "show_desc": "96"
+  },
+  {
+    "tid": 25,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon5",
+    "show_bg": "achieve/img/x_bg5",
+    "bg_y": 20,
+    "tag_pos": [
+      247,
+      72
+    ],
+    "age": 5,
+    "cost_item": 110128,
+    "cost_count": 25,
+    "reward_item": [
+      101000,
+      110240,
+      163122
+    ],
+    "reward_value": [
+      300,
+      3,
+      1
+    ],
+    "show_name": "97",
+    "show_brief": "98",
+    "show_source": "99",
+    "show_desc": "100"
+  },
+  {
+    "tid": 26,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon6",
+    "show_bg": "achieve/img/sj_bg6",
+    "bg_y": -176,
+    "tag_pos": [
+      507,
+      11
+    ],
+    "age": 6,
+    "cost_item": 110128,
+    "cost_count": 30,
+    "reward_item": [
+      101000,
+      163125
+    ],
+    "reward_value": [
+      500,
+      1
+    ],
+    "show_name": "101",
+    "show_brief": "102",
+    "show_source": "103",
+    "show_desc": "104"
+  },
+  {
+    "tid": 27,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon6",
+    "show_bg": "achieve/img/y_bg6",
+    "bg_y": 3,
+    "tag_pos": [
+      150,
+      132
+    ],
+    "age": 6,
+    "cost_item": 110128,
+    "cost_count": 30,
+    "reward_item": [
+      101000,
+      110067,
+      163126
+    ],
+    "reward_value": [
+      500,
+      10,
+      1
+    ],
+    "show_name": "105",
+    "show_brief": "106",
+    "show_source": "107",
+    "show_desc": "108"
+  },
+  {
+    "tid": 28,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon6",
+    "show_bg": "achieve/img/s_bg6",
+    "bg_y": -99,
+    "tag_pos": [
+      100,
+      75
+    ],
+    "age": 6,
+    "cost_item": 110128,
+    "cost_count": 30,
+    "reward_item": [
+      101000,
+      110177,
+      163127
+    ],
+    "reward_value": [
+      500,
+      10,
+      1
+    ],
+    "show_name": "109",
+    "show_brief": "110",
+    "show_source": "111",
+    "show_desc": "112"
+  },
+  {
+    "tid": 29,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon6",
+    "show_bg": "achieve/img/z_bg6",
+    "bg_y": -100,
+    "tag_pos": [
+      197,
+      83
+    ],
+    "age": 6,
+    "cost_item": 110128,
+    "cost_count": 30,
+    "reward_item": [
+      101000,
+      116002,
+      163128
+    ],
+    "reward_value": [
+      500,
+      5,
+      1
+    ],
+    "show_name": "113",
+    "show_brief": "114",
+    "show_source": "115",
+    "show_desc": "116"
+  },
+  {
+    "tid": 30,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon6",
+    "show_bg": "achieve/img/x_bg6",
+    "bg_y": -61,
+    "tag_pos": [
+      497,
+      82
+    ],
+    "age": 6,
+    "cost_item": 110128,
+    "cost_count": 30,
+    "reward_item": [
+      101000,
+      110240,
+      163129
+    ],
+    "reward_value": [
+      500,
+      10,
+      1
+    ],
+    "show_name": "117",
+    "show_brief": "118",
+    "show_source": "119",
+    "show_desc": "120"
+  },
+  {
+    "tid": 31,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon7",
+    "show_bg": "achieve/img/sj_bg7",
+    "bg_y": -67,
+    "tag_pos": [
+      148,
+      19
+    ],
+    "age": 7,
+    "cost_item": 110128,
+    "cost_count": 40,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      500,
+      2
+    ],
+    "show_name": "121",
+    "show_brief": "122",
+    "show_source": "123",
+    "show_desc": "124"
+  },
+  {
+    "tid": 32,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon7",
+    "show_bg": "achieve/img/y_bg7",
+    "bg_y": 42,
+    "tag_pos": [
+      467,
+      135
+    ],
+    "age": 7,
+    "cost_item": 110128,
+    "cost_count": 40,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      500,
+      18
+    ],
+    "show_name": "125",
+    "show_brief": "126",
+    "show_source": "127",
+    "show_desc": "128"
+  },
+  {
+    "tid": 33,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon7",
+    "show_bg": "achieve/img/s_bg7",
+    "bg_y": 7,
+    "tag_pos": [
+      398,
+      55
+    ],
+    "age": 7,
+    "cost_item": 110128,
+    "cost_count": 40,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      500,
+      18
+    ],
+    "show_name": "129",
+    "show_brief": "130",
+    "show_source": "115",
+    "show_desc": "131"
+  },
+  {
+    "tid": 34,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon7",
+    "show_bg": "achieve/img/z_bg7",
+    "bg_y": -31,
+    "tag_pos": [
+      447,
+      43
+    ],
+    "age": 7,
+    "cost_item": 110128,
+    "cost_count": 40,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      500,
+      10
+    ],
+    "show_name": "132",
+    "show_brief": "133",
+    "show_source": "134",
+    "show_desc": "135"
+  },
+  {
+    "tid": 35,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon7",
+    "show_bg": "achieve/img/x_bg7",
+    "bg_y": 10,
+    "tag_pos": [
+      257,
+      62
+    ],
+    "age": 7,
+    "cost_item": 110128,
+    "cost_count": 40,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      500,
+      15
+    ],
+    "show_name": "136",
+    "show_brief": "137",
+    "show_source": "138",
+    "show_desc": "139"
+  },
+  {
+    "tid": 36,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon8",
+    "show_bg": "achieve/img/sj_bg8",
+    "bg_y": -97,
+    "tag_pos": [
+      262,
+      30
+    ],
+    "age": 8,
+    "cost_item": 110128,
+    "cost_count": 55,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      500,
+      3
+    ],
+    "show_name": "140",
+    "show_brief": "141",
+    "show_source": "142",
+    "show_desc": "143"
+  },
+  {
+    "tid": 37,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon8",
+    "show_bg": "achieve/img/y_bg8",
+    "bg_y": 48,
+    "tag_pos": [
+      150,
+      132
+    ],
+    "age": 8,
+    "cost_item": 110128,
+    "cost_count": 55,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      500,
+      30
+    ],
+    "show_name": "144",
+    "show_brief": "145",
+    "show_source": "146",
+    "show_desc": "147"
+  },
+  {
+    "tid": 38,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon8",
+    "show_bg": "achieve/img/s_bg8",
+    "bg_y": 66,
+    "tag_pos": [
+      90,
+      75
+    ],
+    "age": 8,
+    "cost_item": 110128,
+    "cost_count": 55,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      500,
+      30
+    ],
+    "show_name": "148",
+    "show_brief": "149",
+    "show_source": "150",
+    "show_desc": "151"
+  },
+  {
+    "tid": 39,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon8",
+    "show_bg": "achieve/img/z_bg8",
+    "bg_y": 90,
+    "tag_pos": [
+      197,
+      93
+    ],
+    "age": 8,
+    "cost_item": 110128,
+    "cost_count": 55,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      500,
+      15
+    ],
+    "show_name": "152",
+    "show_brief": "153",
+    "show_source": "154",
+    "show_desc": "155"
+  },
+  {
+    "tid": 40,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon8",
+    "show_bg": "achieve/img/x_bg8",
+    "bg_y": 74,
+    "tag_pos": [
+      497,
+      82
+    ],
+    "age": 8,
+    "cost_item": 110128,
+    "cost_count": 55,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      500,
+      20
+    ],
+    "show_name": "156",
+    "show_brief": "157",
+    "show_source": "158",
+    "show_desc": "159"
+  },
+  {
+    "tid": 41,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon9",
+    "show_bg": "achieve/img/sj_bg9",
+    "bg_y": -74,
+    "tag_pos": [
+      122,
+      19
+    ],
+    "age": 9,
+    "cost_item": 110128,
+    "cost_count": 65,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      600,
+      4
+    ],
+    "show_name": "160",
+    "show_brief": "161",
+    "show_source": "162",
+    "show_desc": "163"
+  },
+  {
+    "tid": 42,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon9",
+    "show_bg": "achieve/img/y_bg9",
+    "bg_y": 48,
+    "tag_pos": [
+      467,
+      135
+    ],
+    "age": 9,
+    "cost_item": 110128,
+    "cost_count": 65,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      600,
+      50
+    ],
+    "show_name": "164",
+    "show_brief": "165",
+    "show_source": "166",
+    "show_desc": "167"
+  },
+  {
+    "tid": 43,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon9",
+    "show_bg": "achieve/img/s_bg9",
+    "bg_y": 54,
+    "tag_pos": [
+      398,
+      122
+    ],
+    "age": 9,
+    "cost_item": 110128,
+    "cost_count": 65,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      600,
+      50
+    ],
+    "show_name": "168",
+    "show_brief": "169",
+    "show_source": "170",
+    "show_desc": "171"
+  },
+  {
+    "tid": 44,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon9",
+    "show_bg": "achieve/img/z_bg9",
+    "bg_y": 46,
+    "tag_pos": [
+      447,
+      102
+    ],
+    "age": 9,
+    "cost_item": 110128,
+    "cost_count": 65,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      600,
+      25
+    ],
+    "show_name": "172",
+    "show_brief": "173",
+    "show_source": "174",
+    "show_desc": "175"
+  },
+  {
+    "tid": 45,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon9",
+    "show_bg": "achieve/img/x_bg9",
+    "bg_y": 70,
+    "tag_pos": [
+      257,
+      102
+    ],
+    "age": 9,
+    "cost_item": 110128,
+    "cost_count": 65,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      600,
+      30
+    ],
+    "show_name": "176",
+    "show_brief": "177",
+    "show_source": "178",
+    "show_desc": "179"
+  },
+  {
+    "tid": 46,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon10",
+    "show_bg": "achieve/img/sj_bg10",
+    "bg_y": -100,
+    "tag_pos": [
+      507,
+      11
+    ],
+    "age": 10,
+    "cost_item": 110128,
+    "cost_count": 85,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      700,
+      5
+    ],
+    "show_name": "180",
+    "show_brief": "181",
+    "show_source": "182",
+    "show_desc": "183"
+  },
+  {
+    "tid": 47,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon10",
+    "show_bg": "achieve/img/y_bg10",
+    "bg_y": 83,
+    "tag_pos": [
+      77,
+      56
+    ],
+    "age": 10,
+    "cost_item": 110128,
+    "cost_count": 85,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      700,
+      60
+    ],
+    "show_name": "184",
+    "show_brief": "185",
+    "show_source": "186",
+    "show_desc": "187"
+  },
+  {
+    "tid": 48,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon10",
+    "show_bg": "achieve/img/s_bg10",
+    "bg_y": 57,
+    "tag_pos": [
+      90,
+      75
+    ],
+    "age": 10,
+    "cost_item": 110128,
+    "cost_count": 85,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      700,
+      60
+    ],
+    "show_name": "188",
+    "show_brief": "189",
+    "show_source": "190",
+    "show_desc": "191"
+  },
+  {
+    "tid": 49,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon10",
+    "show_bg": "achieve/img/z_bg10",
+    "bg_y": 62,
+    "tag_pos": [
+      197,
+      93
+    ],
+    "age": 10,
+    "cost_item": 110128,
+    "cost_count": 85,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      700,
+      30
+    ],
+    "show_name": "192",
+    "show_brief": "193",
+    "show_source": "194",
+    "show_desc": "195"
+  },
+  {
+    "tid": 50,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon10",
+    "show_bg": "achieve/img/x_bg10",
+    "bg_y": 87,
+    "tag_pos": [
+      497,
+      82
+    ],
+    "age": 10,
+    "cost_item": 110128,
+    "cost_count": 85,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      700,
+      35
+    ],
+    "show_name": "196",
+    "show_brief": "197",
+    "show_source": "198",
+    "show_desc": "199"
+  },
+  {
+    "tid": 51,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon11",
+    "show_bg": "achieve/img/sj_bg11",
+    "bg_y": -97,
+    "tag_pos": [
+      122,
+      19
+    ],
+    "age": 11,
+    "cost_item": 110128,
+    "cost_count": 150,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      800,
+      6
+    ],
+    "show_name": "200",
+    "show_brief": "201",
+    "show_source": "202",
+    "show_desc": "203"
+  },
+  {
+    "tid": 52,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon11",
+    "show_bg": "achieve/img/y_bg11",
+    "bg_y": 125,
+    "tag_pos": [
+      467,
+      135
+    ],
+    "age": 11,
+    "cost_item": 110128,
+    "cost_count": 150,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      800,
+      70
+    ],
+    "show_name": "204",
+    "show_brief": "205",
+    "show_source": "206",
+    "show_desc": "207"
+  },
+  {
+    "tid": 53,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon11",
+    "show_bg": "achieve/img/s_bg11",
+    "bg_y": 83,
+    "tag_pos": [
+      398,
+      122
+    ],
+    "age": 11,
+    "cost_item": 110128,
+    "cost_count": 150,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      800,
+      70
+    ],
+    "show_name": "208",
+    "show_brief": "209",
+    "show_source": "210",
+    "show_desc": "211"
+  },
+  {
+    "tid": 54,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon11",
+    "show_bg": "achieve/img/z_bg11",
+    "bg_y": 104,
+    "tag_pos": [
+      447,
+      102
+    ],
+    "age": 11,
+    "cost_item": 110128,
+    "cost_count": 150,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      800,
+      35
+    ],
+    "show_name": "212",
+    "show_brief": "213",
+    "show_source": "214",
+    "show_desc": "215"
+  },
+  {
+    "tid": 55,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon11",
+    "show_bg": "achieve/img/x_bg11",
+    "bg_y": 114,
+    "tag_pos": [
+      257,
+      102
+    ],
+    "age": 11,
+    "cost_item": 110128,
+    "cost_count": 150,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      800,
+      40
+    ],
+    "show_name": "216",
+    "show_brief": "217",
+    "show_source": "218",
+    "show_desc": "219"
+  },
+  {
+    "tid": 56,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon12",
+    "show_bg": "achieve/img/sj_bg12",
+    "bg_y": -118,
+    "tag_pos": [
+      122,
+      -2
+    ],
+    "age": 12,
+    "cost_item": 110128,
+    "cost_count": 200,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      900,
+      7
+    ],
+    "show_name": "220",
+    "show_brief": "221",
+    "show_source": "222",
+    "show_desc": "223"
+  },
+  {
+    "tid": 57,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon12",
+    "show_bg": "achieve/img/y_bg12",
+    "bg_y": 104,
+    "tag_pos": [
+      467,
+      114
+    ],
+    "age": 12,
+    "cost_item": 110128,
+    "cost_count": 200,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      900,
+      80
+    ],
+    "show_name": "224",
+    "show_brief": "225",
+    "show_source": "226",
+    "show_desc": "227"
+  },
+  {
+    "tid": 58,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon12",
+    "show_bg": "achieve/img/s_bg12",
+    "bg_y": 89,
+    "tag_pos": [
+      398,
+      128
+    ],
+    "age": 12,
+    "cost_item": 110128,
+    "cost_count": 200,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      900,
+      80
+    ],
+    "show_name": "228",
+    "show_brief": "229",
+    "show_source": "230",
+    "show_desc": "231"
+  },
+  {
+    "tid": 59,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon12",
+    "show_bg": "achieve/img/z_bg12",
+    "bg_y": 100,
+    "tag_pos": [
+      447,
+      98
+    ],
+    "age": 12,
+    "cost_item": 110128,
+    "cost_count": 200,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      900,
+      50
+    ],
+    "show_name": "232",
+    "show_brief": "233",
+    "show_source": "234",
+    "show_desc": "235"
+  },
+  {
+    "tid": 60,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon12",
+    "show_bg": "achieve/img/x_bg12",
+    "bg_y": 112,
+    "tag_pos": [
+      257,
+      100
+    ],
+    "age": 12,
+    "cost_item": 110128,
+    "cost_count": 200,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      900,
+      50
+    ],
+    "show_name": "236",
+    "show_brief": "237",
+    "show_source": "238",
+    "show_desc": "239"
+  },
+  {
+    "tid": 61,
+    "type": 1,
+    "show_icon": "figure/achieve/sj_icon13",
+    "show_bg": "achieve/img/sj_bg13",
+    "bg_y": -118,
+    "tag_pos": [
+      443,
+      0
+    ],
+    "age": 13,
+    "cost_item": 110128,
+    "cost_count": 250,
+    "reward_item": [
+      101000,
+      110118
+    ],
+    "reward_value": [
+      1000,
+      8
+    ],
+    "show_name": "240",
+    "show_brief": "241",
+    "show_source": "242",
+    "show_desc": "243"
+  },
+  {
+    "tid": 62,
+    "type": 2,
+    "show_icon": "figure/achieve/y_icon13",
+    "show_bg": "achieve/img/y_bg13",
+    "bg_y": 143,
+    "tag_pos": [
+      93,
+      224
+    ],
+    "age": 13,
+    "cost_item": 110128,
+    "cost_count": 250,
+    "reward_item": [
+      101000,
+      110067
+    ],
+    "reward_value": [
+      1000,
+      90
+    ],
+    "show_name": "244",
+    "show_brief": "245",
+    "show_source": "246",
+    "show_desc": "247"
+  },
+  {
+    "tid": 63,
+    "type": 3,
+    "show_icon": "figure/achieve/s_icon13",
+    "show_bg": "achieve/img/s_bg13",
+    "bg_y": 94,
+    "tag_pos": [
+      147,
+      149
+    ],
+    "age": 13,
+    "cost_item": 110128,
+    "cost_count": 250,
+    "reward_item": [
+      101000,
+      110177
+    ],
+    "reward_value": [
+      1000,
+      90
+    ],
+    "show_name": "248",
+    "show_brief": "249",
+    "show_source": "250",
+    "show_desc": "251"
+  },
+  {
+    "tid": 64,
+    "type": 4,
+    "show_icon": "figure/achieve/z_icon13",
+    "show_bg": "achieve/img/z_bg13",
+    "bg_y": 116,
+    "tag_pos": [
+      126,
+      188
+    ],
+    "age": 13,
+    "cost_item": 110128,
+    "cost_count": 250,
+    "reward_item": [
+      101000,
+      116002
+    ],
+    "reward_value": [
+      1000,
+      70
+    ],
+    "show_name": "252",
+    "show_brief": "253",
+    "show_source": "254",
+    "show_desc": "255"
+  },
+  {
+    "tid": 65,
+    "type": 5,
+    "show_icon": "figure/achieve/x_icon13",
+    "show_bg": "achieve/img/x_bg13",
+    "bg_y": 133,
+    "tag_pos": [
+      118,
+      241
+    ],
+    "age": 13,
+    "cost_item": 110128,
+    "cost_count": 250,
+    "reward_item": [
+      101000,
+      110240
+    ],
+    "reward_value": [
+      1000,
+      70
+    ],
+    "show_name": "256",
+    "show_brief": "257",
+    "show_source": "258",
+    "show_desc": "259"
+  }
+]

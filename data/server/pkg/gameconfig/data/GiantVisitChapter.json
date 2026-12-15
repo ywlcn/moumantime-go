@@ -1,0 +1,40 @@
+[
+  {
+    "tid": 1,
+    "show_name": "16779",
+    "res_id": 1,
+    "text_color": 0,
+    "bg_spine": "giant/effect/giant_visit_1",
+    "cost_item": 110130,
+    "lock_tip": "0",
+    "unlock_cons": [],
+    "item_down_use_cons": [],
+    "trigger_pack": 8
+  },
+  {
+    "tid": 2,
+    "show_name": "16780",
+    "res_id": 2,
+    "text_color": 1,
+    "bg_spine": "giant/effect/giant_visit_2",
+    "cost_item": 110133,
+    "lock_tip": "16781",
+    "unlock_cons": [
+      [
+        53,
+        [
+          5003
+        ]
+      ]
+    ],
+    "item_down_use_cons": [
+      [
+        53,
+        [
+          169
+        ]
+      ]
+    ],
+    "trigger_pack": 17
+  }
+]

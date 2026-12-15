@@ -1,0 +1,8322 @@
+[
+  {
+    "tid": 10001,
+    "show_name": "22679",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 10001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10002,
+    "show_name": "22681",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 10002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10003,
+    "show_name": "22682",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 10003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10004,
+    "show_name": "22683",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 10004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10005,
+    "show_name": "22684",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 10005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 20001,
+    "show_name": "22685",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 20001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 20002,
+    "show_name": "22686",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 20002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 20003,
+    "show_name": "22687",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 20003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 20004,
+    "show_name": "22688",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 20004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 20005,
+    "show_name": "22689",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 20005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 30001,
+    "show_name": "22690",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 30001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 30002,
+    "show_name": "22691",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 30002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 30003,
+    "show_name": "22692",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon13",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 30003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 30004,
+    "show_name": "22693",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon14",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 30004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 30005,
+    "show_name": "22694",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon15",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 30005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 40001,
+    "show_name": "22695",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon16",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 40001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 40002,
+    "show_name": "22696",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon17",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 40002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 40003,
+    "show_name": "22697",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon18",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 40003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 40004,
+    "show_name": "22698",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon19",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 40004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 40005,
+    "show_name": "22699",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon20",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 40005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 50001,
+    "show_name": "22700",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon21",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 50001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 50002,
+    "show_name": "22701",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon22",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 50002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 50003,
+    "show_name": "22702",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon23",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 50003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 50004,
+    "show_name": "22703",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon24",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 50004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 50005,
+    "show_name": "22704",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon25",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 50005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 60001,
+    "show_name": "22705",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon26",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 60001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 60002,
+    "show_name": "22706",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon27",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 60002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 60003,
+    "show_name": "22707",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon28",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 60003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 60004,
+    "show_name": "22708",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon29",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 60004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 60005,
+    "show_name": "22709",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon30",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 60005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 70001,
+    "show_name": "22710",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon31",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 70001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 70002,
+    "show_name": "22711",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon32",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 70002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 70003,
+    "show_name": "22712",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon33",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 70003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 70004,
+    "show_name": "22713",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon34",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 70004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 70005,
+    "show_name": "22714",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon35",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 70005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 80001,
+    "show_name": "22715",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon36",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 80001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 80002,
+    "show_name": "22716",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon37",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 80002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 80003,
+    "show_name": "22717",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon38",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 80003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 80004,
+    "show_name": "22718",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon39",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 80004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 80005,
+    "show_name": "22719",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon40",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 80005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90001,
+    "show_name": "22720",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon41",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90002,
+    "show_name": "22721",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon42",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90003,
+    "show_name": "10730",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon43",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90004,
+    "show_name": "22722",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon44",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90005,
+    "show_name": "22723",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon45",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90006,
+    "show_name": "22724",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon46",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90006,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 90007,
+    "show_name": "22725",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon47",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 90007,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100001,
+    "show_name": "22726",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon48",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 100001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100002,
+    "show_name": "22727",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon49",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 100002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100003,
+    "show_name": "22728",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon50",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 100003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100004,
+    "show_name": "22729",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon51",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 100004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100005,
+    "show_name": "22730",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon52",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 100005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110001,
+    "show_name": "22731",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon53",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110002,
+    "show_name": "22732",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon54",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110003,
+    "show_name": "22733",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon55",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110004,
+    "show_name": "22734",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon56",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110005,
+    "show_name": "22735",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon57",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110006,
+    "show_name": "22736",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon58",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110006,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110007,
+    "show_name": "22737",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon59",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110007,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 110008,
+    "show_name": "22738",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon60",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 110008,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 120001,
+    "show_name": "5490",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon61",
+    "spec_icon": "joyLife/equipSpec/icon1",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 120001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 120002,
+    "show_name": "22739",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon62",
+    "spec_icon": "joyLife/equipSpec/icon2",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 120002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 120003,
+    "show_name": "22740",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon63",
+    "spec_icon": "joyLife/equipSpec/icon3",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 120003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 120004,
+    "show_name": "22741",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon64",
+    "spec_icon": "joyLife/equipSpec/icon4",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 120004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 120005,
+    "show_name": "22742",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon65",
+    "spec_icon": "joyLife/equipSpec/icon5",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 220,
+    "config_id": 120005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000001,
+    "show_name": "22743",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 10001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000002,
+    "show_name": "22744",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 10002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000003,
+    "show_name": "22745",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 10003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000004,
+    "show_name": "22746",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 10004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000005,
+    "show_name": "22747",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 10005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 2000001,
+    "show_name": "22748",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 20001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 2000002,
+    "show_name": "22749",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 20002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 2000003,
+    "show_name": "22750",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 20003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 2000004,
+    "show_name": "22751",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 20004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 2000005,
+    "show_name": "22752",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 20005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 3000001,
+    "show_name": "22753",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 30001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 3000002,
+    "show_name": "22754",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 30002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 3000003,
+    "show_name": "22755",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 30003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 3000004,
+    "show_name": "22756",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 30004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 3000005,
+    "show_name": "22757",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 30005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 4000001,
+    "show_name": "22758",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 40001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 4000002,
+    "show_name": "22759",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 40002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 4000003,
+    "show_name": "22760",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 40003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 4000004,
+    "show_name": "22761",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 40004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 4000005,
+    "show_name": "22762",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 40005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 5000001,
+    "show_name": "22763",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 50001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 5000002,
+    "show_name": "22764",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 50002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 5000003,
+    "show_name": "22765",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 50003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 5000004,
+    "show_name": "22766",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 50004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 5000005,
+    "show_name": "22767",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 50005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 6000001,
+    "show_name": "22768",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 60001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 6000002,
+    "show_name": "22769",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 60002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 6000003,
+    "show_name": "22770",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 60003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 6000004,
+    "show_name": "22771",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 60004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 6000005,
+    "show_name": "22772",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 60005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 7000001,
+    "show_name": "22773",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 70001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 7000002,
+    "show_name": "22774",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 70002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 7000003,
+    "show_name": "22775",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 70003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 7000004,
+    "show_name": "22776",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 70004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 7000005,
+    "show_name": "22777",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 70005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 8000001,
+    "show_name": "22778",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_1",
+    "spec_icon": "joyLife/equipSpec/icon8_1",
+    "equip_icon": "saveWorld/equip_icon/slot8_1",
+    "skill_desc": "22779",
+    "attack_id": 0,
+    "skels_id": 81,
+    "skels_pos": [
+      61,
+      149
+    ],
+    "skels_scale": 0.3,
+    "activity": 263,
+    "config_id": 80001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 8000002,
+    "show_name": "22780",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_2",
+    "spec_icon": "joyLife/equipSpec/icon8_2",
+    "equip_icon": "saveWorld/equip_icon/slot8_2",
+    "skill_desc": "22781",
+    "attack_id": 0,
+    "skels_id": 82,
+    "skels_pos": [
+      61,
+      149
+    ],
+    "skels_scale": 0.3,
+    "activity": 263,
+    "config_id": 80002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 8000003,
+    "show_name": "22782",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_3",
+    "spec_icon": "joyLife/equipSpec/icon8_3",
+    "equip_icon": "saveWorld/equip_icon/slot8_3",
+    "skill_desc": "22783",
+    "attack_id": 0,
+    "skels_id": 83,
+    "skels_pos": [
+      61,
+      149
+    ],
+    "skels_scale": 0.3,
+    "activity": 263,
+    "config_id": 80003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 8000004,
+    "show_name": "22784",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_4",
+    "spec_icon": "joyLife/equipSpec/icon8_4",
+    "equip_icon": "saveWorld/equip_icon/slot8_4",
+    "skill_desc": "22785",
+    "attack_id": 0,
+    "skels_id": 84,
+    "skels_pos": [
+      61,
+      149
+    ],
+    "skels_scale": 0.3,
+    "activity": 263,
+    "config_id": 80004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 8000005,
+    "show_name": "22786",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_5",
+    "spec_icon": "joyLife/equipSpec/icon8_5",
+    "equip_icon": "saveWorld/equip_icon/slot8_5",
+    "skill_desc": "22787",
+    "attack_id": 0,
+    "skels_id": 85,
+    "skels_pos": [
+      61,
+      149
+    ],
+    "skels_scale": 0.3,
+    "activity": 263,
+    "config_id": 80005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000001,
+    "show_name": "22788",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_1",
+    "spec_icon": "joyLife/equipSpec/icon9_1",
+    "equip_icon": "saveWorld/equip_icon/slot9_1",
+    "skill_desc": "22789",
+    "attack_id": 0,
+    "skels_id": 91,
+    "skels_pos": [
+      -82,
+      103
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 90001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000002,
+    "show_name": "22790",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_2",
+    "spec_icon": "joyLife/equipSpec/icon9_2",
+    "equip_icon": "saveWorld/equip_icon/slot9_2",
+    "skill_desc": "22791",
+    "attack_id": 0,
+    "skels_id": 92,
+    "skels_pos": [
+      -82,
+      103
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 90002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000003,
+    "show_name": "22792",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_3",
+    "spec_icon": "joyLife/equipSpec/icon9_3",
+    "equip_icon": "saveWorld/equip_icon/slot9_3",
+    "skill_desc": "22793",
+    "attack_id": 0,
+    "skels_id": 93,
+    "skels_pos": [
+      -82,
+      103
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 90003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000004,
+    "show_name": "22794",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_4",
+    "spec_icon": "joyLife/equipSpec/icon9_4",
+    "equip_icon": "saveWorld/equip_icon/slot9_4",
+    "skill_desc": "22795",
+    "attack_id": 0,
+    "skels_id": 94,
+    "skels_pos": [
+      -82,
+      103
+    ],
+    "skels_scale": 1,
+    "activity": 263,
+    "config_id": 90004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000005,
+    "show_name": "22794",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_4",
+    "spec_icon": "joyLife/equipSpec/icon9_4",
+    "equip_icon": "saveWorld/equip_icon/slot9_4",
+    "skill_desc": "22795",
+    "attack_id": 0,
+    "skels_id": 94,
+    "skels_pos": [
+      -82,
+      103
+    ],
+    "skels_scale": 1,
+    "activity": 263,
+    "config_id": 90005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000006,
+    "show_name": "22796",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_5",
+    "spec_icon": "joyLife/equipSpec/icon9_5",
+    "equip_icon": "saveWorld/equip_icon/slot9_5",
+    "skill_desc": "22797",
+    "attack_id": 0,
+    "skels_id": 95,
+    "skels_pos": [
+      -67,
+      162
+    ],
+    "skels_scale": 1.4,
+    "activity": 263,
+    "config_id": 90006,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 9000007,
+    "show_name": "22796",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_5",
+    "spec_icon": "joyLife/equipSpec/icon9_5",
+    "equip_icon": "saveWorld/equip_icon/slot9_5",
+    "skill_desc": "22797",
+    "attack_id": 0,
+    "skels_id": 95,
+    "skels_pos": [
+      -67,
+      162
+    ],
+    "skels_scale": 1.4,
+    "activity": 263,
+    "config_id": 90007,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10000001,
+    "show_name": "22798",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_1",
+    "spec_icon": "joyLife/equipSpec/icon10_1",
+    "equip_icon": "saveWorld/equip_icon/slot10_1",
+    "skill_desc": "22799",
+    "attack_id": 0,
+    "skels_id": 101,
+    "skels_pos": [
+      -87,
+      185
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 100001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10000002,
+    "show_name": "22800",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_2",
+    "spec_icon": "joyLife/equipSpec/icon10_2",
+    "equip_icon": "saveWorld/equip_icon/slot10_2",
+    "skill_desc": "22801",
+    "attack_id": 0,
+    "skels_id": 102,
+    "skels_pos": [
+      -72,
+      211
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 100002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10000003,
+    "show_name": "22802",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_3",
+    "spec_icon": "joyLife/equipSpec/icon10_3",
+    "equip_icon": "saveWorld/equip_icon/slot10_3",
+    "skill_desc": "22803",
+    "attack_id": 0,
+    "skels_id": 103,
+    "skels_pos": [
+      -60,
+      200
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 100003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10000004,
+    "show_name": "22804",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_4",
+    "spec_icon": "joyLife/equipSpec/icon10_4",
+    "equip_icon": "saveWorld/equip_icon/slot10_4",
+    "skill_desc": "22805",
+    "attack_id": 0,
+    "skels_id": 104,
+    "skels_pos": [
+      -60,
+      218
+    ],
+    "skels_scale": 0.9,
+    "activity": 263,
+    "config_id": 100004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 10000005,
+    "show_name": "22806",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_5",
+    "spec_icon": "joyLife/equipSpec/icon10_5",
+    "equip_icon": "saveWorld/equip_icon/slot10_5",
+    "skill_desc": "22807",
+    "attack_id": 0,
+    "skels_id": 105,
+    "skels_pos": [
+      -87,
+      274
+    ],
+    "skels_scale": 1,
+    "activity": 263,
+    "config_id": 100005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000001,
+    "show_name": "22808",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_1",
+    "spec_icon": "joyLife/equipSpec/icon11_1",
+    "equip_icon": "saveWorld/equip_icon/slot11_1",
+    "skill_desc": "22809",
+    "attack_id": 0,
+    "skels_id": 111,
+    "skels_pos": [
+      25,
+      119
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000002,
+    "show_name": "22810",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_2",
+    "spec_icon": "joyLife/equipSpec/icon11_2",
+    "equip_icon": "saveWorld/equip_icon/slot11_2",
+    "skill_desc": "22811",
+    "attack_id": 0,
+    "skels_id": 112,
+    "skels_pos": [
+      9,
+      97
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000003,
+    "show_name": "22812",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_3",
+    "spec_icon": "joyLife/equipSpec/icon11_3",
+    "equip_icon": "saveWorld/equip_icon/slot11_3",
+    "skill_desc": "22813",
+    "attack_id": 0,
+    "skels_id": 113,
+    "skels_pos": [
+      25,
+      67
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000004,
+    "show_name": "22814",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_4",
+    "spec_icon": "joyLife/equipSpec/icon11_4",
+    "equip_icon": "saveWorld/equip_icon/slot11_4",
+    "skill_desc": "22815",
+    "attack_id": 0,
+    "skels_id": 114,
+    "skels_pos": [
+      0,
+      128
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000005,
+    "show_name": "22814",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_4",
+    "spec_icon": "joyLife/equipSpec/icon11_4",
+    "equip_icon": "saveWorld/equip_icon/slot11_4",
+    "skill_desc": "22815",
+    "attack_id": 0,
+    "skels_id": 114,
+    "skels_pos": [
+      0,
+      128
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000006,
+    "show_name": "22814",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_4",
+    "spec_icon": "joyLife/equipSpec/icon11_4",
+    "equip_icon": "saveWorld/equip_icon/slot11_4",
+    "skill_desc": "22815",
+    "attack_id": 0,
+    "skels_id": 114,
+    "skels_pos": [
+      0,
+      128
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110006,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000007,
+    "show_name": "22816",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_5",
+    "spec_icon": "joyLife/equipSpec/icon11_5",
+    "equip_icon": "saveWorld/equip_icon/slot11_5",
+    "skill_desc": "22817",
+    "attack_id": 0,
+    "skels_id": 115,
+    "skels_pos": [
+      0,
+      128
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110007,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11000008,
+    "show_name": "22816",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_5",
+    "spec_icon": "joyLife/equipSpec/icon11_5",
+    "equip_icon": "saveWorld/equip_icon/slot11_5",
+    "skill_desc": "22817",
+    "attack_id": 0,
+    "skels_id": 115,
+    "skels_pos": [
+      0,
+      128
+    ],
+    "skels_scale": 0.7,
+    "activity": 263,
+    "config_id": 110008,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 12000001,
+    "show_name": "22818",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_1",
+    "spec_icon": "joyLife/equipSpec/icon12_1",
+    "equip_icon": "saveWorld/equip_icon/slot12_1",
+    "skill_desc": "22819",
+    "attack_id": 5,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 120001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 12000002,
+    "show_name": "22820",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_2",
+    "spec_icon": "joyLife/equipSpec/icon12_2",
+    "equip_icon": "saveWorld/equip_icon/slot12_2",
+    "skill_desc": "22821",
+    "attack_id": 3,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 120002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 12000003,
+    "show_name": "22822",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_3",
+    "spec_icon": "joyLife/equipSpec/icon12_3",
+    "equip_icon": "saveWorld/equip_icon/slot12_3",
+    "skill_desc": "22823",
+    "attack_id": 2,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 120003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 12000004,
+    "show_name": "22824",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_4",
+    "spec_icon": "joyLife/equipSpec/icon12_4",
+    "equip_icon": "saveWorld/equip_icon/slot12_4",
+    "skill_desc": "22825",
+    "attack_id": 10,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 120004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 12000005,
+    "show_name": "22826",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_5",
+    "spec_icon": "joyLife/equipSpec/icon12_1",
+    "equip_icon": "saveWorld/equip_icon/slot12_5",
+    "skill_desc": "22819",
+    "attack_id": 7,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 263,
+    "config_id": 120005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100000001,
+    "show_name": "21897",
+    "desc": "22680",
+    "icon": "joyLife/equip/2",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 2,
+    "skels_pos": [
+      -50,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 10001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100000002,
+    "show_name": "21901",
+    "desc": "22680",
+    "icon": "joyLife/equip/6",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 6,
+    "skels_pos": [
+      -50,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 10002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100000003,
+    "show_name": "21907",
+    "desc": "22680",
+    "icon": "joyLife/equip/12",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 12,
+    "skels_pos": [
+      -50,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 10003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100000004,
+    "show_name": "22827",
+    "desc": "22680",
+    "icon": "joyLife/equip/44",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 44,
+    "skels_pos": [
+      -50,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 10004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 100000005,
+    "show_name": "21924",
+    "desc": "22680",
+    "icon": "joyLife/equip/29",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot1_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 29,
+    "skels_pos": [
+      -50,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 10005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 200000001,
+    "show_name": "21896",
+    "desc": "22680",
+    "icon": "joyLife/equip/1",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 1,
+    "skels_pos": [
+      -50,
+      46
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 20001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 200000002,
+    "show_name": "21900",
+    "desc": "22680",
+    "icon": "joyLife/equip/5",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 5,
+    "skels_pos": [
+      -50,
+      46
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 20002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 200000003,
+    "show_name": "21911",
+    "desc": "22680",
+    "icon": "joyLife/equip/16",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 16,
+    "skels_pos": [
+      -50,
+      46
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 20003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 200000004,
+    "show_name": "21912",
+    "desc": "22680",
+    "icon": "joyLife/equip/17",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 17,
+    "skels_pos": [
+      -50,
+      46
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 20004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 200000005,
+    "show_name": "21920",
+    "desc": "22680",
+    "icon": "joyLife/equip/25",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot2_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 25,
+    "skels_pos": [
+      -50,
+      46
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 20005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 300000001,
+    "show_name": "22828",
+    "desc": "22680",
+    "icon": "joyLife/equip/45",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 45,
+    "skels_pos": [
+      -50,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 30001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 300000002,
+    "show_name": "21904",
+    "desc": "22680",
+    "icon": "joyLife/equip/9",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 9,
+    "skels_pos": [
+      -50,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 30002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 300000003,
+    "show_name": "21910",
+    "desc": "22680",
+    "icon": "joyLife/equip/15",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 15,
+    "skels_pos": [
+      -50,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 30003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 300000004,
+    "show_name": "21919",
+    "desc": "22680",
+    "icon": "joyLife/equip/24",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 24,
+    "skels_pos": [
+      -50,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 30004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 300000005,
+    "show_name": "21921",
+    "desc": "22680",
+    "icon": "joyLife/equip/26",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot3_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 26,
+    "skels_pos": [
+      -50,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 30005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 400000001,
+    "show_name": "22829",
+    "desc": "22680",
+    "icon": "joyLife/equip/46",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 46,
+    "skels_pos": [
+      -50,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 40001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 400000002,
+    "show_name": "21902",
+    "desc": "22680",
+    "icon": "joyLife/equip/7",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 7,
+    "skels_pos": [
+      -50,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 40002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 400000003,
+    "show_name": "21909",
+    "desc": "22680",
+    "icon": "joyLife/equip/14",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 14,
+    "skels_pos": [
+      -50,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 40003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 400000004,
+    "show_name": "22830",
+    "desc": "22680",
+    "icon": "joyLife/equip/47",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 47,
+    "skels_pos": [
+      -50,
+      246
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 40004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 400000005,
+    "show_name": "22831",
+    "desc": "22680",
+    "icon": "joyLife/equip/48",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot4_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 48,
+    "skels_pos": [
+      -50,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 40005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 500000001,
+    "show_name": "21899",
+    "desc": "22680",
+    "icon": "joyLife/equip/4",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 4,
+    "skels_pos": [
+      -50,
+      346
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 50001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 500000002,
+    "show_name": "21903",
+    "desc": "22680",
+    "icon": "joyLife/equip/8",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 8,
+    "skels_pos": [
+      -50,
+      346
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 50002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 500000003,
+    "show_name": "21908",
+    "desc": "22680",
+    "icon": "joyLife/equip/13",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 13,
+    "skels_pos": [
+      -50,
+      346
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 50003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 500000004,
+    "show_name": "22832",
+    "desc": "22680",
+    "icon": "joyLife/equip/49",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 49,
+    "skels_pos": [
+      -50,
+      346
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 50004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 500000005,
+    "show_name": "21922",
+    "desc": "22680",
+    "icon": "joyLife/equip/27",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot5_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 27,
+    "skels_pos": [
+      -50,
+      346
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 50005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 600000001,
+    "show_name": "21898",
+    "desc": "22680",
+    "icon": "joyLife/equip/50",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 50,
+    "skels_pos": [
+      -135,
+      -54
+    ],
+    "skels_scale": 0.8,
+    "activity": 265,
+    "config_id": 60001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 600000002,
+    "show_name": "22833",
+    "desc": "22680",
+    "icon": "joyLife/equip/3",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 3,
+    "skels_pos": [
+      -135,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 60002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 600000003,
+    "show_name": "21905",
+    "desc": "22680",
+    "icon": "joyLife/equip/10",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 10,
+    "skels_pos": [
+      -135,
+      -54
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 60003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 600000004,
+    "show_name": "22834",
+    "desc": "22680",
+    "icon": "joyLife/equip/51",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 51,
+    "skels_pos": [
+      -135,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 60004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 600000005,
+    "show_name": "21918",
+    "desc": "22680",
+    "icon": "joyLife/equip/23",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot6_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 23,
+    "skels_pos": [
+      -135,
+      -54
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 60005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 700000001,
+    "show_name": "22835",
+    "desc": "22680",
+    "icon": "joyLife/equip/52",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 52,
+    "skels_pos": [
+      -135,
+      46
+    ],
+    "skels_scale": 0.8,
+    "activity": 265,
+    "config_id": 70001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 700000002,
+    "show_name": "22836",
+    "desc": "22680",
+    "icon": "joyLife/equip/53",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 53,
+    "skels_pos": [
+      -135,
+      46
+    ],
+    "skels_scale": 0.8,
+    "activity": 265,
+    "config_id": 70002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 700000003,
+    "show_name": "22837",
+    "desc": "22680",
+    "icon": "joyLife/equip/54",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 54,
+    "skels_pos": [
+      -135,
+      46
+    ],
+    "skels_scale": 0.8,
+    "activity": 265,
+    "config_id": 70003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 700000004,
+    "show_name": "21913",
+    "desc": "22680",
+    "icon": "joyLife/equip/18",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 18,
+    "skels_pos": [
+      -135,
+      46
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 70004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 700000005,
+    "show_name": "22838",
+    "desc": "22680",
+    "icon": "joyLife/equip/55",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot7_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 55,
+    "skels_pos": [
+      -135,
+      46
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 70005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 800000001,
+    "show_name": "22839",
+    "desc": "22680",
+    "icon": "joyLife/equip/56",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot8_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 56,
+    "skels_pos": [
+      -135,
+      146
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 80001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 800000002,
+    "show_name": "22840",
+    "desc": "22680",
+    "icon": "joyLife/equip/57",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot8_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 57,
+    "skels_pos": [
+      -135,
+      146
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 80002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 800000003,
+    "show_name": "22841",
+    "desc": "22680",
+    "icon": "joyLife/equip/58",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot8_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 58,
+    "skels_pos": [
+      -135,
+      146
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 80003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 800000004,
+    "show_name": "21915",
+    "desc": "22680",
+    "icon": "joyLife/equip/20",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot8_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 20,
+    "skels_pos": [
+      -135,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 80004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 800000005,
+    "show_name": "21923",
+    "desc": "22680",
+    "icon": "joyLife/equip/28",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot8_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 28,
+    "skels_pos": [
+      -135,
+      146
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 80005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000001,
+    "show_name": "22842",
+    "desc": "22680",
+    "icon": "joyLife/equip/59",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 59,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 0.75,
+    "activity": 265,
+    "config_id": 90001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000002,
+    "show_name": "22843",
+    "desc": "22680",
+    "icon": "joyLife/equip/60",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 60,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 0.75,
+    "activity": 265,
+    "config_id": 90002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000003,
+    "show_name": "22844",
+    "desc": "22680",
+    "icon": "joyLife/equip/61",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 61,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 0.75,
+    "activity": 265,
+    "config_id": 90003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000004,
+    "show_name": "21916",
+    "desc": "22680",
+    "icon": "joyLife/equip/21",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 21,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 90004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000005,
+    "show_name": "21916",
+    "desc": "22680",
+    "icon": "joyLife/equip/21",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 21,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 90005,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000006,
+    "show_name": "21925",
+    "desc": "22680",
+    "icon": "joyLife/equip/30",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 30,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 90006,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 900000007,
+    "show_name": "21925",
+    "desc": "22680",
+    "icon": "joyLife/equip/30",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot9_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 30,
+    "skels_pos": [
+      -135,
+      246
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 90007,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000000001,
+    "show_name": "22845",
+    "desc": "22680",
+    "icon": "joyLife/equip/62",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot10_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 62,
+    "skels_pos": [
+      -135,
+      346
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 100001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000000002,
+    "show_name": "22846",
+    "desc": "22680",
+    "icon": "joyLife/equip/63",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot10_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 63,
+    "skels_pos": [
+      -135,
+      346
+    ],
+    "skels_scale": 0.9,
+    "activity": 265,
+    "config_id": 100002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000000003,
+    "show_name": "21906",
+    "desc": "22680",
+    "icon": "joyLife/equip/11",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot10_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 11,
+    "skels_pos": [
+      -135,
+      346
+    ],
+    "skels_scale": 1,
+    "activity": 265,
+    "config_id": 100003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000000004,
+    "show_name": "21914",
+    "desc": "22680",
+    "icon": "joyLife/equip/19",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot10_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 19,
+    "skels_pos": [
+      -135,
+      346
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 100004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1000000005,
+    "show_name": "21917",
+    "desc": "22680",
+    "icon": "joyLife/equip/22",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot10_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 22,
+    "skels_pos": [
+      -135,
+      346
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 100005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000001,
+    "show_name": "21926",
+    "desc": "22680",
+    "icon": "joyLife/equip/31",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_1",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 31,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000002,
+    "show_name": "21927",
+    "desc": "22680",
+    "icon": "joyLife/equip/32",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_2",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 32,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000003,
+    "show_name": "21928",
+    "desc": "22680",
+    "icon": "joyLife/equip/33",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_3",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 33,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000004,
+    "show_name": "22847",
+    "desc": "22680",
+    "icon": "joyLife/equip/34",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 34,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000005,
+    "show_name": "22847",
+    "desc": "22680",
+    "icon": "joyLife/equip/34",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 34,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110005,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000006,
+    "show_name": "22847",
+    "desc": "22680",
+    "icon": "joyLife/equip/34",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_4",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 34,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110006,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000007,
+    "show_name": "10102",
+    "desc": "22680",
+    "icon": "joyLife/equip/38",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 38,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110007,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1100000008,
+    "show_name": "10102",
+    "desc": "22680",
+    "icon": "joyLife/equip/38",
+    "spec_icon": "",
+    "equip_icon": "saveWorld/equip_icon/slot11_5",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 38,
+    "skels_pos": [
+      40,
+      248
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 110008,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1200000001,
+    "show_name": "21932",
+    "desc": "22680",
+    "icon": "joyLife/equip/39",
+    "spec_icon": "joyLife/equipSpec/icon12_1",
+    "equip_icon": "saveWorld/equip_icon/slot12_1",
+    "skill_desc": "22848",
+    "attack_id": 5,
+    "skels_id": 39,
+    "skels_pos": [
+      63,
+      27
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 120001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1200000002,
+    "show_name": "21933",
+    "desc": "22680",
+    "icon": "joyLife/equip/40",
+    "spec_icon": "joyLife/equipSpec/icon12_2",
+    "equip_icon": "saveWorld/equip_icon/slot12_2",
+    "skill_desc": "22849",
+    "attack_id": 3,
+    "skels_id": 40,
+    "skels_pos": [
+      63,
+      27
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 120002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1200000003,
+    "show_name": "21934",
+    "desc": "22680",
+    "icon": "joyLife/equip/41",
+    "spec_icon": "joyLife/equipSpec/icon12_3",
+    "equip_icon": "saveWorld/equip_icon/slot12_3",
+    "skill_desc": "22850",
+    "attack_id": 2,
+    "skels_id": 41,
+    "skels_pos": [
+      63,
+      27
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 120003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1200000004,
+    "show_name": "21935",
+    "desc": "22680",
+    "icon": "joyLife/equip/42",
+    "spec_icon": "joyLife/equipSpec/icon12_4",
+    "equip_icon": "saveWorld/equip_icon/slot12_4",
+    "skill_desc": "22851",
+    "attack_id": 10,
+    "skels_id": 42,
+    "skels_pos": [
+      63,
+      27
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 120004,
+    "effect_spine": "equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1200000005,
+    "show_name": "21936",
+    "desc": "22680",
+    "icon": "joyLife/equip/43",
+    "spec_icon": "joyLife/equipSpec/icon12_1",
+    "equip_icon": "saveWorld/equip_icon/slot12_5",
+    "skill_desc": "22848",
+    "attack_id": 7,
+    "skels_id": 43,
+    "skels_pos": [
+      63,
+      27
+    ],
+    "skels_scale": 1.1,
+    "activity": 265,
+    "config_id": 120005,
+    "effect_spine": "equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 1,
+    "show_name": "22743",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 10001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 2,
+    "show_name": "22744",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 10002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 3,
+    "show_name": "22745",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 10003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 4,
+    "show_name": "22746",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 10004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 5,
+    "show_name": "22747",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon1_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 10005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 11,
+    "show_name": "22748",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 20001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 12,
+    "show_name": "22749",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 20002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 13,
+    "show_name": "22750",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 20003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 14,
+    "show_name": "22751",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 20004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 15,
+    "show_name": "22752",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon2_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 20005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 21,
+    "show_name": "22753",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 30001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 22,
+    "show_name": "22754",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 30002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 23,
+    "show_name": "22755",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 30003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 24,
+    "show_name": "22756",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 30004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 25,
+    "show_name": "22757",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon3_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 30005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 31,
+    "show_name": "22758",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 40001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 32,
+    "show_name": "22759",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 40002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 33,
+    "show_name": "22760",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 40003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 34,
+    "show_name": "22761",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 40004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 35,
+    "show_name": "22762",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon4_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 40005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 41,
+    "show_name": "22763",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 50001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 42,
+    "show_name": "22764",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 50002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 43,
+    "show_name": "22765",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 50003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 44,
+    "show_name": "22766",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 50004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 45,
+    "show_name": "22767",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon5_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 50005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 51,
+    "show_name": "22768",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 60001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 52,
+    "show_name": "22769",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 60002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 53,
+    "show_name": "22770",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 60003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 54,
+    "show_name": "22771",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 60004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 55,
+    "show_name": "22772",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon6_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 60005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 61,
+    "show_name": "22773",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 70001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 62,
+    "show_name": "22774",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 70002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 63,
+    "show_name": "22775",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 70003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 64,
+    "show_name": "22776",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 70004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 65,
+    "show_name": "22777",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon7_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 70005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 71,
+    "show_name": "22778",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 80001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 72,
+    "show_name": "22780",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 80002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 73,
+    "show_name": "22782",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 80003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 74,
+    "show_name": "22784",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 80004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 75,
+    "show_name": "22786",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon8_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 80005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 81,
+    "show_name": "22788",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 82,
+    "show_name": "22790",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 83,
+    "show_name": "22792",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 84,
+    "show_name": "22794",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 85,
+    "show_name": "22794",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 86,
+    "show_name": "22796",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90006,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 87,
+    "show_name": "22796",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon9_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 90007,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 91,
+    "show_name": "22798",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 100001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 92,
+    "show_name": "22800",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 100002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 93,
+    "show_name": "22802",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 100003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 94,
+    "show_name": "22804",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 100004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 95,
+    "show_name": "22806",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon10_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 100005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 101,
+    "show_name": "22808",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_1",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 102,
+    "show_name": "22810",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_2",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 103,
+    "show_name": "22812",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_3",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 104,
+    "show_name": "22814",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 105,
+    "show_name": "22814",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 106,
+    "show_name": "22814",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_4",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110006,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 107,
+    "show_name": "22816",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110007,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 108,
+    "show_name": "22816",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon11_5",
+    "spec_icon": "",
+    "equip_icon": "",
+    "skill_desc": "0",
+    "attack_id": 0,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 110008,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 111,
+    "show_name": "22818",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_1",
+    "spec_icon": "joyLife/equipSpec/icon1",
+    "equip_icon": "",
+    "skill_desc": "22852",
+    "attack_id": 5,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 120001,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 112,
+    "show_name": "22820",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_2",
+    "spec_icon": "joyLife/equipSpec/icon2",
+    "equip_icon": "",
+    "skill_desc": "22853",
+    "attack_id": 3,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 120002,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 113,
+    "show_name": "22822",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_3",
+    "spec_icon": "joyLife/equipSpec/icon3",
+    "equip_icon": "",
+    "skill_desc": "22854",
+    "attack_id": 2,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 120003,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 114,
+    "show_name": "22824",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_4",
+    "spec_icon": "joyLife/equipSpec/icon4",
+    "equip_icon": "",
+    "skill_desc": "22855",
+    "attack_id": 10,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 120004,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 115,
+    "show_name": "22826",
+    "desc": "22680",
+    "icon": "joyLife/equip/icon12_5",
+    "spec_icon": "joyLife/equipSpec/icon5",
+    "equip_icon": "",
+    "skill_desc": "22856",
+    "attack_id": 7,
+    "skels_id": 0,
+    "skels_pos": [
+      0,
+      0
+    ],
+    "skels_scale": 0,
+    "activity": 274,
+    "config_id": 120005,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  }
+]

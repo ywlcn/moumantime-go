@@ -1,0 +1,642 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "icon": "joyLife/jobIcon/icon1",
+    "show_name": "23329",
+    "ext_name": "23330",
+    "quality": 5,
+    "desc": "23331",
+    "game_type": 1
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "icon": "joyLife/jobIcon/icon2",
+    "show_name": "23332",
+    "ext_name": "23333",
+    "quality": 4,
+    "desc": "23334",
+    "game_type": 1
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "icon": "joyLife/jobIcon/icon3",
+    "show_name": "23335",
+    "ext_name": "23336",
+    "quality": 3,
+    "desc": "23337",
+    "game_type": 1
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "icon": "joyLife/jobIcon/icon4",
+    "show_name": "23338",
+    "ext_name": "23339",
+    "quality": 2,
+    "desc": "23340",
+    "game_type": 1
+  },
+  {
+    "tid": 5,
+    "type": 2,
+    "icon": "joyLife/jobIcon/icon5",
+    "show_name": "23341",
+    "ext_name": "23342",
+    "quality": 5,
+    "desc": "23331",
+    "game_type": 1
+  },
+  {
+    "tid": 6,
+    "type": 2,
+    "icon": "joyLife/jobIcon/icon6",
+    "show_name": "23343",
+    "ext_name": "23344",
+    "quality": 4,
+    "desc": "23334",
+    "game_type": 1
+  },
+  {
+    "tid": 7,
+    "type": 2,
+    "icon": "joyLife/jobIcon/icon7",
+    "show_name": "23345",
+    "ext_name": "23346",
+    "quality": 3,
+    "desc": "23337",
+    "game_type": 1
+  },
+  {
+    "tid": 8,
+    "type": 2,
+    "icon": "joyLife/jobIcon/icon8",
+    "show_name": "23347",
+    "ext_name": "23348",
+    "quality": 2,
+    "desc": "23340",
+    "game_type": 1
+  },
+  {
+    "tid": 9,
+    "type": 3,
+    "icon": "joyLife/jobIcon/icon9",
+    "show_name": "23349",
+    "ext_name": "23350",
+    "quality": 5,
+    "desc": "23331",
+    "game_type": 1
+  },
+  {
+    "tid": 10,
+    "type": 3,
+    "icon": "joyLife/jobIcon/icon10",
+    "show_name": "23351",
+    "ext_name": "23352",
+    "quality": 4,
+    "desc": "23334",
+    "game_type": 1
+  },
+  {
+    "tid": 11,
+    "type": 3,
+    "icon": "joyLife/jobIcon/icon11",
+    "show_name": "23353",
+    "ext_name": "23354",
+    "quality": 3,
+    "desc": "23337",
+    "game_type": 1
+  },
+  {
+    "tid": 12,
+    "type": 3,
+    "icon": "joyLife/jobIcon/icon12",
+    "show_name": "23355",
+    "ext_name": "23356",
+    "quality": 2,
+    "desc": "23340",
+    "game_type": 1
+  },
+  {
+    "tid": 13,
+    "type": 4,
+    "icon": "joyLife/jobIcon/icon13",
+    "show_name": "23357",
+    "ext_name": "23358",
+    "quality": 5,
+    "desc": "23331",
+    "game_type": 1
+  },
+  {
+    "tid": 14,
+    "type": 4,
+    "icon": "joyLife/jobIcon/icon14",
+    "show_name": "23359",
+    "ext_name": "23360",
+    "quality": 4,
+    "desc": "23334",
+    "game_type": 1
+  },
+  {
+    "tid": 15,
+    "type": 4,
+    "icon": "joyLife/jobIcon/icon15",
+    "show_name": "23361",
+    "ext_name": "23362",
+    "quality": 3,
+    "desc": "23337",
+    "game_type": 1
+  },
+  {
+    "tid": 16,
+    "type": 4,
+    "icon": "joyLife/jobIcon/icon16",
+    "show_name": "23363",
+    "ext_name": "23364",
+    "quality": 2,
+    "desc": "23340",
+    "game_type": 1
+  },
+  {
+    "tid": 101,
+    "type": 101,
+    "icon": "joyLife/jobIcon/icon1",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 102,
+    "type": 101,
+    "icon": "joyLife/jobIcon/icon2",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 103,
+    "type": 101,
+    "icon": "joyLife/jobIcon/icon3",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 104,
+    "type": 101,
+    "icon": "joyLife/jobIcon/icon4",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 105,
+    "type": 102,
+    "icon": "joyLife/jobIcon/icon5",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 106,
+    "type": 102,
+    "icon": "joyLife/jobIcon/icon6",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 107,
+    "type": 102,
+    "icon": "joyLife/jobIcon/icon7",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 108,
+    "type": 102,
+    "icon": "joyLife/jobIcon/icon8",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 109,
+    "type": 103,
+    "icon": "joyLife/jobIcon/icon9",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 110,
+    "type": 103,
+    "icon": "joyLife/jobIcon/icon10",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 111,
+    "type": 103,
+    "icon": "joyLife/jobIcon/icon11",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 112,
+    "type": 103,
+    "icon": "joyLife/jobIcon/icon12",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 113,
+    "type": 104,
+    "icon": "joyLife/jobIcon/icon13",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 114,
+    "type": 104,
+    "icon": "joyLife/jobIcon/icon14",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 115,
+    "type": 104,
+    "icon": "joyLife/jobIcon/icon15",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 116,
+    "type": 104,
+    "icon": "joyLife/jobIcon/icon16",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23367",
+    "game_type": 2
+  },
+  {
+    "tid": 201,
+    "type": 201,
+    "icon": "joyLife/jobIcon/icon1",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 202,
+    "type": 201,
+    "icon": "joyLife/jobIcon/icon2",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 203,
+    "type": 201,
+    "icon": "joyLife/jobIcon/icon3",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 204,
+    "type": 201,
+    "icon": "joyLife/jobIcon/icon4",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 205,
+    "type": 202,
+    "icon": "joyLife/jobIcon/icon5",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 206,
+    "type": 202,
+    "icon": "joyLife/jobIcon/icon6",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 207,
+    "type": 202,
+    "icon": "joyLife/jobIcon/icon7",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 208,
+    "type": 202,
+    "icon": "joyLife/jobIcon/icon8",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 209,
+    "type": 203,
+    "icon": "joyLife/jobIcon/icon9",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 210,
+    "type": 203,
+    "icon": "joyLife/jobIcon/icon10",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 211,
+    "type": 203,
+    "icon": "joyLife/jobIcon/icon11",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 212,
+    "type": 203,
+    "icon": "joyLife/jobIcon/icon12",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 213,
+    "type": 204,
+    "icon": "joyLife/jobIcon/icon13",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 214,
+    "type": 204,
+    "icon": "joyLife/jobIcon/icon14",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 215,
+    "type": 204,
+    "icon": "joyLife/jobIcon/icon15",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 216,
+    "type": 204,
+    "icon": "joyLife/jobIcon/icon16",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 3
+  },
+  {
+    "tid": 301,
+    "type": 301,
+    "icon": "joyLife/jobIcon/icon1",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 302,
+    "type": 301,
+    "icon": "joyLife/jobIcon/icon2",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 303,
+    "type": 301,
+    "icon": "joyLife/jobIcon/icon3",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 304,
+    "type": 301,
+    "icon": "joyLife/jobIcon/icon4",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 305,
+    "type": 302,
+    "icon": "joyLife/jobIcon/icon5",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 306,
+    "type": 302,
+    "icon": "joyLife/jobIcon/icon6",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 307,
+    "type": 302,
+    "icon": "joyLife/jobIcon/icon7",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 308,
+    "type": 302,
+    "icon": "joyLife/jobIcon/icon8",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 309,
+    "type": 303,
+    "icon": "joyLife/jobIcon/icon9",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 310,
+    "type": 303,
+    "icon": "joyLife/jobIcon/icon10",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 311,
+    "type": 303,
+    "icon": "joyLife/jobIcon/icon11",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 312,
+    "type": 303,
+    "icon": "joyLife/jobIcon/icon12",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 313,
+    "type": 304,
+    "icon": "joyLife/jobIcon/icon13",
+    "show_name": "23365",
+    "ext_name": "23366",
+    "quality": 5,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 314,
+    "type": 304,
+    "icon": "joyLife/jobIcon/icon14",
+    "show_name": "23368",
+    "ext_name": "23369",
+    "quality": 4,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 315,
+    "type": 304,
+    "icon": "joyLife/jobIcon/icon15",
+    "show_name": "23370",
+    "ext_name": "23371",
+    "quality": 3,
+    "desc": "23374",
+    "game_type": 4
+  },
+  {
+    "tid": 316,
+    "type": 304,
+    "icon": "joyLife/jobIcon/icon16",
+    "show_name": "23372",
+    "ext_name": "23373",
+    "quality": 2,
+    "desc": "23374",
+    "game_type": 4
+  }
+]

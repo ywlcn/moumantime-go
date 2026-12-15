@@ -1,0 +1,17 @@
+{
+  "BUY_SUC": 1,
+  "BUY_FAIL": 2,
+  "NPC_NO_BUY": 3,
+  "NPC_NO_SELL": 4,
+  "BUY_CATCH_HANDOURT": 5,
+  "SELL_FAIL": 6,
+  "SELL_SUC": 7,
+  "MORTAGE": 8,
+  "INTEREST": 9,
+  "SPE": 10,
+  "BEGIN": 11,
+  "M_FAIL": 12,
+  "SPE_FAIL": 13,
+  "TRADE1": 15,
+  "TRADE2": 16
+}

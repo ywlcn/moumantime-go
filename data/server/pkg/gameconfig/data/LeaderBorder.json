@@ -1,0 +1,1554 @@
+[
+  {
+    "tid": 1,
+    "item": [
+      119217
+    ],
+    "need": 1,
+    "param": 1,
+    "sort": 1,
+    "skills": [],
+    "banType": 1,
+    "banValue": 2
+  },
+  {
+    "tid": 2,
+    "item": [
+      119001
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1000,
+    "skills": [],
+    "banType": 1,
+    "banValue": 2
+  },
+  {
+    "tid": 101,
+    "item": [
+      119101
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 200,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 102,
+    "item": [
+      119102
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 210,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 103,
+    "item": [
+      119103
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 220,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 104,
+    "item": [
+      119104
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 230,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 105,
+    "item": [
+      119105
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 240,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 106,
+    "item": [
+      119106
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 250,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 107,
+    "item": [
+      119107
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 260,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 108,
+    "item": [
+      119108
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 270,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 109,
+    "item": [
+      119109
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 271,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 110,
+    "item": [
+      119110
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 272,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 111,
+    "item": [
+      119111
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 273,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 112,
+    "item": [
+      119112
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 274,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 202,
+    "item": [
+      119202
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1030,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 204,
+    "item": [
+      119204
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1040,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 205,
+    "item": [
+      119205
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1011,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 206,
+    "item": [
+      119206
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1050,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 207,
+    "item": [
+      119207
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1060,
+    "skills": [],
+    "banType": 1,
+    "banValue": 10
+  },
+  {
+    "tid": 208,
+    "item": [
+      119208
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1070,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 209,
+    "item": [
+      119209
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1071,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 210,
+    "item": [
+      119210
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1072,
+    "skills": [],
+    "banType": 1,
+    "banValue": 38
+  },
+  {
+    "tid": 211,
+    "item": [
+      119211
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1073,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 212,
+    "item": [
+      119212
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1074,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 213,
+    "item": [
+      119213
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1075,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 215,
+    "item": [
+      119215
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1076,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 216,
+    "item": [
+      119216
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1077,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 217,
+    "item": [
+      119218
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1078,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 218,
+    "item": [
+      119219
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1079,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 219,
+    "item": [
+      119220
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1080,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 220,
+    "item": [
+      119221
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1081,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 221,
+    "item": [
+      119222
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1082,
+    "skills": [],
+    "banType": 1,
+    "banValue": 68
+  },
+  {
+    "tid": 222,
+    "item": [
+      119223
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1083,
+    "skills": [],
+    "banType": 1,
+    "banValue": 68
+  },
+  {
+    "tid": 223,
+    "item": [
+      119224
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1084,
+    "skills": [],
+    "banType": 1,
+    "banValue": 68
+  },
+  {
+    "tid": 224,
+    "item": [
+      119225
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1085,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 225,
+    "item": [
+      119504
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1086,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 226,
+    "item": [
+      119226
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1087,
+    "skills": [],
+    "banType": 2,
+    "banValue": 4
+  },
+  {
+    "tid": 227,
+    "item": [
+      119227
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1088,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 228,
+    "item": [
+      119228
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1089,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 229,
+    "item": [
+      119229
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1090,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 230,
+    "item": [
+      119230
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1091,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 231,
+    "item": [
+      119231
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1092,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 232,
+    "item": [
+      119232
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1093,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 233,
+    "item": [
+      119233
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1094,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 234,
+    "item": [
+      119506
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1095,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 235,
+    "item": [
+      119235
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1096,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 236,
+    "item": [
+      119234
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1097,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 237,
+    "item": [
+      119507
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1098,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 238,
+    "item": [
+      119508
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1099,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 239,
+    "item": [
+      119236
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1100,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 240,
+    "item": [
+      119237
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1101,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 243,
+    "item": [
+      119240
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1104,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 244,
+    "item": [
+      119241
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1105,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 245,
+    "item": [
+      119242
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1102,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 246,
+    "item": [
+      119243
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1107,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 247,
+    "item": [
+      119602
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1107,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 248,
+    "item": [
+      119247
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1108,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 249,
+    "item": [
+      119248
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1109,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 250,
+    "item": [
+      119244
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1110,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 251,
+    "item": [
+      119245
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1111,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 252,
+    "item": [
+      119246
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1112,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 253,
+    "item": [
+      119249
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1113,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 254,
+    "item": [
+      119250
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1114,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 255,
+    "item": [
+      119251
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1115,
+    "skills": [
+      53002
+    ],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 256,
+    "item": [
+      119603
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1116,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 257,
+    "item": [
+      119252
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1117,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 258,
+    "item": [
+      119253
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1118,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 259,
+    "item": [
+      119254
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1119,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 260,
+    "item": [
+      119255
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1120,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 261,
+    "item": [
+      119256
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1120,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 262,
+    "item": [
+      119604
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1121,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 263,
+    "item": [
+      119257
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1122,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 264,
+    "item": [
+      119258
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1123,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 265,
+    "item": [
+      119259
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1124,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 266,
+    "item": [
+      119260
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1125,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 267,
+    "item": [
+      119261
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1126,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 268,
+    "item": [
+      119262
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1127,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 269,
+    "item": [
+      119263
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1128,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 270,
+    "item": [
+      119605
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1129,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 271,
+    "item": [
+      119264
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1130,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 272,
+    "item": [
+      119265
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1131,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 273,
+    "item": [
+      119266
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1132,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 274,
+    "item": [
+      119267
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1133,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 275,
+    "item": [
+      119268
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1105,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 276,
+    "item": [
+      119606
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1134,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 277,
+    "item": [
+      119607
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1135,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 301,
+    "item": [
+      119301
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 400,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 302,
+    "item": [
+      119302
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 410,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 303,
+    "item": [
+      119303
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 420,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 304,
+    "item": [
+      119304
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 430,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 305,
+    "item": [
+      119305
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 440,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 306,
+    "item": [
+      119306
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 450,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 307,
+    "item": [
+      119307
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 460,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 308,
+    "item": [
+      119308
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 470,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 309,
+    "item": [
+      119309
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 480,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 310,
+    "item": [
+      119310
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 490,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 311,
+    "item": [
+      119311
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 500,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 312,
+    "item": [
+      119312
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 510,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 313,
+    "item": [
+      119313
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 520,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 314,
+    "item": [
+      119314
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 530,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 315,
+    "item": [
+      119315
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 540,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 316,
+    "item": [
+      119316
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 550,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 317,
+    "item": [
+      119317
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 560,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 318,
+    "item": [
+      119318
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 570,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 319,
+    "item": [
+      119319
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 580,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 320,
+    "item": [
+      119320
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 590,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 321,
+    "item": [
+      119321
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 600,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 322,
+    "item": [
+      119322
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 610,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 323,
+    "item": [
+      119323
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 620,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 324,
+    "item": [
+      119324
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 630,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 325,
+    "item": [
+      119325
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 640,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 401,
+    "item": [
+      119401
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 100,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 402,
+    "item": [
+      119402
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 110,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 403,
+    "item": [
+      119403
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 120,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 404,
+    "item": [
+      119404
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 130,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 405,
+    "item": [
+      119405
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 140,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 406,
+    "item": [
+      119406
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 150,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 407,
+    "item": [
+      119407
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 160,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 408,
+    "item": [
+      119408
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 170,
+    "skills": [],
+    "banType": 2,
+    "banValue": 6
+  },
+  {
+    "tid": 409,
+    "item": [
+      119409
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 171,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 410,
+    "item": [
+      119410
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 172,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 411,
+    "item": [
+      119411
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 173,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 412,
+    "item": [
+      119412
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 174,
+    "skills": [],
+    "banType": 2,
+    "banValue": 9
+  },
+  {
+    "tid": 203,
+    "item": [
+      119203
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1020,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 214,
+    "item": [
+      119214
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1076,
+    "skills": [],
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 241,
+    "item": [
+      119238
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1102,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 242,
+    "item": [
+      119239
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1103,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 502,
+    "item": [
+      119502
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1078,
+    "skills": [
+      53003
+    ],
+    "banType": 1,
+    "banValue": 99999
+  },
+  {
+    "tid": 505,
+    "item": [
+      119601
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1080,
+    "skills": [],
+    "banType": 1,
+    "banValue": 99999
+  }
+]

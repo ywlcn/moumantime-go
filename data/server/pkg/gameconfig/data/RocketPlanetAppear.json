@@ -1,0 +1,37 @@
+[
+  {
+    "tid": 1,
+    "show_name": "28159",
+    "weight": 100,
+    "code": "R",
+    "spine": "rocketExplore/planet/yanshi"
+  },
+  {
+    "tid": 2,
+    "show_name": "28160",
+    "weight": 100,
+    "code": "L",
+    "spine": "rocketExplore/planet/rongyan"
+  },
+  {
+    "tid": 3,
+    "show_name": "28161",
+    "weight": 100,
+    "code": "O",
+    "spine": "rocketExplore/planet/haiyang"
+  },
+  {
+    "tid": 4,
+    "show_name": "28162",
+    "weight": 100,
+    "code": "I",
+    "spine": "rocketExplore/planet/bingchuan"
+  },
+  {
+    "tid": 5,
+    "show_name": "28163",
+    "weight": 100,
+    "code": "C",
+    "spine": "rocketExplore/planet/fushi"
+  }
+]

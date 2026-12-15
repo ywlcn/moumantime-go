@@ -1,0 +1,59 @@
+[
+  {
+    "tid": 1,
+    "satisfaction_type": 3,
+    "req_value": 50,
+    "award_item": [
+      100002,
+      100001
+    ],
+    "award_count": [
+      55555,
+      55555
+    ],
+    "show_title": [
+      "26996",
+      "26996"
+    ]
+  },
+  {
+    "tid": 2,
+    "satisfaction_type": 2,
+    "req_value": 70,
+    "award_item": [
+      101000,
+      110016,
+      110022
+    ],
+    "award_count": [
+      20,
+      6,
+      30
+    ],
+    "show_title": [
+      "26997",
+      "26997"
+    ]
+  },
+  {
+    "tid": 3,
+    "satisfaction_type": 1,
+    "req_value": 90,
+    "award_item": [
+      101000,
+      110065,
+      110130,
+      110022
+    ],
+    "award_count": [
+      66,
+      1,
+      1,
+      66
+    ],
+    "show_title": [
+      "26998",
+      "26998"
+    ]
+  }
+]

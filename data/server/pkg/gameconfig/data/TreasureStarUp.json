@@ -1,0 +1,354 @@
+[
+  {
+    "tid": 1,
+    "quality": 3,
+    "starLevel": 0,
+    "needCount": 0,
+    "effectLevel": 1,
+    "score": 10000
+  },
+  {
+    "tid": 2,
+    "quality": 3,
+    "starLevel": 1,
+    "needCount": 4,
+    "effectLevel": 2,
+    "score": 50000
+  },
+  {
+    "tid": 3,
+    "quality": 3,
+    "starLevel": 2,
+    "needCount": 10,
+    "effectLevel": 3,
+    "score": 150000
+  },
+  {
+    "tid": 4,
+    "quality": 3,
+    "starLevel": 3,
+    "needCount": 20,
+    "effectLevel": 4,
+    "score": 350000
+  },
+  {
+    "tid": 5,
+    "quality": 3,
+    "starLevel": 4,
+    "needCount": 40,
+    "effectLevel": 5,
+    "score": 750000
+  },
+  {
+    "tid": 6,
+    "quality": 3,
+    "starLevel": 5,
+    "needCount": 60,
+    "effectLevel": 6,
+    "score": 1350000
+  },
+  {
+    "tid": 7,
+    "quality": 3,
+    "starLevel": 6,
+    "needCount": 80,
+    "effectLevel": 7,
+    "score": 2150000
+  },
+  {
+    "tid": 8,
+    "quality": 3,
+    "starLevel": 7,
+    "needCount": 100,
+    "effectLevel": 8,
+    "score": 3150000
+  },
+  {
+    "tid": 9,
+    "quality": 3,
+    "starLevel": 8,
+    "needCount": 120,
+    "effectLevel": 9,
+    "score": 4350000
+  },
+  {
+    "tid": 10,
+    "quality": 3,
+    "starLevel": 9,
+    "needCount": 160,
+    "effectLevel": 10,
+    "score": 5950000
+  },
+  {
+    "tid": 11,
+    "quality": 3,
+    "starLevel": 10,
+    "needCount": 200,
+    "effectLevel": 11,
+    "score": 7950000
+  },
+  {
+    "tid": 12,
+    "quality": 4,
+    "starLevel": 0,
+    "needCount": 0,
+    "effectLevel": 1,
+    "score": 50000
+  },
+  {
+    "tid": 13,
+    "quality": 4,
+    "starLevel": 1,
+    "needCount": 2,
+    "effectLevel": 2,
+    "score": 150000
+  },
+  {
+    "tid": 14,
+    "quality": 4,
+    "starLevel": 2,
+    "needCount": 5,
+    "effectLevel": 3,
+    "score": 400000
+  },
+  {
+    "tid": 15,
+    "quality": 4,
+    "starLevel": 3,
+    "needCount": 10,
+    "effectLevel": 4,
+    "score": 900000
+  },
+  {
+    "tid": 16,
+    "quality": 4,
+    "starLevel": 4,
+    "needCount": 20,
+    "effectLevel": 5,
+    "score": 1900000
+  },
+  {
+    "tid": 17,
+    "quality": 4,
+    "starLevel": 5,
+    "needCount": 30,
+    "effectLevel": 6,
+    "score": 3400000
+  },
+  {
+    "tid": 18,
+    "quality": 4,
+    "starLevel": 6,
+    "needCount": 40,
+    "effectLevel": 7,
+    "score": 5400000
+  },
+  {
+    "tid": 19,
+    "quality": 4,
+    "starLevel": 7,
+    "needCount": 50,
+    "effectLevel": 8,
+    "score": 7900000
+  },
+  {
+    "tid": 20,
+    "quality": 4,
+    "starLevel": 8,
+    "needCount": 60,
+    "effectLevel": 9,
+    "score": 10900000
+  },
+  {
+    "tid": 21,
+    "quality": 4,
+    "starLevel": 9,
+    "needCount": 80,
+    "effectLevel": 10,
+    "score": 14900000
+  },
+  {
+    "tid": 22,
+    "quality": 4,
+    "starLevel": 10,
+    "needCount": 100,
+    "effectLevel": 11,
+    "score": 19900000
+  },
+  {
+    "tid": 23,
+    "quality": 5,
+    "starLevel": 0,
+    "needCount": 0,
+    "effectLevel": 1,
+    "score": 300000
+  },
+  {
+    "tid": 24,
+    "quality": 5,
+    "starLevel": 1,
+    "needCount": 1,
+    "effectLevel": 2,
+    "score": 600000
+  },
+  {
+    "tid": 25,
+    "quality": 5,
+    "starLevel": 2,
+    "needCount": 2,
+    "effectLevel": 3,
+    "score": 1200000
+  },
+  {
+    "tid": 26,
+    "quality": 5,
+    "starLevel": 3,
+    "needCount": 3,
+    "effectLevel": 4,
+    "score": 2100000
+  },
+  {
+    "tid": 27,
+    "quality": 5,
+    "starLevel": 4,
+    "needCount": 5,
+    "effectLevel": 5,
+    "score": 3600000
+  },
+  {
+    "tid": 28,
+    "quality": 5,
+    "starLevel": 5,
+    "needCount": 8,
+    "effectLevel": 6,
+    "score": 6000000
+  },
+  {
+    "tid": 29,
+    "quality": 5,
+    "starLevel": 6,
+    "needCount": 12,
+    "effectLevel": 7,
+    "score": 9600000
+  },
+  {
+    "tid": 30,
+    "quality": 5,
+    "starLevel": 7,
+    "needCount": 15,
+    "effectLevel": 8,
+    "score": 14100000
+  },
+  {
+    "tid": 31,
+    "quality": 5,
+    "starLevel": 8,
+    "needCount": 20,
+    "effectLevel": 9,
+    "score": 20100000
+  },
+  {
+    "tid": 32,
+    "quality": 5,
+    "starLevel": 9,
+    "needCount": 30,
+    "effectLevel": 10,
+    "score": 29100000
+  },
+  {
+    "tid": 33,
+    "quality": 5,
+    "starLevel": 10,
+    "needCount": 50,
+    "effectLevel": 11,
+    "score": 44100000
+  },
+  {
+    "tid": 34,
+    "quality": 6,
+    "starLevel": 0,
+    "needCount": 0,
+    "effectLevel": 1,
+    "score": 2000000
+  },
+  {
+    "tid": 35,
+    "quality": 6,
+    "starLevel": 1,
+    "needCount": 1,
+    "effectLevel": 2,
+    "score": 4000000
+  },
+  {
+    "tid": 36,
+    "quality": 6,
+    "starLevel": 2,
+    "needCount": 2,
+    "effectLevel": 3,
+    "score": 8000000
+  },
+  {
+    "tid": 37,
+    "quality": 6,
+    "starLevel": 3,
+    "needCount": 3,
+    "effectLevel": 4,
+    "score": 14000000
+  },
+  {
+    "tid": 38,
+    "quality": 6,
+    "starLevel": 4,
+    "needCount": 4,
+    "effectLevel": 5,
+    "score": 22000000
+  },
+  {
+    "tid": 39,
+    "quality": 6,
+    "starLevel": 5,
+    "needCount": 5,
+    "effectLevel": 6,
+    "score": 32000000
+  },
+  {
+    "tid": 40,
+    "quality": 6,
+    "starLevel": 6,
+    "needCount": 6,
+    "effectLevel": 7,
+    "score": 44000000
+  },
+  {
+    "tid": 41,
+    "quality": 6,
+    "starLevel": 7,
+    "needCount": 7,
+    "effectLevel": 8,
+    "score": 58000000
+  },
+  {
+    "tid": 42,
+    "quality": 6,
+    "starLevel": 8,
+    "needCount": 8,
+    "effectLevel": 9,
+    "score": 74000000
+  },
+  {
+    "tid": 43,
+    "quality": 6,
+    "starLevel": 9,
+    "needCount": 9,
+    "effectLevel": 10,
+    "score": 92000000
+  },
+  {
+    "tid": 44,
+    "quality": 6,
+    "starLevel": 10,
+    "needCount": 10,
+    "effectLevel": 11,
+    "score": 112000000
+  }
+]

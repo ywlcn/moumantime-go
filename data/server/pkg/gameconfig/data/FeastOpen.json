@@ -1,0 +1,582 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "show_name": "9319",
+    "quality": 2,
+    "finish_desc": "9320",
+    "need_items": [
+      172301,
+      172302
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 80,
+    "exp": 720,
+    "join_score": 10,
+    "bot_join_score": 8,
+    "join_count": 2,
+    "duration": 600
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "show_name": "9321",
+    "quality": 3,
+    "finish_desc": "9322",
+    "need_items": [
+      172301,
+      172302,
+      172303,
+      172305
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 650,
+    "exp": 5760,
+    "join_score": 20,
+    "bot_join_score": 15,
+    "join_count": 4,
+    "duration": 1200
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "show_name": "9323",
+    "quality": 4,
+    "finish_desc": "9324",
+    "need_items": [
+      172301,
+      172302,
+      172303,
+      172304,
+      172305,
+      172306
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 1300,
+    "exp": 10800,
+    "join_score": 30,
+    "bot_join_score": 25,
+    "join_count": 6,
+    "duration": 2400
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "show_name": "9325",
+    "quality": 5,
+    "finish_desc": "9326",
+    "need_items": [
+      172301,
+      172302,
+      172303,
+      172304,
+      172305,
+      172306,
+      172307,
+      172308
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 4000,
+    "exp": 32400,
+    "join_score": 40,
+    "bot_join_score": 30,
+    "join_count": 8,
+    "duration": 3600
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "show_name": "9327",
+    "quality": 6,
+    "finish_desc": "9328",
+    "need_items": [
+      172301,
+      172302,
+      172303,
+      172304,
+      172305,
+      172306,
+      172307,
+      172308,
+      172309,
+      172310
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 26000,
+    "exp": 205200,
+    "join_score": 50,
+    "bot_join_score": 40,
+    "join_count": 10,
+    "duration": 7200
+  },
+  {
+    "tid": 6,
+    "type": 2,
+    "show_name": "9319",
+    "quality": 2,
+    "finish_desc": "9320",
+    "need_items": [
+      172311,
+      172312
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 80,
+    "exp": 720,
+    "join_score": 10,
+    "bot_join_score": 8,
+    "join_count": 2,
+    "duration": 600
+  },
+  {
+    "tid": 7,
+    "type": 2,
+    "show_name": "9321",
+    "quality": 3,
+    "finish_desc": "9322",
+    "need_items": [
+      172311,
+      172312,
+      172313,
+      172315
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 650,
+    "exp": 5760,
+    "join_score": 20,
+    "bot_join_score": 15,
+    "join_count": 4,
+    "duration": 1200
+  },
+  {
+    "tid": 8,
+    "type": 2,
+    "show_name": "9323",
+    "quality": 4,
+    "finish_desc": "9324",
+    "need_items": [
+      172311,
+      172312,
+      172313,
+      172314,
+      172315,
+      172316
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 1300,
+    "exp": 10800,
+    "join_score": 30,
+    "bot_join_score": 25,
+    "join_count": 6,
+    "duration": 2400
+  },
+  {
+    "tid": 9,
+    "type": 2,
+    "show_name": "9325",
+    "quality": 5,
+    "finish_desc": "9329",
+    "need_items": [
+      172311,
+      172312,
+      172313,
+      172314,
+      172315,
+      172316,
+      172317,
+      172318
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 4000,
+    "exp": 32400,
+    "join_score": 40,
+    "bot_join_score": 30,
+    "join_count": 8,
+    "duration": 3600
+  },
+  {
+    "tid": 10,
+    "type": 2,
+    "show_name": "9327",
+    "quality": 6,
+    "finish_desc": "9330",
+    "need_items": [
+      172311,
+      172312,
+      172313,
+      172314,
+      172315,
+      172316,
+      172317,
+      172318,
+      172319,
+      172320
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 26000,
+    "exp": 205200,
+    "join_score": 50,
+    "bot_join_score": 40,
+    "join_count": 10,
+    "duration": 7200
+  },
+  {
+    "tid": 11,
+    "type": 3,
+    "show_name": "9319",
+    "quality": 2,
+    "finish_desc": "9320",
+    "need_items": [
+      172321,
+      172322
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 80,
+    "exp": 720,
+    "join_score": 10,
+    "bot_join_score": 8,
+    "join_count": 2,
+    "duration": 600
+  },
+  {
+    "tid": 12,
+    "type": 3,
+    "show_name": "9321",
+    "quality": 3,
+    "finish_desc": "9322",
+    "need_items": [
+      172321,
+      172322,
+      172323,
+      172325
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 650,
+    "exp": 5760,
+    "join_score": 20,
+    "bot_join_score": 15,
+    "join_count": 4,
+    "duration": 1200
+  },
+  {
+    "tid": 13,
+    "type": 3,
+    "show_name": "9323",
+    "quality": 4,
+    "finish_desc": "9324",
+    "need_items": [
+      172321,
+      172322,
+      172323,
+      172324,
+      172325,
+      172326
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 1300,
+    "exp": 10800,
+    "join_score": 30,
+    "bot_join_score": 25,
+    "join_count": 6,
+    "duration": 2400
+  },
+  {
+    "tid": 14,
+    "type": 3,
+    "show_name": "9325",
+    "quality": 5,
+    "finish_desc": "9329",
+    "need_items": [
+      172321,
+      172322,
+      172323,
+      172324,
+      172325,
+      172326,
+      172327,
+      172328
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 4000,
+    "exp": 32400,
+    "join_score": 40,
+    "bot_join_score": 30,
+    "join_count": 8,
+    "duration": 3600
+  },
+  {
+    "tid": 15,
+    "type": 3,
+    "show_name": "9327",
+    "quality": 6,
+    "finish_desc": "9331",
+    "need_items": [
+      172321,
+      172322,
+      172323,
+      172324,
+      172325,
+      172326,
+      172327,
+      172328,
+      172329,
+      172330
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 26000,
+    "exp": 205200,
+    "join_score": 50,
+    "bot_join_score": 40,
+    "join_count": 10,
+    "duration": 7200
+  },
+  {
+    "tid": 16,
+    "type": 4,
+    "show_name": "9319",
+    "quality": 2,
+    "finish_desc": "9320",
+    "need_items": [
+      172331,
+      172332
+    ],
+    "need_items_counts": [
+      1,
+      1
+    ],
+    "score": 80,
+    "exp": 720,
+    "join_score": 10,
+    "bot_join_score": 8,
+    "join_count": 2,
+    "duration": 600
+  },
+  {
+    "tid": 17,
+    "type": 4,
+    "show_name": "9321",
+    "quality": 3,
+    "finish_desc": "9322",
+    "need_items": [
+      172331,
+      172332,
+      172333,
+      172335
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 650,
+    "exp": 5760,
+    "join_score": 20,
+    "bot_join_score": 15,
+    "join_count": 4,
+    "duration": 1200
+  },
+  {
+    "tid": 18,
+    "type": 4,
+    "show_name": "9323",
+    "quality": 4,
+    "finish_desc": "9324",
+    "need_items": [
+      172331,
+      172332,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 1300,
+    "exp": 10800,
+    "join_score": 30,
+    "bot_join_score": 25,
+    "join_count": 6,
+    "duration": 2400
+  },
+  {
+    "tid": 19,
+    "type": 4,
+    "show_name": "9325",
+    "quality": 5,
+    "finish_desc": "9329",
+    "need_items": [
+      172331,
+      172332,
+      172333,
+      172334,
+      172335,
+      172336,
+      172337,
+      172338
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 4000,
+    "exp": 32400,
+    "join_score": 40,
+    "bot_join_score": 30,
+    "join_count": 8,
+    "duration": 3600
+  },
+  {
+    "tid": 20,
+    "type": 4,
+    "show_name": "9327",
+    "quality": 6,
+    "finish_desc": "9332",
+    "need_items": [
+      172331,
+      172332,
+      172333,
+      172334,
+      172335,
+      172336,
+      172337,
+      172338,
+      172339,
+      172340
+    ],
+    "need_items_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 26000,
+    "exp": 205200,
+    "join_score": 50,
+    "bot_join_score": 40,
+    "join_count": 10,
+    "duration": 7200
+  }
+]

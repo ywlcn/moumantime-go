@@ -1,0 +1,44 @@
+[
+  {
+    "tid": 1,
+    "scene": 1,
+    "type": 0,
+    "layer": 2,
+    "pos": [
+      569,
+      731
+    ],
+    "idx": 99,
+    "icon": "house/scene/show/snowBg",
+    "spine": "",
+    "scale": 0
+  },
+  {
+    "tid": 2,
+    "scene": 1,
+    "type": 0,
+    "layer": 2,
+    "pos": [
+      570,
+      725
+    ],
+    "idx": 100,
+    "icon": "",
+    "spine": "house/scene/show/skels/snowstorm",
+    "scale": 300
+  },
+  {
+    "tid": 3,
+    "scene": 6,
+    "type": 0,
+    "layer": 2,
+    "pos": [
+      347,
+      932
+    ],
+    "idx": 1,
+    "icon": "house/scene/show/grass",
+    "spine": "",
+    "scale": 0
+  }
+]

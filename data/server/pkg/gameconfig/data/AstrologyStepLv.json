@@ -1,0 +1,410 @@
+[
+  {
+    "tid": 0,
+    "step_lv": 0,
+    "quality": 1,
+    "need_count": 0,
+    "add_exp": 50,
+    "show_way": 2
+  },
+  {
+    "tid": 1,
+    "step_lv": 1,
+    "quality": 2,
+    "need_count": 2,
+    "add_exp": 75,
+    "show_way": 2
+  },
+  {
+    "tid": 2,
+    "step_lv": 2,
+    "quality": 2,
+    "need_count": 5,
+    "add_exp": 100,
+    "show_way": 2
+  },
+  {
+    "tid": 3,
+    "step_lv": 3,
+    "quality": 2,
+    "need_count": 15,
+    "add_exp": 125,
+    "show_way": 2
+  },
+  {
+    "tid": 4,
+    "step_lv": 4,
+    "quality": 2,
+    "need_count": 30,
+    "add_exp": 150,
+    "show_way": 2
+  },
+  {
+    "tid": 5,
+    "step_lv": 5,
+    "quality": 2,
+    "need_count": 45,
+    "add_exp": 175,
+    "show_way": 2
+  },
+  {
+    "tid": 6,
+    "step_lv": 6,
+    "quality": 2,
+    "need_count": 70,
+    "add_exp": 200,
+    "show_way": 2
+  },
+  {
+    "tid": 7,
+    "step_lv": 7,
+    "quality": 2,
+    "need_count": 100,
+    "add_exp": 225,
+    "show_way": 2
+  },
+  {
+    "tid": 8,
+    "step_lv": 8,
+    "quality": 2,
+    "need_count": 150,
+    "add_exp": 250,
+    "show_way": 2
+  },
+  {
+    "tid": 9,
+    "step_lv": 9,
+    "quality": 2,
+    "need_count": 200,
+    "add_exp": 275,
+    "show_way": 2
+  },
+  {
+    "tid": 10,
+    "step_lv": 10,
+    "quality": 3,
+    "need_count": 250,
+    "add_exp": 300,
+    "show_way": 2
+  },
+  {
+    "tid": 11,
+    "step_lv": 11,
+    "quality": 3,
+    "need_count": 300,
+    "add_exp": 325,
+    "show_way": 2
+  },
+  {
+    "tid": 12,
+    "step_lv": 12,
+    "quality": 3,
+    "need_count": 400,
+    "add_exp": 350,
+    "show_way": 2
+  },
+  {
+    "tid": 13,
+    "step_lv": 13,
+    "quality": 3,
+    "need_count": 500,
+    "add_exp": 375,
+    "show_way": 2
+  },
+  {
+    "tid": 14,
+    "step_lv": 14,
+    "quality": 3,
+    "need_count": 600,
+    "add_exp": 400,
+    "show_way": 2
+  },
+  {
+    "tid": 15,
+    "step_lv": 15,
+    "quality": 3,
+    "need_count": 800,
+    "add_exp": 425,
+    "show_way": 2
+  },
+  {
+    "tid": 16,
+    "step_lv": 16,
+    "quality": 3,
+    "need_count": 1000,
+    "add_exp": 450,
+    "show_way": 2
+  },
+  {
+    "tid": 17,
+    "step_lv": 17,
+    "quality": 3,
+    "need_count": 1200,
+    "add_exp": 475,
+    "show_way": 2
+  },
+  {
+    "tid": 18,
+    "step_lv": 18,
+    "quality": 3,
+    "need_count": 1400,
+    "add_exp": 500,
+    "show_way": 2
+  },
+  {
+    "tid": 19,
+    "step_lv": 19,
+    "quality": 3,
+    "need_count": 1600,
+    "add_exp": 525,
+    "show_way": 2
+  },
+  {
+    "tid": 20,
+    "step_lv": 20,
+    "quality": 4,
+    "need_count": 1800,
+    "add_exp": 550,
+    "show_way": 2
+  },
+  {
+    "tid": 21,
+    "step_lv": 21,
+    "quality": 4,
+    "need_count": 2000,
+    "add_exp": 575,
+    "show_way": 2
+  },
+  {
+    "tid": 22,
+    "step_lv": 22,
+    "quality": 4,
+    "need_count": 2500,
+    "add_exp": 600,
+    "show_way": 2
+  },
+  {
+    "tid": 23,
+    "step_lv": 23,
+    "quality": 4,
+    "need_count": 3000,
+    "add_exp": 625,
+    "show_way": 2
+  },
+  {
+    "tid": 24,
+    "step_lv": 24,
+    "quality": 4,
+    "need_count": 3500,
+    "add_exp": 650,
+    "show_way": 2
+  },
+  {
+    "tid": 25,
+    "step_lv": 25,
+    "quality": 4,
+    "need_count": 4000,
+    "add_exp": 675,
+    "show_way": 2
+  },
+  {
+    "tid": 26,
+    "step_lv": 26,
+    "quality": 4,
+    "need_count": 4500,
+    "add_exp": 700,
+    "show_way": 2
+  },
+  {
+    "tid": 27,
+    "step_lv": 27,
+    "quality": 4,
+    "need_count": 5000,
+    "add_exp": 725,
+    "show_way": 2
+  },
+  {
+    "tid": 28,
+    "step_lv": 28,
+    "quality": 4,
+    "need_count": 6000,
+    "add_exp": 750,
+    "show_way": 2
+  },
+  {
+    "tid": 29,
+    "step_lv": 29,
+    "quality": 4,
+    "need_count": 7000,
+    "add_exp": 775,
+    "show_way": 2
+  },
+  {
+    "tid": 30,
+    "step_lv": 30,
+    "quality": 5,
+    "need_count": 8000,
+    "add_exp": 800,
+    "show_way": 2
+  },
+  {
+    "tid": 31,
+    "step_lv": 31,
+    "quality": 5,
+    "need_count": 9000,
+    "add_exp": 825,
+    "show_way": 2
+  },
+  {
+    "tid": 32,
+    "step_lv": 32,
+    "quality": 5,
+    "need_count": 10000,
+    "add_exp": 850,
+    "show_way": 2
+  },
+  {
+    "tid": 33,
+    "step_lv": 33,
+    "quality": 5,
+    "need_count": 11000,
+    "add_exp": 875,
+    "show_way": 2
+  },
+  {
+    "tid": 34,
+    "step_lv": 34,
+    "quality": 5,
+    "need_count": 12000,
+    "add_exp": 900,
+    "show_way": 2
+  },
+  {
+    "tid": 35,
+    "step_lv": 35,
+    "quality": 5,
+    "need_count": 13000,
+    "add_exp": 925,
+    "show_way": 2
+  },
+  {
+    "tid": 36,
+    "step_lv": 36,
+    "quality": 5,
+    "need_count": 14000,
+    "add_exp": 950,
+    "show_way": 2
+  },
+  {
+    "tid": 37,
+    "step_lv": 37,
+    "quality": 5,
+    "need_count": 15000,
+    "add_exp": 975,
+    "show_way": 2
+  },
+  {
+    "tid": 38,
+    "step_lv": 38,
+    "quality": 5,
+    "need_count": 16000,
+    "add_exp": 1000,
+    "show_way": 2
+  },
+  {
+    "tid": 39,
+    "step_lv": 39,
+    "quality": 5,
+    "need_count": 17000,
+    "add_exp": 1025,
+    "show_way": 2
+  },
+  {
+    "tid": 40,
+    "step_lv": 40,
+    "quality": 6,
+    "need_count": 18000,
+    "add_exp": 1050,
+    "show_way": 2
+  },
+  {
+    "tid": 41,
+    "step_lv": 41,
+    "quality": 6,
+    "need_count": 19000,
+    "add_exp": 1075,
+    "show_way": 2
+  },
+  {
+    "tid": 42,
+    "step_lv": 42,
+    "quality": 6,
+    "need_count": 20000,
+    "add_exp": 1100,
+    "show_way": 2
+  },
+  {
+    "tid": 43,
+    "step_lv": 43,
+    "quality": 6,
+    "need_count": 22000,
+    "add_exp": 1125,
+    "show_way": 2
+  },
+  {
+    "tid": 44,
+    "step_lv": 44,
+    "quality": 6,
+    "need_count": 24000,
+    "add_exp": 1150,
+    "show_way": 2
+  },
+  {
+    "tid": 45,
+    "step_lv": 45,
+    "quality": 6,
+    "need_count": 26000,
+    "add_exp": 1175,
+    "show_way": 2
+  },
+  {
+    "tid": 46,
+    "step_lv": 46,
+    "quality": 6,
+    "need_count": 28000,
+    "add_exp": 1200,
+    "show_way": 2
+  },
+  {
+    "tid": 47,
+    "step_lv": 47,
+    "quality": 6,
+    "need_count": 30000,
+    "add_exp": 1225,
+    "show_way": 2
+  },
+  {
+    "tid": 48,
+    "step_lv": 48,
+    "quality": 6,
+    "need_count": 35000,
+    "add_exp": 1250,
+    "show_way": 2
+  },
+  {
+    "tid": 49,
+    "step_lv": 49,
+    "quality": 6,
+    "need_count": 40000,
+    "add_exp": 1275,
+    "show_way": 2
+  },
+  {
+    "tid": 50,
+    "step_lv": 50,
+    "quality": 6,
+    "need_count": 45000,
+    "add_exp": 1300,
+    "show_way": 2
+  }
+]

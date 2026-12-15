@@ -1,0 +1,32 @@
+[
+  {
+    "tid": 1,
+    "lv": 5,
+    "base_speed": 102,
+    "slot": 8,
+    "position": 0,
+    "opening_skill": 31,
+    "skel": "horseRace/horse/1",
+    "tag_name": "16968"
+  },
+  {
+    "tid": 2,
+    "lv": 4,
+    "base_speed": 100,
+    "slot": 7,
+    "position": 0,
+    "opening_skill": 32,
+    "skel": "horseRace/horse/2",
+    "tag_name": "16969"
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "base_speed": 98,
+    "slot": 6,
+    "position": 0,
+    "opening_skill": 33,
+    "skel": "horseRace/horse/3",
+    "tag_name": "16970"
+  }
+]

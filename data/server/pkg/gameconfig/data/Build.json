@@ -1,0 +1,3333 @@
+[
+  {
+    "tid": 1,
+    "type": 999,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        101
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3177",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "3178",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 2,
+    "type": 999,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      52,
+      [
+        1
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3179",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "3180",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 4,
+    "type": 5,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      53,
+      [
+        102
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3181",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 5,
+    "type": 999,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3182",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 6,
+    "type": 999,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3183",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 7,
+    "type": 999,
+    "map": 2,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3183",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 8,
+    "type": 999,
+    "map": 6,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3183",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 101,
+    "type": 1,
+    "map": 1,
+    "res_tid": 100001,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3184",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 102,
+    "type": 1,
+    "map": 1,
+    "res_tid": 100002,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3185",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 103,
+    "type": 1,
+    "map": 1,
+    "res_tid": 100003,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        105
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3186",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 104,
+    "type": 1,
+    "map": 1,
+    "res_tid": 100004,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        214
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3187",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 105,
+    "type": 1,
+    "map": 1,
+    "res_tid": 100005,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        325
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3188",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 201,
+    "type": 4,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 1,
+    "unlock_con": [
+      5,
+      [
+        203
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100001
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3189",
+    "show_icon": "build/icons/barrack1",
+    "people_count_icon": "build/armIcon/arm_type_1",
+    "desc": "3190",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 13,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 202,
+    "type": 4,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 3,
+    "unlock_con": [
+      5,
+      [
+        303
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 840,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100004
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3191",
+    "show_icon": "build/icons/hypaspist1",
+    "people_count_icon": "build/armIcon/arm_type_3",
+    "desc": "3192",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 14,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 203,
+    "type": 4,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 4,
+    "unlock_con": [
+      5,
+      [
+        409
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 3800,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100005
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3193",
+    "show_icon": "build/icons/cavalry1",
+    "people_count_icon": "build/armIcon/arm_type_4",
+    "desc": "3194",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 15,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 204,
+    "type": 4,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 2,
+    "unlock_con": [
+      5,
+      [
+        207
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 270,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100003
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3195",
+    "show_icon": "build/icons/bowman1",
+    "people_count_icon": "build/armIcon/arm_type_2",
+    "desc": "3196",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 16,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 205,
+    "type": 4,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 2,
+    "unlock_con": [
+      5,
+      [
+        709
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 35000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100013
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100001,
+      100003,
+      100002
+    ],
+    "show_name": "3197",
+    "show_icon": "build/icons/musketeer1",
+    "people_count_icon": "build/armIcon/arm_type_3",
+    "desc": "3198",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 16,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 206,
+    "type": 4,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 1,
+    "unlock_con": [
+      5,
+      [
+        706
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 35000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100014
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100001,
+      100003,
+      100002
+    ],
+    "show_name": "3199",
+    "show_icon": "build/icons/modao1",
+    "people_count_icon": "build/armIcon/arm_type_2",
+    "desc": "3200",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 13,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 207,
+    "type": 4,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 4,
+    "unlock_con": [
+      5,
+      [
+        721
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 35000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100007
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100001,
+      100003,
+      100002
+    ],
+    "show_name": "3201",
+    "show_icon": "build/icons/paladin1",
+    "people_count_icon": "build/armIcon/arm_type_4",
+    "desc": "3202",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 15,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 208,
+    "type": 4,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 3,
+    "unlock_con": [
+      5,
+      [
+        718
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 35000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100014
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100001,
+      100003,
+      100002
+    ],
+    "show_name": "3203",
+    "show_icon": "build/icons/armor1",
+    "people_count_icon": "build/armIcon/arm_type_1",
+    "desc": "3204",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 14,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 301,
+    "type": 3,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        101
+      ]
+    ],
+    "build_cost_item": 100001,
+    "build_cost_count": 5,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100001,
+      100003
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100001,
+      100003
+    ],
+    "show_name": "3205",
+    "show_icon": "build/icons/house01",
+    "people_count_icon": "icons/item/people",
+    "desc": "3206",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 302,
+    "type": 3,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        304
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 1300,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100003,
+      100004
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100003,
+      100004
+    ],
+    "show_name": "3207",
+    "show_icon": "build/icons/city1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3208",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 303,
+    "type": 3,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        414
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 4000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100004,
+      100005
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100004,
+      100005
+    ],
+    "show_name": "3209",
+    "show_icon": "build/icons/town1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3210",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 304,
+    "type": 3,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        544
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 19000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100005,
+      100008
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100005,
+      100008
+    ],
+    "show_name": "3211",
+    "show_icon": "build/icons/capital1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3212",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 305,
+    "type": 3,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        627
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 20000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100008,
+      100016
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100008,
+      100016
+    ],
+    "show_name": "3213",
+    "show_icon": "build/icons/palace1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3214",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 306,
+    "type": 3,
+    "map": 2,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        703
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 22000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100016,
+      100014
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100008,
+      100016
+    ],
+    "show_name": "3215",
+    "show_icon": "build/icons/tulou1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3216",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 307,
+    "type": 3,
+    "map": 2,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        810
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 30000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100014,
+      100023
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100008,
+      100016
+    ],
+    "show_name": "3217",
+    "show_icon": "build/icons/arcade1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3218",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 308,
+    "type": 3,
+    "map": 2,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        917
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 30000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100023,
+      100029
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100023,
+      100029
+    ],
+    "show_name": "3219",
+    "show_icon": "build/icons/block1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3220",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 309,
+    "type": 3,
+    "map": 6,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1122
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 39000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100029,
+      100031
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100029,
+      100031
+    ],
+    "show_name": "3221",
+    "show_icon": "build/icons/apartment1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3222",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 310,
+    "type": 3,
+    "map": 6,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1322
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 39000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100029,
+      100033
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100029,
+      100033
+    ],
+    "show_name": "212",
+    "show_icon": "build/icons/motdl1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3223",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 311,
+    "type": 3,
+    "map": 6,
+    "res_tid": 0,
+    "age": 12,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1527
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 39000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100033,
+      100035
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100023,
+      100033
+    ],
+    "show_name": "232",
+    "show_icon": "build/icons/haijbs1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3224",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 312,
+    "type": 3,
+    "map": 6,
+    "res_tid": 0,
+    "age": 13,
+    "worker": 301,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1748
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 39000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100037,
+      100031
+    ],
+    "lv_effects": [
+      3025
+    ],
+    "top_bar": [
+      110005,
+      100037,
+      100031
+    ],
+    "show_name": "3225",
+    "show_icon": "build/icons/zhihds1",
+    "people_count_icon": "icons/item/people",
+    "desc": "3226",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 17,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 401,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100002,
+    "age": 0,
+    "worker": 401,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        205
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100002
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3227",
+    "show_icon": "build/icons/farm1",
+    "people_count_icon": "",
+    "desc": "3228",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 1,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        1
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 402,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100001,
+    "age": 0,
+    "worker": 402,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        201
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100001
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3229",
+    "show_icon": "build/icons/forest1",
+    "people_count_icon": "",
+    "desc": "3230",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 2,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        1
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 403,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100003,
+    "age": 0,
+    "worker": 403,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        210
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 4800,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100003
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3186",
+    "show_icon": "build/icons/quarry1",
+    "people_count_icon": "",
+    "desc": "3231",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 3,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        1
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 404,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100004,
+    "age": 0,
+    "worker": 404,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        301
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 9100,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100004
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3232",
+    "show_icon": "build/icons/copper1",
+    "people_count_icon": "",
+    "desc": "3233",
+    "build_power": 100,
+    "build_spine_scale": 0.8,
+    "audio": 4,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        10
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 405,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100005,
+    "age": 0,
+    "worker": 405,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        401
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 23000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100005
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3234",
+    "show_icon": "build/icons/iron1",
+    "people_count_icon": "",
+    "desc": "3235",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 5,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        30
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 406,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100006,
+    "age": 0,
+    "worker": 406,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        312
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 7300,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100006
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3236",
+    "show_icon": "build/icons/distillery1",
+    "people_count_icon": "",
+    "desc": "3237",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 6,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        10
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 407,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100007,
+    "age": 0,
+    "worker": 407,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        406
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 23000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100007
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "929",
+    "show_icon": "build/icons/pasture1",
+    "people_count_icon": "",
+    "desc": "3238",
+    "build_power": 100,
+    "build_spine_scale": 0.8,
+    "audio": 7,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        30
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 408,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100008,
+    "age": 0,
+    "worker": 408,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        503
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 62000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100008
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3239",
+    "show_icon": "build/icons/paper1",
+    "people_count_icon": "",
+    "desc": "3240",
+    "build_power": 100,
+    "build_spine_scale": 0.8,
+    "audio": 8,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        50
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 409,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100009,
+    "age": 0,
+    "worker": 409,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        431
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100009
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3241",
+    "show_icon": "build/icons/silk1",
+    "people_count_icon": "",
+    "desc": "3242",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 9,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 1,
+    "electrical_con": [
+      225,
+      [
+        50
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 410,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100010,
+    "age": 0,
+    "worker": 410,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        527
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 110000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100010
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3243",
+    "show_icon": "build/icons/porcelain1",
+    "people_count_icon": "",
+    "desc": "3244",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 10,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        50
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 411,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100016,
+    "age": 0,
+    "worker": 411,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        601
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 160000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100016
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3245",
+    "show_icon": "build/icons/sand1",
+    "people_count_icon": "",
+    "desc": "3246",
+    "build_power": 100,
+    "build_spine_scale": 0.8,
+    "audio": 11,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        70
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 412,
+    "type": 2,
+    "map": 1,
+    "res_tid": 100015,
+    "age": 0,
+    "worker": 412,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        657
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 180000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100015
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3247",
+    "show_icon": "build/icons/tea1",
+    "people_count_icon": "",
+    "desc": "3248",
+    "build_power": 100,
+    "build_spine_scale": 0.8,
+    "audio": 12,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        70
+      ]
+    ],
+    "brush_facility": true,
+    "brush_tool": true
+  },
+  {
+    "tid": 413,
+    "type": 2,
+    "map": 2,
+    "res_tid": 100014,
+    "age": 7,
+    "worker": 413,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        701
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 200000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100014
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3249",
+    "show_icon": "build/icons/steelmaking1",
+    "people_count_icon": "",
+    "desc": "3250",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        90
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 414,
+    "type": 2,
+    "map": 2,
+    "res_tid": 100013,
+    "age": 7,
+    "worker": 414,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        707
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 210000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100013
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3251",
+    "show_icon": "build/icons/firearm1",
+    "people_count_icon": "",
+    "desc": "3252",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        90
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 415,
+    "type": 2,
+    "map": 2,
+    "res_tid": 100018,
+    "age": 8,
+    "worker": 415,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        831
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 260000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100018
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3253",
+    "show_icon": "build/icons/coal1",
+    "people_count_icon": "",
+    "desc": "3254",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        110
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 416,
+    "type": 2,
+    "map": 2,
+    "res_tid": 100023,
+    "age": 8,
+    "worker": 416,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        801
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 260000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100023
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3255",
+    "show_icon": "build/icons/glass1",
+    "people_count_icon": "",
+    "desc": "3256",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        110
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 417,
+    "type": 2,
+    "map": 2,
+    "res_tid": 100029,
+    "age": 9,
+    "worker": 417,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        901
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 330000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100029
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3257",
+    "show_icon": "build/icons/concrete1",
+    "people_count_icon": "",
+    "desc": "3258",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        130
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 418,
+    "type": 2,
+    "map": 2,
+    "res_tid": 100030,
+    "age": 9,
+    "worker": 418,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        934
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 330000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100030
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3259",
+    "show_icon": "build/icons/cocoa1",
+    "people_count_icon": "",
+    "desc": "3260",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        130
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 419,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100031,
+    "age": 10,
+    "worker": 420,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1101
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 200000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100031
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3261",
+    "show_icon": "build/icons/machine1",
+    "people_count_icon": "",
+    "desc": "3262",
+    "build_power": 100,
+    "build_spine_scale": 0.72,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        150
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 420,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100032,
+    "age": 10,
+    "worker": 421,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1134
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 210000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100032
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3263",
+    "show_icon": "build/icons/oilfield1",
+    "people_count_icon": "",
+    "desc": "3264",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        150
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 421,
+    "type": 4,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 2,
+    "unlock_con": [
+      5,
+      [
+        1104
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 85000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100023
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100023
+    ],
+    "show_name": "3265",
+    "show_icon": "build/icons/artillery1",
+    "people_count_icon": "build/armIcon/arm_type_3",
+    "desc": "3266",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 422,
+    "type": 4,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 1,
+    "unlock_con": [
+      5,
+      [
+        1108
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 85000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100029
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100029
+    ],
+    "show_name": "3267",
+    "show_icon": "build/icons/infantry1",
+    "people_count_icon": "build/armIcon/arm_type_2",
+    "desc": "3268",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 423,
+    "type": 4,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 4,
+    "unlock_con": [
+      5,
+      [
+        1119
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 85000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100031
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100031
+    ],
+    "show_name": "3269",
+    "show_icon": "build/icons/aerodrome1",
+    "people_count_icon": "build/armIcon/arm_type_4",
+    "desc": "3270",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 424,
+    "type": 4,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 3,
+    "unlock_con": [
+      5,
+      [
+        1114
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 85000,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100014
+    ],
+    "lv_effects": [
+      4017
+    ],
+    "top_bar": [
+      110005,
+      100014
+    ],
+    "show_name": "3271",
+    "show_icon": "build/icons/chariot1",
+    "people_count_icon": "build/armIcon/arm_type_1",
+    "desc": "3272",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 425,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100033,
+    "age": 11,
+    "worker": 422,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1301
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 200000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100033
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3273",
+    "show_icon": "build/icons/hejgc1",
+    "people_count_icon": "",
+    "desc": "3274",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        300
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 426,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100034,
+    "age": 11,
+    "worker": 421,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1336
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 210000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100034
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3275",
+    "show_icon": "build/icons/jinglc1",
+    "people_count_icon": "",
+    "desc": "3276",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        300
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 427,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100035,
+    "age": 12,
+    "worker": 423,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1501
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 200000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100035
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3277",
+    "show_icon": "build/icons/dianzc1",
+    "people_count_icon": "",
+    "desc": "3278",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        1050
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 428,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100036,
+    "age": 12,
+    "worker": 421,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1542
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 210000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100036
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3279",
+    "show_icon": "build/icons/ruanjy1",
+    "people_count_icon": "",
+    "desc": "3280",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        1050
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 429,
+    "type": 2,
+    "map": 6,
+    "res_tid": 100037,
+    "age": 13,
+    "worker": 424,
+    "worker_power": 2,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1701
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 210000,
+    "unlock_skills": [
+      60001
+    ],
+    "lv_cost": [
+      110005,
+      100037
+    ],
+    "lv_effects": [],
+    "top_bar": [
+      100012,
+      110005
+    ],
+    "show_name": "3281",
+    "show_icon": "build/icons/suanlzx1",
+    "people_count_icon": "",
+    "desc": "3282",
+    "build_power": 100,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 5,
+    "electrical_con": [
+      225,
+      [
+        1150
+      ]
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 501,
+    "type": 6,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3283",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 502,
+    "type": 6,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3284",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 503,
+    "type": 6,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3285",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 601,
+    "type": 7,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      32,
+      [
+        32
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3286",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 602,
+    "type": 7,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      32,
+      [
+        32
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3287",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 603,
+    "type": 8,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        679
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3288",
+    "show_icon": "build/icons/firearm1",
+    "people_count_icon": "",
+    "desc": "3289",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 604,
+    "type": 8,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3290",
+    "show_icon": "build/icons/firearm1",
+    "people_count_icon": "",
+    "desc": "3291",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 605,
+    "type": 11,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      53,
+      [
+        5009
+      ]
+    ],
+    "build_cost_item": 100001,
+    "build_cost_count": 100,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3292",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "3293",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 607,
+    "type": 12,
+    "map": 1,
+    "res_tid": 0,
+    "age": 0,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      32,
+      [
+        33
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3294",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 608,
+    "type": 7,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      32,
+      [
+        32
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3295",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 609,
+    "type": 13,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1131
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100005,
+      100008,
+      100016,
+      100031
+    ],
+    "lv_effects": [
+      3034
+    ],
+    "top_bar": [],
+    "show_name": "3296",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "3297",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 610,
+    "type": 15,
+    "map": 2,
+    "res_tid": 0,
+    "age": 9,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1001
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3298",
+    "show_icon": "build/icons/firearm1",
+    "people_count_icon": "",
+    "desc": "3299",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 611,
+    "type": 13,
+    "map": 6,
+    "res_tid": 0,
+    "age": 11,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1331
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100014,
+      100023,
+      100029,
+      100033
+    ],
+    "lv_effects": [
+      3034
+    ],
+    "top_bar": [],
+    "show_name": "3300",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "3301",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 612,
+    "type": 12,
+    "map": 2,
+    "res_tid": 0,
+    "age": 7,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      32,
+      [
+        33
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3294",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 613,
+    "type": 12,
+    "map": 6,
+    "res_tid": 0,
+    "age": 10,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      32,
+      [
+        33
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "3294",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "0",
+    "build_power": 0,
+    "build_spine_scale": 0,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  },
+  {
+    "tid": 614,
+    "type": 13,
+    "map": 6,
+    "res_tid": 0,
+    "age": 12,
+    "worker": 0,
+    "worker_power": 0,
+    "arm": 0,
+    "unlock_con": [
+      5,
+      [
+        1541
+      ]
+    ],
+    "build_cost_item": 110005,
+    "build_cost_count": 50,
+    "unlock_skills": [],
+    "lv_cost": [
+      110005,
+      100029,
+      100031,
+      100034,
+      100035
+    ],
+    "lv_effects": [
+      3034
+    ],
+    "top_bar": [],
+    "show_name": "3302",
+    "show_icon": "build/icons/hedz1",
+    "people_count_icon": "",
+    "desc": "3303",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false,
+    "showUpBtnByLevel": 0,
+    "electrical_con": [
+      9999,
+      []
+    ],
+    "brush_facility": false,
+    "brush_tool": false
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "tid": 1,
+    "enemy_dec_profit": 50,
+    "enemy_dec_profit_limit": 750,
+    "my_add_profit": 50,
+    "my_add_profit_limit": 1000,
+    "enemy_add_hate": 1,
+    "my_dec_hate": 0,
+    "my_award_item": [
+      110121
+    ],
+    "my_award_count": [
+      5
+    ],
+    "enemy_dec_count": 0,
+    "enemy_dec_item_limit": 0,
+    "show_name": "33859"
+  },
+  {
+    "tid": 2,
+    "enemy_dec_profit": 200,
+    "enemy_dec_profit_limit": 750,
+    "my_add_profit": 100,
+    "my_add_profit_limit": 1500,
+    "enemy_add_hate": 9,
+    "my_dec_hate": 0,
+    "my_award_item": [
+      110121
+    ],
+    "my_award_count": [
+      5
+    ],
+    "enemy_dec_count": 0,
+    "enemy_dec_item_limit": 0,
+    "show_name": "37268"
+  },
+  {
+    "tid": 3,
+    "enemy_dec_profit": 50,
+    "enemy_dec_profit_limit": 650,
+    "my_add_profit": 50,
+    "my_add_profit_limit": 1000,
+    "enemy_add_hate": 1,
+    "my_dec_hate": 1,
+    "my_award_item": [
+      110121
+    ],
+    "my_award_count": [
+      5
+    ],
+    "enemy_dec_count": 0,
+    "enemy_dec_item_limit": 0,
+    "show_name": "37269"
+  },
+  {
+    "tid": 4,
+    "enemy_dec_profit": 250,
+    "enemy_dec_profit_limit": 650,
+    "my_add_profit": 150,
+    "my_add_profit_limit": 2000,
+    "enemy_add_hate": 9,
+    "my_dec_hate": 4,
+    "my_award_item": [
+      110121
+    ],
+    "my_award_count": [
+      5
+    ],
+    "enemy_dec_count": 0,
+    "enemy_dec_item_limit": 0,
+    "show_name": "37270"
+  }
+]

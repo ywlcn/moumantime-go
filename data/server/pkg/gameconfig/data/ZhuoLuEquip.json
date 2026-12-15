@@ -1,0 +1,892 @@
+[
+  {
+    "tid": 167100,
+    "res_id": 1,
+    "effect_desc": "39503",
+    "range_img": "zuo1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167101,
+    "res_id": 2,
+    "effect_desc": "39504",
+    "range_img": "sijiao",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167102,
+    "res_id": 3,
+    "effect_desc": "39505",
+    "range_img": "you1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167103,
+    "res_id": 4,
+    "effect_desc": "39506",
+    "range_img": "you5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167104,
+    "res_id": 5,
+    "effect_desc": "39507",
+    "range_img": "zuoyou2",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167105,
+    "res_id": 6,
+    "effect_desc": "39508",
+    "range_img": "shang1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167106,
+    "res_id": 7,
+    "effect_desc": "39509",
+    "range_img": "xia1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167107,
+    "res_id": 8,
+    "effect_desc": "39510",
+    "range_img": "zhou8",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167108,
+    "res_id": 9,
+    "effect_desc": "39511",
+    "range_img": "heng5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167109,
+    "res_id": 10,
+    "effect_desc": "39504",
+    "range_img": "sijiao",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167110,
+    "res_id": 11,
+    "effect_desc": "39511",
+    "range_img": "heng5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167111,
+    "res_id": 12,
+    "effect_desc": "39505",
+    "range_img": "you1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167112,
+    "res_id": 13,
+    "effect_desc": "39509",
+    "range_img": "xia1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167113,
+    "res_id": 14,
+    "effect_desc": "39512",
+    "range_img": "zuo5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167114,
+    "res_id": 15,
+    "effect_desc": "39513",
+    "range_img": "shangxia2",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167115,
+    "res_id": 16,
+    "effect_desc": "39506",
+    "range_img": "you5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167116,
+    "res_id": 17,
+    "effect_desc": "39507",
+    "range_img": "zuoyou2",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167117,
+    "res_id": 18,
+    "effect_desc": "39510",
+    "range_img": "zhou8",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167118,
+    "res_id": 19,
+    "effect_desc": "39504",
+    "range_img": "sijiao",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167119,
+    "res_id": 20,
+    "effect_desc": "39509",
+    "range_img": "xia1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167120,
+    "res_id": 21,
+    "effect_desc": "39506",
+    "range_img": "you5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167121,
+    "res_id": 22,
+    "effect_desc": "39512",
+    "range_img": "zuo5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167122,
+    "res_id": 23,
+    "effect_desc": "39514",
+    "range_img": "shu5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167123,
+    "res_id": 24,
+    "effect_desc": "39508",
+    "range_img": "shang1",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167124,
+    "res_id": 25,
+    "effect_desc": "39515",
+    "range_img": "quan",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167125,
+    "res_id": 26,
+    "effect_desc": "39504",
+    "range_img": "sijiao",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167126,
+    "res_id": 27,
+    "effect_desc": "39511",
+    "range_img": "heng5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167127,
+    "res_id": 28,
+    "effect_desc": "39516",
+    "range_img": "shang5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167128,
+    "res_id": 29,
+    "effect_desc": "39506",
+    "range_img": "you5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167129,
+    "res_id": 30,
+    "effect_desc": "39514",
+    "range_img": "shu5",
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167130,
+    "res_id": 31,
+    "effect_desc": "39505",
+    "range_img": "you1",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167131,
+    "res_id": 32,
+    "effect_desc": "39509",
+    "range_img": "xia1",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167132,
+    "res_id": 33,
+    "effect_desc": "39513",
+    "range_img": "shangxia2",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167133,
+    "res_id": 34,
+    "effect_desc": "39504",
+    "range_img": "sijiao",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167134,
+    "res_id": 35,
+    "effect_desc": "39505",
+    "range_img": "you1",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167135,
+    "res_id": 36,
+    "effect_desc": "39503",
+    "range_img": "zuo1",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167136,
+    "res_id": 37,
+    "effect_desc": "39510",
+    "range_img": "zhou8",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167137,
+    "res_id": 38,
+    "effect_desc": "39514",
+    "range_img": "shu5",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_offset": [
+      0,
+      0
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "",
+    "effect_spine_scale2": [],
+    "effect_spine_offset2": [
+      0,
+      0
+    ],
+    "effect_spine_anim2": ""
+  },
+  {
+    "tid": 167138,
+    "res_id": 39,
+    "effect_desc": "39517",
+    "range_img": "zuo1",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "effect_spine_offset": [
+      0,
+      45
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale2": [
+      1,
+      1
+    ],
+    "effect_spine_offset2": [
+      0,
+      50
+    ],
+    "effect_spine_anim2": "idle2"
+  },
+  {
+    "tid": 167139,
+    "res_id": 40,
+    "effect_desc": "39518",
+    "range_img": "zuoyou2",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "effect_spine_offset": [
+      0,
+      50
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale2": [
+      1,
+      1
+    ],
+    "effect_spine_offset2": [
+      0,
+      50
+    ],
+    "effect_spine_anim2": "idle2"
+  },
+  {
+    "tid": 167140,
+    "res_id": 41,
+    "effect_desc": "39519",
+    "range_img": "sijiao",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "effect_spine_offset": [
+      0,
+      50
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale2": [
+      1,
+      1
+    ],
+    "effect_spine_offset2": [
+      0,
+      50
+    ],
+    "effect_spine_anim2": "idle2"
+  },
+  {
+    "tid": 167141,
+    "res_id": 42,
+    "effect_desc": "39520",
+    "range_img": "zhou8",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "effect_spine_offset": [
+      0,
+      50
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale2": [
+      1,
+      1
+    ],
+    "effect_spine_offset2": [
+      0,
+      50
+    ],
+    "effect_spine_anim2": "idle2"
+  },
+  {
+    "tid": 167142,
+    "res_id": 43,
+    "effect_desc": "39521",
+    "range_img": "quan",
+    "effect_spine": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale": [
+      1,
+      1
+    ],
+    "effect_spine_offset": [
+      0,
+      40
+    ],
+    "effect_spine_anim": "",
+    "effect_spine2": "battleZhuoLu/effect/equip_effect_god",
+    "effect_spine_scale2": [
+      1,
+      1
+    ],
+    "effect_spine_offset2": [
+      0,
+      50
+    ],
+    "effect_spine_anim2": "idle2"
+  }
+]

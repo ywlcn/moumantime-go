@@ -1,0 +1,170 @@
+[
+  {
+    "tid": 1,
+    "show_name": "2817",
+    "level_cost": 8000,
+    "level_limit": 0,
+    "skill_limit": 0,
+    "skills": [
+      292002,
+      292003
+    ],
+    "prop_src": [
+      563,
+      563
+    ],
+    "is_in": false,
+    "add_power": 8006,
+    "giant_desc": [
+      "2818",
+      "2819"
+    ],
+    "giant_more_desc": [],
+    "detail_desc": [
+      "2818",
+      "2819"
+    ],
+    "detail_more_desc": []
+  },
+  {
+    "tid": 2,
+    "show_name": "2820",
+    "level_cost": 80011,
+    "level_limit": 80021,
+    "skill_limit": 8005,
+    "skills": [
+      292001
+    ],
+    "prop_src": [
+      562
+    ],
+    "is_in": true,
+    "add_power": 8007,
+    "giant_desc": [
+      "2821",
+      "2822"
+    ],
+    "giant_more_desc": [
+      "2823",
+      "2824"
+    ],
+    "detail_desc": [
+      "2825"
+    ],
+    "detail_more_desc": [
+      "2826"
+    ]
+  },
+  {
+    "tid": 3,
+    "show_name": "2817",
+    "level_cost": 8000,
+    "level_limit": 0,
+    "skill_limit": 0,
+    "skills": [
+      292002,
+      292003
+    ],
+    "prop_src": [
+      563,
+      563
+    ],
+    "is_in": false,
+    "add_power": 8006,
+    "giant_desc": [
+      "2818",
+      "2819"
+    ],
+    "giant_more_desc": [],
+    "detail_desc": [
+      "2818",
+      "2819"
+    ],
+    "detail_more_desc": []
+  },
+  {
+    "tid": 4,
+    "show_name": "2820",
+    "level_cost": 80011,
+    "level_limit": 8003,
+    "skill_limit": 8005,
+    "skills": [
+      292001
+    ],
+    "prop_src": [
+      562
+    ],
+    "is_in": true,
+    "add_power": 8007,
+    "giant_desc": [
+      "2821",
+      "2822"
+    ],
+    "giant_more_desc": [
+      "2823",
+      "2824"
+    ],
+    "detail_desc": [
+      "2825"
+    ],
+    "detail_more_desc": [
+      "2826"
+    ]
+  },
+  {
+    "tid": 5,
+    "show_name": "2817",
+    "level_cost": 8000,
+    "level_limit": 0,
+    "skill_limit": 0,
+    "skills": [
+      292002,
+      292003
+    ],
+    "prop_src": [
+      563,
+      563
+    ],
+    "is_in": false,
+    "add_power": 8006,
+    "giant_desc": [
+      "2818",
+      "2819"
+    ],
+    "giant_more_desc": [],
+    "detail_desc": [
+      "2818",
+      "2819"
+    ],
+    "detail_more_desc": []
+  },
+  {
+    "tid": 6,
+    "show_name": "2820",
+    "level_cost": 80011,
+    "level_limit": 8004,
+    "skill_limit": 8005,
+    "skills": [
+      292001
+    ],
+    "prop_src": [
+      562
+    ],
+    "is_in": true,
+    "add_power": 8007,
+    "giant_desc": [
+      "2821",
+      "2822"
+    ],
+    "giant_more_desc": [
+      "2823",
+      "2824"
+    ],
+    "detail_desc": [
+      "2825"
+    ],
+    "detail_more_desc": [
+      "2826"
+    ]
+  }
+]

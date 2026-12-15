@@ -1,0 +1,158 @@
+[
+  {
+    "tid": 0,
+    "need_level": 20,
+    "age": 301,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      1
+    ],
+    "age_name": "854"
+  },
+  {
+    "tid": 1,
+    "need_level": 50,
+    "age": 401,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      5
+    ],
+    "age_name": "858"
+  },
+  {
+    "tid": 2,
+    "need_level": 100,
+    "age": 501,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      10
+    ],
+    "age_name": "862"
+  },
+  {
+    "tid": 3,
+    "need_level": 150,
+    "age": 601,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      80
+    ],
+    "age_name": "866"
+  },
+  {
+    "tid": 4,
+    "need_level": 200,
+    "age": 701,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      100
+    ],
+    "age_name": "870"
+  },
+  {
+    "tid": 5,
+    "need_level": 300,
+    "age": 801,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      200
+    ],
+    "age_name": "874"
+  },
+  {
+    "tid": 6,
+    "need_level": 500,
+    "age": 901,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      600
+    ],
+    "age_name": "878"
+  },
+  {
+    "tid": 7,
+    "need_level": 850,
+    "age": 1001,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      1000
+    ],
+    "age_name": "882"
+  },
+  {
+    "tid": 8,
+    "need_level": 1200,
+    "age": 1101,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      1500
+    ],
+    "age_name": "886"
+  },
+  {
+    "tid": 9,
+    "need_level": 1700,
+    "age": 1201,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      2500
+    ],
+    "age_name": "890"
+  },
+  {
+    "tid": 10,
+    "need_level": 2200,
+    "age": 1301,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      3000
+    ],
+    "age_name": "894"
+  },
+  {
+    "tid": 11,
+    "need_level": 2500,
+    "age": 1401,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      4000
+    ],
+    "age_name": "898"
+  },
+  {
+    "tid": 12,
+    "need_level": 2700,
+    "age": 1501,
+    "cost_item": [
+      101005
+    ],
+    "cost_count": [
+      5000
+    ],
+    "age_name": "12472"
+  }
+]

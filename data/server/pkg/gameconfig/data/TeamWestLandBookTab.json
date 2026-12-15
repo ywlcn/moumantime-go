@@ -1,0 +1,42 @@
+[
+  {
+    "tid": 1,
+    "show_name": "33264",
+    "chapter_min": 1,
+    "chapter_max": 5,
+    "sort": 1,
+    "cell_bg": "icons/team_west_land/chapter_cell/101"
+  },
+  {
+    "tid": 2,
+    "show_name": "33265",
+    "chapter_min": 6,
+    "chapter_max": 10,
+    "sort": 2,
+    "cell_bg": "icons/team_west_land/chapter_cell/102"
+  },
+  {
+    "tid": 3,
+    "show_name": "33266",
+    "chapter_min": 11,
+    "chapter_max": 15,
+    "sort": 3,
+    "cell_bg": "icons/team_west_land/chapter_cell/103"
+  },
+  {
+    "tid": 4,
+    "show_name": "33267",
+    "chapter_min": 16,
+    "chapter_max": 20,
+    "sort": 4,
+    "cell_bg": "icons/team_west_land/chapter_cell/101"
+  },
+  {
+    "tid": 5,
+    "show_name": "33268",
+    "chapter_min": 21,
+    "chapter_max": 0,
+    "sort": 5,
+    "cell_bg": "icons/team_west_land/chapter_cell/102"
+  }
+]

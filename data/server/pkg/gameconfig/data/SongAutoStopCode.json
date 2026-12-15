@@ -1,0 +1,16 @@
+{
+  "UNKNOWN": 1,
+  "HEAVY_LACK": 2,
+  "DURABILITY_LACK": 3,
+  "MONEY_LACK": 4,
+  "STORE_LACK": 5,
+  "SPEED_LACK": 6,
+  "SELL_LIMIT": 7,
+  "NO_PRIVILEGE": 8,
+  "HAND_STOP": 9,
+  "TIME_LIMIT": 10,
+  "NO_OPEN": 11,
+  "CITY_LESS": 12,
+  "NO_SET_GOODS": 13,
+  "NOT_IN_LINE": 14
+}

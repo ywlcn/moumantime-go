@@ -1,0 +1,56 @@
+[
+  {
+    "tid": 1,
+    "animal": 1,
+    "hp": 75,
+    "tech": 101
+  },
+  {
+    "tid": 2,
+    "animal": 2,
+    "hp": 300,
+    "tech": 103
+  },
+  {
+    "tid": 3,
+    "animal": 3,
+    "hp": 1000,
+    "tech": 105
+  },
+  {
+    "tid": 4,
+    "animal": 1,
+    "hp": 2000,
+    "tech": 206
+  },
+  {
+    "tid": 5,
+    "animal": 3,
+    "hp": 3000,
+    "tech": 205
+  },
+  {
+    "tid": 6,
+    "animal": 1,
+    "hp": 4000,
+    "tech": 207
+  },
+  {
+    "tid": 7,
+    "animal": 2,
+    "hp": 5000,
+    "tech": 210
+  },
+  {
+    "tid": 8,
+    "animal": 3,
+    "hp": 6000,
+    "tech": 213
+  },
+  {
+    "tid": 9,
+    "animal": 1,
+    "hp": 7000,
+    "tech": 209
+  }
+]

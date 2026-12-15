@@ -1,0 +1,881 @@
+{
+  "Version": 1,
+  "Activity": 863,
+  "Conditions": [
+    {
+      "ID": 701,
+      "Type": 154,
+      "Target": 100,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 25
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 3
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 4
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第1阶"
+    },
+    {
+      "ID": 702,
+      "Type": 154,
+      "Target": 200,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 30
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 4
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 5
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第2阶"
+    },
+    {
+      "ID": 703,
+      "Type": 154,
+      "Target": 300,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 35
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 5
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 6
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第3阶"
+    },
+    {
+      "ID": 704,
+      "Type": 154,
+      "Target": 400,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 40
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 6
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 7
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第4阶"
+    },
+    {
+      "ID": 705,
+      "Type": 154,
+      "Target": 500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 45
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 7
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 8
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第5阶"
+    },
+    {
+      "ID": 706,
+      "Type": 154,
+      "Target": 600,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 50
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 8
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 9
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第6阶"
+    },
+    {
+      "ID": 707,
+      "Type": 154,
+      "Target": 700,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 55
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 9
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 10
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第7阶"
+    },
+    {
+      "ID": 708,
+      "Type": 154,
+      "Target": 800,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 60
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 10
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 11
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第8阶"
+    },
+    {
+      "ID": 709,
+      "Type": 154,
+      "Target": 900,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 65
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 11
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 12
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第9阶"
+    },
+    {
+      "ID": 710,
+      "Type": 154,
+      "Target": 1000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 70
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 12
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 13
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第10阶"
+    },
+    {
+      "ID": 711,
+      "Type": 154,
+      "Target": 1100,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 75
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 13
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 14
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第11阶"
+    },
+    {
+      "ID": 712,
+      "Type": 154,
+      "Target": 1200,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 80
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 14
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 15
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第12阶"
+    },
+    {
+      "ID": 713,
+      "Type": 154,
+      "Target": 1300,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 85
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 15
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 16
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第13阶"
+    },
+    {
+      "ID": 714,
+      "Type": 154,
+      "Target": 1400,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 90
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 16
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 17
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第14阶"
+    },
+    {
+      "ID": 715,
+      "Type": 154,
+      "Target": 1500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 95
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 137014,
+              "Count": 17
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 137015,
+              "Count": 18
+            }
+          ]
+        ]
+      ],
+      "Label": "揽胜珍藏第15阶"
+    },
+    {
+      "ID": 801,
+      "Type": 156,
+      "Target": 5,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 1
+          }
+        ]
+      ],
+      "Label": "探索五岳5次",
+      "Kind": 1
+    },
+    {
+      "ID": 802,
+      "Type": 156,
+      "Target": 10,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 1
+          }
+        ]
+      ],
+      "Label": "探索五岳10次",
+      "Kind": 1
+    },
+    {
+      "ID": 803,
+      "Type": 156,
+      "Target": 15,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 2
+          }
+        ]
+      ],
+      "Label": "探索五岳15次",
+      "Kind": 1
+    },
+    {
+      "ID": 804,
+      "Type": 156,
+      "Target": 20,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 2
+          }
+        ]
+      ],
+      "Label": "探索五岳20次",
+      "Kind": 1
+    },
+    {
+      "ID": 805,
+      "Type": 156,
+      "Target": 25,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 2
+          }
+        ]
+      ],
+      "Label": "探索五岳25次",
+      "Kind": 1
+    },
+    {
+      "ID": 806,
+      "Type": 156,
+      "Target": 30,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "探索五岳30次",
+      "Kind": 1
+    },
+    {
+      "ID": 807,
+      "Type": 156,
+      "Target": 35,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "探索五岳35次",
+      "Kind": 1
+    },
+    {
+      "ID": 808,
+      "Type": 156,
+      "Target": 40,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "探索五岳40次",
+      "Kind": 1
+    },
+    {
+      "ID": 809,
+      "Type": 156,
+      "Target": 45,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 4
+          }
+        ]
+      ],
+      "Label": "探索五岳45次",
+      "Kind": 1
+    },
+    {
+      "ID": 810,
+      "Type": 156,
+      "Target": 50,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 4
+          }
+        ]
+      ],
+      "Label": "探索五岳50次",
+      "Kind": 1
+    },
+    {
+      "ID": 811,
+      "Type": 156,
+      "Target": 55,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 4
+          }
+        ]
+      ],
+      "Label": "探索五岳55次",
+      "Kind": 1
+    },
+    {
+      "ID": 812,
+      "Type": 156,
+      "Target": 60,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137014,
+            "Count": 5
+          }
+        ]
+      ],
+      "Label": "探索五岳60次",
+      "Kind": 1
+    },
+    {
+      "ID": 901,
+      "Type": 155,
+      "Target": 500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 3
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到500"
+    },
+    {
+      "ID": 902,
+      "Type": 155,
+      "Target": 1000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 4
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到1000"
+    },
+    {
+      "ID": 903,
+      "Type": 155,
+      "Target": 1500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 5
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到1500"
+    },
+    {
+      "ID": 904,
+      "Type": 155,
+      "Target": 2000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 6
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到2000"
+    },
+    {
+      "ID": 905,
+      "Type": 155,
+      "Target": 2500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 7
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到2500"
+    },
+    {
+      "ID": 906,
+      "Type": 155,
+      "Target": 3000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 8
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到3000"
+    },
+    {
+      "ID": 907,
+      "Type": 155,
+      "Target": 3500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 9
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到3500"
+    },
+    {
+      "ID": 908,
+      "Type": 155,
+      "Target": 4000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 10
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到4000"
+    },
+    {
+      "ID": 909,
+      "Type": 155,
+      "Target": 4500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 11
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到4500"
+    },
+    {
+      "ID": 910,
+      "Type": 155,
+      "Target": 5000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 137015,
+            "Count": 12
+          }
+        ]
+      ],
+      "Label": "联盟见闻达到5000"
+    }
+  ],
+  "Mall": [
+    {
+      "ID": 863701,
+      "CostItem": 101000,
+      "Cost": 680,
+      "Limit": 1,
+      "Tier": 1,
+      "Rewards": [
+        [
+          {
+            "Item": 137014,
+            "Count": 10
+          }
+        ]
+      ],
+      "Label": "揽胜珍藏进阶战令",
+      "ShopType": 227,
+      "Param": "0|0|0|0"
+    },
+    {
+      "ID": 863702,
+      "CostItem": 101000,
+      "Cost": 1360,
+      "Limit": 1,
+      "Tier": 2,
+      "Rewards": [
+        [
+          {
+            "Item": 137014,
+            "Count": 20
+          }
+        ]
+      ],
+      "Label": "揽胜珍藏典藏战令",
+      "ShopType": 227,
+      "Param": "0|0|0|0"
+    }
+  ]
+}

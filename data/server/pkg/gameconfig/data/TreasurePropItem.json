@@ -1,0 +1,1850 @@
+[
+  {
+    "tid": 10101,
+    "item": "37791",
+    "desc": "37792",
+    "quality": 1,
+    "effect": 1021,
+    "show_range": [
+      0,
+      25000
+    ]
+  },
+  {
+    "tid": 10102,
+    "item": "37793",
+    "desc": "37794",
+    "quality": 1,
+    "effect": 1011,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10103,
+    "item": "37795",
+    "desc": "37796",
+    "quality": 1,
+    "effect": 1121,
+    "show_range": [
+      0,
+      250000
+    ]
+  },
+  {
+    "tid": 10104,
+    "item": "37797",
+    "desc": "37798",
+    "quality": 1,
+    "effect": 1111,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10105,
+    "item": "37799",
+    "desc": "37800",
+    "quality": 1,
+    "effect": 1321,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10106,
+    "item": "37801",
+    "desc": "37802",
+    "quality": 1,
+    "effect": 1641,
+    "show_range": [
+      0,
+      500
+    ]
+  },
+  {
+    "tid": 10107,
+    "item": "37803",
+    "desc": "37804",
+    "quality": 1,
+    "effect": 1501,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10108,
+    "item": "37805",
+    "desc": "37806",
+    "quality": 1,
+    "effect": 1601,
+    "show_range": [
+      0,
+      200
+    ]
+  },
+  {
+    "tid": 10109,
+    "item": "37807",
+    "desc": "37792",
+    "quality": 2,
+    "effect": 1021,
+    "show_range": [
+      20000,
+      45000
+    ]
+  },
+  {
+    "tid": 10110,
+    "item": "37808",
+    "desc": "37794",
+    "quality": 2,
+    "effect": 1011,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10111,
+    "item": "37809",
+    "desc": "37796",
+    "quality": 2,
+    "effect": 1121,
+    "show_range": [
+      200000,
+      450000
+    ]
+  },
+  {
+    "tid": 10112,
+    "item": "37810",
+    "desc": "37798",
+    "quality": 2,
+    "effect": 1111,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10113,
+    "item": "37811",
+    "desc": "37800",
+    "quality": 2,
+    "effect": 1321,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10114,
+    "item": "37812",
+    "desc": "37802",
+    "quality": 2,
+    "effect": 1641,
+    "show_range": [
+      400,
+      900
+    ]
+  },
+  {
+    "tid": 10115,
+    "item": "37813",
+    "desc": "37804",
+    "quality": 2,
+    "effect": 1501,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10116,
+    "item": "37814",
+    "desc": "37806",
+    "quality": 2,
+    "effect": 1601,
+    "show_range": [
+      160,
+      360
+    ]
+  },
+  {
+    "tid": 10117,
+    "item": "37815",
+    "desc": "37792",
+    "quality": 3,
+    "effect": 1021,
+    "show_range": [
+      40000,
+      65000
+    ]
+  },
+  {
+    "tid": 10118,
+    "item": "37816",
+    "desc": "37794",
+    "quality": 3,
+    "effect": 1011,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10119,
+    "item": "37817",
+    "desc": "37796",
+    "quality": 3,
+    "effect": 1121,
+    "show_range": [
+      400000,
+      650000
+    ]
+  },
+  {
+    "tid": 10120,
+    "item": "37818",
+    "desc": "37798",
+    "quality": 3,
+    "effect": 1111,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10121,
+    "item": "37819",
+    "desc": "37800",
+    "quality": 3,
+    "effect": 1321,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10122,
+    "item": "37820",
+    "desc": "37802",
+    "quality": 3,
+    "effect": 1641,
+    "show_range": [
+      800,
+      1300
+    ]
+  },
+  {
+    "tid": 10123,
+    "item": "37821",
+    "desc": "37804",
+    "quality": 3,
+    "effect": 1501,
+    "show_range": [
+      80,
+      170
+    ]
+  },
+  {
+    "tid": 10124,
+    "item": "37822",
+    "desc": "37806",
+    "quality": 3,
+    "effect": 1601,
+    "show_range": [
+      320,
+      680
+    ]
+  },
+  {
+    "tid": 10125,
+    "item": "37823",
+    "desc": "37792",
+    "quality": 4,
+    "effect": 1021,
+    "show_range": [
+      60000,
+      85000
+    ]
+  },
+  {
+    "tid": 10126,
+    "item": "37824",
+    "desc": "37794",
+    "quality": 4,
+    "effect": 1011,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10127,
+    "item": "37825",
+    "desc": "37796",
+    "quality": 4,
+    "effect": 1121,
+    "show_range": [
+      600000,
+      850000
+    ]
+  },
+  {
+    "tid": 10128,
+    "item": "37826",
+    "desc": "37798",
+    "quality": 4,
+    "effect": 1111,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10129,
+    "item": "37827",
+    "desc": "37800",
+    "quality": 4,
+    "effect": 1321,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10130,
+    "item": "37828",
+    "desc": "37802",
+    "quality": 4,
+    "effect": 1641,
+    "show_range": [
+      1200,
+      1700
+    ]
+  },
+  {
+    "tid": 10131,
+    "item": "37829",
+    "desc": "37804",
+    "quality": 4,
+    "effect": 1501,
+    "show_range": [
+      150,
+      250
+    ]
+  },
+  {
+    "tid": 10132,
+    "item": "37830",
+    "desc": "37806",
+    "quality": 4,
+    "effect": 1601,
+    "show_range": [
+      600,
+      1000
+    ]
+  },
+  {
+    "tid": 10201,
+    "item": "37791",
+    "desc": "37792",
+    "quality": 1,
+    "effect": 1021,
+    "show_range": [
+      0,
+      25000
+    ]
+  },
+  {
+    "tid": 10202,
+    "item": "37793",
+    "desc": "37794",
+    "quality": 1,
+    "effect": 1011,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10203,
+    "item": "37795",
+    "desc": "37796",
+    "quality": 1,
+    "effect": 1121,
+    "show_range": [
+      0,
+      250000
+    ]
+  },
+  {
+    "tid": 10204,
+    "item": "37797",
+    "desc": "37798",
+    "quality": 1,
+    "effect": 1111,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10205,
+    "item": "37799",
+    "desc": "37800",
+    "quality": 1,
+    "effect": 1321,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10206,
+    "item": "37801",
+    "desc": "37802",
+    "quality": 1,
+    "effect": 1641,
+    "show_range": [
+      0,
+      500
+    ]
+  },
+  {
+    "tid": 10207,
+    "item": "37803",
+    "desc": "37804",
+    "quality": 1,
+    "effect": 1501,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10208,
+    "item": "37805",
+    "desc": "37806",
+    "quality": 1,
+    "effect": 1601,
+    "show_range": [
+      0,
+      200
+    ]
+  },
+  {
+    "tid": 10209,
+    "item": "37807",
+    "desc": "37792",
+    "quality": 2,
+    "effect": 1021,
+    "show_range": [
+      20000,
+      45000
+    ]
+  },
+  {
+    "tid": 10210,
+    "item": "37808",
+    "desc": "37794",
+    "quality": 2,
+    "effect": 1011,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10211,
+    "item": "37809",
+    "desc": "37796",
+    "quality": 2,
+    "effect": 1121,
+    "show_range": [
+      200000,
+      450000
+    ]
+  },
+  {
+    "tid": 10212,
+    "item": "37810",
+    "desc": "37798",
+    "quality": 2,
+    "effect": 1111,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10213,
+    "item": "37811",
+    "desc": "37800",
+    "quality": 2,
+    "effect": 1321,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10214,
+    "item": "37812",
+    "desc": "37802",
+    "quality": 2,
+    "effect": 1641,
+    "show_range": [
+      400,
+      900
+    ]
+  },
+  {
+    "tid": 10215,
+    "item": "37813",
+    "desc": "37804",
+    "quality": 2,
+    "effect": 1501,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10216,
+    "item": "37814",
+    "desc": "37806",
+    "quality": 2,
+    "effect": 1601,
+    "show_range": [
+      160,
+      360
+    ]
+  },
+  {
+    "tid": 10217,
+    "item": "37815",
+    "desc": "37792",
+    "quality": 3,
+    "effect": 1021,
+    "show_range": [
+      40000,
+      65000
+    ]
+  },
+  {
+    "tid": 10218,
+    "item": "37816",
+    "desc": "37794",
+    "quality": 3,
+    "effect": 1011,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10219,
+    "item": "37817",
+    "desc": "37796",
+    "quality": 3,
+    "effect": 1121,
+    "show_range": [
+      400000,
+      650000
+    ]
+  },
+  {
+    "tid": 10220,
+    "item": "37818",
+    "desc": "37798",
+    "quality": 3,
+    "effect": 1111,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10221,
+    "item": "37819",
+    "desc": "37800",
+    "quality": 3,
+    "effect": 1321,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10222,
+    "item": "37820",
+    "desc": "37802",
+    "quality": 3,
+    "effect": 1641,
+    "show_range": [
+      800,
+      1300
+    ]
+  },
+  {
+    "tid": 10223,
+    "item": "37821",
+    "desc": "37804",
+    "quality": 3,
+    "effect": 1501,
+    "show_range": [
+      80,
+      170
+    ]
+  },
+  {
+    "tid": 10224,
+    "item": "37822",
+    "desc": "37806",
+    "quality": 3,
+    "effect": 1601,
+    "show_range": [
+      320,
+      680
+    ]
+  },
+  {
+    "tid": 10225,
+    "item": "37823",
+    "desc": "37792",
+    "quality": 4,
+    "effect": 1021,
+    "show_range": [
+      60000,
+      85000
+    ]
+  },
+  {
+    "tid": 10226,
+    "item": "37824",
+    "desc": "37794",
+    "quality": 4,
+    "effect": 1011,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10227,
+    "item": "37825",
+    "desc": "37796",
+    "quality": 4,
+    "effect": 1121,
+    "show_range": [
+      600000,
+      850000
+    ]
+  },
+  {
+    "tid": 10228,
+    "item": "37826",
+    "desc": "37798",
+    "quality": 4,
+    "effect": 1111,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10229,
+    "item": "37827",
+    "desc": "37800",
+    "quality": 4,
+    "effect": 1321,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10230,
+    "item": "37828",
+    "desc": "37802",
+    "quality": 4,
+    "effect": 1641,
+    "show_range": [
+      1200,
+      1700
+    ]
+  },
+  {
+    "tid": 10231,
+    "item": "37829",
+    "desc": "37804",
+    "quality": 4,
+    "effect": 1501,
+    "show_range": [
+      150,
+      250
+    ]
+  },
+  {
+    "tid": 10232,
+    "item": "37830",
+    "desc": "37806",
+    "quality": 4,
+    "effect": 1601,
+    "show_range": [
+      600,
+      1000
+    ]
+  },
+  {
+    "tid": 10233,
+    "item": "37831",
+    "desc": "37792",
+    "quality": 5,
+    "effect": 1021,
+    "show_range": [
+      80000,
+      105000
+    ]
+  },
+  {
+    "tid": 10234,
+    "item": "37832",
+    "desc": "37794",
+    "quality": 5,
+    "effect": 1011,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10235,
+    "item": "37833",
+    "desc": "37796",
+    "quality": 5,
+    "effect": 1121,
+    "show_range": [
+      800000,
+      1050000
+    ]
+  },
+  {
+    "tid": 10236,
+    "item": "37834",
+    "desc": "37798",
+    "quality": 5,
+    "effect": 1111,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10237,
+    "item": "37835",
+    "desc": "37800",
+    "quality": 5,
+    "effect": 1321,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10238,
+    "item": "37836",
+    "desc": "37802",
+    "quality": 5,
+    "effect": 1641,
+    "show_range": [
+      1600,
+      2100
+    ]
+  },
+  {
+    "tid": 10239,
+    "item": "37837",
+    "desc": "37804",
+    "quality": 5,
+    "effect": 1501,
+    "show_range": [
+      230,
+      330
+    ]
+  },
+  {
+    "tid": 10240,
+    "item": "37838",
+    "desc": "37806",
+    "quality": 5,
+    "effect": 1601,
+    "show_range": [
+      920,
+      1320
+    ]
+  },
+  {
+    "tid": 10301,
+    "item": "37791",
+    "desc": "37792",
+    "quality": 1,
+    "effect": 1021,
+    "show_range": [
+      0,
+      25000
+    ]
+  },
+  {
+    "tid": 10302,
+    "item": "37793",
+    "desc": "37794",
+    "quality": 1,
+    "effect": 1011,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10303,
+    "item": "37795",
+    "desc": "37796",
+    "quality": 1,
+    "effect": 1121,
+    "show_range": [
+      0,
+      250000
+    ]
+  },
+  {
+    "tid": 10304,
+    "item": "37797",
+    "desc": "37798",
+    "quality": 1,
+    "effect": 1111,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10305,
+    "item": "37799",
+    "desc": "37800",
+    "quality": 1,
+    "effect": 1321,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10306,
+    "item": "37801",
+    "desc": "37802",
+    "quality": 1,
+    "effect": 1641,
+    "show_range": [
+      0,
+      500
+    ]
+  },
+  {
+    "tid": 10307,
+    "item": "37803",
+    "desc": "37804",
+    "quality": 1,
+    "effect": 1501,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10308,
+    "item": "37805",
+    "desc": "37806",
+    "quality": 1,
+    "effect": 1601,
+    "show_range": [
+      0,
+      200
+    ]
+  },
+  {
+    "tid": 10309,
+    "item": "37807",
+    "desc": "37792",
+    "quality": 2,
+    "effect": 1021,
+    "show_range": [
+      20000,
+      45000
+    ]
+  },
+  {
+    "tid": 10310,
+    "item": "37808",
+    "desc": "37794",
+    "quality": 2,
+    "effect": 1011,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10311,
+    "item": "37809",
+    "desc": "37796",
+    "quality": 2,
+    "effect": 1121,
+    "show_range": [
+      200000,
+      450000
+    ]
+  },
+  {
+    "tid": 10312,
+    "item": "37810",
+    "desc": "37798",
+    "quality": 2,
+    "effect": 1111,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10313,
+    "item": "37811",
+    "desc": "37800",
+    "quality": 2,
+    "effect": 1321,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10314,
+    "item": "37812",
+    "desc": "37802",
+    "quality": 2,
+    "effect": 1641,
+    "show_range": [
+      400,
+      900
+    ]
+  },
+  {
+    "tid": 10315,
+    "item": "37813",
+    "desc": "37804",
+    "quality": 2,
+    "effect": 1501,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10316,
+    "item": "37814",
+    "desc": "37806",
+    "quality": 2,
+    "effect": 1601,
+    "show_range": [
+      160,
+      360
+    ]
+  },
+  {
+    "tid": 10317,
+    "item": "37815",
+    "desc": "37792",
+    "quality": 3,
+    "effect": 1021,
+    "show_range": [
+      40000,
+      65000
+    ]
+  },
+  {
+    "tid": 10318,
+    "item": "37816",
+    "desc": "37794",
+    "quality": 3,
+    "effect": 1011,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10319,
+    "item": "37817",
+    "desc": "37796",
+    "quality": 3,
+    "effect": 1121,
+    "show_range": [
+      400000,
+      650000
+    ]
+  },
+  {
+    "tid": 10320,
+    "item": "37818",
+    "desc": "37798",
+    "quality": 3,
+    "effect": 1111,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10321,
+    "item": "37819",
+    "desc": "37800",
+    "quality": 3,
+    "effect": 1321,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10322,
+    "item": "37820",
+    "desc": "37802",
+    "quality": 3,
+    "effect": 1641,
+    "show_range": [
+      800,
+      1300
+    ]
+  },
+  {
+    "tid": 10323,
+    "item": "37821",
+    "desc": "37804",
+    "quality": 3,
+    "effect": 1501,
+    "show_range": [
+      80,
+      170
+    ]
+  },
+  {
+    "tid": 10324,
+    "item": "37822",
+    "desc": "37806",
+    "quality": 3,
+    "effect": 1601,
+    "show_range": [
+      320,
+      680
+    ]
+  },
+  {
+    "tid": 10325,
+    "item": "37823",
+    "desc": "37792",
+    "quality": 4,
+    "effect": 1021,
+    "show_range": [
+      60000,
+      85000
+    ]
+  },
+  {
+    "tid": 10326,
+    "item": "37824",
+    "desc": "37794",
+    "quality": 4,
+    "effect": 1011,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10327,
+    "item": "37825",
+    "desc": "37796",
+    "quality": 4,
+    "effect": 1121,
+    "show_range": [
+      600000,
+      850000
+    ]
+  },
+  {
+    "tid": 10328,
+    "item": "37826",
+    "desc": "37798",
+    "quality": 4,
+    "effect": 1111,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10329,
+    "item": "37827",
+    "desc": "37800",
+    "quality": 4,
+    "effect": 1321,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10330,
+    "item": "37828",
+    "desc": "37802",
+    "quality": 4,
+    "effect": 1641,
+    "show_range": [
+      1200,
+      1700
+    ]
+  },
+  {
+    "tid": 10331,
+    "item": "37829",
+    "desc": "37804",
+    "quality": 4,
+    "effect": 1501,
+    "show_range": [
+      150,
+      250
+    ]
+  },
+  {
+    "tid": 10332,
+    "item": "37830",
+    "desc": "37806",
+    "quality": 4,
+    "effect": 1601,
+    "show_range": [
+      600,
+      1000
+    ]
+  },
+  {
+    "tid": 10333,
+    "item": "37831",
+    "desc": "37792",
+    "quality": 5,
+    "effect": 1021,
+    "show_range": [
+      80000,
+      105000
+    ]
+  },
+  {
+    "tid": 10334,
+    "item": "37832",
+    "desc": "37794",
+    "quality": 5,
+    "effect": 1011,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10335,
+    "item": "37833",
+    "desc": "37796",
+    "quality": 5,
+    "effect": 1121,
+    "show_range": [
+      800000,
+      1050000
+    ]
+  },
+  {
+    "tid": 10336,
+    "item": "37834",
+    "desc": "37798",
+    "quality": 5,
+    "effect": 1111,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10337,
+    "item": "37835",
+    "desc": "37800",
+    "quality": 5,
+    "effect": 1321,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10338,
+    "item": "37836",
+    "desc": "37802",
+    "quality": 5,
+    "effect": 1641,
+    "show_range": [
+      1600,
+      2100
+    ]
+  },
+  {
+    "tid": 10339,
+    "item": "37837",
+    "desc": "37804",
+    "quality": 5,
+    "effect": 1501,
+    "show_range": [
+      230,
+      330
+    ]
+  },
+  {
+    "tid": 10340,
+    "item": "37838",
+    "desc": "37806",
+    "quality": 5,
+    "effect": 1601,
+    "show_range": [
+      920,
+      1320
+    ]
+  },
+  {
+    "tid": 10341,
+    "item": "37839",
+    "desc": "37792",
+    "quality": 6,
+    "effect": 1021,
+    "show_range": [
+      100000,
+      125000
+    ]
+  },
+  {
+    "tid": 10342,
+    "item": "37840",
+    "desc": "37794",
+    "quality": 6,
+    "effect": 1011,
+    "show_range": [
+      240,
+      350
+    ]
+  },
+  {
+    "tid": 10343,
+    "item": "37841",
+    "desc": "37796",
+    "quality": 6,
+    "effect": 1121,
+    "show_range": [
+      1000000,
+      1250000
+    ]
+  },
+  {
+    "tid": 10344,
+    "item": "37842",
+    "desc": "37798",
+    "quality": 6,
+    "effect": 1111,
+    "show_range": [
+      240,
+      350
+    ]
+  },
+  {
+    "tid": 10345,
+    "item": "37843",
+    "desc": "37800",
+    "quality": 6,
+    "effect": 1321,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10346,
+    "item": "37844",
+    "desc": "37802",
+    "quality": 6,
+    "effect": 1641,
+    "show_range": [
+      2000,
+      2500
+    ]
+  },
+  {
+    "tid": 10347,
+    "item": "37845",
+    "desc": "37804",
+    "quality": 6,
+    "effect": 1501,
+    "show_range": [
+      310,
+      500
+    ]
+  },
+  {
+    "tid": 10348,
+    "item": "37846",
+    "desc": "37806",
+    "quality": 6,
+    "effect": 1601,
+    "show_range": [
+      1240,
+      2000
+    ]
+  },
+  {
+    "tid": 10401,
+    "item": "37791",
+    "desc": "37792",
+    "quality": 1,
+    "effect": 1021,
+    "show_range": [
+      0,
+      25000
+    ]
+  },
+  {
+    "tid": 10402,
+    "item": "37793",
+    "desc": "37794",
+    "quality": 1,
+    "effect": 1011,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10403,
+    "item": "37795",
+    "desc": "37796",
+    "quality": 1,
+    "effect": 1121,
+    "show_range": [
+      0,
+      250000
+    ]
+  },
+  {
+    "tid": 10404,
+    "item": "37797",
+    "desc": "37798",
+    "quality": 1,
+    "effect": 1111,
+    "show_range": [
+      0,
+      90
+    ]
+  },
+  {
+    "tid": 10405,
+    "item": "37799",
+    "desc": "37800",
+    "quality": 1,
+    "effect": 1321,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10406,
+    "item": "37801",
+    "desc": "37802",
+    "quality": 1,
+    "effect": 1641,
+    "show_range": [
+      0,
+      500
+    ]
+  },
+  {
+    "tid": 10407,
+    "item": "37803",
+    "desc": "37804",
+    "quality": 1,
+    "effect": 1501,
+    "show_range": [
+      0,
+      50
+    ]
+  },
+  {
+    "tid": 10408,
+    "item": "37805",
+    "desc": "37806",
+    "quality": 1,
+    "effect": 1601,
+    "show_range": [
+      0,
+      200
+    ]
+  },
+  {
+    "tid": 10409,
+    "item": "37807",
+    "desc": "37792",
+    "quality": 2,
+    "effect": 1021,
+    "show_range": [
+      20000,
+      45000
+    ]
+  },
+  {
+    "tid": 10410,
+    "item": "37808",
+    "desc": "37794",
+    "quality": 2,
+    "effect": 1011,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10411,
+    "item": "37809",
+    "desc": "37796",
+    "quality": 2,
+    "effect": 1121,
+    "show_range": [
+      200000,
+      450000
+    ]
+  },
+  {
+    "tid": 10412,
+    "item": "37810",
+    "desc": "37798",
+    "quality": 2,
+    "effect": 1111,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10413,
+    "item": "37811",
+    "desc": "37800",
+    "quality": 2,
+    "effect": 1321,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10414,
+    "item": "37812",
+    "desc": "37802",
+    "quality": 2,
+    "effect": 1641,
+    "show_range": [
+      400,
+      900
+    ]
+  },
+  {
+    "tid": 10415,
+    "item": "37813",
+    "desc": "37804",
+    "quality": 2,
+    "effect": 1501,
+    "show_range": [
+      40,
+      90
+    ]
+  },
+  {
+    "tid": 10416,
+    "item": "37814",
+    "desc": "37806",
+    "quality": 2,
+    "effect": 1601,
+    "show_range": [
+      160,
+      360
+    ]
+  },
+  {
+    "tid": 10417,
+    "item": "37815",
+    "desc": "37792",
+    "quality": 3,
+    "effect": 1021,
+    "show_range": [
+      40000,
+      65000
+    ]
+  },
+  {
+    "tid": 10418,
+    "item": "37816",
+    "desc": "37794",
+    "quality": 3,
+    "effect": 1011,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10419,
+    "item": "37817",
+    "desc": "37796",
+    "quality": 3,
+    "effect": 1121,
+    "show_range": [
+      400000,
+      650000
+    ]
+  },
+  {
+    "tid": 10420,
+    "item": "37818",
+    "desc": "37798",
+    "quality": 3,
+    "effect": 1111,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10421,
+    "item": "37819",
+    "desc": "37800",
+    "quality": 3,
+    "effect": 1321,
+    "show_range": [
+      80,
+      130
+    ]
+  },
+  {
+    "tid": 10422,
+    "item": "37820",
+    "desc": "37802",
+    "quality": 3,
+    "effect": 1641,
+    "show_range": [
+      800,
+      1300
+    ]
+  },
+  {
+    "tid": 10423,
+    "item": "37821",
+    "desc": "37804",
+    "quality": 3,
+    "effect": 1501,
+    "show_range": [
+      80,
+      170
+    ]
+  },
+  {
+    "tid": 10424,
+    "item": "37822",
+    "desc": "37806",
+    "quality": 3,
+    "effect": 1601,
+    "show_range": [
+      320,
+      680
+    ]
+  },
+  {
+    "tid": 10425,
+    "item": "37823",
+    "desc": "37792",
+    "quality": 4,
+    "effect": 1021,
+    "show_range": [
+      60000,
+      85000
+    ]
+  },
+  {
+    "tid": 10426,
+    "item": "37824",
+    "desc": "37794",
+    "quality": 4,
+    "effect": 1011,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10427,
+    "item": "37825",
+    "desc": "37796",
+    "quality": 4,
+    "effect": 1121,
+    "show_range": [
+      600000,
+      850000
+    ]
+  },
+  {
+    "tid": 10428,
+    "item": "37826",
+    "desc": "37798",
+    "quality": 4,
+    "effect": 1111,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10429,
+    "item": "37827",
+    "desc": "37800",
+    "quality": 4,
+    "effect": 1321,
+    "show_range": [
+      120,
+      170
+    ]
+  },
+  {
+    "tid": 10430,
+    "item": "37828",
+    "desc": "37802",
+    "quality": 4,
+    "effect": 1641,
+    "show_range": [
+      1200,
+      1700
+    ]
+  },
+  {
+    "tid": 10431,
+    "item": "37829",
+    "desc": "37804",
+    "quality": 4,
+    "effect": 1501,
+    "show_range": [
+      150,
+      250
+    ]
+  },
+  {
+    "tid": 10432,
+    "item": "37830",
+    "desc": "37806",
+    "quality": 4,
+    "effect": 1601,
+    "show_range": [
+      600,
+      1000
+    ]
+  },
+  {
+    "tid": 10433,
+    "item": "37831",
+    "desc": "37792",
+    "quality": 5,
+    "effect": 1021,
+    "show_range": [
+      80000,
+      105000
+    ]
+  },
+  {
+    "tid": 10434,
+    "item": "37832",
+    "desc": "37794",
+    "quality": 5,
+    "effect": 1011,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10435,
+    "item": "37833",
+    "desc": "37796",
+    "quality": 5,
+    "effect": 1121,
+    "show_range": [
+      800000,
+      1050000
+    ]
+  },
+  {
+    "tid": 10436,
+    "item": "37834",
+    "desc": "37798",
+    "quality": 5,
+    "effect": 1111,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10437,
+    "item": "37835",
+    "desc": "37800",
+    "quality": 5,
+    "effect": 1321,
+    "show_range": [
+      160,
+      210
+    ]
+  },
+  {
+    "tid": 10438,
+    "item": "37836",
+    "desc": "37802",
+    "quality": 5,
+    "effect": 1641,
+    "show_range": [
+      1600,
+      2100
+    ]
+  },
+  {
+    "tid": 10439,
+    "item": "37837",
+    "desc": "37804",
+    "quality": 5,
+    "effect": 1501,
+    "show_range": [
+      230,
+      330
+    ]
+  },
+  {
+    "tid": 10440,
+    "item": "37838",
+    "desc": "37806",
+    "quality": 5,
+    "effect": 1601,
+    "show_range": [
+      920,
+      1320
+    ]
+  },
+  {
+    "tid": 10441,
+    "item": "37839",
+    "desc": "37792",
+    "quality": 6,
+    "effect": 1021,
+    "show_range": [
+      100000,
+      125000
+    ]
+  },
+  {
+    "tid": 10442,
+    "item": "37840",
+    "desc": "37794",
+    "quality": 6,
+    "effect": 1011,
+    "show_range": [
+      240,
+      350
+    ]
+  },
+  {
+    "tid": 10443,
+    "item": "37841",
+    "desc": "37796",
+    "quality": 6,
+    "effect": 1121,
+    "show_range": [
+      1000000,
+      1250000
+    ]
+  },
+  {
+    "tid": 10444,
+    "item": "37842",
+    "desc": "37798",
+    "quality": 6,
+    "effect": 1111,
+    "show_range": [
+      240,
+      350
+    ]
+  },
+  {
+    "tid": 10445,
+    "item": "37843",
+    "desc": "37800",
+    "quality": 6,
+    "effect": 1321,
+    "show_range": [
+      200,
+      250
+    ]
+  },
+  {
+    "tid": 10446,
+    "item": "37844",
+    "desc": "37802",
+    "quality": 6,
+    "effect": 1641,
+    "show_range": [
+      2000,
+      2500
+    ]
+  },
+  {
+    "tid": 10447,
+    "item": "37845",
+    "desc": "37804",
+    "quality": 6,
+    "effect": 1501,
+    "show_range": [
+      310,
+      500
+    ]
+  },
+  {
+    "tid": 10448,
+    "item": "37846",
+    "desc": "37806",
+    "quality": 6,
+    "effect": 1601,
+    "show_range": [
+      1240,
+      2000
+    ]
+  }
+]

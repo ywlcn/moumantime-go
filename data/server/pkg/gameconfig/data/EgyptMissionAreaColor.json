@@ -1,0 +1,26 @@
+[
+  {
+    "tid": 1,
+    "select_gid": 2,
+    "normal_gid": 1,
+    "normal_tile_color": "",
+    "unlock_gid": 3,
+    "unlock_tile_color": "94d65e",
+    "normal_item_color": "cdad82",
+    "unlock_item_color": "94dc5a",
+    "normal_edge_color": "ffcf71",
+    "unlock_edge_color": "94dc5a"
+  },
+  {
+    "tid": 2,
+    "select_gid": 2,
+    "normal_gid": 3,
+    "normal_tile_color": "ffc5bc",
+    "unlock_gid": 3,
+    "unlock_tile_color": "94d65e",
+    "normal_item_color": "ffc5bc",
+    "unlock_item_color": "94dc5a",
+    "normal_edge_color": "ffc5bc",
+    "unlock_edge_color": "94dc5a"
+  }
+]

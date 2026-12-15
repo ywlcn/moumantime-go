@@ -1,0 +1,3128 @@
+[
+  {
+    "tid": 101,
+    "type": 1,
+    "power": 1,
+    "dmg": 10,
+    "hp": 100,
+    "show_name": "30799",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30800",
+    "cost_item": [
+      100001,
+      100002
+    ],
+    "cost_count": [
+      80,
+      80
+    ],
+    "lv_cost_item": [],
+    "lv_cost_count": [],
+    "lvUp_need_tech": 0,
+    "need_build_lv": 1,
+    "quality": 2,
+    "need_count": 0,
+    "pic_scale": 0.5,
+    "collect_time_max": 6000,
+    "heal_rate": 800,
+    "union_war_score": 1
+  },
+  {
+    "tid": 102,
+    "type": 1,
+    "power": 2,
+    "dmg": 25,
+    "hp": 250,
+    "show_name": "30801",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30802",
+    "cost_item": [
+      100003,
+      100002
+    ],
+    "cost_count": [
+      140,
+      1000
+    ],
+    "lv_cost_item": [
+      100003,
+      100002
+    ],
+    "lv_cost_count": [
+      30,
+      160
+    ],
+    "lvUp_need_tech": 209,
+    "need_build_lv": 4,
+    "quality": 2,
+    "need_count": 60,
+    "pic_scale": 0.5,
+    "collect_time_max": 12000,
+    "heal_rate": 600,
+    "union_war_score": 5
+  },
+  {
+    "tid": 103,
+    "type": 1,
+    "power": 5,
+    "dmg": 50,
+    "hp": 500,
+    "show_name": "30803",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30804",
+    "cost_item": [
+      100001,
+      100004
+    ],
+    "cost_count": [
+      1500,
+      400
+    ],
+    "lv_cost_item": [
+      100001,
+      100004
+    ],
+    "lv_cost_count": [
+      252,
+      68
+    ],
+    "lvUp_need_tech": 302,
+    "need_build_lv": 6,
+    "quality": 3,
+    "need_count": 110,
+    "pic_scale": 0.5,
+    "collect_time_max": 18000,
+    "heal_rate": 400,
+    "union_war_score": 10
+  },
+  {
+    "tid": 104,
+    "type": 1,
+    "power": 10,
+    "dmg": 80,
+    "hp": 800,
+    "show_name": "30805",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30806",
+    "cost_item": [
+      100001,
+      100004
+    ],
+    "cost_count": [
+      2900,
+      2500
+    ],
+    "lv_cost_item": [
+      100001,
+      100004
+    ],
+    "lv_cost_count": [
+      432,
+      368
+    ],
+    "lvUp_need_tech": 316,
+    "need_build_lv": 24,
+    "quality": 3,
+    "need_count": 490,
+    "pic_scale": 0.5,
+    "collect_time_max": 21600,
+    "heal_rate": 200,
+    "union_war_score": 15
+  },
+  {
+    "tid": 105,
+    "type": 1,
+    "power": 15,
+    "dmg": 120,
+    "hp": 1200,
+    "show_name": "30807",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30808",
+    "cost_item": [
+      100001,
+      100005
+    ],
+    "cost_count": [
+      20000,
+      3200
+    ],
+    "lv_cost_item": [
+      100001,
+      100005
+    ],
+    "lv_cost_count": [
+      2800,
+      448
+    ],
+    "lvUp_need_tech": 411,
+    "need_build_lv": 37,
+    "quality": 4,
+    "need_count": 1800,
+    "pic_scale": 0.5,
+    "collect_time_max": 22200,
+    "heal_rate": 100,
+    "union_war_score": 20
+  },
+  {
+    "tid": 106,
+    "type": 1,
+    "power": 20,
+    "dmg": 150,
+    "hp": 1500,
+    "show_name": "30809",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30810",
+    "cost_item": [
+      100001,
+      100005
+    ],
+    "cost_count": [
+      39000,
+      12000
+    ],
+    "lv_cost_item": [
+      100001,
+      100005
+    ],
+    "lv_cost_count": [
+      4680,
+      1440
+    ],
+    "lvUp_need_tech": 429,
+    "need_build_lv": 48,
+    "quality": 4,
+    "need_count": 4020,
+    "pic_scale": 0.5,
+    "collect_time_max": 23400,
+    "heal_rate": 50,
+    "union_war_score": 25
+  },
+  {
+    "tid": 107,
+    "type": 1,
+    "power": 25,
+    "dmg": 200,
+    "hp": 2000,
+    "show_name": "30811",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30812",
+    "cost_item": [
+      100001,
+      100005
+    ],
+    "cost_count": [
+      160000,
+      87000
+    ],
+    "lv_cost_item": [
+      100001,
+      100005
+    ],
+    "lv_cost_count": [
+      16000,
+      8700
+    ],
+    "lvUp_need_tech": 519,
+    "need_build_lv": 72,
+    "quality": 5,
+    "need_count": 13500,
+    "pic_scale": 0.5,
+    "collect_time_max": 24600,
+    "heal_rate": 30,
+    "union_war_score": 35
+  },
+  {
+    "tid": 108,
+    "type": 1,
+    "power": 30,
+    "dmg": 210,
+    "hp": 2100,
+    "show_name": "30813",
+    "max_view": 110,
+    "build": 201,
+    "show_desc": "30814",
+    "cost_item": [
+      100001,
+      100005
+    ],
+    "cost_count": [
+      400000,
+      270000
+    ],
+    "lv_cost_item": [
+      100001,
+      100005
+    ],
+    "lv_cost_count": [
+      40000,
+      27000
+    ],
+    "lvUp_need_tech": 550,
+    "need_build_lv": 92,
+    "quality": 5,
+    "need_count": 28900,
+    "pic_scale": 0.5,
+    "collect_time_max": 30600,
+    "heal_rate": 20,
+    "union_war_score": 40
+  },
+  {
+    "tid": 109,
+    "type": 1,
+    "power": 35,
+    "dmg": 240,
+    "hp": 2400,
+    "show_name": "30815",
+    "max_view": 116,
+    "build": 201,
+    "show_desc": "30816",
+    "cost_item": [
+      100001,
+      100005
+    ],
+    "cost_count": [
+      1200000,
+      900000
+    ],
+    "lv_cost_item": [
+      100001,
+      100005
+    ],
+    "lv_cost_count": [
+      120000,
+      90000
+    ],
+    "lvUp_need_tech": 604,
+    "need_build_lv": 104,
+    "quality": 6,
+    "need_count": 42200,
+    "pic_scale": 0.5,
+    "collect_time_max": 33000,
+    "heal_rate": 10,
+    "union_war_score": 50
+  },
+  {
+    "tid": 110,
+    "type": 1,
+    "power": 40,
+    "dmg": 270,
+    "hp": 2700,
+    "show_name": "30817",
+    "max_view": 116,
+    "build": 201,
+    "show_desc": "30818",
+    "cost_item": [
+      100001,
+      100005
+    ],
+    "cost_count": [
+      2500000,
+      1900000
+    ],
+    "lv_cost_item": [
+      100001,
+      100005
+    ],
+    "lv_cost_count": [
+      250000,
+      190000
+    ],
+    "lvUp_need_tech": 654,
+    "need_build_lv": 149,
+    "quality": 6,
+    "need_count": 106400,
+    "pic_scale": 0.5,
+    "collect_time_max": 34200,
+    "heal_rate": 5,
+    "union_war_score": 60
+  },
+  {
+    "tid": 111,
+    "type": 1,
+    "power": 45,
+    "dmg": 310,
+    "hp": 3100,
+    "show_name": "30819",
+    "max_view": 116,
+    "build": 206,
+    "show_desc": "30820",
+    "cost_item": [
+      100014,
+      100005
+    ],
+    "cost_count": [
+      170000,
+      3800000
+    ],
+    "lv_cost_item": [
+      100014,
+      100005
+    ],
+    "lv_cost_count": [
+      17000,
+      380000
+    ],
+    "lvUp_need_tech": 706,
+    "need_build_lv": 7,
+    "quality": 7,
+    "need_count": 137300,
+    "pic_scale": 0.5,
+    "collect_time_max": 35400,
+    "heal_rate": 1,
+    "union_war_score": 70
+  },
+  {
+    "tid": 112,
+    "type": 1,
+    "power": 50,
+    "dmg": 370,
+    "hp": 3700,
+    "show_name": "30821",
+    "max_view": 116,
+    "build": 206,
+    "show_desc": "30822",
+    "cost_item": [
+      100014,
+      100005
+    ],
+    "cost_count": [
+      980000,
+      7100000
+    ],
+    "lv_cost_item": [
+      100014,
+      100005
+    ],
+    "lv_cost_count": [
+      44000,
+      450000
+    ],
+    "lvUp_need_tech": 750,
+    "need_build_lv": 56,
+    "quality": 7,
+    "need_count": 232700,
+    "pic_scale": 0.5,
+    "collect_time_max": 36600,
+    "heal_rate": 1,
+    "union_war_score": 80
+  },
+  {
+    "tid": 113,
+    "type": 1,
+    "power": 55,
+    "dmg": 410,
+    "hp": 4100,
+    "show_name": "30823",
+    "max_view": 116,
+    "build": 206,
+    "show_desc": "30824",
+    "cost_item": [
+      100014,
+      100005
+    ],
+    "cost_count": [
+      3900000,
+      13000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100005
+    ],
+    "lv_cost_count": [
+      95000,
+      560000
+    ],
+    "lvUp_need_tech": 814,
+    "need_build_lv": 91,
+    "quality": 8,
+    "need_count": 315100,
+    "pic_scale": 0.5,
+    "collect_time_max": 37800,
+    "heal_rate": 1,
+    "union_war_score": 95
+  },
+  {
+    "tid": 114,
+    "type": 1,
+    "power": 65,
+    "dmg": 500,
+    "hp": 5000,
+    "show_name": "30825",
+    "max_view": 116,
+    "build": 206,
+    "show_desc": "30826",
+    "cost_item": [
+      100014,
+      100005
+    ],
+    "cost_count": [
+      9800000,
+      24000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100005
+    ],
+    "lv_cost_count": [
+      310000,
+      840000
+    ],
+    "lvUp_need_tech": 833,
+    "need_build_lv": 191,
+    "quality": 8,
+    "need_count": 588000,
+    "pic_scale": 0.5,
+    "collect_time_max": 39000,
+    "heal_rate": 1,
+    "union_war_score": 130
+  },
+  {
+    "tid": 115,
+    "type": 1,
+    "power": 80,
+    "dmg": 550,
+    "hp": 5500,
+    "show_name": "30827",
+    "max_view": 118,
+    "build": 206,
+    "show_desc": "30828",
+    "cost_item": [
+      100014,
+      100005
+    ],
+    "cost_count": [
+      23000000,
+      42000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100005
+    ],
+    "lv_cost_count": [
+      450000,
+      1000000
+    ],
+    "lvUp_need_tech": 907,
+    "need_build_lv": 256,
+    "quality": 9,
+    "need_count": 860900,
+    "pic_scale": 0.5,
+    "collect_time_max": 40200,
+    "heal_rate": 1,
+    "union_war_score": 150
+  },
+  {
+    "tid": 116,
+    "type": 1,
+    "power": 110,
+    "dmg": 670,
+    "hp": 6700,
+    "show_name": "30829",
+    "max_view": 118,
+    "build": 206,
+    "show_desc": "30830",
+    "cost_item": [
+      100014,
+      100005
+    ],
+    "cost_count": [
+      43000000,
+      69000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100005
+    ],
+    "lv_cost_count": [
+      830000,
+      1400000
+    ],
+    "lvUp_need_tech": 970,
+    "need_build_lv": 397,
+    "quality": 9,
+    "need_count": 1133800,
+    "pic_scale": 0.5,
+    "collect_time_max": 41400,
+    "heal_rate": 1,
+    "union_war_score": 200
+  },
+  {
+    "tid": 117,
+    "type": 1,
+    "power": 150,
+    "dmg": 740,
+    "hp": 7400,
+    "show_name": "30831",
+    "max_view": 120,
+    "build": 422,
+    "show_desc": "30832",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      100000000,
+      110000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      1200000,
+      1100000
+    ],
+    "lvUp_need_tech": 1108,
+    "need_build_lv": 30,
+    "quality": 10,
+    "need_count": 1619100,
+    "pic_scale": 0.5,
+    "collect_time_max": 42600,
+    "heal_rate": 1,
+    "union_war_score": 240
+  },
+  {
+    "tid": 118,
+    "type": 1,
+    "power": 200,
+    "dmg": 890,
+    "hp": 8900,
+    "show_name": "30833",
+    "max_view": 120,
+    "build": 422,
+    "show_desc": "30834",
+    "cost_item": [
+      100013,
+      100031
+    ],
+    "cost_count": [
+      170000000,
+      27000000
+    ],
+    "lv_cost_item": [
+      100013,
+      100031
+    ],
+    "lv_cost_count": [
+      1700000,
+      230000
+    ],
+    "lvUp_need_tech": 1177,
+    "need_build_lv": 224,
+    "quality": 10,
+    "need_count": 2479600,
+    "pic_scale": 0.5,
+    "collect_time_max": 43800,
+    "heal_rate": 1,
+    "union_war_score": 300
+  },
+  {
+    "tid": 119,
+    "type": 1,
+    "power": 250,
+    "dmg": 980,
+    "hp": 9800,
+    "show_name": "30835",
+    "max_view": 122,
+    "build": 422,
+    "show_desc": "30836",
+    "cost_item": [
+      100013,
+      100031
+    ],
+    "cost_count": [
+      270000000,
+      77000000
+    ],
+    "lv_cost_item": [
+      100013,
+      100031
+    ],
+    "lv_cost_count": [
+      2000000,
+      460000
+    ],
+    "lvUp_need_tech": 1308,
+    "need_build_lv": 329,
+    "quality": 11,
+    "need_count": 2969400,
+    "pic_scale": 0.5,
+    "collect_time_max": 45000,
+    "heal_rate": 1,
+    "union_war_score": 350
+  },
+  {
+    "tid": 120,
+    "type": 1,
+    "power": 350,
+    "dmg": 1190,
+    "hp": 11900,
+    "show_name": "30837",
+    "max_view": 122,
+    "build": 422,
+    "show_desc": "30838",
+    "cost_item": [
+      100031,
+      100034
+    ],
+    "cost_count": [
+      150000000,
+      20000000
+    ],
+    "lv_cost_item": [
+      100031,
+      100034
+    ],
+    "lv_cost_count": [
+      1000000,
+      88000
+    ],
+    "lvUp_need_tech": 1384,
+    "need_build_lv": 574,
+    "quality": 11,
+    "need_count": 4169700,
+    "pic_scale": 0.5,
+    "collect_time_max": 46200,
+    "heal_rate": 1,
+    "union_war_score": 450
+  },
+  {
+    "tid": 121,
+    "type": 1,
+    "power": 400,
+    "dmg": 1310,
+    "hp": 13100,
+    "show_name": "30839",
+    "max_view": 124,
+    "build": 422,
+    "show_desc": "30840",
+    "cost_item": [
+      100034,
+      100035
+    ],
+    "cost_count": [
+      91000000,
+      19000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100035
+    ],
+    "lv_cost_count": [
+      270000,
+      1600
+    ],
+    "lvUp_need_tech": 1508,
+    "need_build_lv": 673,
+    "quality": 12,
+    "need_count": 5000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 47400,
+    "heal_rate": 1,
+    "union_war_score": 500
+  },
+  {
+    "tid": 122,
+    "type": 1,
+    "power": 500,
+    "dmg": 1580,
+    "hp": 15800,
+    "show_name": "30841",
+    "max_view": 124,
+    "build": 422,
+    "show_desc": "30842",
+    "cost_item": [
+      100034,
+      100035
+    ],
+    "cost_count": [
+      200000000,
+      83000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100035
+    ],
+    "lv_cost_count": [
+      900000,
+      350000
+    ],
+    "lvUp_need_tech": 1599,
+    "need_build_lv": 1017,
+    "quality": 12,
+    "need_count": 6000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 48600,
+    "heal_rate": 1,
+    "union_war_score": 600
+  },
+  {
+    "tid": 123,
+    "type": 1,
+    "power": 600,
+    "dmg": 1740,
+    "hp": 17400,
+    "show_name": "30843",
+    "max_view": 124,
+    "build": 422,
+    "show_desc": "30844",
+    "cost_item": [
+      100034,
+      100035
+    ],
+    "cost_count": [
+      380000000,
+      230000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100035
+    ],
+    "lv_cost_count": [
+      1200000,
+      570000
+    ],
+    "lvUp_need_tech": 1709,
+    "need_build_lv": 1126,
+    "quality": 13,
+    "need_count": 7000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 49800,
+    "heal_rate": 1,
+    "union_war_score": 700
+  },
+  {
+    "tid": 124,
+    "type": 1,
+    "power": 750,
+    "dmg": 2100,
+    "hp": 21000,
+    "show_name": "30845",
+    "max_view": 124,
+    "build": 422,
+    "show_desc": "30846",
+    "cost_item": [
+      100034,
+      100037
+    ],
+    "cost_count": [
+      640000000,
+      170000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100037
+    ],
+    "lv_cost_count": [
+      2100000,
+      400000
+    ],
+    "lvUp_need_tech": 1801,
+    "need_build_lv": 1526,
+    "quality": 13,
+    "need_count": 8000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 51000,
+    "heal_rate": 1,
+    "union_war_score": 850
+  },
+  {
+    "tid": 201,
+    "type": 2,
+    "power": 1,
+    "dmg": 20,
+    "hp": 100,
+    "show_name": "30847",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30848",
+    "cost_item": [
+      100003,
+      100002
+    ],
+    "cost_count": [
+      20,
+      80
+    ],
+    "lv_cost_item": [],
+    "lv_cost_count": [],
+    "lvUp_need_tech": 0,
+    "need_build_lv": 1,
+    "quality": 2,
+    "need_count": 0,
+    "pic_scale": 0.5,
+    "collect_time_max": 6000,
+    "heal_rate": 800,
+    "union_war_score": 1
+  },
+  {
+    "tid": 202,
+    "type": 2,
+    "power": 2,
+    "dmg": 50,
+    "hp": 250,
+    "show_name": "30849",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30850",
+    "cost_item": [
+      100001,
+      100002
+    ],
+    "cost_count": [
+      1600,
+      700
+    ],
+    "lv_cost_item": [
+      100001,
+      100002
+    ],
+    "lv_cost_count": [
+      378,
+      142
+    ],
+    "lvUp_need_tech": 211,
+    "need_build_lv": 3,
+    "quality": 2,
+    "need_count": 70,
+    "pic_scale": 0.5,
+    "collect_time_max": 12000,
+    "heal_rate": 600,
+    "union_war_score": 5
+  },
+  {
+    "tid": 203,
+    "type": 2,
+    "power": 5,
+    "dmg": 100,
+    "hp": 250,
+    "show_name": "30851",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30852",
+    "cost_item": [
+      100003,
+      100004
+    ],
+    "cost_count": [
+      450,
+      400
+    ],
+    "lv_cost_item": [
+      100003,
+      100004
+    ],
+    "lv_cost_count": [
+      67,
+      61
+    ],
+    "lvUp_need_tech": 307,
+    "need_build_lv": 19,
+    "quality": 3,
+    "need_count": 210,
+    "pic_scale": 0.5,
+    "collect_time_max": 18000,
+    "heal_rate": 400,
+    "union_war_score": 10
+  },
+  {
+    "tid": 204,
+    "type": 2,
+    "power": 10,
+    "dmg": 160,
+    "hp": 400,
+    "show_name": "30853",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30854",
+    "cost_item": [
+      100003,
+      100004
+    ],
+    "cost_count": [
+      3900,
+      2500
+    ],
+    "lv_cost_item": [
+      100003,
+      100004
+    ],
+    "lv_cost_count": [
+      518,
+      322
+    ],
+    "lvUp_need_tech": 317,
+    "need_build_lv": 25,
+    "quality": 3,
+    "need_count": 560,
+    "pic_scale": 0.5,
+    "collect_time_max": 21600,
+    "heal_rate": 200,
+    "union_war_score": 15
+  },
+  {
+    "tid": 205,
+    "type": 2,
+    "power": 15,
+    "dmg": 240,
+    "hp": 600,
+    "show_name": "30855",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30856",
+    "cost_item": [
+      100003,
+      100005
+    ],
+    "cost_count": [
+      14000,
+      3300
+    ],
+    "lv_cost_item": [
+      100003,
+      100005
+    ],
+    "lv_cost_count": [
+      1560,
+      384
+    ],
+    "lvUp_need_tech": 410,
+    "need_build_lv": 37,
+    "quality": 4,
+    "need_count": 1800,
+    "pic_scale": 0.5,
+    "collect_time_max": 22200,
+    "heal_rate": 100,
+    "union_war_score": 20
+  },
+  {
+    "tid": 206,
+    "type": 2,
+    "power": 20,
+    "dmg": 300,
+    "hp": 750,
+    "show_name": "30857",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30858",
+    "cost_item": [
+      100003,
+      100005
+    ],
+    "cost_count": [
+      31000,
+      12000
+    ],
+    "lv_cost_item": [
+      100003,
+      100005
+    ],
+    "lv_cost_count": [
+      3100,
+      1200
+    ],
+    "lvUp_need_tech": 432,
+    "need_build_lv": 49,
+    "quality": 4,
+    "need_count": 4300,
+    "pic_scale": 0.5,
+    "collect_time_max": 23400,
+    "heal_rate": 50,
+    "union_war_score": 25
+  },
+  {
+    "tid": 207,
+    "type": 2,
+    "power": 25,
+    "dmg": 360,
+    "hp": 900,
+    "show_name": "30859",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30860",
+    "cost_item": [
+      100003,
+      100005
+    ],
+    "cost_count": [
+      130000,
+      87000
+    ],
+    "lv_cost_item": [
+      100003,
+      100005
+    ],
+    "lv_cost_count": [
+      13000,
+      8700
+    ],
+    "lvUp_need_tech": 521,
+    "need_build_lv": 73,
+    "quality": 5,
+    "need_count": 14100,
+    "pic_scale": 0.5,
+    "collect_time_max": 24600,
+    "heal_rate": 30,
+    "union_war_score": 35
+  },
+  {
+    "tid": 208,
+    "type": 2,
+    "power": 30,
+    "dmg": 420,
+    "hp": 1050,
+    "show_name": "30861",
+    "max_view": 210,
+    "build": 204,
+    "show_desc": "30862",
+    "cost_item": [
+      100003,
+      100005
+    ],
+    "cost_count": [
+      360000,
+      270000
+    ],
+    "lv_cost_item": [
+      100003,
+      100005
+    ],
+    "lv_cost_count": [
+      36000,
+      27000
+    ],
+    "lvUp_need_tech": 553,
+    "need_build_lv": 94,
+    "quality": 5,
+    "need_count": 31000,
+    "pic_scale": 0.5,
+    "collect_time_max": 30600,
+    "heal_rate": 20,
+    "union_war_score": 40
+  },
+  {
+    "tid": 209,
+    "type": 2,
+    "power": 35,
+    "dmg": 480,
+    "hp": 1200,
+    "show_name": "30863",
+    "max_view": 216,
+    "build": 204,
+    "show_desc": "30864",
+    "cost_item": [
+      100003,
+      100005
+    ],
+    "cost_count": [
+      1100000,
+      900000
+    ],
+    "lv_cost_item": [
+      100003,
+      100005
+    ],
+    "lv_cost_count": [
+      110000,
+      90000
+    ],
+    "lvUp_need_tech": 610,
+    "need_build_lv": 109,
+    "quality": 6,
+    "need_count": 48200,
+    "pic_scale": 0.5,
+    "collect_time_max": 33000,
+    "heal_rate": 10,
+    "union_war_score": 50
+  },
+  {
+    "tid": 210,
+    "type": 2,
+    "power": 40,
+    "dmg": 540,
+    "hp": 1350,
+    "show_name": "30865",
+    "max_view": 216,
+    "build": 204,
+    "show_desc": "30866",
+    "cost_item": [
+      100003,
+      100005
+    ],
+    "cost_count": [
+      2300000,
+      1900000
+    ],
+    "lv_cost_item": [
+      100003,
+      100005
+    ],
+    "lv_cost_count": [
+      230000,
+      190000
+    ],
+    "lvUp_need_tech": 659,
+    "need_build_lv": 151,
+    "quality": 6,
+    "need_count": 109700,
+    "pic_scale": 0.5,
+    "collect_time_max": 34200,
+    "heal_rate": 5,
+    "union_war_score": 60
+  },
+  {
+    "tid": 211,
+    "type": 2,
+    "power": 45,
+    "dmg": 620,
+    "hp": 1550,
+    "show_name": "30867",
+    "max_view": 216,
+    "build": 205,
+    "show_desc": "30868",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      170000,
+      140000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      17000,
+      14000
+    ],
+    "lvUp_need_tech": 709,
+    "need_build_lv": 11,
+    "quality": 7,
+    "need_count": 144500,
+    "pic_scale": 0.5,
+    "collect_time_max": 35400,
+    "heal_rate": 1,
+    "union_war_score": 70
+  },
+  {
+    "tid": 212,
+    "type": 2,
+    "power": 50,
+    "dmg": 740,
+    "hp": 1850,
+    "show_name": "30869",
+    "max_view": 216,
+    "build": 205,
+    "show_desc": "30870",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      980000,
+      1100000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      44000,
+      29000
+    ],
+    "lvUp_need_tech": 753,
+    "need_build_lv": 59,
+    "quality": 7,
+    "need_count": 239100,
+    "pic_scale": 0.5,
+    "collect_time_max": 36600,
+    "heal_rate": 1,
+    "union_war_score": 80
+  },
+  {
+    "tid": 213,
+    "type": 2,
+    "power": 55,
+    "dmg": 820,
+    "hp": 2050,
+    "show_name": "30871",
+    "max_view": 216,
+    "build": 205,
+    "show_desc": "30872",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      3900000,
+      4700000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      95000,
+      82000
+    ],
+    "lvUp_need_tech": 815,
+    "need_build_lv": 91,
+    "quality": 8,
+    "need_count": 315100,
+    "pic_scale": 0.5,
+    "collect_time_max": 37800,
+    "heal_rate": 1,
+    "union_war_score": 95
+  },
+  {
+    "tid": 214,
+    "type": 2,
+    "power": 65,
+    "dmg": 1000,
+    "hp": 2500,
+    "show_name": "30873",
+    "max_view": 216,
+    "build": 205,
+    "show_desc": "30874",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      9800000,
+      12000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      310000,
+      290000
+    ],
+    "lvUp_need_tech": 842,
+    "need_build_lv": 191,
+    "quality": 8,
+    "need_count": 588000,
+    "pic_scale": 0.5,
+    "collect_time_max": 39000,
+    "heal_rate": 1,
+    "union_war_score": 130
+  },
+  {
+    "tid": 215,
+    "type": 2,
+    "power": 80,
+    "dmg": 1100,
+    "hp": 2750,
+    "show_name": "30875",
+    "max_view": 218,
+    "build": 205,
+    "show_desc": "30876",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      23000000,
+      29000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      450000,
+      420000
+    ],
+    "lvUp_need_tech": 908,
+    "need_build_lv": 258,
+    "quality": 9,
+    "need_count": 860900,
+    "pic_scale": 0.5,
+    "collect_time_max": 40200,
+    "heal_rate": 1,
+    "union_war_score": 150
+  },
+  {
+    "tid": 216,
+    "type": 2,
+    "power": 110,
+    "dmg": 1340,
+    "hp": 3350,
+    "show_name": "30877",
+    "max_view": 218,
+    "build": 205,
+    "show_desc": "30878",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      43000000,
+      56000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      830000,
+      800000
+    ],
+    "lvUp_need_tech": 969,
+    "need_build_lv": 394,
+    "quality": 9,
+    "need_count": 1133800,
+    "pic_scale": 0.5,
+    "collect_time_max": 41400,
+    "heal_rate": 1,
+    "union_war_score": 200
+  },
+  {
+    "tid": 217,
+    "type": 2,
+    "power": 150,
+    "dmg": 1480,
+    "hp": 3700,
+    "show_name": "30879",
+    "max_view": 220,
+    "build": 421,
+    "show_desc": "30880",
+    "cost_item": [
+      100014,
+      100013
+    ],
+    "cost_count": [
+      100000000,
+      110000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100013
+    ],
+    "lv_cost_count": [
+      1100000,
+      1100000
+    ],
+    "lvUp_need_tech": 1104,
+    "need_build_lv": 27,
+    "quality": 10,
+    "need_count": 1606200,
+    "pic_scale": 0.5,
+    "collect_time_max": 42600,
+    "heal_rate": 1,
+    "union_war_score": 240
+  },
+  {
+    "tid": 218,
+    "type": 2,
+    "power": 200,
+    "dmg": 1780,
+    "hp": 4450,
+    "show_name": "30881",
+    "max_view": 220,
+    "build": 421,
+    "show_desc": "30882",
+    "cost_item": [
+      100013,
+      100031
+    ],
+    "cost_count": [
+      170000000,
+      27000000
+    ],
+    "lv_cost_item": [
+      100013,
+      100031
+    ],
+    "lv_cost_count": [
+      1700000,
+      230000
+    ],
+    "lvUp_need_tech": 1176,
+    "need_build_lv": 222,
+    "quality": 10,
+    "need_count": 2470400,
+    "pic_scale": 0.5,
+    "collect_time_max": 43800,
+    "heal_rate": 1,
+    "union_war_score": 300
+  },
+  {
+    "tid": 219,
+    "type": 2,
+    "power": 250,
+    "dmg": 1960,
+    "hp": 4900,
+    "show_name": "30883",
+    "max_view": 222,
+    "build": 421,
+    "show_desc": "30884",
+    "cost_item": [
+      100013,
+      100031
+    ],
+    "cost_count": [
+      270000000,
+      77000000
+    ],
+    "lv_cost_item": [
+      100013,
+      100031
+    ],
+    "lv_cost_count": [
+      2000000,
+      430000
+    ],
+    "lvUp_need_tech": 1304,
+    "need_build_lv": 314,
+    "quality": 11,
+    "need_count": 2902200,
+    "pic_scale": 0.5,
+    "collect_time_max": 45000,
+    "heal_rate": 1,
+    "union_war_score": 350
+  },
+  {
+    "tid": 220,
+    "type": 2,
+    "power": 350,
+    "dmg": 2380,
+    "hp": 5950,
+    "show_name": "30885",
+    "max_view": 222,
+    "build": 421,
+    "show_desc": "30886",
+    "cost_item": [
+      100031,
+      100034
+    ],
+    "cost_count": [
+      150000000,
+      20000000
+    ],
+    "lv_cost_item": [
+      100031,
+      100034
+    ],
+    "lv_cost_count": [
+      1000000,
+      85000
+    ],
+    "lvUp_need_tech": 1383,
+    "need_build_lv": 571,
+    "quality": 11,
+    "need_count": 4154400,
+    "pic_scale": 0.5,
+    "collect_time_max": 46200,
+    "heal_rate": 1,
+    "union_war_score": 450
+  },
+  {
+    "tid": 221,
+    "type": 2,
+    "power": 400,
+    "dmg": 2620,
+    "hp": 6550,
+    "show_name": "30887",
+    "max_view": 224,
+    "build": 421,
+    "show_desc": "30888",
+    "cost_item": [
+      100034,
+      100035
+    ],
+    "cost_count": [
+      91000000,
+      19000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100035
+    ],
+    "lv_cost_count": [
+      230000,
+      1300
+    ],
+    "lvUp_need_tech": 1507,
+    "need_build_lv": 673,
+    "quality": 12,
+    "need_count": 5000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 47400,
+    "heal_rate": 1,
+    "union_war_score": 500
+  },
+  {
+    "tid": 222,
+    "type": 2,
+    "power": 500,
+    "dmg": 3160,
+    "hp": 7900,
+    "show_name": "30889",
+    "max_view": 224,
+    "build": 421,
+    "show_desc": "30890",
+    "cost_item": [
+      100034,
+      100035
+    ],
+    "cost_count": [
+      200000000,
+      83000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100035
+    ],
+    "lv_cost_count": [
+      910000,
+      360000
+    ],
+    "lvUp_need_tech": 1597,
+    "need_build_lv": 1011,
+    "quality": 12,
+    "need_count": 6000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 48600,
+    "heal_rate": 1,
+    "union_war_score": 600
+  },
+  {
+    "tid": 223,
+    "type": 2,
+    "power": 600,
+    "dmg": 3480,
+    "hp": 8700,
+    "show_name": "30891",
+    "max_view": 224,
+    "build": 421,
+    "show_desc": "30892",
+    "cost_item": [
+      100034,
+      100035
+    ],
+    "cost_count": [
+      380000000,
+      230000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100035
+    ],
+    "lv_cost_count": [
+      1200000,
+      570000
+    ],
+    "lvUp_need_tech": 1720,
+    "need_build_lv": 1126,
+    "quality": 13,
+    "need_count": 7000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 49800,
+    "heal_rate": 1,
+    "union_war_score": 700
+  },
+  {
+    "tid": 224,
+    "type": 2,
+    "power": 750,
+    "dmg": 4200,
+    "hp": 10500,
+    "show_name": "30893",
+    "max_view": 224,
+    "build": 421,
+    "show_desc": "30894",
+    "cost_item": [
+      100034,
+      100037
+    ],
+    "cost_count": [
+      640000000,
+      170000000
+    ],
+    "lv_cost_item": [
+      100034,
+      100037
+    ],
+    "lv_cost_count": [
+      2100000,
+      400000
+    ],
+    "lvUp_need_tech": 1807,
+    "need_build_lv": 1526,
+    "quality": 13,
+    "need_count": 8000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 51000,
+    "heal_rate": 1,
+    "union_war_score": 850
+  },
+  {
+    "tid": 303,
+    "type": 3,
+    "power": 5,
+    "dmg": 10,
+    "hp": 400,
+    "show_name": "30895",
+    "max_view": 310,
+    "build": 202,
+    "show_desc": "30896",
+    "cost_item": [
+      100004,
+      100001
+    ],
+    "cost_count": [
+      400,
+      1500
+    ],
+    "lv_cost_item": [],
+    "lv_cost_count": [],
+    "lvUp_need_tech": 0,
+    "need_build_lv": 1,
+    "quality": 3,
+    "need_count": 0,
+    "pic_scale": 0.5,
+    "collect_time_max": 18000,
+    "heal_rate": 200,
+    "union_war_score": 15
+  },
+  {
+    "tid": 304,
+    "type": 3,
+    "power": 10,
+    "dmg": 40,
+    "hp": 1600,
+    "show_name": "30897",
+    "max_view": 310,
+    "build": 202,
+    "show_desc": "30898",
+    "cost_item": [
+      100004,
+      100003
+    ],
+    "cost_count": [
+      2500,
+      3900
+    ],
+    "lv_cost_item": [
+      100004,
+      100003
+    ],
+    "lv_cost_count": [
+      414,
+      666
+    ],
+    "lvUp_need_tech": 319,
+    "need_build_lv": 11,
+    "quality": 3,
+    "need_count": 650,
+    "pic_scale": 0.5,
+    "collect_time_max": 21600,
+    "heal_rate": 100,
+    "union_war_score": 20
+  },
+  {
+    "tid": 305,
+    "type": 3,
+    "power": 15,
+    "dmg": 75,
+    "hp": 3000,
+    "show_name": "30899",
+    "max_view": 310,
+    "build": 202,
+    "show_desc": "30900",
+    "cost_item": [
+      100004,
+      100005
+    ],
+    "cost_count": [
+      11000,
+      3300
+    ],
+    "lv_cost_item": [
+      100004,
+      100005
+    ],
+    "lv_cost_count": [
+      1600,
+      512
+    ],
+    "lvUp_need_tech": 415,
+    "need_build_lv": 40,
+    "quality": 4,
+    "need_count": 2210,
+    "pic_scale": 0.5,
+    "collect_time_max": 22200,
+    "heal_rate": 50,
+    "union_war_score": 25
+  },
+  {
+    "tid": 306,
+    "type": 3,
+    "power": 20,
+    "dmg": 90,
+    "hp": 3600,
+    "show_name": "30901",
+    "max_view": 310,
+    "build": 202,
+    "show_desc": "30902",
+    "cost_item": [
+      100004,
+      100005
+    ],
+    "cost_count": [
+      28000,
+      13000
+    ],
+    "lv_cost_item": [
+      100004,
+      100005
+    ],
+    "lv_cost_count": [
+      3640,
+      1680
+    ],
+    "lvUp_need_tech": 433,
+    "need_build_lv": 50,
+    "quality": 4,
+    "need_count": 4590,
+    "pic_scale": 0.5,
+    "collect_time_max": 23400,
+    "heal_rate": 30,
+    "union_war_score": 35
+  },
+  {
+    "tid": 307,
+    "type": 3,
+    "power": 25,
+    "dmg": 105,
+    "hp": 4200,
+    "show_name": "30903",
+    "max_view": 310,
+    "build": 202,
+    "show_desc": "30904",
+    "cost_item": [
+      100004,
+      100005
+    ],
+    "cost_count": [
+      120000,
+      89000
+    ],
+    "lv_cost_item": [
+      100004,
+      100005
+    ],
+    "lv_cost_count": [
+      14400,
+      10440
+    ],
+    "lvUp_need_tech": 514,
+    "need_build_lv": 68,
+    "quality": 5,
+    "need_count": 11600,
+    "pic_scale": 0.5,
+    "collect_time_max": 24600,
+    "heal_rate": 20,
+    "union_war_score": 40
+  },
+  {
+    "tid": 308,
+    "type": 3,
+    "power": 30,
+    "dmg": 120,
+    "hp": 4800,
+    "show_name": "30905",
+    "max_view": 310,
+    "build": 202,
+    "show_desc": "30906",
+    "cost_item": [
+      100004,
+      100005
+    ],
+    "cost_count": [
+      340000,
+      270000
+    ],
+    "lv_cost_item": [
+      100004,
+      100005
+    ],
+    "lv_cost_count": [
+      34000,
+      27000
+    ],
+    "lvUp_need_tech": 561,
+    "need_build_lv": 99,
+    "quality": 5,
+    "need_count": 36400,
+    "pic_scale": 0.5,
+    "collect_time_max": 30600,
+    "heal_rate": 10,
+    "union_war_score": 50
+  },
+  {
+    "tid": 309,
+    "type": 3,
+    "power": 35,
+    "dmg": 135,
+    "hp": 5400,
+    "show_name": "30907",
+    "max_view": 316,
+    "build": 202,
+    "show_desc": "30908",
+    "cost_item": [
+      100004,
+      100005
+    ],
+    "cost_count": [
+      1100000,
+      900000
+    ],
+    "lv_cost_item": [
+      100004,
+      100005
+    ],
+    "lv_cost_count": [
+      110000,
+      90000
+    ],
+    "lvUp_need_tech": 616,
+    "need_build_lv": 114,
+    "quality": 6,
+    "need_count": 54600,
+    "pic_scale": 0.5,
+    "collect_time_max": 33000,
+    "heal_rate": 5,
+    "union_war_score": 60
+  },
+  {
+    "tid": 310,
+    "type": 3,
+    "power": 40,
+    "dmg": 155,
+    "hp": 6200,
+    "show_name": "30909",
+    "max_view": 316,
+    "build": 202,
+    "show_desc": "30910",
+    "cost_item": [
+      100004,
+      100005
+    ],
+    "cost_count": [
+      2200000,
+      1900000
+    ],
+    "lv_cost_item": [
+      100004,
+      100005
+    ],
+    "lv_cost_count": [
+      220000,
+      190000
+    ],
+    "lvUp_need_tech": 663,
+    "need_build_lv": 160,
+    "quality": 6,
+    "need_count": 125000,
+    "pic_scale": 0.5,
+    "collect_time_max": 34200,
+    "heal_rate": 1,
+    "union_war_score": 70
+  },
+  {
+    "tid": 311,
+    "type": 3,
+    "power": 45,
+    "dmg": 185,
+    "hp": 7400,
+    "show_name": "30911",
+    "max_view": 316,
+    "build": 208,
+    "show_desc": "30912",
+    "cost_item": [
+      100014,
+      100004
+    ],
+    "cost_count": [
+      170000,
+      4700000
+    ],
+    "lv_cost_item": [
+      100014,
+      100004
+    ],
+    "lv_cost_count": [
+      17000,
+      470000
+    ],
+    "lvUp_need_tech": 718,
+    "need_build_lv": 21,
+    "quality": 7,
+    "need_count": 162900,
+    "pic_scale": 0.5,
+    "collect_time_max": 35400,
+    "heal_rate": 1,
+    "union_war_score": 80
+  },
+  {
+    "tid": 312,
+    "type": 3,
+    "power": 50,
+    "dmg": 205,
+    "hp": 8200,
+    "show_name": "30913",
+    "max_view": 316,
+    "build": 208,
+    "show_desc": "30914",
+    "cost_item": [
+      100014,
+      100004
+    ],
+    "cost_count": [
+      980000,
+      8400000
+    ],
+    "lv_cost_item": [
+      100014,
+      100004
+    ],
+    "lv_cost_count": [
+      50000,
+      590000
+    ],
+    "lvUp_need_tech": 757,
+    "need_build_lv": 64,
+    "quality": 7,
+    "need_count": 250000,
+    "pic_scale": 0.5,
+    "collect_time_max": 36600,
+    "heal_rate": 1,
+    "union_war_score": 95
+  },
+  {
+    "tid": 313,
+    "type": 3,
+    "power": 55,
+    "dmg": 250,
+    "hp": 10000,
+    "show_name": "30915",
+    "max_view": 316,
+    "build": 208,
+    "show_desc": "30916",
+    "cost_item": [
+      100014,
+      100004
+    ],
+    "cost_count": [
+      3900000,
+      16000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100004
+    ],
+    "lv_cost_count": [
+      110000,
+      700000
+    ],
+    "lvUp_need_tech": 823,
+    "need_build_lv": 91,
+    "quality": 8,
+    "need_count": 315100,
+    "pic_scale": 0.5,
+    "collect_time_max": 37800,
+    "heal_rate": 1,
+    "union_war_score": 130
+  },
+  {
+    "tid": 314,
+    "type": 3,
+    "power": 65,
+    "dmg": 275,
+    "hp": 11000,
+    "show_name": "30917",
+    "max_view": 316,
+    "build": 208,
+    "show_desc": "30918",
+    "cost_item": [
+      100014,
+      100004
+    ],
+    "cost_count": [
+      9800000,
+      27000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100004
+    ],
+    "lv_cost_count": [
+      350000,
+      1000000
+    ],
+    "lvUp_need_tech": 847,
+    "need_build_lv": 191,
+    "quality": 8,
+    "need_count": 588000,
+    "pic_scale": 0.5,
+    "collect_time_max": 39000,
+    "heal_rate": 1,
+    "union_war_score": 150
+  },
+  {
+    "tid": 315,
+    "type": 3,
+    "power": 80,
+    "dmg": 335,
+    "hp": 13400,
+    "show_name": "30919",
+    "max_view": 318,
+    "build": 208,
+    "show_desc": "30920",
+    "cost_item": [
+      100014,
+      100004
+    ],
+    "cost_count": [
+      23000000,
+      46000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100004
+    ],
+    "lv_cost_count": [
+      490000,
+      1200000
+    ],
+    "lvUp_need_tech": 911,
+    "need_build_lv": 265,
+    "quality": 9,
+    "need_count": 860900,
+    "pic_scale": 0.5,
+    "collect_time_max": 40200,
+    "heal_rate": 1,
+    "union_war_score": 200
+  },
+  {
+    "tid": 316,
+    "type": 3,
+    "power": 110,
+    "dmg": 370,
+    "hp": 14800,
+    "show_name": "30921",
+    "max_view": 318,
+    "build": 208,
+    "show_desc": "30922",
+    "cost_item": [
+      100014,
+      100004
+    ],
+    "cost_count": [
+      43000000,
+      75000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100004
+    ],
+    "lv_cost_count": [
+      900000,
+      1600000
+    ],
+    "lvUp_need_tech": 971,
+    "need_build_lv": 399,
+    "quality": 9,
+    "need_count": 1133800,
+    "pic_scale": 0.5,
+    "collect_time_max": 41400,
+    "heal_rate": 1,
+    "union_war_score": 240
+  },
+  {
+    "tid": 317,
+    "type": 3,
+    "power": 150,
+    "dmg": 445,
+    "hp": 17800,
+    "show_name": "30923",
+    "max_view": 320,
+    "build": 424,
+    "show_desc": "30924",
+    "cost_item": [
+      100014,
+      100031
+    ],
+    "cost_count": [
+      100000000,
+      5600000
+    ],
+    "lv_cost_item": [
+      100014,
+      100031
+    ],
+    "lv_cost_count": [
+      1300000,
+      11000
+    ],
+    "lvUp_need_tech": 1114,
+    "need_build_lv": 45,
+    "quality": 10,
+    "need_count": 1683600,
+    "pic_scale": 0.5,
+    "collect_time_max": 42600,
+    "heal_rate": 1,
+    "union_war_score": 300
+  },
+  {
+    "tid": 318,
+    "type": 3,
+    "power": 200,
+    "dmg": 490,
+    "hp": 19600,
+    "show_name": "30925",
+    "max_view": 320,
+    "build": 424,
+    "show_desc": "30926",
+    "cost_item": [
+      100014,
+      100032
+    ],
+    "cost_count": [
+      170000000,
+      11000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100032
+    ],
+    "lv_cost_count": [
+      1800000,
+      83000
+    ],
+    "lvUp_need_tech": 1178,
+    "need_build_lv": 227,
+    "quality": 10,
+    "need_count": 2493400,
+    "pic_scale": 0.5,
+    "collect_time_max": 43800,
+    "heal_rate": 1,
+    "union_war_score": 350
+  },
+  {
+    "tid": 319,
+    "type": 3,
+    "power": 250,
+    "dmg": 542,
+    "hp": 21700,
+    "show_name": "4173",
+    "max_view": 322,
+    "build": 424,
+    "show_desc": "30927",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      51000000,
+      9900000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      280000,
+      8700
+    ],
+    "lvUp_need_tech": 1314,
+    "need_build_lv": 350,
+    "quality": 11,
+    "need_count": 3070200,
+    "pic_scale": 0.5,
+    "collect_time_max": 45000,
+    "heal_rate": 1,
+    "union_war_score": 450
+  },
+  {
+    "tid": 320,
+    "type": 3,
+    "power": 350,
+    "dmg": 595,
+    "hp": 23800,
+    "show_name": "30928",
+    "max_view": 322,
+    "build": 424,
+    "show_desc": "30929",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      120000000,
+      51000000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      810000,
+      310000
+    ],
+    "lvUp_need_tech": 1385,
+    "need_build_lv": 577,
+    "quality": 11,
+    "need_count": 4185000,
+    "pic_scale": 0.5,
+    "collect_time_max": 46200,
+    "heal_rate": 1,
+    "union_war_score": 500
+  },
+  {
+    "tid": 321,
+    "type": 3,
+    "power": 400,
+    "dmg": 655,
+    "hp": 26200,
+    "show_name": "30930",
+    "max_view": 324,
+    "build": 424,
+    "show_desc": "30931",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      240000000,
+      140000000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      1200000,
+      630000
+    ],
+    "lvUp_need_tech": 1514,
+    "need_build_lv": 673,
+    "quality": 12,
+    "need_count": 5000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 47400,
+    "heal_rate": 1,
+    "union_war_score": 600
+  },
+  {
+    "tid": 322,
+    "type": 3,
+    "power": 500,
+    "dmg": 790,
+    "hp": 31600,
+    "show_name": "30932",
+    "max_view": 324,
+    "build": 424,
+    "show_desc": "30933",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      390000000,
+      270000000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      1900000,
+      1300000
+    ],
+    "lvUp_need_tech": 1592,
+    "need_build_lv": 994,
+    "quality": 12,
+    "need_count": 6000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 48600,
+    "heal_rate": 1,
+    "union_war_score": 700
+  },
+  {
+    "tid": 323,
+    "type": 3,
+    "power": 600,
+    "dmg": 870,
+    "hp": 34800,
+    "show_name": "30934",
+    "max_view": 324,
+    "build": 424,
+    "show_desc": "30935",
+    "cost_item": [
+      100033,
+      100036
+    ],
+    "cost_count": [
+      480000000,
+      160000000
+    ],
+    "lv_cost_item": [
+      100033,
+      100036
+    ],
+    "lv_cost_count": [
+      1700000,
+      300000
+    ],
+    "lvUp_need_tech": 1728,
+    "need_build_lv": 1126,
+    "quality": 13,
+    "need_count": 7000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 49800,
+    "heal_rate": 1,
+    "union_war_score": 850
+  },
+  {
+    "tid": 324,
+    "type": 3,
+    "power": 750,
+    "dmg": 1050,
+    "hp": 42000,
+    "show_name": "30936",
+    "max_view": 324,
+    "build": 424,
+    "show_desc": "30937",
+    "cost_item": [
+      100033,
+      100037
+    ],
+    "cost_count": [
+      770000000,
+      170000000
+    ],
+    "lv_cost_item": [
+      100033,
+      100037
+    ],
+    "lv_cost_count": [
+      2600000,
+      430000
+    ],
+    "lvUp_need_tech": 1816,
+    "need_build_lv": 1526,
+    "quality": 13,
+    "need_count": 8000000,
+    "pic_scale": 0.5,
+    "collect_time_max": 51000,
+    "heal_rate": 1,
+    "union_war_score": 1000
+  },
+  {
+    "tid": 405,
+    "type": 4,
+    "power": 15,
+    "dmg": 160,
+    "hp": 900,
+    "show_name": "30938",
+    "max_view": 410,
+    "build": 203,
+    "show_desc": "30939",
+    "cost_item": [
+      100007,
+      100005
+    ],
+    "cost_count": [
+      1000,
+      3200
+    ],
+    "lv_cost_item": [],
+    "lv_cost_count": [],
+    "lvUp_need_tech": 0,
+    "need_build_lv": 1,
+    "quality": 4,
+    "need_count": 0,
+    "pic_scale": 0.6,
+    "collect_time_max": 22200,
+    "heal_rate": 100,
+    "union_war_score": 20
+  },
+  {
+    "tid": 406,
+    "type": 4,
+    "power": 20,
+    "dmg": 200,
+    "hp": 1125,
+    "show_name": "30940",
+    "max_view": 410,
+    "build": 203,
+    "show_desc": "30941",
+    "cost_item": [
+      100007,
+      100005
+    ],
+    "cost_count": [
+      6500,
+      12000
+    ],
+    "lv_cost_item": [
+      100007,
+      100005
+    ],
+    "lv_cost_count": [
+      1300,
+      2400
+    ],
+    "lvUp_need_tech": 435,
+    "need_build_lv": 51,
+    "quality": 4,
+    "need_count": 4900,
+    "pic_scale": 0.6,
+    "collect_time_max": 23400,
+    "heal_rate": 50,
+    "union_war_score": 25
+  },
+  {
+    "tid": 407,
+    "type": 4,
+    "power": 25,
+    "dmg": 240,
+    "hp": 1350,
+    "show_name": "30942",
+    "max_view": 410,
+    "build": 203,
+    "show_desc": "30943",
+    "cost_item": [
+      100007,
+      100005
+    ],
+    "cost_count": [
+      61000,
+      87000
+    ],
+    "lv_cost_item": [
+      100007,
+      100005
+    ],
+    "lv_cost_count": [
+      10980,
+      15660
+    ],
+    "lvUp_need_tech": 511,
+    "need_build_lv": 65,
+    "quality": 5,
+    "need_count": 10200,
+    "pic_scale": 0.6,
+    "collect_time_max": 24600,
+    "heal_rate": 30,
+    "union_war_score": 35
+  },
+  {
+    "tid": 408,
+    "type": 4,
+    "power": 30,
+    "dmg": 280,
+    "hp": 1575,
+    "show_name": "30944",
+    "max_view": 410,
+    "build": 203,
+    "show_desc": "30945",
+    "cost_item": [
+      100007,
+      100005
+    ],
+    "cost_count": [
+      210000,
+      270000
+    ],
+    "lv_cost_item": [
+      100007,
+      100005
+    ],
+    "lv_cost_count": [
+      33600,
+      43200
+    ],
+    "lvUp_need_tech": 563,
+    "need_build_lv": 100,
+    "quality": 5,
+    "need_count": 37500,
+    "pic_scale": 0.6,
+    "collect_time_max": 30600,
+    "heal_rate": 20,
+    "union_war_score": 40
+  },
+  {
+    "tid": 409,
+    "type": 4,
+    "power": 35,
+    "dmg": 320,
+    "hp": 1800,
+    "show_name": "30946",
+    "max_view": 416,
+    "build": 203,
+    "show_desc": "30947",
+    "cost_item": [
+      100007,
+      100005
+    ],
+    "cost_count": [
+      800000,
+      900000
+    ],
+    "lv_cost_item": [
+      100007,
+      100005
+    ],
+    "lv_cost_count": [
+      110000,
+      130000
+    ],
+    "lvUp_need_tech": 621,
+    "need_build_lv": 119,
+    "quality": 6,
+    "need_count": 61100,
+    "pic_scale": 0.65,
+    "collect_time_max": 33000,
+    "heal_rate": 10,
+    "union_war_score": 50
+  },
+  {
+    "tid": 410,
+    "type": 4,
+    "power": 40,
+    "dmg": 360,
+    "hp": 2025,
+    "show_name": "30948",
+    "max_view": 416,
+    "build": 203,
+    "show_desc": "30949",
+    "cost_item": [
+      100007,
+      100005
+    ],
+    "cost_count": [
+      1900000,
+      1900000
+    ],
+    "lv_cost_item": [
+      100007,
+      100005
+    ],
+    "lv_cost_count": [
+      210000,
+      230000
+    ],
+    "lvUp_need_tech": 667,
+    "need_build_lv": 160,
+    "quality": 6,
+    "need_count": 125000,
+    "pic_scale": 0.65,
+    "collect_time_max": 34200,
+    "heal_rate": 5,
+    "union_war_score": 60
+  },
+  {
+    "tid": 411,
+    "type": 4,
+    "power": 45,
+    "dmg": 413,
+    "hp": 2325,
+    "show_name": "30950",
+    "max_view": 416,
+    "build": 207,
+    "show_desc": "30951",
+    "cost_item": [
+      100007,
+      100013
+    ],
+    "cost_count": [
+      3600000,
+      140000
+    ],
+    "lv_cost_item": [
+      100007,
+      100013
+    ],
+    "lv_cost_count": [
+      290000,
+      0
+    ],
+    "lvUp_need_tech": 721,
+    "need_build_lv": 25,
+    "quality": 7,
+    "need_count": 170400,
+    "pic_scale": 0.65,
+    "collect_time_max": 35400,
+    "heal_rate": 1,
+    "union_war_score": 70
+  },
+  {
+    "tid": 412,
+    "type": 4,
+    "power": 50,
+    "dmg": 493,
+    "hp": 2775,
+    "show_name": "30952",
+    "max_view": 416,
+    "build": 207,
+    "show_desc": "30953",
+    "cost_item": [
+      100007,
+      100013
+    ],
+    "cost_count": [
+      6800000,
+      1100000
+    ],
+    "lv_cost_item": [
+      100007,
+      100013
+    ],
+    "lv_cost_count": [
+      490000,
+      33000
+    ],
+    "lvUp_need_tech": 760,
+    "need_build_lv": 67,
+    "quality": 7,
+    "need_count": 256700,
+    "pic_scale": 0.65,
+    "collect_time_max": 36600,
+    "heal_rate": 1,
+    "union_war_score": 80
+  },
+  {
+    "tid": 413,
+    "type": 4,
+    "power": 55,
+    "dmg": 547,
+    "hp": 3075,
+    "show_name": "30954",
+    "max_view": 416,
+    "build": 207,
+    "show_desc": "30955",
+    "cost_item": [
+      100007,
+      100013
+    ],
+    "cost_count": [
+      13000000,
+      4700000
+    ],
+    "lv_cost_item": [
+      100007,
+      100013
+    ],
+    "lv_cost_count": [
+      610000,
+      93000
+    ],
+    "lvUp_need_tech": 826,
+    "need_build_lv": 91,
+    "quality": 8,
+    "need_count": 315100,
+    "pic_scale": 0.45,
+    "collect_time_max": 37800,
+    "heal_rate": 1,
+    "union_war_score": 95
+  },
+  {
+    "tid": 414,
+    "type": 4,
+    "power": 65,
+    "dmg": 667,
+    "hp": 3750,
+    "show_name": "30956",
+    "max_view": 416,
+    "build": 207,
+    "show_desc": "30957",
+    "cost_item": [
+      100007,
+      100013
+    ],
+    "cost_count": [
+      23000000,
+      12000000
+    ],
+    "lv_cost_item": [
+      100007,
+      100013
+    ],
+    "lv_cost_count": [
+      910000,
+      320000
+    ],
+    "lvUp_need_tech": 852,
+    "need_build_lv": 191,
+    "quality": 8,
+    "need_count": 588000,
+    "pic_scale": 0.45,
+    "collect_time_max": 39000,
+    "heal_rate": 1,
+    "union_war_score": 130
+  },
+  {
+    "tid": 415,
+    "type": 4,
+    "power": 80,
+    "dmg": 733,
+    "hp": 4125,
+    "show_name": "30958",
+    "max_view": 418,
+    "build": 207,
+    "show_desc": "30959",
+    "cost_item": [
+      100007,
+      100013
+    ],
+    "cost_count": [
+      41000000,
+      29000000
+    ],
+    "lv_cost_item": [
+      100007,
+      100013
+    ],
+    "lv_cost_count": [
+      1100000,
+      470000
+    ],
+    "lvUp_need_tech": 915,
+    "need_build_lv": 274,
+    "quality": 9,
+    "need_count": 860900,
+    "pic_scale": 0.45,
+    "collect_time_max": 40200,
+    "heal_rate": 1,
+    "union_war_score": 150
+  },
+  {
+    "tid": 416,
+    "type": 4,
+    "power": 110,
+    "dmg": 893,
+    "hp": 5025,
+    "show_name": "30960",
+    "max_view": 418,
+    "build": 207,
+    "show_desc": "30961",
+    "cost_item": [
+      100007,
+      100013
+    ],
+    "cost_count": [
+      68000000,
+      56000000
+    ],
+    "lv_cost_item": [
+      100007,
+      100013
+    ],
+    "lv_cost_count": [
+      1500000,
+      880000
+    ],
+    "lvUp_need_tech": 975,
+    "need_build_lv": 408,
+    "quality": 9,
+    "need_count": 1133800,
+    "pic_scale": 0.45,
+    "collect_time_max": 41400,
+    "heal_rate": 1,
+    "union_war_score": 200
+  },
+  {
+    "tid": 417,
+    "type": 4,
+    "power": 150,
+    "dmg": 987,
+    "hp": 5550,
+    "show_name": "30962",
+    "max_view": 420,
+    "build": 423,
+    "show_desc": "30963",
+    "cost_item": [
+      100014,
+      100031
+    ],
+    "cost_count": [
+      100000000,
+      5600000
+    ],
+    "lv_cost_item": [
+      100014,
+      100031
+    ],
+    "lv_cost_count": [
+      1300000,
+      19000
+    ],
+    "lvUp_need_tech": 1119,
+    "need_build_lv": 61,
+    "quality": 10,
+    "need_count": 1753000,
+    "pic_scale": 0.45,
+    "collect_time_max": 42600,
+    "heal_rate": 1,
+    "union_war_score": 240
+  },
+  {
+    "tid": 418,
+    "type": 4,
+    "power": 200,
+    "dmg": 1187,
+    "hp": 6675,
+    "show_name": "30964",
+    "max_view": 420,
+    "build": 423,
+    "show_desc": "30965",
+    "cost_item": [
+      100014,
+      100032
+    ],
+    "cost_count": [
+      170000000,
+      11000000
+    ],
+    "lv_cost_item": [
+      100014,
+      100032
+    ],
+    "lv_cost_count": [
+      1800000,
+      95000
+    ],
+    "lvUp_need_tech": 1182,
+    "need_build_lv": 237,
+    "quality": 10,
+    "need_count": 2539400,
+    "pic_scale": 0.45,
+    "collect_time_max": 43800,
+    "heal_rate": 1,
+    "union_war_score": 300
+  },
+  {
+    "tid": 419,
+    "type": 4,
+    "power": 250,
+    "dmg": 1307,
+    "hp": 7350,
+    "show_name": "30966",
+    "max_view": 422,
+    "build": 423,
+    "show_desc": "30967",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      51000000,
+      9900000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      320000,
+      17000
+    ],
+    "lvUp_need_tech": 1319,
+    "need_build_lv": 368,
+    "quality": 11,
+    "need_count": 3151800,
+    "pic_scale": 0.45,
+    "collect_time_max": 45000,
+    "heal_rate": 1,
+    "union_war_score": 350
+  },
+  {
+    "tid": 420,
+    "type": 4,
+    "power": 350,
+    "dmg": 1587,
+    "hp": 8925,
+    "show_name": "30968",
+    "max_view": 422,
+    "build": 423,
+    "show_desc": "30969",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      120000000,
+      51000000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      840000,
+      330000
+    ],
+    "lvUp_need_tech": 1389,
+    "need_build_lv": 590,
+    "quality": 11,
+    "need_count": 4252000,
+    "pic_scale": 0.45,
+    "collect_time_max": 46200,
+    "heal_rate": 1,
+    "union_war_score": 450
+  },
+  {
+    "tid": 421,
+    "type": 4,
+    "power": 400,
+    "dmg": 1747,
+    "hp": 9825,
+    "show_name": "30970",
+    "max_view": 424,
+    "build": 423,
+    "show_desc": "30971",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      240000000,
+      140000000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      1200000,
+      660000
+    ],
+    "lvUp_need_tech": 1518,
+    "need_build_lv": 673,
+    "quality": 12,
+    "need_count": 5000000,
+    "pic_scale": 0.45,
+    "collect_time_max": 47400,
+    "heal_rate": 1,
+    "union_war_score": 500
+  },
+  {
+    "tid": 422,
+    "type": 4,
+    "power": 500,
+    "dmg": 2107,
+    "hp": 11850,
+    "show_name": "30972",
+    "max_view": 424,
+    "build": 423,
+    "show_desc": "30973",
+    "cost_item": [
+      100032,
+      100033
+    ],
+    "cost_count": [
+      390000000,
+      270000000
+    ],
+    "lv_cost_item": [
+      100032,
+      100033
+    ],
+    "lv_cost_count": [
+      1900000,
+      1200000
+    ],
+    "lvUp_need_tech": 1587,
+    "need_build_lv": 977,
+    "quality": 12,
+    "need_count": 6000000,
+    "pic_scale": 0.45,
+    "collect_time_max": 48600,
+    "heal_rate": 1,
+    "union_war_score": 600
+  },
+  {
+    "tid": 423,
+    "type": 4,
+    "power": 600,
+    "dmg": 2320,
+    "hp": 13050,
+    "show_name": "30974",
+    "max_view": 424,
+    "build": 423,
+    "show_desc": "30975",
+    "cost_item": [
+      100033,
+      100036
+    ],
+    "cost_count": [
+      480000000,
+      160000000
+    ],
+    "lv_cost_item": [
+      100033,
+      100036
+    ],
+    "lv_cost_count": [
+      1700000,
+      300000
+    ],
+    "lvUp_need_tech": 1734,
+    "need_build_lv": 1126,
+    "quality": 13,
+    "need_count": 7000000,
+    "pic_scale": 0.45,
+    "collect_time_max": 49800,
+    "heal_rate": 1,
+    "union_war_score": 700
+  },
+  {
+    "tid": 424,
+    "type": 4,
+    "power": 750,
+    "dmg": 2800,
+    "hp": 15750,
+    "show_name": "30976",
+    "max_view": 424,
+    "build": 423,
+    "show_desc": "30977",
+    "cost_item": [
+      100033,
+      100037
+    ],
+    "cost_count": [
+      770000000,
+      170000000
+    ],
+    "lv_cost_item": [
+      100033,
+      100037
+    ],
+    "lv_cost_count": [
+      2600000,
+      430000
+    ],
+    "lvUp_need_tech": 1818,
+    "need_build_lv": 1526,
+    "quality": 13,
+    "need_count": 8000000,
+    "pic_scale": 0.45,
+    "collect_time_max": 51000,
+    "heal_rate": 1,
+    "union_war_score": 850
+  }
+]

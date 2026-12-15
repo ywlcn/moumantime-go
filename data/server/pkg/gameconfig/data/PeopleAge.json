@@ -1,0 +1,1566 @@
+[
+  {
+    "tid": 1001,
+    "people": 1,
+    "age": 1,
+    "skills": [],
+    "skill_lvs": [],
+    "need_con": [
+      [
+        18,
+        [
+          1
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a1m1",
+    "icon": "people/a1m1"
+  },
+  {
+    "tid": 1002,
+    "people": 1,
+    "age": 2,
+    "skills": [
+      150001,
+      150003
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          2
+        ]
+      ],
+      [
+        35,
+        [
+          1400
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a2m1",
+    "icon": "people/a2m1"
+  },
+  {
+    "tid": 1003,
+    "people": 1,
+    "age": 3,
+    "skills": [
+      150001,
+      150005
+    ],
+    "skill_lvs": [
+      2,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          3
+        ]
+      ],
+      [
+        35,
+        [
+          5000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a3m1",
+    "icon": "people/a3m1"
+  },
+  {
+    "tid": 1004,
+    "people": 1,
+    "age": 4,
+    "skills": [
+      150001,
+      150006
+    ],
+    "skill_lvs": [
+      3,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          4
+        ]
+      ],
+      [
+        35,
+        [
+          60000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a4m1",
+    "icon": "people/a4m1"
+  },
+  {
+    "tid": 1005,
+    "people": 1,
+    "age": 5,
+    "skills": [
+      150001,
+      150009
+    ],
+    "skill_lvs": [
+      4,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        35,
+        [
+          700000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a5m1",
+    "icon": "people/a5m1"
+  },
+  {
+    "tid": 1006,
+    "people": 1,
+    "age": 6,
+    "skills": [
+      150001,
+      150012
+    ],
+    "skill_lvs": [
+      5,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          6
+        ]
+      ],
+      [
+        35,
+        [
+          4000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a6m1",
+    "icon": "people/a6m1"
+  },
+  {
+    "tid": 1007,
+    "people": 1,
+    "age": 7,
+    "skills": [
+      150001,
+      150014
+    ],
+    "skill_lvs": [
+      6,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          7
+        ]
+      ],
+      [
+        35,
+        [
+          12000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a7m1",
+    "icon": "people/a7m1"
+  },
+  {
+    "tid": 1008,
+    "people": 1,
+    "age": 8,
+    "skills": [
+      150001,
+      150016
+    ],
+    "skill_lvs": [
+      7,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          8
+        ]
+      ],
+      [
+        35,
+        [
+          30000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a8m1",
+    "icon": "people/a8m1"
+  },
+  {
+    "tid": 1009,
+    "people": 1,
+    "age": 9,
+    "skills": [
+      150001,
+      233001
+    ],
+    "skill_lvs": [
+      8,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          9
+        ]
+      ],
+      [
+        35,
+        [
+          70000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a9m1",
+    "icon": "people/a9m1"
+  },
+  {
+    "tid": 1010,
+    "people": 1,
+    "age": 10,
+    "skills": [
+      150001,
+      233003
+    ],
+    "skill_lvs": [
+      9,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          10
+        ]
+      ],
+      [
+        35,
+        [
+          145000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a10m1",
+    "icon": "people/a10m1"
+  },
+  {
+    "tid": 1011,
+    "people": 1,
+    "age": 11,
+    "skills": [
+      150001,
+      150018
+    ],
+    "skill_lvs": [
+      10,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          11
+        ]
+      ],
+      [
+        35,
+        [
+          260000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a11m1",
+    "icon": "people/a11m1"
+  },
+  {
+    "tid": 1012,
+    "people": 1,
+    "age": 12,
+    "skills": [
+      150001,
+      150020
+    ],
+    "skill_lvs": [
+      11,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          12
+        ]
+      ],
+      [
+        35,
+        [
+          430000000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a12m1",
+    "icon": "people/a12m1"
+  },
+  {
+    "tid": 1013,
+    "people": 1,
+    "age": 13,
+    "skills": [
+      150001,
+      150022
+    ],
+    "skill_lvs": [
+      12,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          13
+        ]
+      ],
+      [
+        35,
+        [
+          666250000
+        ]
+      ]
+    ],
+    "show_name": "26961",
+    "desc": "26999",
+    "spine": "skepkg/ageman/a13m1",
+    "icon": "people/a13m1"
+  },
+  {
+    "tid": 2001,
+    "people": 2,
+    "age": 1,
+    "skills": [],
+    "skill_lvs": [],
+    "need_con": [
+      [
+        18,
+        [
+          1
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27000",
+    "spine": "skepkg/ageman/a1m2",
+    "icon": "people/a1m2"
+  },
+  {
+    "tid": 2002,
+    "people": 2,
+    "age": 2,
+    "skills": [
+      150001,
+      150002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          2
+        ]
+      ],
+      [
+        35,
+        [
+          2000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27001",
+    "spine": "skepkg/ageman/a2m2",
+    "icon": "people/a2m2"
+  },
+  {
+    "tid": 2003,
+    "people": 2,
+    "age": 3,
+    "skills": [
+      150001,
+      150007
+    ],
+    "skill_lvs": [
+      2,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          3
+        ]
+      ],
+      [
+        35,
+        [
+          10000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27002",
+    "spine": "skepkg/ageman/a3m2",
+    "icon": "people/a3m2"
+  },
+  {
+    "tid": 2004,
+    "people": 2,
+    "age": 4,
+    "skills": [
+      150001,
+      150008
+    ],
+    "skill_lvs": [
+      3,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          4
+        ]
+      ],
+      [
+        35,
+        [
+          150000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27003",
+    "spine": "skepkg/ageman/a4m2",
+    "icon": "people/a4m2"
+  },
+  {
+    "tid": 2005,
+    "people": 2,
+    "age": 5,
+    "skills": [
+      150001,
+      150011
+    ],
+    "skill_lvs": [
+      4,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        35,
+        [
+          1000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27004",
+    "spine": "skepkg/ageman/a5m2",
+    "icon": "people/a5m2"
+  },
+  {
+    "tid": 2006,
+    "people": 2,
+    "age": 6,
+    "skills": [
+      150001,
+      150013
+    ],
+    "skill_lvs": [
+      5,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          6
+        ]
+      ],
+      [
+        35,
+        [
+          6000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27005",
+    "spine": "skepkg/ageman/a6m2",
+    "icon": "people/a6m2"
+  },
+  {
+    "tid": 2007,
+    "people": 2,
+    "age": 7,
+    "skills": [
+      150001,
+      150015
+    ],
+    "skill_lvs": [
+      6,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          7
+        ]
+      ],
+      [
+        35,
+        [
+          15000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27006",
+    "spine": "skepkg/ageman/a7m2",
+    "icon": "people/a7m2"
+  },
+  {
+    "tid": 2008,
+    "people": 2,
+    "age": 8,
+    "skills": [
+      150001,
+      150017
+    ],
+    "skill_lvs": [
+      7,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          8
+        ]
+      ],
+      [
+        35,
+        [
+          40000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27007",
+    "spine": "skepkg/ageman/a8m2",
+    "icon": "people/a8m2"
+  },
+  {
+    "tid": 2009,
+    "people": 2,
+    "age": 9,
+    "skills": [
+      150001,
+      233002
+    ],
+    "skill_lvs": [
+      8,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          9
+        ]
+      ],
+      [
+        35,
+        [
+          90000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27008",
+    "spine": "skepkg/ageman/a9m2",
+    "icon": "people/a9m2"
+  },
+  {
+    "tid": 2010,
+    "people": 2,
+    "age": 10,
+    "skills": [
+      150001,
+      233004
+    ],
+    "skill_lvs": [
+      9,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          10
+        ]
+      ],
+      [
+        35,
+        [
+          170000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27009",
+    "spine": "skepkg/ageman/a10m2",
+    "icon": "people/a10m2"
+  },
+  {
+    "tid": 2011,
+    "people": 2,
+    "age": 11,
+    "skills": [
+      150001,
+      150019
+    ],
+    "skill_lvs": [
+      10,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          11
+        ]
+      ],
+      [
+        35,
+        [
+          300000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27010",
+    "spine": "skepkg/ageman/a11m2",
+    "icon": "people/a11m2"
+  },
+  {
+    "tid": 2012,
+    "people": 2,
+    "age": 12,
+    "skills": [
+      150001,
+      150021
+    ],
+    "skill_lvs": [
+      11,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          12
+        ]
+      ],
+      [
+        35,
+        [
+          480000000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27011",
+    "spine": "skepkg/ageman/a12m2",
+    "icon": "people/a12m2"
+  },
+  {
+    "tid": 2013,
+    "people": 2,
+    "age": 13,
+    "skills": [
+      150001,
+      150022
+    ],
+    "skill_lvs": [
+      12,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          13
+        ]
+      ],
+      [
+        35,
+        [
+          752500000
+        ]
+      ]
+    ],
+    "show_name": "26909",
+    "desc": "27012",
+    "spine": "skepkg/ageman/a13m2",
+    "icon": "people/a13m2"
+  },
+  {
+    "tid": 3001,
+    "people": 3,
+    "age": 1,
+    "skills": [],
+    "skill_lvs": [],
+    "need_con": [
+      [
+        18,
+        [
+          1
+        ]
+      ]
+    ],
+    "show_name": "27013",
+    "desc": "27014",
+    "spine": "skepkg/ageman/a1w2",
+    "icon": "people/a1w2"
+  },
+  {
+    "tid": 3002,
+    "people": 3,
+    "age": 2,
+    "skills": [
+      150001,
+      150004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          2
+        ]
+      ],
+      [
+        35,
+        [
+          2500
+        ]
+      ]
+    ],
+    "show_name": "27015",
+    "desc": "27016",
+    "spine": "skepkg/ageman/a2w1",
+    "icon": "people/a2w2"
+  },
+  {
+    "tid": 3003,
+    "people": 3,
+    "age": 3,
+    "skills": [
+      150001,
+      150005
+    ],
+    "skill_lvs": [
+      2,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          3
+        ]
+      ],
+      [
+        35,
+        [
+          20000
+        ]
+      ]
+    ],
+    "show_name": "27017",
+    "desc": "27018",
+    "spine": "skepkg/ageman/a3w1",
+    "icon": "people/a3w1"
+  },
+  {
+    "tid": 3004,
+    "people": 3,
+    "age": 4,
+    "skills": [
+      150001,
+      150006
+    ],
+    "skill_lvs": [
+      3,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          4
+        ]
+      ],
+      [
+        35,
+        [
+          300000
+        ]
+      ]
+    ],
+    "show_name": "27019",
+    "desc": "27020",
+    "spine": "skepkg/ageman/a4w1",
+    "icon": "people/a4w1"
+  },
+  {
+    "tid": 3005,
+    "people": 3,
+    "age": 5,
+    "skills": [
+      150001,
+      150009
+    ],
+    "skill_lvs": [
+      4,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        35,
+        [
+          1500000
+        ]
+      ]
+    ],
+    "show_name": "27021",
+    "desc": "27022",
+    "spine": "skepkg/ageman/a5w1",
+    "icon": "people/a5w1"
+  },
+  {
+    "tid": 3006,
+    "people": 3,
+    "age": 6,
+    "skills": [
+      150001,
+      150012
+    ],
+    "skill_lvs": [
+      5,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          6
+        ]
+      ],
+      [
+        35,
+        [
+          8000000
+        ]
+      ]
+    ],
+    "show_name": "27023",
+    "desc": "27024",
+    "spine": "skepkg/ageman/a6w1",
+    "icon": "people/a6w1"
+  },
+  {
+    "tid": 3007,
+    "people": 3,
+    "age": 7,
+    "skills": [
+      150001,
+      150014
+    ],
+    "skill_lvs": [
+      6,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          7
+        ]
+      ],
+      [
+        35,
+        [
+          20000000
+        ]
+      ]
+    ],
+    "show_name": "27025",
+    "desc": "27026",
+    "spine": "skepkg/ageman/a7w1",
+    "icon": "people/a7w1"
+  },
+  {
+    "tid": 3008,
+    "people": 3,
+    "age": 8,
+    "skills": [
+      150001,
+      150016
+    ],
+    "skill_lvs": [
+      7,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          8
+        ]
+      ],
+      [
+        35,
+        [
+          50000000
+        ]
+      ]
+    ],
+    "show_name": "27027",
+    "desc": "27028",
+    "spine": "skepkg/ageman/a8w1",
+    "icon": "people/a8w1"
+  },
+  {
+    "tid": 3009,
+    "people": 3,
+    "age": 9,
+    "skills": [
+      150001,
+      233001
+    ],
+    "skill_lvs": [
+      8,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          9
+        ]
+      ],
+      [
+        35,
+        [
+          110000000
+        ]
+      ]
+    ],
+    "show_name": "27029",
+    "desc": "27030",
+    "spine": "skepkg/ageman/a9w1",
+    "icon": "people/a9w1"
+  },
+  {
+    "tid": 3010,
+    "people": 3,
+    "age": 10,
+    "skills": [
+      150001,
+      233003
+    ],
+    "skill_lvs": [
+      9,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          10
+        ]
+      ],
+      [
+        35,
+        [
+          195000000
+        ]
+      ]
+    ],
+    "show_name": "27031",
+    "desc": "27032",
+    "spine": "skepkg/ageman/a10w1",
+    "icon": "people/a10w1"
+  },
+  {
+    "tid": 3011,
+    "people": 3,
+    "age": 11,
+    "skills": [
+      150001,
+      150018
+    ],
+    "skill_lvs": [
+      10,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          11
+        ]
+      ],
+      [
+        35,
+        [
+          340000000
+        ]
+      ]
+    ],
+    "show_name": "27033",
+    "desc": "27034",
+    "spine": "skepkg/ageman/a11w1",
+    "icon": "people/a11w1"
+  },
+  {
+    "tid": 3012,
+    "people": 3,
+    "age": 12,
+    "skills": [
+      150001,
+      150020
+    ],
+    "skill_lvs": [
+      11,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          12
+        ]
+      ],
+      [
+        35,
+        [
+          530000000
+        ]
+      ]
+    ],
+    "show_name": "27035",
+    "desc": "27036",
+    "spine": "skepkg/ageman/a12w1",
+    "icon": "people/a12w1"
+  },
+  {
+    "tid": 3013,
+    "people": 3,
+    "age": 13,
+    "skills": [
+      150001,
+      150022
+    ],
+    "skill_lvs": [
+      12,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          13
+        ]
+      ],
+      [
+        35,
+        [
+          838750000
+        ]
+      ]
+    ],
+    "show_name": "27037",
+    "desc": "27038",
+    "spine": "skepkg/ageman/a13w1",
+    "icon": "people/a13w1"
+  },
+  {
+    "tid": 4001,
+    "people": 4,
+    "age": 1,
+    "skills": [],
+    "skill_lvs": [],
+    "need_con": [
+      [
+        18,
+        [
+          1
+        ]
+      ]
+    ],
+    "show_name": "27039",
+    "desc": "27040",
+    "spine": "skepkg/ageman/a1w1",
+    "icon": "people/a1w1"
+  },
+  {
+    "tid": 4002,
+    "people": 4,
+    "age": 2,
+    "skills": [
+      150001,
+      150002
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          2
+        ]
+      ],
+      [
+        35,
+        [
+          3000
+        ]
+      ]
+    ],
+    "show_name": "26921",
+    "desc": "27041",
+    "spine": "skepkg/ageman/a2w2",
+    "icon": "people/a2w1"
+  },
+  {
+    "tid": 4003,
+    "people": 4,
+    "age": 3,
+    "skills": [
+      150001,
+      150007
+    ],
+    "skill_lvs": [
+      2,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          3
+        ]
+      ],
+      [
+        35,
+        [
+          40000
+        ]
+      ]
+    ],
+    "show_name": "27042",
+    "desc": "27043",
+    "spine": "skepkg/ageman/a3w2",
+    "icon": "people/a3w2"
+  },
+  {
+    "tid": 4004,
+    "people": 4,
+    "age": 4,
+    "skills": [
+      150001,
+      150010
+    ],
+    "skill_lvs": [
+      3,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          4
+        ]
+      ],
+      [
+        35,
+        [
+          400000
+        ]
+      ]
+    ],
+    "show_name": "27044",
+    "desc": "27045",
+    "spine": "skepkg/ageman/a4w2",
+    "icon": "people/a4w2"
+  },
+  {
+    "tid": 4005,
+    "people": 4,
+    "age": 5,
+    "skills": [
+      150001,
+      150011
+    ],
+    "skill_lvs": [
+      4,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          5
+        ]
+      ],
+      [
+        35,
+        [
+          2000000
+        ]
+      ]
+    ],
+    "show_name": "27046",
+    "desc": "27047",
+    "spine": "skepkg/ageman/a5w2",
+    "icon": "people/a5w2"
+  },
+  {
+    "tid": 4006,
+    "people": 4,
+    "age": 6,
+    "skills": [
+      150001,
+      150013
+    ],
+    "skill_lvs": [
+      5,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          6
+        ]
+      ],
+      [
+        35,
+        [
+          10000000
+        ]
+      ]
+    ],
+    "show_name": "27048",
+    "desc": "27049",
+    "spine": "skepkg/ageman/a6w2",
+    "icon": "people/a6w2"
+  },
+  {
+    "tid": 4007,
+    "people": 4,
+    "age": 7,
+    "skills": [
+      150001,
+      150015
+    ],
+    "skill_lvs": [
+      6,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          7
+        ]
+      ],
+      [
+        35,
+        [
+          25000000
+        ]
+      ]
+    ],
+    "show_name": "27050",
+    "desc": "27051",
+    "spine": "skepkg/ageman/a7w2",
+    "icon": "people/a7w2"
+  },
+  {
+    "tid": 4008,
+    "people": 4,
+    "age": 8,
+    "skills": [
+      150001,
+      150017
+    ],
+    "skill_lvs": [
+      7,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          8
+        ]
+      ],
+      [
+        35,
+        [
+          60000000
+        ]
+      ]
+    ],
+    "show_name": "27052",
+    "desc": "27053",
+    "spine": "skepkg/ageman/a8w2",
+    "icon": "people/a8w2"
+  },
+  {
+    "tid": 4009,
+    "people": 4,
+    "age": 9,
+    "skills": [
+      150001,
+      233002
+    ],
+    "skill_lvs": [
+      8,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          9
+        ]
+      ],
+      [
+        35,
+        [
+          120000000
+        ]
+      ]
+    ],
+    "show_name": "27054",
+    "desc": "27055",
+    "spine": "skepkg/ageman/a9w2",
+    "icon": "people/a9w2"
+  },
+  {
+    "tid": 4010,
+    "people": 4,
+    "age": 10,
+    "skills": [
+      150001,
+      233004
+    ],
+    "skill_lvs": [
+      9,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          10
+        ]
+      ],
+      [
+        35,
+        [
+          220000000
+        ]
+      ]
+    ],
+    "show_name": "27056",
+    "desc": "27057",
+    "spine": "skepkg/ageman/a10w2",
+    "icon": "people/a10w2"
+  },
+  {
+    "tid": 4011,
+    "people": 4,
+    "age": 11,
+    "skills": [
+      150001,
+      150019
+    ],
+    "skill_lvs": [
+      10,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          11
+        ]
+      ],
+      [
+        35,
+        [
+          380000000
+        ]
+      ]
+    ],
+    "show_name": "27058",
+    "desc": "27059",
+    "spine": "skepkg/ageman/a11w2",
+    "icon": "people/a11w2"
+  },
+  {
+    "tid": 4012,
+    "people": 4,
+    "age": 12,
+    "skills": [
+      150001,
+      150021
+    ],
+    "skill_lvs": [
+      11,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          12
+        ]
+      ],
+      [
+        35,
+        [
+          580000000
+        ]
+      ]
+    ],
+    "show_name": "27060",
+    "desc": "27061",
+    "spine": "skepkg/ageman/a12w2",
+    "icon": "people/a12w2"
+  },
+  {
+    "tid": 4013,
+    "people": 4,
+    "age": 13,
+    "skills": [
+      150001,
+      150022
+    ],
+    "skill_lvs": [
+      12,
+      1
+    ],
+    "need_con": [
+      [
+        18,
+        [
+          13
+        ]
+      ],
+      [
+        35,
+        [
+          925000000
+        ]
+      ]
+    ],
+    "show_name": "27062",
+    "desc": "27063",
+    "spine": "skepkg/ageman/a13w2",
+    "icon": "people/a13w2"
+  }
+]

@@ -1,0 +1,742 @@
+[
+  {
+    "tid": 1,
+    "popularity_lv": 1,
+    "cons": [
+      [
+        46,
+        [
+          100
+        ]
+      ],
+      [
+        35,
+        [
+          3000
+        ]
+      ]
+    ],
+    "visit_people_min": 300,
+    "visit_people_max": 650,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      13,
+      25,
+      75
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 2,
+    "popularity_lv": 2,
+    "cons": [
+      [
+        46,
+        [
+          200
+        ]
+      ],
+      [
+        35,
+        [
+          23000
+        ]
+      ]
+    ],
+    "visit_people_min": 3000,
+    "visit_people_max": 8000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      15,
+      30,
+      80
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 3,
+    "popularity_lv": 3,
+    "cons": [
+      [
+        46,
+        [
+          300
+        ]
+      ],
+      [
+        35,
+        [
+          65000
+        ]
+      ]
+    ],
+    "visit_people_min": 15000,
+    "visit_people_max": 28000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      25,
+      40,
+      100
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 4,
+    "popularity_lv": 4,
+    "cons": [
+      [
+        46,
+        [
+          500
+        ]
+      ],
+      [
+        35,
+        [
+          244000
+        ]
+      ]
+    ],
+    "visit_people_min": 26000,
+    "visit_people_max": 31000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      313,
+      625,
+      1875
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 5,
+    "popularity_lv": 5,
+    "cons": [
+      [
+        46,
+        [
+          1000
+        ]
+      ],
+      [
+        35,
+        [
+          864000
+        ]
+      ]
+    ],
+    "visit_people_min": 29000,
+    "visit_people_max": 35000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      513,
+      1025,
+      3075
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 6,
+    "popularity_lv": 6,
+    "cons": [
+      [
+        46,
+        [
+          3000
+        ]
+      ],
+      [
+        35,
+        [
+          2570000
+        ]
+      ]
+    ],
+    "visit_people_min": 32000,
+    "visit_people_max": 39000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      763,
+      1525,
+      4575
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 7,
+    "popularity_lv": 7,
+    "cons": [
+      [
+        46,
+        [
+          7000
+        ]
+      ],
+      [
+        35,
+        [
+          6520000
+        ]
+      ]
+    ],
+    "visit_people_min": 35000,
+    "visit_people_max": 43000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      1063,
+      2125,
+      6375
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 8,
+    "popularity_lv": 8,
+    "cons": [
+      [
+        46,
+        [
+          14000
+        ]
+      ],
+      [
+        35,
+        [
+          13650000
+        ]
+      ]
+    ],
+    "visit_people_min": 39000,
+    "visit_people_max": 47000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      1413,
+      2825,
+      8475
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 9,
+    "popularity_lv": 9,
+    "cons": [
+      [
+        46,
+        [
+          25000
+        ]
+      ],
+      [
+        35,
+        [
+          25450000
+        ]
+      ]
+    ],
+    "visit_people_min": 42000,
+    "visit_people_max": 51000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      1813,
+      3625,
+      10875
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 10,
+    "popularity_lv": 10,
+    "cons": [
+      [
+        46,
+        [
+          43000
+        ]
+      ],
+      [
+        35,
+        [
+          43310000
+        ]
+      ]
+    ],
+    "visit_people_min": 45000,
+    "visit_people_max": 55000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      2263,
+      4525,
+      13575
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 11,
+    "popularity_lv": 11,
+    "cons": [
+      [
+        46,
+        [
+          70000
+        ]
+      ],
+      [
+        35,
+        [
+          70460000
+        ]
+      ]
+    ],
+    "visit_people_min": 50000,
+    "visit_people_max": 61000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      2763,
+      5525,
+      16575
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 12,
+    "popularity_lv": 12,
+    "cons": [
+      [
+        46,
+        [
+          109000
+        ]
+      ],
+      [
+        35,
+        [
+          109200000
+        ]
+      ]
+    ],
+    "visit_people_min": 54000,
+    "visit_people_max": 66000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      3313,
+      6625,
+      19875
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 13,
+    "popularity_lv": 13,
+    "cons": [
+      [
+        46,
+        [
+          164000
+        ]
+      ],
+      [
+        35,
+        [
+          163250000
+        ]
+      ]
+    ],
+    "visit_people_min": 59000,
+    "visit_people_max": 72000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      3913,
+      7825,
+      23475
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 14,
+    "popularity_lv": 14,
+    "cons": [
+      [
+        46,
+        [
+          240000
+        ]
+      ],
+      [
+        35,
+        [
+          239610000
+        ]
+      ]
+    ],
+    "visit_people_min": 63000,
+    "visit_people_max": 77000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      4563,
+      9125,
+      27375
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 15,
+    "popularity_lv": 15,
+    "cons": [
+      [
+        46,
+        [
+          341000
+        ]
+      ],
+      [
+        35,
+        [
+          341280000
+        ]
+      ]
+    ],
+    "visit_people_min": 68000,
+    "visit_people_max": 83000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      5263,
+      10525,
+      31575
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 16,
+    "popularity_lv": 16,
+    "cons": [
+      [
+        46,
+        [
+          477000
+        ]
+      ],
+      [
+        35,
+        [
+          476580000
+        ]
+      ]
+    ],
+    "visit_people_min": 72000,
+    "visit_people_max": 88000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      6013,
+      12025,
+      36075
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 17,
+    "popularity_lv": 17,
+    "cons": [
+      [
+        46,
+        [
+          654000
+        ]
+      ],
+      [
+        35,
+        [
+          654440000
+        ]
+      ]
+    ],
+    "visit_people_min": 77000,
+    "visit_people_max": 94000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      6813,
+      13625,
+      40875
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 18,
+    "popularity_lv": 18,
+    "cons": [
+      [
+        46,
+        [
+          881000
+        ]
+      ],
+      [
+        35,
+        [
+          880420000
+        ]
+      ]
+    ],
+    "visit_people_min": 81000,
+    "visit_people_max": 99000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      7663,
+      15325,
+      45975
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 19,
+    "popularity_lv": 19,
+    "cons": [
+      [
+        46,
+        [
+          1166000
+        ]
+      ],
+      [
+        35,
+        [
+          1165030000
+        ]
+      ]
+    ],
+    "visit_people_min": 86000,
+    "visit_people_max": 105000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      8563,
+      17125,
+      51375
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  },
+  {
+    "tid": 20,
+    "popularity_lv": 20,
+    "cons": [
+      [
+        46,
+        [
+          1510000
+        ]
+      ],
+      [
+        35,
+        [
+          1510360000
+        ]
+      ]
+    ],
+    "visit_people_min": 90000,
+    "visit_people_max": 110000,
+    "local_people_rate": 800,
+    "foreigner_trans": 1,
+    "local_people_reward": [
+      100011,
+      100011,
+      100011
+    ],
+    "local_people_reward_count": [
+      9513,
+      19025,
+      57075
+    ],
+    "local_people_reward_weight": [
+      200,
+      200,
+      50
+    ]
+  }
+]

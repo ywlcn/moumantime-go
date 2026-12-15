@@ -1,0 +1,149 @@
+[
+  {
+    "tid": 10001,
+    "times": 0,
+    "cost_item": 101000,
+    "cost_count": 100,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10002,
+    "times": 1,
+    "cost_item": 101000,
+    "cost_count": 200,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10003,
+    "times": 2,
+    "cost_item": 101000,
+    "cost_count": 500,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10004,
+    "times": 3,
+    "cost_item": 101000,
+    "cost_count": 1000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10005,
+    "times": 4,
+    "cost_item": 101000,
+    "cost_count": 1500,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10006,
+    "times": 5,
+    "cost_item": 101000,
+    "cost_count": 2000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10007,
+    "times": 6,
+    "cost_item": 101000,
+    "cost_count": 2500,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10008,
+    "times": 7,
+    "cost_item": 101000,
+    "cost_count": 3000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10009,
+    "times": 8,
+    "cost_item": 101000,
+    "cost_count": 3500,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10010,
+    "times": 9,
+    "cost_item": 101000,
+    "cost_count": 4000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10011,
+    "times": 10,
+    "cost_item": 101000,
+    "cost_count": 4500,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10012,
+    "times": 11,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10013,
+    "times": 12,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10014,
+    "times": 13,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10015,
+    "times": 14,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10016,
+    "times": 15,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10017,
+    "times": 16,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10018,
+    "times": 17,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10019,
+    "times": 18,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10020,
+    "times": 19,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  },
+  {
+    "tid": 10021,
+    "times": 20,
+    "cost_item": 101000,
+    "cost_count": 5000,
+    "add_capacity": 5
+  }
+]

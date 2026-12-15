@@ -1,0 +1,882 @@
+[
+  {
+    "tid": 10001,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 1,
+    "star": 1,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 1800000
+  },
+  {
+    "tid": 10002,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 2,
+    "star": 2,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      400,
+      400
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 3600000
+  },
+  {
+    "tid": 10003,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 3,
+    "star": 4,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      600,
+      600
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 5400000
+  },
+  {
+    "tid": 10004,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 4,
+    "star": 6,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      800,
+      800
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 7200000
+  },
+  {
+    "tid": 10005,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 5,
+    "star": 8,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      1000,
+      1000
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 9000000
+  },
+  {
+    "tid": 10006,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 6,
+    "star": 10,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      1200,
+      1200
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 10800000
+  },
+  {
+    "tid": 10007,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 7,
+    "star": 12,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      1400,
+      1400
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 12600000
+  },
+  {
+    "tid": 10008,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 8,
+    "star": 15,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      1600,
+      1600
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 14400000
+  },
+  {
+    "tid": 10009,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 9,
+    "star": 18,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      1800,
+      1800
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 16200000
+  },
+  {
+    "tid": 10010,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 10,
+    "star": 21,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      2000,
+      2000
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 18000000
+  },
+  {
+    "tid": 10011,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 11,
+    "star": 24,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      2200,
+      2200
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 19800000
+  },
+  {
+    "tid": 10012,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 12,
+    "star": 27,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      2400,
+      2400
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 21600000
+  },
+  {
+    "tid": 10013,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 13,
+    "star": 30,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      2600,
+      2600
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 23400000
+  },
+  {
+    "tid": 10014,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 14,
+    "star": 33,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      2800,
+      2800
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 25200000
+  },
+  {
+    "tid": 10015,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 15,
+    "star": 36,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      3000,
+      3000
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 27000000
+  },
+  {
+    "tid": 10016,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 16,
+    "star": 40,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      3200,
+      3200
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 28800000
+  },
+  {
+    "tid": 10017,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 17,
+    "star": 44,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      3400,
+      3400
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 30600000
+  },
+  {
+    "tid": 10018,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 18,
+    "star": 48,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      3600,
+      3600
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 32400000
+  },
+  {
+    "tid": 10019,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 19,
+    "star": 52,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      3800,
+      3800
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 34200000
+  },
+  {
+    "tid": 10020,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 20,
+    "star": 56,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      4000,
+      4000
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 36000000
+  },
+  {
+    "tid": 10021,
+    "combination_tid": 1,
+    "skill_id": 101,
+    "skill_lv": 21,
+    "star": 60,
+    "star_count": 2,
+    "effects": [
+      1112,
+      1012
+    ],
+    "effect_values": [
+      4200,
+      4200
+    ],
+    "effects_name": "12482",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 37800000
+  },
+  {
+    "tid": 10022,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 1,
+    "star": 1,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      100,
+      400
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 2700000
+  },
+  {
+    "tid": 10023,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 2,
+    "star": 3,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      200,
+      800
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 5400000
+  },
+  {
+    "tid": 10024,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 3,
+    "star": 6,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      300,
+      1200
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 8100000
+  },
+  {
+    "tid": 10025,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 4,
+    "star": 9,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      400,
+      1600
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 10800000
+  },
+  {
+    "tid": 10026,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 5,
+    "star": 12,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      500,
+      2000
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 13500000
+  },
+  {
+    "tid": 10027,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 6,
+    "star": 16,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      600,
+      2400
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 16200000
+  },
+  {
+    "tid": 10028,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 7,
+    "star": 20,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      700,
+      2800
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 18900000
+  },
+  {
+    "tid": 10029,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 8,
+    "star": 24,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      800,
+      3200
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 21600000
+  },
+  {
+    "tid": 10030,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 9,
+    "star": 28,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      900,
+      3600
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 24300000
+  },
+  {
+    "tid": 10031,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 10,
+    "star": 32,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1000,
+      4000
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 27000000
+  },
+  {
+    "tid": 10032,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 11,
+    "star": 36,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1100,
+      4400
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 29700000
+  },
+  {
+    "tid": 10033,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 12,
+    "star": 40,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1200,
+      4800
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 32400000
+  },
+  {
+    "tid": 10034,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 13,
+    "star": 45,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1300,
+      5200
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 35100000
+  },
+  {
+    "tid": 10035,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 14,
+    "star": 50,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1400,
+      5600
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 37800000
+  },
+  {
+    "tid": 10036,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 15,
+    "star": 55,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1500,
+      6000
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 40500000
+  },
+  {
+    "tid": 10037,
+    "combination_tid": 1,
+    "skill_id": 102,
+    "skill_lv": 16,
+    "star": 60,
+    "star_count": 3,
+    "effects": [
+      1502,
+      1602
+    ],
+    "effect_values": [
+      1600,
+      6400
+    ],
+    "effects_name": "12483",
+    "fight_skill": 0,
+    "fight_skill_lv": 0,
+    "add_power": 43200000
+  },
+  {
+    "tid": 10038,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 1,
+    "star": 1,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12484",
+    "fight_skill": 80000,
+    "fight_skill_lv": 1,
+    "add_power": 3600000
+  },
+  {
+    "tid": 10039,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 2,
+    "star": 3,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 2,
+    "add_power": 7200000
+  },
+  {
+    "tid": 10040,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 3,
+    "star": 5,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 3,
+    "add_power": 10800000
+  },
+  {
+    "tid": 10041,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 4,
+    "star": 8,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 4,
+    "add_power": 14400000
+  },
+  {
+    "tid": 10042,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 5,
+    "star": 13,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 5,
+    "add_power": 18000000
+  },
+  {
+    "tid": 10043,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 6,
+    "star": 20,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 6,
+    "add_power": 21600000
+  },
+  {
+    "tid": 10044,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 7,
+    "star": 30,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 7,
+    "add_power": 25200000
+  },
+  {
+    "tid": 10045,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 8,
+    "star": 40,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 8,
+    "add_power": 28800000
+  },
+  {
+    "tid": 10046,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 9,
+    "star": 50,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 9,
+    "add_power": 32400000
+  },
+  {
+    "tid": 10047,
+    "combination_tid": 1,
+    "skill_id": 103,
+    "skill_lv": 10,
+    "star": 60,
+    "star_count": 4,
+    "effects": [],
+    "effect_values": [],
+    "effects_name": "12485",
+    "fight_skill": 80000,
+    "fight_skill_lv": 10,
+    "add_power": 36000000
+  }
+]

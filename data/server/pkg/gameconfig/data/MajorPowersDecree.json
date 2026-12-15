@@ -1,0 +1,86 @@
+[
+  {
+    "tid": 1,
+    "show_name": "24138",
+    "short_desc": "24139",
+    "long_desc": "24140",
+    "unit_ts": 3,
+    "gain_tid": [
+      100000
+    ],
+    "by_gain": [
+      40
+    ],
+    "slave_gain": [
+      40
+    ],
+    "other_gain": [
+      8
+    ],
+    "weight": 100,
+    "show_icon": "embassy/decree/2"
+  },
+  {
+    "tid": 2,
+    "show_name": "24141",
+    "short_desc": "24142",
+    "long_desc": "24143",
+    "unit_ts": 3,
+    "gain_tid": [
+      110005
+    ],
+    "by_gain": [
+      1000
+    ],
+    "slave_gain": [
+      1000
+    ],
+    "other_gain": [
+      200
+    ],
+    "weight": 100,
+    "show_icon": "embassy/decree/1"
+  },
+  {
+    "tid": 3,
+    "show_name": "24144",
+    "short_desc": "24145",
+    "long_desc": "24146",
+    "unit_ts": 18,
+    "gain_tid": [
+      110022
+    ],
+    "by_gain": [
+      25
+    ],
+    "slave_gain": [
+      25
+    ],
+    "other_gain": [
+      5
+    ],
+    "weight": 100,
+    "show_icon": "embassy/decree/3"
+  },
+  {
+    "tid": 4,
+    "show_name": "24147",
+    "short_desc": "24148",
+    "long_desc": "24149",
+    "unit_ts": 30,
+    "gain_tid": [
+      110008
+    ],
+    "by_gain": [
+      5
+    ],
+    "slave_gain": [
+      5
+    ],
+    "other_gain": [
+      1
+    ],
+    "weight": 100,
+    "show_icon": "embassy/decree/4"
+  }
+]

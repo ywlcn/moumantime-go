@@ -1,0 +1,74 @@
+[
+  {
+    "tid": 1,
+    "soldier_type": 1,
+    "effect": 1013,
+    "big_icon": "rune/piece/1_big",
+    "small_icon": "rune/piece_small/1_small",
+    "attr_icon": "rune/attr/1_attr",
+    "attr_desc": "11764"
+  },
+  {
+    "tid": 2,
+    "soldier_type": 1,
+    "effect": 1113,
+    "big_icon": "rune/piece/1_big",
+    "small_icon": "rune/piece_small/1_small",
+    "attr_icon": "rune/attr/2_attr",
+    "attr_desc": "16761"
+  },
+  {
+    "tid": 3,
+    "soldier_type": 2,
+    "effect": 1013,
+    "big_icon": "rune/piece/2_big",
+    "small_icon": "rune/piece_small/2_small",
+    "attr_icon": "rune/attr/3_attr",
+    "attr_desc": "11764"
+  },
+  {
+    "tid": 4,
+    "soldier_type": 2,
+    "effect": 1113,
+    "big_icon": "rune/piece/2_big",
+    "small_icon": "rune/piece_small/2_small",
+    "attr_icon": "rune/attr/4_attr",
+    "attr_desc": "16761"
+  },
+  {
+    "tid": 5,
+    "soldier_type": 3,
+    "effect": 1013,
+    "big_icon": "rune/piece/3_big",
+    "small_icon": "rune/piece_small/3_small",
+    "attr_icon": "rune/attr/5_attr",
+    "attr_desc": "11764"
+  },
+  {
+    "tid": 6,
+    "soldier_type": 3,
+    "effect": 1113,
+    "big_icon": "rune/piece/3_big",
+    "small_icon": "rune/piece_small/3_small",
+    "attr_icon": "rune/attr/6_attr",
+    "attr_desc": "16761"
+  },
+  {
+    "tid": 7,
+    "soldier_type": 4,
+    "effect": 1013,
+    "big_icon": "rune/piece/4_big",
+    "small_icon": "rune/piece_small/4_small",
+    "attr_icon": "rune/attr/7_attr",
+    "attr_desc": "11764"
+  },
+  {
+    "tid": 8,
+    "soldier_type": 4,
+    "effect": 1113,
+    "big_icon": "rune/piece/4_big",
+    "small_icon": "rune/piece_small/4_small",
+    "attr_icon": "rune/attr/8_attr",
+    "attr_desc": "16761"
+  }
+]

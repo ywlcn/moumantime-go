@@ -1,0 +1,2643 @@
+[
+  {
+    "tid": 1,
+    "show_name": "23375",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 1,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 2,
+    "show_name": "23377",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 2,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 3,
+    "show_name": "23378",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 3,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 4,
+    "show_name": "18949",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 4,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 5,
+    "show_name": "23379",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 5,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 6,
+    "show_name": "18798",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 6,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 7,
+    "show_name": "23380",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 7,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 8,
+    "show_name": "23381",
+    "desc": "23376",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 8,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 9,
+    "show_name": "23382",
+    "desc": "23383",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "4",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 9,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 10,
+    "show_name": "23384",
+    "desc": "23383",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "2",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 10,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 11,
+    "show_name": "23385",
+    "desc": "23383",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "1",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 11,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 12,
+    "show_name": "12655",
+    "desc": "23383",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "3",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 12,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 13,
+    "show_name": "23386",
+    "desc": "23387",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "5",
+    "attack_effect": 2,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 13,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 14,
+    "show_name": "23388",
+    "desc": "23387",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "6",
+    "attack_effect": 3,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 14,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 15,
+    "show_name": "23389",
+    "desc": "23387",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "8",
+    "attack_effect": 3,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 15,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 16,
+    "show_name": "23390",
+    "desc": "23387",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "7",
+    "attack_effect": 2,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 16,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 17,
+    "show_name": "23391",
+    "desc": "23392",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "9",
+    "attack_effect": 4,
+    "radius": 90,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 17,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 18,
+    "show_name": "23393",
+    "desc": "23392",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "10",
+    "attack_effect": 5,
+    "radius": 90,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 18,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 19,
+    "show_name": "23394",
+    "desc": "23392",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "11",
+    "attack_effect": 4,
+    "radius": 90,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 19,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 20,
+    "show_name": "23395",
+    "desc": "23392",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "12",
+    "attack_effect": 5,
+    "radius": 90,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 20,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 21,
+    "show_name": "23396",
+    "desc": "23397",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "14",
+    "attack_effect": 7,
+    "radius": 120,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 21,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 22,
+    "show_name": "23398",
+    "desc": "23397",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "13",
+    "attack_effect": 6,
+    "radius": 120,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 22,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 23,
+    "show_name": "23399",
+    "desc": "23397",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "15",
+    "attack_effect": 6,
+    "radius": 120,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 23,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 24,
+    "show_name": "23400",
+    "desc": "23397",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "16",
+    "attack_effect": 7,
+    "radius": 120,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 24,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 25,
+    "show_name": "23401",
+    "desc": "23402",
+    "spine_res": "",
+    "boss": true,
+    "icon_res": "17",
+    "attack_effect": 8,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 25,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 26,
+    "show_name": "12689",
+    "desc": "23402",
+    "spine_res": "",
+    "boss": true,
+    "icon_res": "18",
+    "attack_effect": 9,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 26,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 27,
+    "show_name": "23403",
+    "desc": "23402",
+    "spine_res": "",
+    "boss": true,
+    "icon_res": "19",
+    "attack_effect": 8,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 27,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 28,
+    "show_name": "23404",
+    "desc": "23402",
+    "spine_res": "",
+    "boss": true,
+    "icon_res": "20",
+    "attack_effect": 9,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 28,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 29,
+    "show_name": "23405",
+    "desc": "23402",
+    "spine_res": "",
+    "boss": true,
+    "icon_res": "21",
+    "attack_effect": 9,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 29,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 30,
+    "show_name": "23379",
+    "desc": "23402",
+    "spine_res": "",
+    "boss": true,
+    "icon_res": "22",
+    "attack_effect": 10,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 30,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 31,
+    "show_name": "21247",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 31,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 32,
+    "show_name": "23407",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 32,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 33,
+    "show_name": "23408",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 33,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 34,
+    "show_name": "23409",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 34,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 35,
+    "show_name": "23410",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 35,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 36,
+    "show_name": "23407",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 36,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 37,
+    "show_name": "23410",
+    "desc": "23406",
+    "spine_res": "",
+    "boss": false,
+    "icon_res": "",
+    "attack_effect": 0,
+    "radius": 0,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 220,
+    "config_id": 37,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 109,
+    "show_name": "23411",
+    "desc": "23383",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 1,
+    "radius": 90,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 9,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 110,
+    "show_name": "23412",
+    "desc": "23383",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 1,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 10,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 111,
+    "show_name": "23413",
+    "desc": "23383",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 1,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 11,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 112,
+    "show_name": "23414",
+    "desc": "23383",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 1,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 12,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 113,
+    "show_name": "23415",
+    "desc": "23387",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 2,
+    "radius": 110,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 13,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 114,
+    "show_name": "23416",
+    "desc": "23387",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 3,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 14,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 115,
+    "show_name": "23417",
+    "desc": "23387",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 3,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 15,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 116,
+    "show_name": "23418",
+    "desc": "23387",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 2,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 16,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 117,
+    "show_name": "23419",
+    "desc": "23392",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 4,
+    "radius": 110,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 17,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 118,
+    "show_name": "23420",
+    "desc": "23392",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 5,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 18,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 119,
+    "show_name": "23421",
+    "desc": "23392",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 4,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 19,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 120,
+    "show_name": "23422",
+    "desc": "23392",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 5,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 20,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 121,
+    "show_name": "23423",
+    "desc": "23397",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 7,
+    "radius": 160,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 21,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 122,
+    "show_name": "23424",
+    "desc": "23397",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 6,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 22,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 123,
+    "show_name": "23425",
+    "desc": "23397",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 6,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 23,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 124,
+    "show_name": "23426",
+    "desc": "23397",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 7,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 24,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 125,
+    "show_name": "23427",
+    "desc": "23428",
+    "spine_res": "boss2",
+    "boss": true,
+    "icon_res": "fmb1",
+    "attack_effect": 8,
+    "radius": 100,
+    "figure_res": 1,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 25,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 126,
+    "show_name": "23429",
+    "desc": "23430",
+    "spine_res": "boss1",
+    "boss": true,
+    "icon_res": "fmb2",
+    "attack_effect": 2,
+    "radius": 100,
+    "figure_res": 2,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 26,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 127,
+    "show_name": "23431",
+    "desc": "23432",
+    "spine_res": "boss3",
+    "boss": true,
+    "icon_res": "fmb3",
+    "attack_effect": 7,
+    "radius": 100,
+    "figure_res": 3,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 27,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 128,
+    "show_name": "23433",
+    "desc": "23434",
+    "spine_res": "boss4",
+    "boss": true,
+    "icon_res": "fmb4",
+    "attack_effect": 6,
+    "radius": 100,
+    "figure_res": 4,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 28,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 129,
+    "show_name": "23435",
+    "desc": "23436",
+    "spine_res": "boss5",
+    "boss": true,
+    "icon_res": "fmb5",
+    "attack_effect": 9,
+    "radius": 100,
+    "figure_res": 5,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 29,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 130,
+    "show_name": "23437",
+    "desc": "23438",
+    "spine_res": "boss6",
+    "boss": true,
+    "icon_res": "fmb6",
+    "attack_effect": 1,
+    "radius": 100,
+    "figure_res": 6,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 263,
+    "config_id": 30,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 209,
+    "show_name": "23439",
+    "desc": "23383",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "zl1",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 9,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 210,
+    "show_name": "23440",
+    "desc": "23383",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "zl2",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 10,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 211,
+    "show_name": "23441",
+    "desc": "23383",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "zl3",
+    "attack_effect": 1,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 11,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 212,
+    "show_name": "22842",
+    "desc": "23383",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "zl4",
+    "attack_effect": 1,
+    "radius": 55,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 12,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 213,
+    "show_name": "23442",
+    "desc": "23387",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "zl1",
+    "attack_effect": 2,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 13,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 214,
+    "show_name": "23443",
+    "desc": "23387",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "zl2",
+    "attack_effect": 3,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 14,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 215,
+    "show_name": "23444",
+    "desc": "23387",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "zl3",
+    "attack_effect": 3,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 15,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 216,
+    "show_name": "23445",
+    "desc": "23387",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "zl4",
+    "attack_effect": 2,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 16,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 217,
+    "show_name": "23446",
+    "desc": "23392",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "zl1",
+    "attack_effect": 4,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 17,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 218,
+    "show_name": "23447",
+    "desc": "23392",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "zl2",
+    "attack_effect": 5,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 18,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 219,
+    "show_name": "23448",
+    "desc": "23392",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "zl3",
+    "attack_effect": 4,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 19,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 220,
+    "show_name": "23449",
+    "desc": "23392",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "zl4",
+    "attack_effect": 5,
+    "radius": 70,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 20,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 221,
+    "show_name": "23450",
+    "desc": "23397",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "zl1",
+    "attack_effect": 7,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 21,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 222,
+    "show_name": "23451",
+    "desc": "23397",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "zl2",
+    "attack_effect": 6,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 22,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 223,
+    "show_name": "23452",
+    "desc": "23397",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "zl3",
+    "attack_effect": 6,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 23,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 224,
+    "show_name": "23453",
+    "desc": "23397",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "zl4",
+    "attack_effect": 7,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 24,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 225,
+    "show_name": "23454",
+    "desc": "0",
+    "spine_res": "boss1",
+    "boss": true,
+    "icon_res": "zlb1",
+    "attack_effect": 8,
+    "radius": 100,
+    "figure_res": 1,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 25,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 226,
+    "show_name": "23455",
+    "desc": "0",
+    "spine_res": "boss2",
+    "boss": true,
+    "icon_res": "zlb2",
+    "attack_effect": 2,
+    "radius": 100,
+    "figure_res": 2,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 26,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 227,
+    "show_name": "23456",
+    "desc": "0",
+    "spine_res": "boss3",
+    "boss": true,
+    "icon_res": "zlb3",
+    "attack_effect": 7,
+    "radius": 100,
+    "figure_res": 3,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 27,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 228,
+    "show_name": "23457",
+    "desc": "0",
+    "spine_res": "boss4",
+    "boss": true,
+    "icon_res": "zlb4",
+    "attack_effect": 6,
+    "radius": 100,
+    "figure_res": 4,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 28,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 229,
+    "show_name": "23458",
+    "desc": "0",
+    "spine_res": "boss5",
+    "boss": true,
+    "icon_res": "zlb5",
+    "attack_effect": 9,
+    "radius": 100,
+    "figure_res": 5,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 29,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 230,
+    "show_name": "23459",
+    "desc": "0",
+    "spine_res": "boss6",
+    "boss": true,
+    "icon_res": "zlb6",
+    "attack_effect": 1,
+    "radius": 100,
+    "figure_res": 6,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 265,
+    "config_id": 30,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [],
+    "bottom_spine": ""
+  },
+  {
+    "tid": 309,
+    "show_name": "23411",
+    "desc": "23383",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 1,
+    "radius": 90,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 9,
+    "bottom_spine_pos": [
+      124,
+      277
+    ],
+    "bottom_spine_scale": [
+      0.6,
+      0.6
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 310,
+    "show_name": "23412",
+    "desc": "23383",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 1,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 10,
+    "bottom_spine_pos": [
+      124,
+      277
+    ],
+    "bottom_spine_scale": [
+      0.6,
+      0.6
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 311,
+    "show_name": "23413",
+    "desc": "23383",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 1,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 11,
+    "bottom_spine_pos": [
+      124,
+      277
+    ],
+    "bottom_spine_scale": [
+      0.6,
+      0.6
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 312,
+    "show_name": "23414",
+    "desc": "23383",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 1,
+    "radius": 80,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 12,
+    "bottom_spine_pos": [
+      124,
+      277
+    ],
+    "bottom_spine_scale": [
+      0.6,
+      0.6
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 313,
+    "show_name": "23415",
+    "desc": "23387",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 2,
+    "radius": 110,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 13,
+    "bottom_spine_pos": [
+      119,
+      286
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 314,
+    "show_name": "23416",
+    "desc": "23387",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 3,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 14,
+    "bottom_spine_pos": [
+      119,
+      286
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 315,
+    "show_name": "23417",
+    "desc": "23387",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 3,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 15,
+    "bottom_spine_pos": [
+      119,
+      286
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 316,
+    "show_name": "23418",
+    "desc": "23387",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 2,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 16,
+    "bottom_spine_pos": [
+      119,
+      286
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 317,
+    "show_name": "23419",
+    "desc": "23392",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 4,
+    "radius": 110,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 17,
+    "bottom_spine_pos": [
+      110,
+      305
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 318,
+    "show_name": "23420",
+    "desc": "23392",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 5,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 18,
+    "bottom_spine_pos": [
+      110,
+      305
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 319,
+    "show_name": "23421",
+    "desc": "23392",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 4,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 19,
+    "bottom_spine_pos": [
+      110,
+      305
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 320,
+    "show_name": "23422",
+    "desc": "23392",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 5,
+    "radius": 100,
+    "figure_res": 0,
+    "effect_spine": "",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 20,
+    "bottom_spine_pos": [
+      110,
+      305
+    ],
+    "bottom_spine_scale": [
+      0.8,
+      0.8
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 321,
+    "show_name": "23423",
+    "desc": "23397",
+    "spine_res": "minion1",
+    "boss": false,
+    "icon_res": "fm1",
+    "attack_effect": 7,
+    "radius": 160,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 21,
+    "bottom_spine_pos": [
+      134,
+      325
+    ],
+    "bottom_spine_scale": [
+      1.2,
+      1.2
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 322,
+    "show_name": "23424",
+    "desc": "23397",
+    "spine_res": "minion2",
+    "boss": false,
+    "icon_res": "fm2",
+    "attack_effect": 6,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 22,
+    "bottom_spine_pos": [
+      134,
+      325
+    ],
+    "bottom_spine_scale": [
+      1.2,
+      1.2
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 323,
+    "show_name": "23425",
+    "desc": "23397",
+    "spine_res": "minion3",
+    "boss": false,
+    "icon_res": "fm3",
+    "attack_effect": 6,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 23,
+    "bottom_spine_pos": [
+      134,
+      325
+    ],
+    "bottom_spine_scale": [
+      1.2,
+      1.2
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 324,
+    "show_name": "23426",
+    "desc": "23397",
+    "spine_res": "minion4",
+    "boss": false,
+    "icon_res": "fm4",
+    "attack_effect": 7,
+    "radius": 150,
+    "figure_res": 0,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_orange",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 24,
+    "bottom_spine_pos": [
+      134,
+      325
+    ],
+    "bottom_spine_scale": [
+      1.2,
+      1.2
+    ],
+    "bottom_spine": "skyRepair/skels/cloudSmall"
+  },
+  {
+    "tid": 325,
+    "show_name": "23427",
+    "desc": "23428",
+    "spine_res": "boss2",
+    "boss": true,
+    "icon_res": "fmb1",
+    "attack_effect": 8,
+    "radius": 100,
+    "figure_res": 1,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 25,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [
+      1,
+      1
+    ],
+    "bottom_spine": "skyRepair/skels/cloudBig"
+  },
+  {
+    "tid": 326,
+    "show_name": "23429",
+    "desc": "23430",
+    "spine_res": "boss1",
+    "boss": true,
+    "icon_res": "fmb2",
+    "attack_effect": 2,
+    "radius": 100,
+    "figure_res": 2,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 26,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [
+      1,
+      1
+    ],
+    "bottom_spine": "skyRepair/skels/cloudBig"
+  },
+  {
+    "tid": 327,
+    "show_name": "23431",
+    "desc": "23432",
+    "spine_res": "boss3",
+    "boss": true,
+    "icon_res": "fmb3",
+    "attack_effect": 7,
+    "radius": 100,
+    "figure_res": 3,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 27,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [
+      1,
+      1
+    ],
+    "bottom_spine": "skyRepair/skels/cloudBig"
+  },
+  {
+    "tid": 328,
+    "show_name": "23433",
+    "desc": "23434",
+    "spine_res": "boss4",
+    "boss": true,
+    "icon_res": "fmb4",
+    "attack_effect": 6,
+    "radius": 100,
+    "figure_res": 4,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 28,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [
+      1,
+      1
+    ],
+    "bottom_spine": "skyRepair/skels/cloudBig"
+  },
+  {
+    "tid": 329,
+    "show_name": "23435",
+    "desc": "23436",
+    "spine_res": "boss5",
+    "boss": true,
+    "icon_res": "fmb5",
+    "attack_effect": 9,
+    "radius": 100,
+    "figure_res": 5,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 29,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [
+      1,
+      1
+    ],
+    "bottom_spine": "skyRepair/skels/cloudBig"
+  },
+  {
+    "tid": 330,
+    "show_name": "23437",
+    "desc": "23438",
+    "spine_res": "boss6",
+    "boss": true,
+    "icon_res": "fmb6",
+    "attack_effect": 1,
+    "radius": 100,
+    "figure_res": 6,
+    "effect_spine": "battleZhuoLu/effect/equip_effect_red",
+    "effect_spine_scale": [],
+    "effect_spine_pos": [
+      0,
+      0
+    ],
+    "activity": 274,
+    "config_id": 30,
+    "bottom_spine_pos": [
+      0,
+      0
+    ],
+    "bottom_spine_scale": [
+      1,
+      1
+    ],
+    "bottom_spine": "skyRepair/skels/cloudBig"
+  }
+]

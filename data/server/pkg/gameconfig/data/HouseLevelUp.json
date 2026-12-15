@@ -1,0 +1,962 @@
+[
+  {
+    "tid": 1,
+    "quality": 3,
+    "lv": 1,
+    "cost": 50,
+    "score": 20,
+    "power": 20000
+  },
+  {
+    "tid": 2,
+    "quality": 3,
+    "lv": 2,
+    "cost": 100,
+    "score": 60,
+    "power": 60000
+  },
+  {
+    "tid": 3,
+    "quality": 3,
+    "lv": 3,
+    "cost": 200,
+    "score": 140,
+    "power": 140000
+  },
+  {
+    "tid": 4,
+    "quality": 3,
+    "lv": 4,
+    "cost": 300,
+    "score": 260,
+    "power": 260000
+  },
+  {
+    "tid": 5,
+    "quality": 3,
+    "lv": 5,
+    "cost": 400,
+    "score": 420,
+    "power": 420000
+  },
+  {
+    "tid": 6,
+    "quality": 3,
+    "lv": 6,
+    "cost": 500,
+    "score": 620,
+    "power": 620000
+  },
+  {
+    "tid": 7,
+    "quality": 3,
+    "lv": 7,
+    "cost": 600,
+    "score": 860,
+    "power": 860000
+  },
+  {
+    "tid": 8,
+    "quality": 3,
+    "lv": 8,
+    "cost": 700,
+    "score": 1140,
+    "power": 1140000
+  },
+  {
+    "tid": 9,
+    "quality": 3,
+    "lv": 9,
+    "cost": 800,
+    "score": 1460,
+    "power": 1460000
+  },
+  {
+    "tid": 10,
+    "quality": 3,
+    "lv": 10,
+    "cost": 900,
+    "score": 1820,
+    "power": 1820000
+  },
+  {
+    "tid": 11,
+    "quality": 3,
+    "lv": 11,
+    "cost": 1000,
+    "score": 2220,
+    "power": 2220000
+  },
+  {
+    "tid": 12,
+    "quality": 3,
+    "lv": 12,
+    "cost": 1100,
+    "score": 2660,
+    "power": 2660000
+  },
+  {
+    "tid": 13,
+    "quality": 3,
+    "lv": 13,
+    "cost": 1200,
+    "score": 3140,
+    "power": 3140000
+  },
+  {
+    "tid": 14,
+    "quality": 3,
+    "lv": 14,
+    "cost": 1300,
+    "score": 3660,
+    "power": 3660000
+  },
+  {
+    "tid": 15,
+    "quality": 3,
+    "lv": 15,
+    "cost": 1400,
+    "score": 4220,
+    "power": 4220000
+  },
+  {
+    "tid": 16,
+    "quality": 3,
+    "lv": 16,
+    "cost": 1600,
+    "score": 4860,
+    "power": 4860000
+  },
+  {
+    "tid": 17,
+    "quality": 3,
+    "lv": 17,
+    "cost": 1900,
+    "score": 5620,
+    "power": 5620000
+  },
+  {
+    "tid": 18,
+    "quality": 3,
+    "lv": 18,
+    "cost": 2300,
+    "score": 6540,
+    "power": 6540000
+  },
+  {
+    "tid": 19,
+    "quality": 3,
+    "lv": 19,
+    "cost": 2800,
+    "score": 7660,
+    "power": 7660000
+  },
+  {
+    "tid": 20,
+    "quality": 3,
+    "lv": 20,
+    "cost": 3400,
+    "score": 9020,
+    "power": 9020000
+  },
+  {
+    "tid": 21,
+    "quality": 3,
+    "lv": 21,
+    "cost": 4200,
+    "score": 10700,
+    "power": 10700000
+  },
+  {
+    "tid": 22,
+    "quality": 3,
+    "lv": 22,
+    "cost": 5200,
+    "score": 12780,
+    "power": 12780000
+  },
+  {
+    "tid": 23,
+    "quality": 3,
+    "lv": 23,
+    "cost": 6300,
+    "score": 15300,
+    "power": 15300000
+  },
+  {
+    "tid": 24,
+    "quality": 3,
+    "lv": 24,
+    "cost": 7500,
+    "score": 18300,
+    "power": 18300000
+  },
+  {
+    "tid": 25,
+    "quality": 3,
+    "lv": 25,
+    "cost": 8800,
+    "score": 21820,
+    "power": 21820000
+  },
+  {
+    "tid": 26,
+    "quality": 3,
+    "lv": 26,
+    "cost": 10300,
+    "score": 25940,
+    "power": 25940000
+  },
+  {
+    "tid": 27,
+    "quality": 3,
+    "lv": 27,
+    "cost": 12000,
+    "score": 30740,
+    "power": 30740000
+  },
+  {
+    "tid": 28,
+    "quality": 3,
+    "lv": 28,
+    "cost": 13800,
+    "score": 36260,
+    "power": 36260000
+  },
+  {
+    "tid": 29,
+    "quality": 3,
+    "lv": 29,
+    "cost": 15800,
+    "score": 42580,
+    "power": 42580000
+  },
+  {
+    "tid": 30,
+    "quality": 3,
+    "lv": 30,
+    "cost": 18300,
+    "score": 49900,
+    "power": 49900000
+  },
+  {
+    "tid": 31,
+    "quality": 4,
+    "lv": 1,
+    "cost": 50,
+    "score": 50,
+    "power": 50000
+  },
+  {
+    "tid": 32,
+    "quality": 4,
+    "lv": 2,
+    "cost": 100,
+    "score": 150,
+    "power": 150000
+  },
+  {
+    "tid": 33,
+    "quality": 4,
+    "lv": 3,
+    "cost": 200,
+    "score": 350,
+    "power": 350000
+  },
+  {
+    "tid": 34,
+    "quality": 4,
+    "lv": 4,
+    "cost": 300,
+    "score": 650,
+    "power": 650000
+  },
+  {
+    "tid": 35,
+    "quality": 4,
+    "lv": 5,
+    "cost": 400,
+    "score": 1050,
+    "power": 1050000
+  },
+  {
+    "tid": 36,
+    "quality": 4,
+    "lv": 6,
+    "cost": 500,
+    "score": 1550,
+    "power": 1550000
+  },
+  {
+    "tid": 37,
+    "quality": 4,
+    "lv": 7,
+    "cost": 600,
+    "score": 2150,
+    "power": 2150000
+  },
+  {
+    "tid": 38,
+    "quality": 4,
+    "lv": 8,
+    "cost": 700,
+    "score": 2850,
+    "power": 2850000
+  },
+  {
+    "tid": 39,
+    "quality": 4,
+    "lv": 9,
+    "cost": 800,
+    "score": 3650,
+    "power": 3650000
+  },
+  {
+    "tid": 40,
+    "quality": 4,
+    "lv": 10,
+    "cost": 900,
+    "score": 4550,
+    "power": 4550000
+  },
+  {
+    "tid": 41,
+    "quality": 4,
+    "lv": 11,
+    "cost": 1000,
+    "score": 5550,
+    "power": 5550000
+  },
+  {
+    "tid": 42,
+    "quality": 4,
+    "lv": 12,
+    "cost": 1100,
+    "score": 6650,
+    "power": 6650000
+  },
+  {
+    "tid": 43,
+    "quality": 4,
+    "lv": 13,
+    "cost": 1200,
+    "score": 7850,
+    "power": 7850000
+  },
+  {
+    "tid": 44,
+    "quality": 4,
+    "lv": 14,
+    "cost": 1300,
+    "score": 9150,
+    "power": 9150000
+  },
+  {
+    "tid": 45,
+    "quality": 4,
+    "lv": 15,
+    "cost": 1400,
+    "score": 10550,
+    "power": 10550000
+  },
+  {
+    "tid": 46,
+    "quality": 4,
+    "lv": 16,
+    "cost": 1500,
+    "score": 12050,
+    "power": 12050000
+  },
+  {
+    "tid": 47,
+    "quality": 4,
+    "lv": 17,
+    "cost": 1600,
+    "score": 13650,
+    "power": 13650000
+  },
+  {
+    "tid": 48,
+    "quality": 4,
+    "lv": 18,
+    "cost": 1700,
+    "score": 15350,
+    "power": 15350000
+  },
+  {
+    "tid": 49,
+    "quality": 4,
+    "lv": 19,
+    "cost": 1900,
+    "score": 17250,
+    "power": 17250000
+  },
+  {
+    "tid": 50,
+    "quality": 4,
+    "lv": 20,
+    "cost": 2200,
+    "score": 19450,
+    "power": 19450000
+  },
+  {
+    "tid": 51,
+    "quality": 4,
+    "lv": 21,
+    "cost": 2600,
+    "score": 22050,
+    "power": 22050000
+  },
+  {
+    "tid": 52,
+    "quality": 4,
+    "lv": 22,
+    "cost": 3100,
+    "score": 25150,
+    "power": 25150000
+  },
+  {
+    "tid": 53,
+    "quality": 4,
+    "lv": 23,
+    "cost": 3700,
+    "score": 28850,
+    "power": 28850000
+  },
+  {
+    "tid": 54,
+    "quality": 4,
+    "lv": 24,
+    "cost": 4400,
+    "score": 33250,
+    "power": 33250000
+  },
+  {
+    "tid": 55,
+    "quality": 4,
+    "lv": 25,
+    "cost": 5200,
+    "score": 38450,
+    "power": 38450000
+  },
+  {
+    "tid": 56,
+    "quality": 4,
+    "lv": 26,
+    "cost": 6100,
+    "score": 44550,
+    "power": 44550000
+  },
+  {
+    "tid": 57,
+    "quality": 4,
+    "lv": 27,
+    "cost": 7100,
+    "score": 51650,
+    "power": 51650000
+  },
+  {
+    "tid": 58,
+    "quality": 4,
+    "lv": 28,
+    "cost": 8200,
+    "score": 59850,
+    "power": 59850000
+  },
+  {
+    "tid": 59,
+    "quality": 4,
+    "lv": 29,
+    "cost": 9400,
+    "score": 69250,
+    "power": 69250000
+  },
+  {
+    "tid": 60,
+    "quality": 4,
+    "lv": 30,
+    "cost": 10700,
+    "score": 79950,
+    "power": 79950000
+  },
+  {
+    "tid": 61,
+    "quality": 5,
+    "lv": 1,
+    "cost": 50,
+    "score": 200,
+    "power": 200000
+  },
+  {
+    "tid": 62,
+    "quality": 5,
+    "lv": 2,
+    "cost": 100,
+    "score": 600,
+    "power": 600000
+  },
+  {
+    "tid": 63,
+    "quality": 5,
+    "lv": 3,
+    "cost": 100,
+    "score": 1000,
+    "power": 1000000
+  },
+  {
+    "tid": 64,
+    "quality": 5,
+    "lv": 4,
+    "cost": 150,
+    "score": 1600,
+    "power": 1600000
+  },
+  {
+    "tid": 65,
+    "quality": 5,
+    "lv": 5,
+    "cost": 150,
+    "score": 2200,
+    "power": 2200000
+  },
+  {
+    "tid": 66,
+    "quality": 5,
+    "lv": 6,
+    "cost": 150,
+    "score": 2800,
+    "power": 2800000
+  },
+  {
+    "tid": 67,
+    "quality": 5,
+    "lv": 7,
+    "cost": 200,
+    "score": 3600,
+    "power": 3600000
+  },
+  {
+    "tid": 68,
+    "quality": 5,
+    "lv": 8,
+    "cost": 200,
+    "score": 4400,
+    "power": 4400000
+  },
+  {
+    "tid": 69,
+    "quality": 5,
+    "lv": 9,
+    "cost": 200,
+    "score": 5200,
+    "power": 5200000
+  },
+  {
+    "tid": 70,
+    "quality": 5,
+    "lv": 10,
+    "cost": 250,
+    "score": 6200,
+    "power": 6200000
+  },
+  {
+    "tid": 71,
+    "quality": 5,
+    "lv": 11,
+    "cost": 250,
+    "score": 7200,
+    "power": 7200000
+  },
+  {
+    "tid": 72,
+    "quality": 5,
+    "lv": 12,
+    "cost": 250,
+    "score": 8200,
+    "power": 8200000
+  },
+  {
+    "tid": 73,
+    "quality": 5,
+    "lv": 13,
+    "cost": 300,
+    "score": 9400,
+    "power": 9400000
+  },
+  {
+    "tid": 74,
+    "quality": 5,
+    "lv": 14,
+    "cost": 300,
+    "score": 10600,
+    "power": 10600000
+  },
+  {
+    "tid": 75,
+    "quality": 5,
+    "lv": 15,
+    "cost": 350,
+    "score": 12000,
+    "power": 12000000
+  },
+  {
+    "tid": 76,
+    "quality": 5,
+    "lv": 16,
+    "cost": 350,
+    "score": 13400,
+    "power": 13400000
+  },
+  {
+    "tid": 77,
+    "quality": 5,
+    "lv": 17,
+    "cost": 400,
+    "score": 15000,
+    "power": 15000000
+  },
+  {
+    "tid": 78,
+    "quality": 5,
+    "lv": 18,
+    "cost": 500,
+    "score": 17000,
+    "power": 17000000
+  },
+  {
+    "tid": 79,
+    "quality": 5,
+    "lv": 19,
+    "cost": 600,
+    "score": 19400,
+    "power": 19400000
+  },
+  {
+    "tid": 80,
+    "quality": 5,
+    "lv": 20,
+    "cost": 700,
+    "score": 22200,
+    "power": 22200000
+  },
+  {
+    "tid": 81,
+    "quality": 5,
+    "lv": 21,
+    "cost": 800,
+    "score": 25400,
+    "power": 25400000
+  },
+  {
+    "tid": 82,
+    "quality": 5,
+    "lv": 22,
+    "cost": 1000,
+    "score": 29400,
+    "power": 29400000
+  },
+  {
+    "tid": 83,
+    "quality": 5,
+    "lv": 23,
+    "cost": 1200,
+    "score": 34200,
+    "power": 34200000
+  },
+  {
+    "tid": 84,
+    "quality": 5,
+    "lv": 24,
+    "cost": 1400,
+    "score": 39800,
+    "power": 39800000
+  },
+  {
+    "tid": 85,
+    "quality": 5,
+    "lv": 25,
+    "cost": 1700,
+    "score": 46600,
+    "power": 46600000
+  },
+  {
+    "tid": 86,
+    "quality": 5,
+    "lv": 26,
+    "cost": 2000,
+    "score": 54600,
+    "power": 54600000
+  },
+  {
+    "tid": 87,
+    "quality": 5,
+    "lv": 27,
+    "cost": 2300,
+    "score": 63800,
+    "power": 63800000
+  },
+  {
+    "tid": 88,
+    "quality": 5,
+    "lv": 28,
+    "cost": 2700,
+    "score": 74600,
+    "power": 74600000
+  },
+  {
+    "tid": 89,
+    "quality": 5,
+    "lv": 29,
+    "cost": 3100,
+    "score": 87000,
+    "power": 87000000
+  },
+  {
+    "tid": 90,
+    "quality": 5,
+    "lv": 30,
+    "cost": 3600,
+    "score": 101400,
+    "power": 101400000
+  },
+  {
+    "tid": 91,
+    "quality": 6,
+    "lv": 1,
+    "cost": 50,
+    "score": 600,
+    "power": 600000
+  },
+  {
+    "tid": 92,
+    "quality": 6,
+    "lv": 2,
+    "cost": 100,
+    "score": 1800,
+    "power": 1800000
+  },
+  {
+    "tid": 93,
+    "quality": 6,
+    "lv": 3,
+    "cost": 100,
+    "score": 3000,
+    "power": 3000000
+  },
+  {
+    "tid": 94,
+    "quality": 6,
+    "lv": 4,
+    "cost": 150,
+    "score": 4800,
+    "power": 4800000
+  },
+  {
+    "tid": 95,
+    "quality": 6,
+    "lv": 5,
+    "cost": 150,
+    "score": 6600,
+    "power": 6600000
+  },
+  {
+    "tid": 96,
+    "quality": 6,
+    "lv": 6,
+    "cost": 150,
+    "score": 8400,
+    "power": 8400000
+  },
+  {
+    "tid": 97,
+    "quality": 6,
+    "lv": 7,
+    "cost": 200,
+    "score": 10800,
+    "power": 10800000
+  },
+  {
+    "tid": 98,
+    "quality": 6,
+    "lv": 8,
+    "cost": 200,
+    "score": 13200,
+    "power": 13200000
+  },
+  {
+    "tid": 99,
+    "quality": 6,
+    "lv": 9,
+    "cost": 200,
+    "score": 15600,
+    "power": 15600000
+  },
+  {
+    "tid": 100,
+    "quality": 6,
+    "lv": 10,
+    "cost": 250,
+    "score": 18600,
+    "power": 18600000
+  },
+  {
+    "tid": 101,
+    "quality": 6,
+    "lv": 11,
+    "cost": 250,
+    "score": 21600,
+    "power": 21600000
+  },
+  {
+    "tid": 102,
+    "quality": 6,
+    "lv": 12,
+    "cost": 250,
+    "score": 24600,
+    "power": 24600000
+  },
+  {
+    "tid": 103,
+    "quality": 6,
+    "lv": 13,
+    "cost": 300,
+    "score": 28200,
+    "power": 28200000
+  },
+  {
+    "tid": 104,
+    "quality": 6,
+    "lv": 14,
+    "cost": 300,
+    "score": 31800,
+    "power": 31800000
+  },
+  {
+    "tid": 105,
+    "quality": 6,
+    "lv": 15,
+    "cost": 350,
+    "score": 36000,
+    "power": 36000000
+  },
+  {
+    "tid": 106,
+    "quality": 6,
+    "lv": 16,
+    "cost": 350,
+    "score": 40200,
+    "power": 40200000
+  },
+  {
+    "tid": 107,
+    "quality": 6,
+    "lv": 17,
+    "cost": 400,
+    "score": 45000,
+    "power": 45000000
+  },
+  {
+    "tid": 108,
+    "quality": 6,
+    "lv": 18,
+    "cost": 500,
+    "score": 51000,
+    "power": 51000000
+  },
+  {
+    "tid": 109,
+    "quality": 6,
+    "lv": 19,
+    "cost": 600,
+    "score": 58200,
+    "power": 58200000
+  },
+  {
+    "tid": 110,
+    "quality": 6,
+    "lv": 20,
+    "cost": 700,
+    "score": 66600,
+    "power": 66600000
+  },
+  {
+    "tid": 111,
+    "quality": 6,
+    "lv": 21,
+    "cost": 800,
+    "score": 76200,
+    "power": 76200000
+  },
+  {
+    "tid": 112,
+    "quality": 6,
+    "lv": 22,
+    "cost": 1000,
+    "score": 88200,
+    "power": 88200000
+  },
+  {
+    "tid": 113,
+    "quality": 6,
+    "lv": 23,
+    "cost": 1200,
+    "score": 102600,
+    "power": 102600000
+  },
+  {
+    "tid": 114,
+    "quality": 6,
+    "lv": 24,
+    "cost": 1400,
+    "score": 119400,
+    "power": 119400000
+  },
+  {
+    "tid": 115,
+    "quality": 6,
+    "lv": 25,
+    "cost": 1700,
+    "score": 139800,
+    "power": 139800000
+  },
+  {
+    "tid": 116,
+    "quality": 6,
+    "lv": 26,
+    "cost": 2000,
+    "score": 163800,
+    "power": 163800000
+  },
+  {
+    "tid": 117,
+    "quality": 6,
+    "lv": 27,
+    "cost": 2300,
+    "score": 191400,
+    "power": 191400000
+  },
+  {
+    "tid": 118,
+    "quality": 6,
+    "lv": 28,
+    "cost": 2700,
+    "score": 223800,
+    "power": 223800000
+  },
+  {
+    "tid": 119,
+    "quality": 6,
+    "lv": 29,
+    "cost": 3100,
+    "score": 261000,
+    "power": 261000000
+  },
+  {
+    "tid": 120,
+    "quality": 6,
+    "lv": 30,
+    "cost": 3600,
+    "score": 304200,
+    "power": 304200000
+  }
+]

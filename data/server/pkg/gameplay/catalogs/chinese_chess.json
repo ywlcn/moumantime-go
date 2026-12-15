@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "FreePlays": 3,
+  "WinRound": 50,
+  "SpawnLimit": 9,
+  "SpawnWave": 3,
+  "SkillWaves": 3,
+  "EntryCost": {
+    "Item": 156000,
+    "Count": 1
+  },
+  "ReinforceItem": 156001,
+  "ReviveItem": 101000,
+  "ReviveCosts": [
+    5,
+    10,
+    20
+  ],
+  "WinReward": [
+    {
+      "Item": 101000,
+      "Count": 10
+    }
+  ],
+  "Evaluations": [
+    {
+      "ID": 1001,
+      "Score": 0,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 1002,
+      "Score": 50,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 5
+        }
+      ]
+    },
+    {
+      "ID": 1003,
+      "Score": 100,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ]
+    },
+    {
+      "ID": 1004,
+      "Score": 200,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 15
+        },
+        {
+          "Item": 110008,
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "ID": 1005,
+      "Score": 350,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 25
+        },
+        {
+          "Item": 110008,
+          "Count": 5
+        }
+      ]
+    }
+  ],
+  "Chess": [
+    {
+      "ID": 1001,
+      "Score": 10
+    },
+    {
+      "ID": 1002,
+      "Score": 20
+    },
+    {
+      "ID": 1003,
+      "Score": 30
+    },
+    {
+      "ID": 1004,
+      "Score": 40
+    },
+    {
+      "ID": 1005,
+      "Score": 50
+    },
+    {
+      "ID": 1006,
+      "Score": 60
+    },
+    {
+      "ID": 1007,
+      "Score": 70
+    }
+  ],
+  "Skins": [
+    {
+      "ID": 1,
+      "Type": 1,
+      "ChessID": 1006,
+      "Value": 50,
+      "Name": "楚王",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ]
+    },
+    {
+      "ID": 1001,
+      "Type": 2,
+      "ChessID": 1001,
+      "Value": 50,
+      "Name": "精兵",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ]
+    },
+    {
+      "ID": 1002,
+      "Type": 2,
+      "ChessID": 1002,
+      "Value": 50,
+      "Name": "骁勇战马",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 15
+        }
+      ]
+    },
+    {
+      "ID": 1003,
+      "Type": 2,
+      "ChessID": 1003,
+      "Value": 50,
+      "Name": "镇阵战象",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 20
+        }
+      ]
+    },
+    {
+      "ID": 1004,
+      "Type": 2,
+      "ChessID": 1004,
+      "Value": 50,
+      "Name": "破阵战车",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 25
+        }
+      ]
+    },
+    {
+      "ID": 1005,
+      "Type": 2,
+      "ChessID": 1005,
+      "Value": 50,
+      "Name": "攻城重炮",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 30
+        }
+      ]
+    },
+    {
+      "ID": 1006,
+      "Type": 2,
+      "ChessID": 1006,
+      "Value": 50,
+      "Name": "护国大将",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 35
+        }
+      ]
+    },
+    {
+      "ID": 1007,
+      "Type": 2,
+      "ChessID": 1007,
+      "Value": 50,
+      "Name": "奇谋军师",
+      "Description": "积分提升{1}%",
+      "Cost": [
+        {
+          "Item": 101000,
+          "Count": 40
+        }
+      ]
+    }
+  ],
+  "Parameters": {
+    "BIGCHESS_NEW_SHOW_TARGET": "1",
+    "BIGCHESS_NEW_PROTECT_REGION": "0",
+    "BIGCHESS_NEW_PROTECT_REBORN": "0",
+    "BIGCHESS_REBORN_ISOPEN": "1",
+    "BIGCHESS_NEW_PROTECT_REGION_MULTIPLE": "0"
+  }
+}

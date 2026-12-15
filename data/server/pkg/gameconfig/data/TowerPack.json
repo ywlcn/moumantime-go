@@ -1,0 +1,434 @@
+[
+  {
+    "tid": 1,
+    "show_name": "37242",
+    "type": 1,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100001
+  },
+  {
+    "tid": 2,
+    "show_name": "5584",
+    "type": 2,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100002
+  },
+  {
+    "tid": 3,
+    "show_name": "20560",
+    "type": 3,
+    "max": 5,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100003
+  },
+  {
+    "tid": 4,
+    "show_name": "37243",
+    "type": 4,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100004
+  },
+  {
+    "tid": 5,
+    "show_name": "10367",
+    "type": 5,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100005
+  },
+  {
+    "tid": 6,
+    "show_name": "37244",
+    "type": 6,
+    "max": 5,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100006
+  },
+  {
+    "tid": 7,
+    "show_name": "5582",
+    "type": 7,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100007
+  },
+  {
+    "tid": 8,
+    "show_name": "37245",
+    "type": 8,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100008
+  },
+  {
+    "tid": 9,
+    "show_name": "37246",
+    "type": 9,
+    "max": 5,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100009
+  },
+  {
+    "tid": 10,
+    "show_name": "37247",
+    "type": 10,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100010
+  },
+  {
+    "tid": 11,
+    "show_name": "10334",
+    "type": 11,
+    "max": 20,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100011
+  },
+  {
+    "tid": 12,
+    "show_name": "37248",
+    "type": 12,
+    "max": 5,
+    "quality": 2,
+    "rate": 800,
+    "skill": 100012
+  },
+  {
+    "tid": 13,
+    "show_name": "37242",
+    "type": 1,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100013
+  },
+  {
+    "tid": 14,
+    "show_name": "5584",
+    "type": 2,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100014
+  },
+  {
+    "tid": 15,
+    "show_name": "20560",
+    "type": 3,
+    "max": 5,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100015
+  },
+  {
+    "tid": 16,
+    "show_name": "37243",
+    "type": 4,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100016
+  },
+  {
+    "tid": 17,
+    "show_name": "10367",
+    "type": 5,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100017
+  },
+  {
+    "tid": 18,
+    "show_name": "37244",
+    "type": 6,
+    "max": 5,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100018
+  },
+  {
+    "tid": 19,
+    "show_name": "5582",
+    "type": 7,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100019
+  },
+  {
+    "tid": 20,
+    "show_name": "37245",
+    "type": 8,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100020
+  },
+  {
+    "tid": 21,
+    "show_name": "37246",
+    "type": 9,
+    "max": 5,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100021
+  },
+  {
+    "tid": 22,
+    "show_name": "37247",
+    "type": 10,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100022
+  },
+  {
+    "tid": 23,
+    "show_name": "10334",
+    "type": 11,
+    "max": 20,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100023
+  },
+  {
+    "tid": 24,
+    "show_name": "37248",
+    "type": 12,
+    "max": 5,
+    "quality": 3,
+    "rate": 600,
+    "skill": 100024
+  },
+  {
+    "tid": 25,
+    "show_name": "37242",
+    "type": 1,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100025
+  },
+  {
+    "tid": 26,
+    "show_name": "5584",
+    "type": 2,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100026
+  },
+  {
+    "tid": 27,
+    "show_name": "20560",
+    "type": 3,
+    "max": 5,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100027
+  },
+  {
+    "tid": 28,
+    "show_name": "37243",
+    "type": 4,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100028
+  },
+  {
+    "tid": 29,
+    "show_name": "10367",
+    "type": 5,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100029
+  },
+  {
+    "tid": 30,
+    "show_name": "37244",
+    "type": 6,
+    "max": 5,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100030
+  },
+  {
+    "tid": 31,
+    "show_name": "5582",
+    "type": 7,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100031
+  },
+  {
+    "tid": 32,
+    "show_name": "37245",
+    "type": 8,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100032
+  },
+  {
+    "tid": 33,
+    "show_name": "37246",
+    "type": 9,
+    "max": 5,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100033
+  },
+  {
+    "tid": 34,
+    "show_name": "37247",
+    "type": 10,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100034
+  },
+  {
+    "tid": 35,
+    "show_name": "10334",
+    "type": 11,
+    "max": 20,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100035
+  },
+  {
+    "tid": 36,
+    "show_name": "37248",
+    "type": 12,
+    "max": 5,
+    "quality": 4,
+    "rate": 400,
+    "skill": 100036
+  },
+  {
+    "tid": 37,
+    "show_name": "37242",
+    "type": 1,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100037
+  },
+  {
+    "tid": 38,
+    "show_name": "5584",
+    "type": 2,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100038
+  },
+  {
+    "tid": 39,
+    "show_name": "20560",
+    "type": 3,
+    "max": 5,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100039
+  },
+  {
+    "tid": 40,
+    "show_name": "37243",
+    "type": 4,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100040
+  },
+  {
+    "tid": 41,
+    "show_name": "10367",
+    "type": 5,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100041
+  },
+  {
+    "tid": 42,
+    "show_name": "37244",
+    "type": 6,
+    "max": 5,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100042
+  },
+  {
+    "tid": 43,
+    "show_name": "5582",
+    "type": 7,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100043
+  },
+  {
+    "tid": 44,
+    "show_name": "37245",
+    "type": 8,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100044
+  },
+  {
+    "tid": 45,
+    "show_name": "37246",
+    "type": 9,
+    "max": 5,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100045
+  },
+  {
+    "tid": 46,
+    "show_name": "37247",
+    "type": 10,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100046
+  },
+  {
+    "tid": 47,
+    "show_name": "10334",
+    "type": 11,
+    "max": 20,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100047
+  },
+  {
+    "tid": 48,
+    "show_name": "37248",
+    "type": 12,
+    "max": 5,
+    "quality": 5,
+    "rate": 150,
+    "skill": 100048
+  }
+]

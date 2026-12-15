@@ -1,0 +1,1353 @@
+[
+  {
+    "tid": 1,
+    "spine": [],
+    "people": [
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "scale": [
+      -65,
+      -65,
+      -65,
+      -65,
+      -65
+    ],
+    "animation": [
+      "idle",
+      "idle",
+      "idle",
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        73,
+        157
+      ],
+      [
+        62,
+        200
+      ],
+      [
+        120,
+        153
+      ],
+      [
+        143,
+        181
+      ],
+      [
+        109,
+        198
+      ]
+    ]
+  },
+  {
+    "tid": 2,
+    "spine": [],
+    "people": [
+      1,
+      4
+    ],
+    "scale": [
+      -65,
+      65
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        63,
+        171
+      ],
+      [
+        140,
+        166
+      ]
+    ]
+  },
+  {
+    "tid": 3,
+    "spine": [],
+    "people": [
+      1,
+      2
+    ],
+    "scale": [
+      -65,
+      65
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        56,
+        155
+      ],
+      [
+        126,
+        158
+      ]
+    ]
+  },
+  {
+    "tid": 4,
+    "spine": [],
+    "people": [
+      1
+    ],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        126,
+        158
+      ]
+    ]
+  },
+  {
+    "tid": 5,
+    "spine": [
+      "giant/skel_small/shenn"
+    ],
+    "people": [],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        125
+      ]
+    ]
+  },
+  {
+    "tid": 6,
+    "spine": [],
+    "people": [
+      1
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 7,
+    "spine": [],
+    "people": [
+      1,
+      3
+    ],
+    "scale": [
+      -50,
+      50
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        63,
+        140
+      ],
+      [
+        140,
+        140
+      ]
+    ]
+  },
+  {
+    "tid": 8,
+    "spine": [
+      "skepkg/ageman/bai1",
+      "skepkg/ageman/bai2"
+    ],
+    "people": [],
+    "scale": [
+      90,
+      90
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        63,
+        171
+      ],
+      [
+        140,
+        166
+      ]
+    ]
+  },
+  {
+    "tid": 9,
+    "spine": [
+      "skepkg/ageman/bai1",
+      "skepkg/ageman/bai2"
+    ],
+    "people": [],
+    "scale": [
+      -90,
+      -90
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        56,
+        155
+      ],
+      [
+        126,
+        158
+      ]
+    ]
+  },
+  {
+    "tid": 10,
+    "spine": [
+      "skepkg/ageman/ajm1",
+      "skepkg/ageman/ajw1"
+    ],
+    "people": [],
+    "scale": [
+      -100,
+      100
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        63,
+        130
+      ],
+      [
+        140,
+        120
+      ]
+    ]
+  },
+  {
+    "tid": 11,
+    "spine": [
+      "giant/skel_small/tianj"
+    ],
+    "people": [],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        125
+      ]
+    ]
+  },
+  {
+    "tid": 100,
+    "spine": [],
+    "people": [
+      1
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 101,
+    "spine": [],
+    "people": [
+      2
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 102,
+    "spine": [],
+    "people": [
+      3
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 103,
+    "spine": [],
+    "people": [
+      4
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 104,
+    "spine": [],
+    "people": [
+      1
+    ],
+    "scale": [
+      40
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 105,
+    "spine": [],
+    "people": [
+      2
+    ],
+    "scale": [
+      40
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 106,
+    "spine": [],
+    "people": [
+      3
+    ],
+    "scale": [
+      40
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 107,
+    "spine": [],
+    "people": [
+      4
+    ],
+    "scale": [
+      40
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 108,
+    "spine": [],
+    "people": [
+      1
+    ],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 109,
+    "spine": [],
+    "people": [
+      2
+    ],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 110,
+    "spine": [],
+    "people": [
+      3
+    ],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 111,
+    "spine": [],
+    "people": [
+      4
+    ],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        125,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 112,
+    "spine": [
+      "skels/npc/qigai"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 113,
+    "spine": [
+      "skels/npc/shusheng"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 114,
+    "spine": [
+      "skels/npc/shizhe"
+    ],
+    "people": [],
+    "scale": [
+      50
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 115,
+    "spine": [
+      "skels/npc/jianke"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        140
+      ]
+    ]
+  },
+  {
+    "tid": 116,
+    "spine": [
+      "skels/npc/shangren"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 117,
+    "spine": [
+      "skels/npc/pingmin"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 118,
+    "spine": [
+      "skels/npc/qiangdao"
+    ],
+    "people": [],
+    "scale": [
+      40
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        90,
+        146
+      ]
+    ]
+  },
+  {
+    "tid": 119,
+    "spine": [
+      "skels/npc/dibing"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 120,
+    "spine": [
+      "skels/npc/chihou"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 121,
+    "spine": [
+      "skels/npc/laoren"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 131,
+    "spine": [
+      "skels/npc/laoren",
+      "skels/npc/shangren"
+    ],
+    "people": [],
+    "scale": [
+      -55,
+      55
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 132,
+    "spine": [
+      "skels/npc/pingmin",
+      "skels/npc/jianke"
+    ],
+    "people": [],
+    "scale": [
+      -55,
+      55
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 133,
+    "spine": [],
+    "people": [
+      3,
+      4
+    ],
+    "scale": [
+      -50,
+      50
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 134,
+    "spine": [],
+    "people": [
+      1,
+      2
+    ],
+    "scale": [
+      -50,
+      50
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 135,
+    "spine": [
+      "skels/npc/shusheng",
+      "skels/npc/shangren"
+    ],
+    "people": [],
+    "scale": [
+      -55,
+      55
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 136,
+    "spine": [],
+    "people": [
+      1,
+      4
+    ],
+    "scale": [
+      -50,
+      50
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 137,
+    "spine": [
+      "skels/npc/laoren"
+    ],
+    "people": [],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 138,
+    "spine": [
+      "giant/skel_small/kongz"
+    ],
+    "people": [],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        158
+      ]
+    ]
+  },
+  {
+    "tid": 139,
+    "spine": [
+      "giant/skel_small/moz"
+    ],
+    "people": [],
+    "scale": [
+      65
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        158
+      ]
+    ]
+  },
+  {
+    "tid": 140,
+    "spine": [
+      "skepkg/mapmans/pikeman1",
+      "skepkg/mapmans/pikeman2"
+    ],
+    "people": [],
+    "scale": [
+      80,
+      80
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        140
+      ],
+      [
+        180,
+        145
+      ]
+    ]
+  },
+  {
+    "tid": 141,
+    "spine": [
+      "skels/npc/qiangdao"
+    ],
+    "people": [],
+    "scale": [
+      40
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        90,
+        146
+      ]
+    ]
+  },
+  {
+    "tid": 142,
+    "spine": [
+      "skels/npc/shusheng",
+      "skels/npc/shangren"
+    ],
+    "people": [],
+    "scale": [
+      -55,
+      55
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 143,
+    "spine": [],
+    "people": [
+      1,
+      2
+    ],
+    "scale": [
+      -55,
+      55
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 151,
+    "spine": [],
+    "people": [
+      1
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 152,
+    "spine": [],
+    "people": [
+      2
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 153,
+    "spine": [],
+    "people": [
+      3
+    ],
+    "scale": [
+      55
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        100,
+        115
+      ]
+    ]
+  },
+  {
+    "tid": 154,
+    "spine": [
+      "skels/digWorker/908"
+    ],
+    "people": [],
+    "scale": [
+      42
+    ],
+    "animation": [
+      "workH0"
+    ],
+    "pos": [
+      [
+        100,
+        125
+      ]
+    ]
+  },
+  {
+    "tid": 160,
+    "spine": [
+      "skels/npc/qigai"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 161,
+    "spine": [
+      "skels/npc/shusheng"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 162,
+    "spine": [
+      "skels/npc/shizhe"
+    ],
+    "people": [],
+    "scale": [
+      70
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 163,
+    "spine": [
+      "skels/npc/jianke"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 164,
+    "spine": [
+      "skels/npc/shangren"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 165,
+    "spine": [
+      "skels/npc/pingmin"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 166,
+    "spine": [
+      "skels/npc/qiangdao"
+    ],
+    "people": [],
+    "scale": [
+      60
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 167,
+    "spine": [
+      "skels/npc/dibing"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 168,
+    "spine": [
+      "skels/npc/chihou"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 169,
+    "spine": [
+      "skels/npc/laoren"
+    ],
+    "people": [],
+    "scale": [
+      75
+    ],
+    "animation": [
+      "idle"
+    ],
+    "pos": [
+      [
+        110,
+        155
+      ]
+    ]
+  },
+  {
+    "tid": 170,
+    "spine": [
+      "skels/npc/laoren",
+      "skels/npc/shangren"
+    ],
+    "people": [],
+    "scale": [
+      -75,
+      75
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        60,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 171,
+    "spine": [
+      "skels/npc/pingmin",
+      "skels/npc/jianke"
+    ],
+    "people": [],
+    "scale": [
+      -75,
+      75
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  },
+  {
+    "tid": 172,
+    "spine": [
+      "skels/npc/girl_q1",
+      "skels/npc/boy_q1"
+    ],
+    "people": [],
+    "scale": [
+      -50,
+      50
+    ],
+    "animation": [
+      "idle",
+      "idle"
+    ],
+    "pos": [
+      [
+        80,
+        135
+      ],
+      [
+        130,
+        135
+      ]
+    ]
+  }
+]

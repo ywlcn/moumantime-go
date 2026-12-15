@@ -1,0 +1,6 @@
+{
+  "weekly": [1, 3, 5, 10, 20, 30, 50, 80, 120, 180, 250, 400],
+  "daily": [1, 2, 3, 5, 8, 12],
+  "weeklyRewards": [{"Item": 101000, "Count": 5}, {"Item": 105003, "Count": 2}],
+  "dailyRewards": [{"Item": 101000, "Count": 2}, {"Item": 105003, "Count": 1}]
+}

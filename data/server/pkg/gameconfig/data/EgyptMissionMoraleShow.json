@@ -1,0 +1,38 @@
+[
+  {
+    "tid": 1,
+    "morale_rate": 0,
+    "show_name": "5788",
+    "color": "#79b278"
+  },
+  {
+    "tid": 2,
+    "morale_rate": 100,
+    "show_name": "5789",
+    "color": "#adc37f"
+  },
+  {
+    "tid": 3,
+    "morale_rate": 200,
+    "show_name": "5790",
+    "color": "#d4c77e"
+  },
+  {
+    "tid": 4,
+    "morale_rate": 400,
+    "show_name": "5791",
+    "color": "#e5b974"
+  },
+  {
+    "tid": 5,
+    "morale_rate": 600,
+    "show_name": "5792",
+    "color": "#e59465"
+  },
+  {
+    "tid": 6,
+    "morale_rate": 800,
+    "show_name": "5793",
+    "color": "#e26851"
+  }
+]

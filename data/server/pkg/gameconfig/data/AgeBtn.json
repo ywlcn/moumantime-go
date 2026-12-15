@@ -1,0 +1,34 @@
+[
+  {
+    "tid": 2,
+    "icon": "legendEnter/school",
+    "show_name": "901",
+    "mod": 3101,
+    "red": 80090,
+    "jump": 83
+  },
+  {
+    "tid": 3,
+    "icon": "legendEnter/tangMarket",
+    "show_name": "902",
+    "mod": 3150,
+    "red": 1202,
+    "jump": 91
+  },
+  {
+    "tid": 4,
+    "icon": "legendEnter/egypt",
+    "show_name": "903",
+    "mod": 2040,
+    "red": 26116,
+    "jump": 98
+  },
+  {
+    "tid": 5,
+    "icon": "legendEnter/song",
+    "show_name": "904",
+    "mod": 5901,
+    "red": 2219,
+    "jump": 195
+  }
+]

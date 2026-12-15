@@ -1,0 +1,5481 @@
+[
+  {
+    "tid": 1,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/5",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "478",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 110100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      267
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 2,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/2",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "479",
+    "banner_sort": 0,
+    "sort": 1,
+    "effect": 71,
+    "bind_red": 210100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      107
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 3,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 5,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/11",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "292",
+    "banner_sort": 0,
+    "sort": 4,
+    "effect": 0,
+    "bind_red": 81009,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      111
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 6,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/9",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "481",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 7,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/6",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "482",
+    "banner_sort": 0,
+    "sort": 3,
+    "effect": 0,
+    "bind_red": 710100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      112
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 8,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/7",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "483",
+    "banner_sort": 0,
+    "sort": 1008,
+    "effect": 0,
+    "bind_red": 810100,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      113
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 9,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/10",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "484",
+    "banner_sort": 0,
+    "sort": 1007,
+    "effect": 0,
+    "bind_red": 2100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      115
+    ],
+    "child_type_list": [
+      "0|1|2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 10,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/8",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "485",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 11601100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      116
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 11,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/12",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "486",
+    "banner_sort": 0,
+    "sort": 1005,
+    "effect": 0,
+    "bind_red": 12560100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      125
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 12,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/13",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "487",
+    "banner_sort": 0,
+    "sort": 1010,
+    "effect": 0,
+    "bind_red": 24100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      119
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 13,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/16",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "488",
+    "banner_sort": 0,
+    "sort": 11,
+    "effect": 0,
+    "bind_red": 27100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      118
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 14,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/14",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "489",
+    "banner_sort": 0,
+    "sort": 1005,
+    "effect": 0,
+    "bind_red": 12260100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      122
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 15,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/15",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "490",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 12660100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      126
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 16,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/17",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "491",
+    "banner_sort": 0,
+    "sort": 1013,
+    "effect": 71,
+    "bind_red": 32100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/wusdb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_wusdb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      120
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 17,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/19",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "492",
+    "banner_sort": 0,
+    "sort": 14,
+    "effect": 0,
+    "bind_red": 42100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      121
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 18,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/freeShop",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "493",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 1810100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      200
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 20,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/20",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "494",
+    "banner_sort": 0,
+    "sort": 1015,
+    "effect": 0,
+    "bind_red": 50100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 0,
+    "merge_banner": "activity/entrance_banner_big/tianm",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_tianm",
+    "merge_con": [
+      1,
+      [
+        30
+      ]
+    ],
+    "act_list": [
+      127
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 22,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/18",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "495",
+    "banner_sort": 0,
+    "sort": 1016,
+    "effect": 0,
+    "bind_red": 59100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      128
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 23,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/22",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "496",
+    "banner_sort": 0,
+    "sort": 1017,
+    "effect": 0,
+    "bind_red": 68100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      131
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 24,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/21",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "497",
+    "banner_sort": 0,
+    "sort": 1018,
+    "effect": 0,
+    "bind_red": 74100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      6
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      132
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 25,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/24",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "498",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 96100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/qixzb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_qixzb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      129
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 26,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/26",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "499",
+    "banner_sort": 0,
+    "sort": 1020,
+    "effect": 0,
+    "bind_red": 75100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      7
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      133
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 27,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/23",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "500",
+    "banner_sort": 0,
+    "sort": 1021,
+    "effect": 71,
+    "bind_red": 1200,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/weifsh",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_weifsh",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      135
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 28,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/28",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "501",
+    "banner_sort": 0,
+    "sort": 1005,
+    "effect": 0,
+    "bind_red": 2810100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 0,
+    "merge_banner": "activity/entrance_banner_big/baiyxg",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_baiyxg",
+    "merge_con": [
+      1,
+      [
+        30
+      ]
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 29,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/29",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "502",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 70203,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 30,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/30",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "503",
+    "banner_sort": 0,
+    "sort": 1005,
+    "effect": 0,
+    "bind_red": 3010100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      162
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 31,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/31",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "504",
+    "banner_sort": 0,
+    "sort": 22,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 32,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/qingyn",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "505",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 33,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/32",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "506",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 613100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      6
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      105
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 34,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      6
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 35,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/33",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "507",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 13860100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      138
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 36,
+    "merge_entrance_mod": 0,
+    "icon": "",
+    "banner": "activity/entrance_banner/chunj",
+    "foldType": 0,
+    "show_name": "508",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 3610100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      140
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 38,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/36",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "509",
+    "banner_sort": 0,
+    "sort": 1013,
+    "effect": 0,
+    "bind_red": 3810100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 36,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      144
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 39,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/35",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "510",
+    "banner_sort": 0,
+    "sort": 14,
+    "effect": 0,
+    "bind_red": 3910100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shelyz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_shelyz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      143
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 40,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/37",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "511",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 14860100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/silcs",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_silcs",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      148
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 41,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/39",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "512",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 22203,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      5
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      146
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 42,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/40",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "513",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 11601100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 36,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      116
+    ],
+    "child_type_list": [
+      "1"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 43,
+    "merge_entrance_mod": 0,
+    "icon": "",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "0",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      145
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 44,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/14",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "514",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 513100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      5
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      105
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 45,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      5
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 46,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/54",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "515",
+    "banner_sort": 0,
+    "sort": 1021,
+    "effect": 71,
+    "bind_red": 1208,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shacdb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_shacdb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      149
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 47,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/49",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "61",
+    "banner_sort": 0,
+    "sort": 1020,
+    "effect": 0,
+    "bind_red": 27203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      6
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/baijzm",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_baijzm",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      151
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 48,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/48",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "516",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 31203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shuizsg",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_shuizsg",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      147
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 49,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/50",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "517",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1206,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      152
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 51,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/invite",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "518",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 5110100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 0,
+    "merge_banner": "activity/entrance_banner_big/huphy",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_huphy",
+    "merge_con": [
+      1,
+      [
+        30
+      ]
+    ],
+    "act_list": [
+      156
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 52,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/56",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "519",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 713100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      7
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      105
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 53,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      7
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 54,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/53",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "520",
+    "banner_sort": 0,
+    "sort": 1,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      7
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 55,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/55",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "521",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 48203,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      155
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 56,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/44",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "522",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 152203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      153
+    ],
+    "child_type_list": [
+      "1"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 57,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/19",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "492",
+    "banner_sort": 0,
+    "sort": 14,
+    "effect": 0,
+    "bind_red": 42100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      160
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 58,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/57",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "523",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 57203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      5
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/fanhss",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_fanhss",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      158
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 59,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/59",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "524",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 15960100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      5
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shigoxt",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_shigoxt",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      159
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 63,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/99",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "525",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 61203,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 19,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/100",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "526",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 64,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/desktop",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "527",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 6410100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      170
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 65,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/sidebar",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "528",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 6510100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      171
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 66,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/douyin_app",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "529",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 6610100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      164
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 67,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/67",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "530",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 6710100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      104,
+      110
+    ],
+    "child_type_list": [
+      "2",
+      "2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 68,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/lanshengwy",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "531",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1212,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/lanswy",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_lanswy",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      161
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 69,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/60",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "532",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 62203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shiddjh",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_shiddjh",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      173
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 70,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/61",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "533",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1210,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/poztb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_poztb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      172
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 73,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/62",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "534",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 252203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      153
+    ],
+    "child_type_list": [
+      "2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 74,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/63",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "535",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 66203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      7
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zongszz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zongszz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      180
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 75,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/64",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "536",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 80,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/68",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "537",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 1215,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/wudsh",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_wudsh",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      190
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 81,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/65",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "538",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1213,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      175
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 83,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/66",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "539",
+    "banner_sort": 0,
+    "sort": 2001,
+    "effect": 0,
+    "bind_red": 7216,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 90,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/16",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "540",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 91,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/adTrigger",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "541",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 9110100,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      201
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 92,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/adWatch",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "542",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 9210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      202
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 123,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/adWatch",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "542",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 12310100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      203
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 93,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/71",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "543",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 74203,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      4
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      184
+    ],
+    "child_type_list": [
+      "5901"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 94,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/70",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "544",
+    "banner_sort": 0,
+    "sort": 1021,
+    "effect": 0,
+    "bind_red": 5217,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      183
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 95,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/72",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "545",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 413100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      4
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      105
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 96,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/73",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "546",
+    "banner_sort": 0,
+    "sort": 1,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      4
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 97,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      4
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 98,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/74",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "547",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 9810100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/gaixzz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_gaixzz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      185
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 99,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/75",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "548",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 16360100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      4
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/tiancsb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_tiancsb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      163
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 119,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/130",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "549",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 120,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/120",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "550",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 22223,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/qingyn",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_qingyn",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      220
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 121,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/trade_gang",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "551",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1221,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zhaidfy",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zhaidfy",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      223
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 122,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/loveForever",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "552",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 12210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/xingqzy",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_xingqzy",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      225
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 124,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/zuzhg",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "553",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 1225,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      186
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 125,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/zuzhg",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "554",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 1226,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      187
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 126,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/127",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "555",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 12610100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      224
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 127,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/125",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "556",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1227,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/weirhc",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_weirhc",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      221
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 128,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/76",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "557",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 31203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/dianfsg",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_dianfsg",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      227
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 129,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/129",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "558",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1228,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      228,
+      228
+    ],
+    "child_type_list": [
+      "0",
+      "1"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 130,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/fenghyy",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "559",
+    "banner_sort": 0,
+    "sort": 1018,
+    "effect": 71,
+    "bind_red": 3232,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/fenghyy",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_fenghyy",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      229
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 131,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/131",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "0",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 118,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/133",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "560",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 11810100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 132,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/gqqd",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "561",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 11601100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      116
+    ],
+    "child_type_list": [
+      "2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 133,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/yxbs",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "562",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 2231,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      320
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 134,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/134",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "563",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 31203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/chibzz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_chibzz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      230
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 135,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/136",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "564",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 13510100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      231
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 136,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/135",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "565",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 1235,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      8
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      233
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 137,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/137",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "566",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1236,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zhuolzz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zhuolzz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      232
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 138,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/fenfeng",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "567",
+    "banner_sort": 0,
+    "sort": 1018,
+    "effect": 0,
+    "bind_red": 29232,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      229
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 139,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/houseFund",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "568",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 0,
+    "bind_red": 813100,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      8
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      105
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 142,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      8
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 143,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/anhuiliandong",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "569",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 144,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/141",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "570",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 1238,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shidjz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_lianmdj",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      235
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 145,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/142",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "571",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 5239,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 146,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/xintu",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "572",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 150,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/145",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "573",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 24501243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      245
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 151,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/143",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "574",
+    "banner_sort": 0,
+    "sort": 1022,
+    "effect": 71,
+    "bind_red": 1242,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      250
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 152,
+    "merge_entrance_mod": 0,
+    "icon": "",
+    "banner": "activity/entrance_banner/shigzn",
+    "foldType": 0,
+    "show_name": "575",
+    "banner_sort": 1,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 15210100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      252
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 116,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/144",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "576",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 11601100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      116
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 154,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/147",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "577",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 352203,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      153
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 153,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/shanhai",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "578",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 25101243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/shanhhj",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_shanhhj",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      251
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 155,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/huache",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "579",
+    "banner_sort": 0,
+    "sort": 6,
+    "effect": 0,
+    "bind_red": 6245,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      104
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 156,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/zhounth",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "580",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 160,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/148",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "581",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 31203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zhuhfd",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zhuhfd",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      260
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 161,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/fumo",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "582",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 22223,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 36,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      263
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 162,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/150",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "583",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 26201243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 36,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      262
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 163,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/77",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "584",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 26101243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 36,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/jiuzjb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_jiuzjb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      261
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 164,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/jinli",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "585",
+    "banner_sort": 0,
+    "sort": 1013,
+    "effect": 0,
+    "bind_red": 10203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 36,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      142
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 165,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/kuailejiama",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "586",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 166,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/151",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "587",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 31203,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/guandzz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_guandzz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      264
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 167,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/137",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "566",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 22223,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zhuolzz",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zhuolzz",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      265
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 168,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/4",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "480",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      9
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      108
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 169,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/146",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "588",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1245,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      253
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 170,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/xunzhaofeifei",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "589",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 171,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/149",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "590",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1249,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 152,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      266
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 172,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/huangjinzhou",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "591",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1250,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      268
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 173,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/dazt",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "592",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 174,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/group61",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "558",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1228,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      228
+    ],
+    "child_type_list": [
+      "2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 182,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/zhiqunao",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "593",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 183,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/154",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "594",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 22223,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/jiuxbtj",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_jiuxbtj",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      274
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 187,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/155",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "595",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 18710100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/juesly",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_juesly",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      276
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 185,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/156",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "507",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 27701243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zaokxy",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zaokxy",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      277
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 191,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/groupChristmas",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "558",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1228,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      228
+    ],
+    "child_type_list": [
+      "1"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 192,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/groupteacher",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "558",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 1228,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      228
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 193,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/zhongyuanyeyou",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "596",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 194,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/161",
+    "banner": "",
+    "foldType": 1,
+    "show_name": "597",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1260,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/qiuxiao",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_qiuxiao",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      281
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 195,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/rocket",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "598",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 28001243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/kuafu",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_kuafu",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      280
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 196,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/162",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "599",
+    "banner_sort": 0,
+    "sort": 1015,
+    "effect": 71,
+    "bind_red": 19610100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      104
+    ],
+    "child_type_list": [
+      "6"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 197,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/jinqiushiguangji",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "600",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 186,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/157",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "601",
+    "banner_sort": 0,
+    "sort": 1013,
+    "effect": 71,
+    "bind_red": 27801243,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/xingyqh",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_xingyqh",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      278
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 188,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/158",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "602",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 1258,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1302,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      279
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 189,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/159",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "603",
+    "banner_sort": 0,
+    "sort": 1014,
+    "effect": 71,
+    "bind_red": 1259,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/xinghxb",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_xinghxb",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      275
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 190,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/160",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "604",
+    "banner_sort": 0,
+    "sort": 1015,
+    "effect": 71,
+    "bind_red": 69119,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1302,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      104
+    ],
+    "child_type_list": [
+      "5"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 184,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/jikejinhua",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "605",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 175,
+    "merge_entrance_mod": 0,
+    "icon": "",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "606",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 26901243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      269
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 176,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/152",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "607",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 71,
+    "bind_red": 27001243,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 1301,
+    "merge_type": 1,
+    "merge_banner": "activity/entrance_banner_big/zhangzh",
+    "merge_banner_title": "activity/entrance_banner_big_title/title_zhangzh",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      270
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 177,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/mingssl",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "608",
+    "banner_sort": 0,
+    "sort": 1019,
+    "effect": 71,
+    "bind_red": 59119,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 179,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      199
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 178,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/xianszl",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "609",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 71,
+    "bind_red": 1253,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 179,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      273
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 179,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/153",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "610",
+    "banner_sort": 0,
+    "sort": 1022,
+    "effect": 71,
+    "bind_red": 60119,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      271
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 180,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/fanrzl",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "611",
+    "banner_sort": 0,
+    "sort": 1007,
+    "effect": 0,
+    "bind_red": 1255,
+    "show_count_down": 2,
+    "bubble": true,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      115
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 181,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/giantStarPack",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "612",
+    "banner_sort": 0,
+    "sort": 1009,
+    "effect": 71,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 400,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/126",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "613",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 40010100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 401,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/140",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "614",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1,
+      8
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 402,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/402",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "613",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 40210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 403,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/41",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "615",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 1,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 404,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/fuxi",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "613",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 40210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 405,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/nvw",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "613",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 40210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 406,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/kuaf",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "613",
+    "banner_sort": 0,
+    "sort": 1012,
+    "effect": 0,
+    "bind_red": 40210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 901,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/13",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "487",
+    "banner_sort": 0,
+    "sort": 1010,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 902,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/game_club",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "616",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 903,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/903",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "617",
+    "banner_sort": 0,
+    "sort": 5,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      137
+    ],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 1001,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/game_club",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "618",
+    "banner_sort": 0,
+    "sort": 4,
+    "effect": 0,
+    "bind_red": 2119,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 1002,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/desktop",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "619",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 100210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      170
+    ],
+    "child_type_list": [
+      "2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1003,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/sidebar",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "620",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 100310100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      169
+    ],
+    "child_type_list": [
+      "0"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1004,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/sidebar",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "621",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 100410100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      171
+    ],
+    "child_type_list": [
+      "2"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1005,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/server_voucher",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "622",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 100510100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      169
+    ],
+    "child_type_list": [
+      "1|2|3|4|5|6|7|8|9|10|11"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1101,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/desktop",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "623",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 110110100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      170
+    ],
+    "child_type_list": [
+      "1"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1102,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/alipay_review",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "624",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 110210100,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      171
+    ],
+    "child_type_list": [
+      "1"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1103,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/invite",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "625",
+    "banner_sort": 0,
+    "sort": -998,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": []
+  },
+  {
+    "tid": 1104,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/alipayDesktop",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "626",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 110410100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      170
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1201,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/invite",
+    "banner": "",
+    "foldType": 2,
+    "show_name": "627",
+    "banner_sort": 0,
+    "sort": 2,
+    "effect": 0,
+    "bind_red": 120110100,
+    "show_count_down": 0,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [
+      9999
+    ],
+    "child_type_list": [
+      "3"
+    ],
+    "merge_children": []
+  },
+  {
+    "tid": 1301,
+    "merge_entrance_mod": 8014,
+    "icon": "activity/entrance_icon/activity_merge",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "628",
+    "banner_sort": 0,
+    "sort": 3,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": [
+      16,
+      20,
+      25,
+      27,
+      28,
+      39,
+      40,
+      46,
+      47,
+      48,
+      51,
+      58,
+      59,
+      68,
+      69,
+      70,
+      74,
+      80,
+      98,
+      99,
+      120,
+      121,
+      122,
+      127,
+      128,
+      130,
+      134,
+      137,
+      144,
+      153,
+      160,
+      163,
+      166,
+      167,
+      183,
+      187,
+      185,
+      194,
+      195,
+      186,
+      189,
+      176
+    ]
+  },
+  {
+    "tid": 1302,
+    "merge_entrance_mod": 0,
+    "icon": "activity/entrance_icon/qixiEntry",
+    "banner": "",
+    "foldType": 0,
+    "show_name": "629",
+    "banner_sort": 0,
+    "sort": 3,
+    "effect": 0,
+    "bind_red": 0,
+    "show_count_down": 2,
+    "bubble": false,
+    "hideByEntrance": 0,
+    "show_map": [
+      1
+    ],
+    "merge_to": 0,
+    "merge_type": 0,
+    "merge_banner": "",
+    "merge_banner_title": "",
+    "merge_con": [
+      9999,
+      []
+    ],
+    "act_list": [],
+    "child_type_list": [],
+    "merge_children": [
+      188,
+      190
+    ]
+  }
+]

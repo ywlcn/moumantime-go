@@ -1,0 +1,176 @@
+package progression
+
+import (
+	"errors"
+	"shiguang/game/message"
+	"shiguang/pkg/gameconfig"
+	"shiguang/pkg/gameplay"
+	"shiguang/pkg/storage"
+	"shiguang/proto"
+)
+
+func (m *Module) registerJoyLifeMount(reg *message.Registry, world string) {
+	for _, op := range []string{"enterSectMount", "enterOtherSectMount", "leaveSectMount", "getMountInfo", "getMajorUser"} {
+		reg.Register("joyLife", op, func(s *message.Session, q proto.Request) (message.Result, error) {
+			fields := []string{"activityId"}
+			switch op {
+			case "enterOtherSectMount", "leaveSectMount":
+				fields = append(fields, "mountId", "roomId")
+			case "getMountInfo", "getMajorUser":
+				fields = append(fields, "campId")
+			}
+			bad := func() (message.Result, error) {
+				return message.Result{Response: proto.Refuse(q.Sequence, "invalid joy life mount request")}, nil
+			}
+			obj, err := egyptRequest(q, fields...)
+			if err != nil {
+				return bad()
+			}
+			args := gameconfig.Row{}
+			for _, key := range fields {
+				v, ok := message.Integer(obj[key])
+				if !ok || v < 1 || v > 9007199254740991 {
+					return bad()
+				}
+				args[key] = v
+			}
+			if args.N("activityId") == 816 || args.N("activityId") == 817 {
+				return m.civilizationMount(s, q, args, world)
+			}
+			if args.N("activityId") != 814 {
+				return bad()
+			}
+			initialWorld := func() *storage.Role {
+				return &storage.Role{ID: 9000000000611, Account: world, Attributes: map[string]any{}}
+			}
+			actor, err := m.Context.Store.LoadOrCreate(s.Account, func() *storage.Role { return m.Context.Initialize(s.Account) })
+			if err != nil {
+				return message.Result{}, err
+			}
+			if actor.ID != s.RoleID {
+				return bad()
+			}
+			retry := errors.New("mount members changed")
+			for attempt := 0; attempt < 16; attempt++ {
+				shared, er := m.Context.Store.LoadOrCreate(world, initialWorld)
+				if er != nil {
+					return message.Result{}, er
+				}
+				accounts, er := m.Context.Engine.JoyLifeMountAccounts(shared, gameplay.Get(actor, 1061))
+				if er != nil {
+					return message.Result{}, er
+				}
+				makers := map[string]func() *storage.Role{world: initialWorld, s.Account: func() *storage.Role { return m.Context.Initialize(s.Account) }}
+				for _, account := range accounts {
+					if account == world {
+						return bad()
+					}
+					makers[account] = func() *storage.Role { return m.Context.Initialize(account) }
+				}
+				var out any
+				var changed []string
+				roles, er := m.Context.Store.TransactionMany(makers, func(rs map[string]*storage.Role) error {
+					if rs[s.Account].ID != s.RoleID {
+						return gameplay.Deny("joy life role mismatch")
+					}
+					current, inner := m.Context.Engine.JoyLifeMountAccounts(rs[world], gameplay.Get(rs[s.Account], 1061))
+					if inner != nil {
+						return inner
+					}
+					for _, account := range current {
+						if rs[account] == nil {
+							return retry
+						}
+					}
+					out, changed, inner = m.Context.Engine.JoyLifeMountCommand(rs[world], rs[s.Account], rs, op, args)
+					return inner
+				})
+				if errors.Is(er, retry) {
+					continue
+				}
+				if er != nil {
+					if gameplay.IsRefusal(er) {
+						return message.Result{Response: proto.Refuse(q.Sequence, er.Error())}, nil
+					}
+					return message.Result{}, er
+				}
+				for _, account := range changed {
+					r := roles[account]
+					m.Context.MarkChanged(account)
+					m.Context.Enqueue(account, proto.Push{Sequence: -3, OpCode: 214193, Data: &gameplay.JoyLifeMountPush{Engine: m.Context.Engine, World: world, Server: gameplay.Get(r, 1061), Player: r.ID}})
+				}
+				return message.Result{Response: proto.Response{Sequence: q.Sequence, Data: out}}, nil
+			}
+			return message.Result{Response: proto.Refuse(q.Sequence, "joy life membership changed; retry")}, nil
+		})
+	}
+}
+
+func (m *Module) civilizationMount(s *message.Session, q proto.Request, args gameconfig.Row, world string) (message.Result, error) {
+	op := q.Operation
+	bad := func() (message.Result, error) {
+		return message.Result{Response: proto.Refuse(q.Sequence, "invalid civilization mount request")}, nil
+	}
+	initialWorld := func() *storage.Role {
+		return &storage.Role{ID: 9000000000611, Account: world, Attributes: map[string]any{}}
+	}
+	actor, err := m.Context.Store.LoadOrCreate(s.Account, func() *storage.Role { return m.Context.Initialize(s.Account) })
+	if err != nil {
+		return message.Result{}, err
+	}
+	if actor.ID != s.RoleID {
+		return bad()
+	}
+	retry := errors.New("mount members changed")
+	for attempt := 0; attempt < 16; attempt++ {
+		shared, er := m.Context.Store.LoadOrCreate(world, initialWorld)
+		if er != nil {
+			return message.Result{}, er
+		}
+		accounts, er := m.Context.Engine.JoyLifeCivilMountAccounts(shared, gameplay.Get(actor, 1061), args.N("activityId"))
+		if er != nil {
+			return message.Result{}, er
+		}
+		makers := map[string]func() *storage.Role{world: initialWorld, s.Account: func() *storage.Role { return m.Context.Initialize(s.Account) }}
+		for _, account := range accounts {
+			if account == world {
+				return bad()
+			}
+			makers[account] = func() *storage.Role { return m.Context.Initialize(account) }
+		}
+		var out any
+		var changed []string
+		roles, er := m.Context.Store.TransactionMany(makers, func(rs map[string]*storage.Role) error {
+			if rs[s.Account].ID != s.RoleID {
+				return gameplay.Deny("joy life role mismatch")
+			}
+			current, inner := m.Context.Engine.JoyLifeCivilMountAccounts(rs[world], gameplay.Get(rs[s.Account], 1061), args.N("activityId"))
+			if inner != nil {
+				return inner
+			}
+			for _, account := range current {
+				if rs[account] == nil {
+					return retry
+				}
+			}
+			out, changed, inner = m.Context.Engine.JoyLifeCivilMountCommand(rs[world], rs[s.Account], rs, op, args)
+			return inner
+		})
+		if errors.Is(er, retry) {
+			continue
+		}
+		if er != nil {
+			if gameplay.IsRefusal(er) {
+				return message.Result{Response: proto.Refuse(q.Sequence, er.Error())}, nil
+			}
+			return message.Result{}, er
+		}
+		for _, account := range changed {
+			r := roles[account]
+			m.Context.MarkChanged(account)
+			m.Context.Enqueue(account, proto.Push{Sequence: -3, OpCode: 214193, Data: &gameplay.JoyLifeCivilMountPush{Engine: m.Context.Engine, World: world, Server: gameplay.Get(r, 1061), Player: r.ID, ActivityID: args.N("activityId")}})
+		}
+		return message.Result{Response: proto.Response{Sequence: q.Sequence, Data: out}}, nil
+	}
+	return message.Result{Response: proto.Refuse(q.Sequence, "joy life membership changed; retry")}, nil
+}

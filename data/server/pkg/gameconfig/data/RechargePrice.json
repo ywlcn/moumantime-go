@@ -1,0 +1,186 @@
+[
+  {
+    "tid": 1,
+    "vip_exp": 1,
+    "tong_bao": 1,
+    "currency_code": "CNY",
+    "price_cent": 100,
+    "product_id": "ph.app.jade10"
+  },
+  {
+    "tid": 2,
+    "vip_exp": 2,
+    "tong_bao": 2,
+    "currency_code": "CNY",
+    "price_cent": 200,
+    "product_id": "ph.app.jade20"
+  },
+  {
+    "tid": 3,
+    "vip_exp": 3,
+    "tong_bao": 3,
+    "currency_code": "CNY",
+    "price_cent": 300,
+    "product_id": "ph.app.jade30"
+  },
+  {
+    "tid": 6,
+    "vip_exp": 6,
+    "tong_bao": 6,
+    "currency_code": "CNY",
+    "price_cent": 600,
+    "product_id": "ph.app.jade60"
+  },
+  {
+    "tid": 10,
+    "vip_exp": 10,
+    "tong_bao": 10,
+    "currency_code": "CNY",
+    "price_cent": 1000,
+    "product_id": "ph.app.jade100"
+  },
+  {
+    "tid": 12,
+    "vip_exp": 12,
+    "tong_bao": 12,
+    "currency_code": "CNY",
+    "price_cent": 1200,
+    "product_id": "ph.app.jade120"
+  },
+  {
+    "tid": 18,
+    "vip_exp": 18,
+    "tong_bao": 18,
+    "currency_code": "CNY",
+    "price_cent": 1800,
+    "product_id": "ph.app.jade180"
+  },
+  {
+    "tid": 20,
+    "vip_exp": 20,
+    "tong_bao": 20,
+    "currency_code": "CNY",
+    "price_cent": 2000,
+    "product_id": "ph.app.jade200"
+  },
+  {
+    "tid": 25,
+    "vip_exp": 25,
+    "tong_bao": 25,
+    "currency_code": "CNY",
+    "price_cent": 2500,
+    "product_id": "ph.app.jade250"
+  },
+  {
+    "tid": 30,
+    "vip_exp": 30,
+    "tong_bao": 30,
+    "currency_code": "CNY",
+    "price_cent": 3000,
+    "product_id": "ph.app.jade300"
+  },
+  {
+    "tid": 68,
+    "vip_exp": 68,
+    "tong_bao": 68,
+    "currency_code": "CNY",
+    "price_cent": 6800,
+    "product_id": "ph.app.jade680"
+  },
+  {
+    "tid": 88,
+    "vip_exp": 88,
+    "tong_bao": 88,
+    "currency_code": "CNY",
+    "price_cent": 8800,
+    "product_id": "ph.app.jade880"
+  },
+  {
+    "tid": 98,
+    "vip_exp": 98,
+    "tong_bao": 98,
+    "currency_code": "CNY",
+    "price_cent": 9800,
+    "product_id": "ph.app.jade980"
+  },
+  {
+    "tid": 128,
+    "vip_exp": 128,
+    "tong_bao": 128,
+    "currency_code": "CNY",
+    "price_cent": 12800,
+    "product_id": "ph.app.jade1280"
+  },
+  {
+    "tid": 168,
+    "vip_exp": 168,
+    "tong_bao": 168,
+    "currency_code": "CNY",
+    "price_cent": 16800,
+    "product_id": "ph.app.jade1680"
+  },
+  {
+    "tid": 198,
+    "vip_exp": 198,
+    "tong_bao": 198,
+    "currency_code": "CNY",
+    "price_cent": 19800,
+    "product_id": "ph.app.jade1980"
+  },
+  {
+    "tid": 328,
+    "vip_exp": 328,
+    "tong_bao": 328,
+    "currency_code": "CNY",
+    "price_cent": 32800,
+    "product_id": "ph.app.jade3280"
+  },
+  {
+    "tid": 648,
+    "vip_exp": 648,
+    "tong_bao": 648,
+    "currency_code": "CNY",
+    "price_cent": 64800,
+    "product_id": "ph.app.jade6480"
+  },
+  {
+    "tid": 1998,
+    "vip_exp": 1998,
+    "tong_bao": 1998,
+    "currency_code": "CNY",
+    "price_cent": 199800,
+    "product_id": "ph.app.jade19980"
+  },
+  {
+    "tid": 2998,
+    "vip_exp": 2998,
+    "tong_bao": 2998,
+    "currency_code": "CNY",
+    "price_cent": 299800,
+    "product_id": "ph.app.jade29980"
+  },
+  {
+    "tid": 4998,
+    "vip_exp": 4998,
+    "tong_bao": 4998,
+    "currency_code": "CNY",
+    "price_cent": 499800,
+    "product_id": "ph.app.jade49980"
+  },
+  {
+    "tid": 9998,
+    "vip_exp": 9998,
+    "tong_bao": 9998,
+    "currency_code": "CNY",
+    "price_cent": 999800,
+    "product_id": "ph.app.jade99980"
+  },
+  {
+    "tid": 10000,
+    "vip_exp": 10000,
+    "tong_bao": 10000,
+    "currency_code": "CNY",
+    "price_cent": 1000000,
+    "product_id": "ph.app.jade100000"
+  }
+]

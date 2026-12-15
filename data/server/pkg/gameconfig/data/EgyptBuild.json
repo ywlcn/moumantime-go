@@ -1,0 +1,447 @@
+[
+  {
+    "tid": 801,
+    "upgrade_sequence": 1,
+    "type": 101,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 801,
+    "unlock_con": [
+      105,
+      [
+        1
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [
+      122003,
+      122001,
+      122004,
+      122002,
+      122005,
+      122006,
+      122007
+    ],
+    "lv_effects": [
+      3223
+    ],
+    "top_bar": [],
+    "show_name": "5602",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5603",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 802,
+    "upgrade_sequence": 2,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122001,
+    "worker": 802,
+    "unlock_con": [
+      100,
+      [
+        1
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122001
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5604",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5605",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 803,
+    "upgrade_sequence": 3,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122003,
+    "worker": 803,
+    "unlock_con": [
+      98,
+      [
+        2
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122003
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5606",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5607",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 804,
+    "upgrade_sequence": 4,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122002,
+    "worker": 804,
+    "unlock_con": [
+      98,
+      [
+        5
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122002
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5608",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5609",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 805,
+    "upgrade_sequence": 10,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122004,
+    "worker": 805,
+    "unlock_con": [
+      98,
+      [
+        29
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122004
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5610",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5611",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 806,
+    "upgrade_sequence": 7,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122007,
+    "worker": 806,
+    "unlock_con": [
+      98,
+      [
+        17
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122007
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5612",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5613",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 807,
+    "upgrade_sequence": 6,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122005,
+    "worker": 807,
+    "unlock_con": [
+      98,
+      [
+        13
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122005
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5614",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5615",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 808,
+    "upgrade_sequence": 9,
+    "type": 102,
+    "map": 4,
+    "res_tid": 122006,
+    "worker": 808,
+    "unlock_con": [
+      98,
+      [
+        21
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [
+      200001
+    ],
+    "lv_cost": [
+      122006
+    ],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5616",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5617",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 809,
+    "upgrade_sequence": 11,
+    "type": 103,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 0,
+    "unlock_con": [
+      98,
+      [
+        32
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [
+      122006,
+      122007
+    ],
+    "lv_effects": [
+      3207
+    ],
+    "top_bar": [],
+    "show_name": "5618",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5619",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 810,
+    "upgrade_sequence": 5,
+    "type": 103,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 0,
+    "unlock_con": [
+      98,
+      [
+        9
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [
+      122003,
+      122002
+    ],
+    "lv_effects": [
+      3207
+    ],
+    "top_bar": [],
+    "show_name": "5620",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5621",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 811,
+    "upgrade_sequence": 8,
+    "type": 103,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 0,
+    "unlock_con": [
+      98,
+      [
+        19
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [
+      122002,
+      122007
+    ],
+    "lv_effects": [
+      3207
+    ],
+    "top_bar": [],
+    "show_name": "3195",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5622",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 812,
+    "upgrade_sequence": 12,
+    "type": 106,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 0,
+    "unlock_con": [
+      105,
+      [
+        20
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5623",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5624",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": true
+  },
+  {
+    "tid": 813,
+    "upgrade_sequence": 0,
+    "type": 105,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 0,
+    "unlock_con": [
+      98,
+      [
+        4
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5625",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5626",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  },
+  {
+    "tid": 814,
+    "upgrade_sequence": 0,
+    "type": 104,
+    "map": 4,
+    "res_tid": 0,
+    "worker": 0,
+    "unlock_con": [
+      105,
+      [
+        6
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "unlock_skills": [],
+    "lv_cost": [],
+    "lv_effects": [],
+    "top_bar": [],
+    "show_name": "5627",
+    "show_icon": "",
+    "people_count_icon": "",
+    "desc": "5628",
+    "build_power": 0,
+    "build_spine_scale": 0.64,
+    "audio": 0,
+    "isAutoBuild": false
+  }
+]

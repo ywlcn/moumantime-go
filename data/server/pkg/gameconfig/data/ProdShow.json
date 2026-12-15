@@ -1,0 +1,226 @@
+[
+  {
+    "tid": 100001,
+    "tech": 0,
+    "prod_worth": 100,
+    "type": 0,
+    "res_type": 1
+  },
+  {
+    "tid": 100002,
+    "tech": 0,
+    "prod_worth": 100,
+    "type": 0,
+    "res_type": 1
+  },
+  {
+    "tid": 100003,
+    "tech": 0,
+    "prod_worth": 100,
+    "type": 0,
+    "res_type": 1
+  },
+  {
+    "tid": 100004,
+    "tech": 214,
+    "prod_worth": 200,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100005,
+    "tech": 401,
+    "prod_worth": 500,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100006,
+    "tech": 312,
+    "prod_worth": 450,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100007,
+    "tech": 406,
+    "prod_worth": 800,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100008,
+    "tech": 503,
+    "prod_worth": 1350,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100009,
+    "tech": 431,
+    "prod_worth": 1600,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100010,
+    "tech": 527,
+    "prod_worth": 1800,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100015,
+    "tech": 657,
+    "prod_worth": 1750,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100016,
+    "tech": 601,
+    "prod_worth": 1300,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100013,
+    "tech": 707,
+    "prod_worth": 1900,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100014,
+    "tech": 701,
+    "prod_worth": 1400,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100023,
+    "tech": 801,
+    "prod_worth": 1800,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100018,
+    "tech": 831,
+    "prod_worth": 2400,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100029,
+    "tech": 901,
+    "prod_worth": 3700,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100030,
+    "tech": 934,
+    "prod_worth": 4800,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100031,
+    "tech": 1101,
+    "prod_worth": 7220,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100032,
+    "tech": 1134,
+    "prod_worth": 7200,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 122001,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 122005,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 122006,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 122007,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 122002,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 122003,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 122004,
+    "tech": 0,
+    "prod_worth": 10000,
+    "type": 1,
+    "res_type": 0
+  },
+  {
+    "tid": 100033,
+    "tech": 1301,
+    "prod_worth": 15000,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100034,
+    "tech": 1336,
+    "prod_worth": 12000,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100035,
+    "tech": 1501,
+    "prod_worth": 20000,
+    "type": 0,
+    "res_type": 2
+  },
+  {
+    "tid": 100036,
+    "tech": 1542,
+    "prod_worth": 22000,
+    "type": 0,
+    "res_type": 3
+  },
+  {
+    "tid": 100037,
+    "tech": 1701,
+    "prod_worth": 22000,
+    "type": 0,
+    "res_type": 2
+  }
+]

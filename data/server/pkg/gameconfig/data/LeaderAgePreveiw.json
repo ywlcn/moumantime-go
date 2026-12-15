@@ -1,0 +1,732 @@
+[
+  {
+    "tid": 101,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      101
+    ],
+    "unlock_soldier_list": []
+  },
+  {
+    "tid": 102,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      101
+    ],
+    "unlock_soldier_list": []
+  },
+  {
+    "tid": 201,
+    "unlock_new_builld": [
+      201,
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      101,
+      201,
+      102,
+      202
+    ]
+  },
+  {
+    "tid": 202,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      201,
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "unlock_soldier_list": [
+      101,
+      201,
+      102,
+      202
+    ]
+  },
+  {
+    "tid": 203,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      201,
+      301,
+      302,
+      303,
+      304,
+      305
+    ],
+    "unlock_soldier_list": [
+      101,
+      201,
+      102,
+      202
+    ]
+  },
+  {
+    "tid": 301,
+    "unlock_new_builld": [
+      401,
+      402,
+      403,
+      404
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      103,
+      203,
+      303,
+      104,
+      204,
+      304
+    ]
+  },
+  {
+    "tid": 302,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      401,
+      402,
+      403,
+      404
+    ],
+    "unlock_soldier_list": [
+      103,
+      203,
+      303,
+      104,
+      204,
+      304
+    ]
+  },
+  {
+    "tid": 303,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      401,
+      402,
+      403,
+      404
+    ],
+    "unlock_soldier_list": [
+      103,
+      203,
+      303,
+      104,
+      204,
+      304
+    ]
+  },
+  {
+    "tid": 401,
+    "unlock_new_builld": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      105,
+      205,
+      305,
+      405,
+      106,
+      206,
+      306,
+      406
+    ]
+  },
+  {
+    "tid": 402,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "unlock_soldier_list": [
+      105,
+      205,
+      305,
+      405,
+      106,
+      206,
+      306,
+      406
+    ]
+  },
+  {
+    "tid": 403,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      501,
+      502,
+      503,
+      504,
+      505
+    ],
+    "unlock_soldier_list": [
+      105,
+      205,
+      305,
+      405,
+      106,
+      206,
+      306,
+      406
+    ]
+  },
+  {
+    "tid": 501,
+    "unlock_new_builld": [
+      601,
+      602,
+      603
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      107,
+      207,
+      307,
+      407,
+      108,
+      208,
+      308,
+      408
+    ]
+  },
+  {
+    "tid": 502,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      601,
+      602,
+      603
+    ],
+    "unlock_soldier_list": [
+      107,
+      207,
+      307,
+      407,
+      108,
+      208,
+      308,
+      408
+    ]
+  },
+  {
+    "tid": 503,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      601,
+      602,
+      603
+    ],
+    "unlock_soldier_list": [
+      107,
+      207,
+      307,
+      407,
+      108,
+      208,
+      308,
+      408
+    ]
+  },
+  {
+    "tid": 601,
+    "unlock_new_builld": [
+      701,
+      702,
+      703
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      109,
+      209,
+      309,
+      409,
+      110,
+      210,
+      310,
+      410
+    ]
+  },
+  {
+    "tid": 602,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      701,
+      702,
+      703
+    ],
+    "unlock_soldier_list": [
+      109,
+      209,
+      309,
+      409,
+      110,
+      210,
+      310,
+      410
+    ]
+  },
+  {
+    "tid": 603,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      701,
+      702,
+      703
+    ],
+    "unlock_soldier_list": [
+      109,
+      209,
+      309,
+      409,
+      110,
+      210,
+      310,
+      410
+    ]
+  },
+  {
+    "tid": 701,
+    "unlock_new_builld": [
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      111,
+      211,
+      311,
+      411,
+      112,
+      212,
+      312,
+      412
+    ]
+  },
+  {
+    "tid": 702,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807
+    ],
+    "unlock_soldier_list": [
+      111,
+      211,
+      311,
+      411,
+      112,
+      212,
+      312,
+      412
+    ]
+  },
+  {
+    "tid": 703,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807
+    ],
+    "unlock_soldier_list": [
+      111,
+      211,
+      311,
+      411,
+      112,
+      212,
+      312,
+      412
+    ]
+  },
+  {
+    "tid": 801,
+    "unlock_new_builld": [
+      901,
+      902,
+      903
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      113,
+      213,
+      313,
+      413,
+      114,
+      214,
+      314,
+      414
+    ]
+  },
+  {
+    "tid": 802,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      901,
+      902,
+      903
+    ],
+    "unlock_soldier_list": [
+      113,
+      213,
+      313,
+      413,
+      114,
+      214,
+      314,
+      414
+    ]
+  },
+  {
+    "tid": 803,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      901,
+      902,
+      903
+    ],
+    "unlock_soldier_list": [
+      113,
+      213,
+      313,
+      413,
+      114,
+      214,
+      314,
+      414
+    ]
+  },
+  {
+    "tid": 901,
+    "unlock_new_builld": [
+      1001,
+      1002,
+      1003
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      115,
+      215,
+      315,
+      415,
+      116,
+      216,
+      316,
+      416
+    ]
+  },
+  {
+    "tid": 902,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1001,
+      1002,
+      1003
+    ],
+    "unlock_soldier_list": [
+      115,
+      215,
+      315,
+      415,
+      116,
+      216,
+      316,
+      416
+    ]
+  },
+  {
+    "tid": 903,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1001,
+      1002,
+      1003
+    ],
+    "unlock_soldier_list": [
+      115,
+      215,
+      315,
+      415,
+      116,
+      216,
+      316,
+      416
+    ]
+  },
+  {
+    "tid": 1001,
+    "unlock_new_builld": [
+      1101,
+      1108,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      117,
+      217,
+      317,
+      417,
+      118,
+      218,
+      318,
+      418
+    ]
+  },
+  {
+    "tid": 1002,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1101,
+      1108,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107
+    ],
+    "unlock_soldier_list": [
+      117,
+      217,
+      317,
+      417,
+      118,
+      218,
+      318,
+      418
+    ]
+  },
+  {
+    "tid": 1003,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1101,
+      1108,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107
+    ],
+    "unlock_soldier_list": [
+      117,
+      217,
+      317,
+      417,
+      118,
+      218,
+      318,
+      418
+    ]
+  },
+  {
+    "tid": 1101,
+    "unlock_new_builld": [
+      1109,
+      1110,
+      1111,
+      1112
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      119,
+      120,
+      219,
+      220,
+      319,
+      320,
+      419,
+      420
+    ]
+  },
+  {
+    "tid": 1102,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1109,
+      1110,
+      1111,
+      1112
+    ],
+    "unlock_soldier_list": [
+      119,
+      120,
+      219,
+      220,
+      319,
+      320,
+      419,
+      420
+    ]
+  },
+  {
+    "tid": 1103,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1109,
+      1110,
+      1111,
+      1112
+    ],
+    "unlock_soldier_list": [
+      119,
+      120,
+      219,
+      220,
+      319,
+      320,
+      419,
+      420
+    ]
+  },
+  {
+    "tid": 1201,
+    "unlock_new_builld": [
+      1113,
+      1114,
+      1115,
+      1116
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      121,
+      122,
+      221,
+      222,
+      321,
+      322,
+      421,
+      422
+    ]
+  },
+  {
+    "tid": 1202,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1113,
+      1114,
+      1115,
+      1116
+    ],
+    "unlock_soldier_list": [
+      121,
+      122,
+      221,
+      222,
+      321,
+      322,
+      421,
+      422
+    ]
+  },
+  {
+    "tid": 1203,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1113,
+      1114,
+      1115,
+      1116
+    ],
+    "unlock_soldier_list": [
+      121,
+      122,
+      221,
+      222,
+      321,
+      322,
+      421,
+      422
+    ]
+  },
+  {
+    "tid": 1301,
+    "unlock_new_builld": [
+      1117,
+      1118
+    ],
+    "up_lv_builld": [],
+    "unlock_soldier_list": [
+      123,
+      124,
+      223,
+      224,
+      323,
+      324,
+      423,
+      424
+    ]
+  },
+  {
+    "tid": 1302,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1117,
+      1118
+    ],
+    "unlock_soldier_list": [
+      123,
+      124,
+      223,
+      224,
+      323,
+      324,
+      423,
+      424
+    ]
+  },
+  {
+    "tid": 1303,
+    "unlock_new_builld": [],
+    "up_lv_builld": [
+      1117,
+      1118
+    ],
+    "unlock_soldier_list": [
+      123,
+      124,
+      223,
+      224,
+      323,
+      324,
+      423,
+      424
+    ]
+  }
+]

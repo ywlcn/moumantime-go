@@ -1,0 +1,2612 @@
+[
+  {
+    "activityId": 865,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "经营补给·1",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 1
+          },
+          {
+            "Item": 156107,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "经营补给·2",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 1
+          },
+          {
+            "Item": 156107,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "经营补给·3",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 2
+          },
+          {
+            "Item": 156107,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "经营补给·4",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 2
+          },
+          {
+            "Item": 156107,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "经营补给·5",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 3
+          },
+          {
+            "Item": 156107,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "经营补给·6",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 3
+          },
+          {
+            "Item": 156107,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "经营补给·7",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 4
+          },
+          {
+            "Item": 156107,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "经营补给·8",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 4
+          },
+          {
+            "Item": 156107,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "经营补给·9",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 5
+          },
+          {
+            "Item": 156107,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "经营补给·10",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 5
+          },
+          {
+            "Item": 156107,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "经营补给·11",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 110,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 6
+          },
+          {
+            "Item": 156107,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "经营补给·12",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 156102,
+            "Count": 6
+          },
+          {
+            "Item": 156107,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 867,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "西域行囊·1",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 1
+          },
+          {
+            "Item": 178001,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "西域行囊·2",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 1
+          },
+          {
+            "Item": 178001,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "西域行囊·3",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 2
+          },
+          {
+            "Item": 178001,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "西域行囊·4",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 2
+          },
+          {
+            "Item": 178001,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "西域行囊·5",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 3
+          },
+          {
+            "Item": 178001,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "西域行囊·6",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 3
+          },
+          {
+            "Item": 178001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "西域行囊·7",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 4
+          },
+          {
+            "Item": 178001,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "西域行囊·8",
+        "shopType": 347,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 4
+          },
+          {
+            "Item": 178001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "西域商店·1",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 5
+          },
+          {
+            "Item": 178001,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "西域商店·2",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 5
+          },
+          {
+            "Item": 178001,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "西域商店·3",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 6
+          },
+          {
+            "Item": 178001,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "西域商店·4",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 6
+          },
+          {
+            "Item": 178001,
+            "Count": 8
+          }
+        ]
+      },
+      {
+        "id": 40013,
+        "name": "西域商店·5",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 7
+          },
+          {
+            "Item": 178001,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40014,
+        "name": "西域商店·6",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 7
+          },
+          {
+            "Item": 178001,
+            "Count": 8
+          }
+        ]
+      },
+      {
+        "id": 40015,
+        "name": "西域商店·7",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 8
+          },
+          {
+            "Item": 178001,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 40016,
+        "name": "西域商店·8",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 8
+          },
+          {
+            "Item": 178001,
+            "Count": 8
+          }
+        ]
+      },
+      {
+        "id": 40017,
+        "name": "西域商店·9",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 9
+          },
+          {
+            "Item": 178001,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 40018,
+        "name": "西域商店·10",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 9
+          },
+          {
+            "Item": 178001,
+            "Count": 11
+          }
+        ]
+      },
+      {
+        "id": 40019,
+        "name": "西域商店·11",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 110,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 10
+          },
+          {
+            "Item": 178001,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 40020,
+        "name": "西域商店·12",
+        "shopType": 349,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 178002,
+            "Count": 10
+          },
+          {
+            "Item": 178001,
+            "Count": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 847,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "九州兑换·1",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 20,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 1
+          },
+          {
+            "Item": 171302,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "九州兑换·2",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 40,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 1
+          },
+          {
+            "Item": 171302,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "九州兑换·3",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 60,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 2
+          },
+          {
+            "Item": 171302,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "九州兑换·4",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 80,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 2
+          },
+          {
+            "Item": 171302,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "九州兑换·5",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 100,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 3
+          },
+          {
+            "Item": 171302,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "九州兑换·6",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 3
+          },
+          {
+            "Item": 171302,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "九州兑换·7",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 140,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 4
+          },
+          {
+            "Item": 171302,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "九州兑换·8",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 160,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 4
+          },
+          {
+            "Item": 171302,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "九州兑换·9",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 180,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 5
+          },
+          {
+            "Item": 171302,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "九州兑换·10",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 200,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 5
+          },
+          {
+            "Item": 171302,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "九州兑换·11",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 220,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 6
+          },
+          {
+            "Item": 171302,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "九州兑换·12",
+        "shopType": 321,
+        "param": "4|0|0|0",
+        "costItem": 171364,
+        "cost": 240,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 171301,
+            "Count": 6
+          },
+          {
+            "Item": 171302,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 814,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "江湖商店·1",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 1
+          },
+          {
+            "Item": 155007,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "江湖商店·2",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 1
+          },
+          {
+            "Item": 155007,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "江湖商店·3",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 2
+          },
+          {
+            "Item": 155007,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "江湖商店·4",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 2
+          },
+          {
+            "Item": 155007,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "江湖商店·5",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 3
+          },
+          {
+            "Item": 155007,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "江湖商店·6",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 3
+          },
+          {
+            "Item": 155007,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "江湖商店·7",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 4
+          },
+          {
+            "Item": 155007,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "江湖商店·8",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 4
+          },
+          {
+            "Item": 155007,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "江湖商店·9",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 5
+          },
+          {
+            "Item": 155007,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "江湖商店·10",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 5
+          },
+          {
+            "Item": 155007,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "江湖商店·11",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 110,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 6
+          },
+          {
+            "Item": 155007,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "江湖商店·12",
+        "shopType": 271,
+        "param": "4|0|0|0",
+        "costItem": 101000,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 6
+          },
+          {
+            "Item": 155007,
+            "Count": 8
+          }
+        ]
+      },
+      {
+        "id": 40013,
+        "name": "江湖补给·1",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 7
+          },
+          {
+            "Item": 155007,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40014,
+        "name": "江湖补给·2",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 7
+          },
+          {
+            "Item": 155007,
+            "Count": 8
+          }
+        ]
+      },
+      {
+        "id": 40015,
+        "name": "江湖补给·3",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 8
+          },
+          {
+            "Item": 155007,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 40016,
+        "name": "江湖补给·4",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 8
+          },
+          {
+            "Item": 155007,
+            "Count": 8
+          }
+        ]
+      },
+      {
+        "id": 40017,
+        "name": "江湖补给·5",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 9
+          },
+          {
+            "Item": 155007,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 40018,
+        "name": "江湖补给·6",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 9
+          },
+          {
+            "Item": 155007,
+            "Count": 11
+          }
+        ]
+      },
+      {
+        "id": 40019,
+        "name": "江湖补给·7",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 10
+          },
+          {
+            "Item": 155007,
+            "Count": 10
+          }
+        ]
+      },
+      {
+        "id": 40020,
+        "name": "江湖补给·8",
+        "shopType": 273,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 155011,
+            "Count": 10
+          },
+          {
+            "Item": 155007,
+            "Count": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 816,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "伏魔补给·1",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 1
+          },
+          {
+            "Item": 173108,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "伏魔补给·2",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 1
+          },
+          {
+            "Item": 173108,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "伏魔补给·3",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 2
+          },
+          {
+            "Item": 173108,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "伏魔补给·4",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 2
+          },
+          {
+            "Item": 173108,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "伏魔补给·5",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 3
+          },
+          {
+            "Item": 173108,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "伏魔补给·6",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 3
+          },
+          {
+            "Item": 173108,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "伏魔补给·7",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 4
+          },
+          {
+            "Item": 173108,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "伏魔补给·8",
+        "shopType": 324,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 173112,
+            "Count": 4
+          },
+          {
+            "Item": 173108,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 817,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "补天行囊·1",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 1
+          },
+          {
+            "Item": 177107,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "补天行囊·2",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 1
+          },
+          {
+            "Item": 177107,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "补天行囊·3",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 2
+          },
+          {
+            "Item": 177107,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "补天行囊·4",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 2
+          },
+          {
+            "Item": 177107,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "补天行囊·5",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 3
+          },
+          {
+            "Item": 177107,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "补天行囊·6",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 3
+          },
+          {
+            "Item": 177107,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "补天行囊·7",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 4
+          },
+          {
+            "Item": 177107,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "补天行囊·8",
+        "shopType": 341,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 177109,
+            "Count": 4
+          },
+          {
+            "Item": 177107,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 809,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "异兽养成·1",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 1
+          },
+          {
+            "Item": 110130,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "异兽养成·2",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 1
+          },
+          {
+            "Item": 110130,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "异兽养成·3",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 2
+          },
+          {
+            "Item": 110130,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "异兽养成·4",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 2
+          },
+          {
+            "Item": 110130,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "异兽养成·5",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 3
+          },
+          {
+            "Item": 110130,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "异兽养成·6",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 3
+          },
+          {
+            "Item": 110130,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "异兽养成·7",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 4
+          },
+          {
+            "Item": 110130,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "异兽养成·8",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 4
+          },
+          {
+            "Item": 110130,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "异兽养成·9",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 5
+          },
+          {
+            "Item": 110130,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "异兽养成·10",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 5
+          },
+          {
+            "Item": 110130,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "异兽养成·11",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 110,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 6
+          },
+          {
+            "Item": 110130,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "异兽养成·12",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 110219,
+            "Count": 6
+          },
+          {
+            "Item": 110130,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 818,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "纵横补给·1",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 1
+          },
+          {
+            "Item": 176050,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "纵横补给·2",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 1
+          },
+          {
+            "Item": 176050,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "纵横补给·3",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 2
+          },
+          {
+            "Item": 176050,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "纵横补给·4",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 2
+          },
+          {
+            "Item": 176050,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "纵横补给·5",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 3
+          },
+          {
+            "Item": 176050,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "纵横补给·6",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 3
+          },
+          {
+            "Item": 176050,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "纵横补给·7",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 4
+          },
+          {
+            "Item": 176050,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "纵横补给·8",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 4
+          },
+          {
+            "Item": 176050,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "纵横补给·9",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 90,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 5
+          },
+          {
+            "Item": 176050,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "纵横补给·10",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 100,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 5
+          },
+          {
+            "Item": 176050,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "纵横补给·11",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 110,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 6
+          },
+          {
+            "Item": 176050,
+            "Count": 7
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "纵横补给·12",
+        "shopType": 227,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 176052,
+            "Count": 6
+          },
+          {
+            "Item": 176050,
+            "Count": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 841,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "先锋探索补给·1",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 1
+          },
+          {
+            "Item": 181002,
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "先锋探索补给·2",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 1
+          },
+          {
+            "Item": 181002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "先锋探索补给·3",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 2
+          },
+          {
+            "Item": 181002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "先锋探索补给·4",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 2
+          },
+          {
+            "Item": 181002,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "先锋探索补给·5",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 3
+          },
+          {
+            "Item": 181002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "先锋探索补给·6",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 3
+          },
+          {
+            "Item": 181002,
+            "Count": 5
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "先锋探索补给·7",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 4
+          },
+          {
+            "Item": 181002,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "先锋探索补给·8",
+        "shopType": 355,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 182001,
+            "Count": 4
+          },
+          {
+            "Item": 181002,
+            "Count": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "activityId": 813,
+    "offers": [
+      {
+        "id": 40001,
+        "name": "燕云军需礼包·1",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 10,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40002,
+        "name": "燕云军需礼包·2",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 20,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40003,
+        "name": "燕云军需礼包·3",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 30,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40004,
+        "name": "燕云军需礼包·4",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 40,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40005,
+        "name": "燕云军需礼包·5",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 50,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40006,
+        "name": "燕云军需礼包·6",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 60,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40007,
+        "name": "燕云军需礼包·7",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 70,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40008,
+        "name": "燕云军需礼包·8",
+        "shopType": 288,
+        "param": "2|0|0|0",
+        "costItem": 101000,
+        "cost": 80,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161003,
+            "Count": 100
+          }
+        ]
+      },
+      {
+        "id": 40009,
+        "name": "燕云军粮兑换·9",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 90,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161006,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40010,
+        "name": "燕云军粮兑换·10",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 100,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161004,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40011,
+        "name": "燕云军粮兑换·11",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 110,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161005,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 40012,
+        "name": "燕云军粮兑换·12",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 120,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161006,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40013,
+        "name": "燕云军粮兑换·13",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 130,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161004,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40014,
+        "name": "燕云军粮兑换·14",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 140,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161005,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 40015,
+        "name": "燕云军粮兑换·15",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 150,
+        "limit": 5,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161006,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40016,
+        "name": "燕云军粮兑换·16",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 160,
+        "limit": 3,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161004,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40017,
+        "name": "燕云军粮兑换·17",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 170,
+        "limit": 4,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161005,
+            "Count": 3
+          }
+        ]
+      },
+      {
+        "id": 40018,
+        "name": "燕云军粮兑换·18",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 180,
+        "limit": 5,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161006,
+            "Count": 4
+          }
+        ]
+      },
+      {
+        "id": 40019,
+        "name": "燕云军粮兑换·19",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 190,
+        "limit": 3,
+        "daily": true,
+        "rewards": [
+          {
+            "Item": 161004,
+            "Count": 2
+          }
+        ]
+      },
+      {
+        "id": 40020,
+        "name": "燕云军粮兑换·20",
+        "shopType": 286,
+        "param": "4|0|0|0",
+        "costItem": 161003,
+        "cost": 200,
+        "limit": 4,
+        "daily": false,
+        "rewards": [
+          {
+            "Item": 161005,
+            "Count": 3
+          }
+        ]
+      }
+    ]
+  }
+]

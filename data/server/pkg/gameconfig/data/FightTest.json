@@ -1,0 +1,1869 @@
+[
+  {
+    "tid": 1,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [],
+    "pet_lvs": [],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 40,
+    "armour": 100,
+    "age": 8
+  },
+  {
+    "tid": 2,
+    "giants": [
+      102078
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 10000000,
+    "giant_hp": [
+      10000000000,
+      10000000000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 3,
+    "giants": [
+      102095,
+      102095,
+      102095
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [
+      50000
+    ],
+    "extra_effect_lvs": [
+      5
+    ],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [],
+    "pet_lvs": [],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 4,
+    "giants": [
+      102085,
+      102085,
+      102085
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [],
+    "pet_lvs": [],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 5,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115022
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 6,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 7,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115033
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 8,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115011
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 9,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115012
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 10,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115013
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 11,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115014
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 12,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115015
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 13,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115016
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 14,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115017
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 15,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115030
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 16,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115031
+    ],
+    "pet_lvs": [
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 17,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115018,
+      115021
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 18,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115018,
+      115019
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 19,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115018,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 20,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115018,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 21,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115021,
+      115019
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 22,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115021,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 23,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115021,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 24,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115019,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 25,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115019,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 26,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115022,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 27,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115018,
+      115021
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 28,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115018,
+      115019
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 29,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115018,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 30,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115018,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 31,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115021,
+      115019
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 32,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115021,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 33,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115021,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 34,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115019,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 35,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115019,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 36,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115020,
+      115022,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 37,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115020,
+      115021
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 38,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115020,
+      115022
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 39,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115020,
+      115033
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 40,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115020,
+      115019
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  },
+  {
+    "tid": 41,
+    "giants": [
+      102003,
+      102013,
+      102020,
+      102016,
+      102004,
+      102041,
+      102039,
+      102028,
+      102054,
+      102050,
+      102055,
+      102046
+    ],
+    "giant_stars": [
+      5
+    ],
+    "attack": 2000,
+    "giant_hp": [
+      1000,
+      1000
+    ],
+    "giant_power": [
+      10000,
+      10000
+    ],
+    "extra_effects": [],
+    "extra_effect_lvs": [],
+    "extra_effects2": [],
+    "extra_effect_lvs2": [],
+    "pets": [
+      115032,
+      115020,
+      115018
+    ],
+    "pet_lvs": [
+      1,
+      1,
+      1
+    ],
+    "ploys": [],
+    "ploy_lvs": [],
+    "firepower": 0,
+    "armour": 0,
+    "age": 0
+  }
+]

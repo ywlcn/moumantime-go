@@ -1,0 +1,2198 @@
+[
+  {
+    "tid": 10300001,
+    "mate": 103000,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300001,
+    "spine_scale": 941,
+    "audio": "audio/mate/jingw",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300002,
+    "mate": 103000,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300002,
+    "spine_scale": 941,
+    "audio": "audio/mate/jingw",
+    "volume": 100,
+    "need_item": 144001,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13001,
+      13002,
+      13003
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_jingwei_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300101,
+    "mate": 103001,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300101,
+    "spine_scale": 944,
+    "audio": "audio/mate/xis",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300102,
+    "mate": 103001,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300102,
+    "spine_scale": 998,
+    "audio": "audio/mate/xis",
+    "volume": 100,
+    "need_item": 144002,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13101,
+      13102,
+      13103
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_xis_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300103,
+    "mate": 103001,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300103,
+    "spine_scale": 1007,
+    "audio": "audio/mate/xis",
+    "volume": 100,
+    "need_item": 144231,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13101,
+      13104,
+      13105
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_xis_2",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300104,
+    "mate": 103001,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300104,
+    "spine_scale": 985,
+    "audio": "audio/mate/xis",
+    "volume": 100,
+    "need_item": 144232,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13101,
+      13106,
+      13107
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_xis_3",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300105,
+    "mate": 103001,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300105,
+    "spine_scale": 979,
+    "audio": "audio/mate/xis",
+    "volume": 100,
+    "need_item": 144233,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13101,
+      13108,
+      13109
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_xis_4",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300106,
+    "mate": 103001,
+    "show_quality": 5,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": true,
+    "up_quality_lv": 1,
+    "res_id": 10300106,
+    "spine_scale": 1000,
+    "audio": "audio/mate/xis",
+    "volume": 100,
+    "need_item": 144234,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5021,
+    "power_config": 5023,
+    "skills": [
+      13101,
+      13110,
+      13111
+    ],
+    "skill_configs": [
+      5022,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_xis_5",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300201,
+    "mate": 103002,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300201,
+    "spine_scale": 994,
+    "audio": "audio/mate/yaoj",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300202,
+    "mate": 103002,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300202,
+    "spine_scale": 941,
+    "audio": "audio/mate/yaoj",
+    "volume": 100,
+    "need_item": 144006,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13401,
+      13402,
+      13403
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_yaoji_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300203,
+    "mate": 103002,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300203,
+    "spine_scale": 941,
+    "audio": "audio/mate/yaoj",
+    "volume": 100,
+    "need_item": 144241,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13401,
+      13404,
+      13405
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_yaoji_2",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300204,
+    "mate": 103002,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300204,
+    "spine_scale": 1038,
+    "audio": "audio/mate/yaoj",
+    "volume": 100,
+    "need_item": 144242,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13401,
+      13406,
+      13407
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_yaoji_3",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300205,
+    "mate": 103002,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300205,
+    "spine_scale": 995,
+    "audio": "audio/mate/yaoj",
+    "volume": 100,
+    "need_item": 144243,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13401,
+      13408,
+      13409
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_yaoji_4",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300206,
+    "mate": 103002,
+    "show_quality": 5,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": true,
+    "up_quality_lv": 1,
+    "res_id": 10300206,
+    "spine_scale": 999,
+    "audio": "audio/mate/yaoj",
+    "volume": 100,
+    "need_item": 144244,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5021,
+    "power_config": 5023,
+    "skills": [
+      13401,
+      13410,
+      13411
+    ],
+    "skill_configs": [
+      5022,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_yaoji_5",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300301,
+    "mate": 103003,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300301,
+    "spine_scale": 944,
+    "audio": "audio/mate/huaml",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300401,
+    "mate": 103004,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300401,
+    "spine_scale": 945,
+    "audio": "audio/mate/daj",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300402,
+    "mate": 103004,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300402,
+    "spine_scale": 945,
+    "audio": "audio/mate/daj",
+    "volume": 100,
+    "need_item": 144003,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13201,
+      13202,
+      13203
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_daji_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300403,
+    "mate": 103004,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300403,
+    "spine_scale": 942,
+    "audio": "audio/mate/daj",
+    "volume": 100,
+    "need_item": 144101,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13201,
+      13204,
+      13205
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_daji_2",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300404,
+    "mate": 103004,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300404,
+    "spine_scale": 1026,
+    "audio": "audio/mate/daj",
+    "volume": 100,
+    "need_item": 144102,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13201,
+      13206,
+      13207
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_daji_3",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300405,
+    "mate": 103004,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300405,
+    "spine_scale": 995,
+    "audio": "audio/mate/daj",
+    "volume": 100,
+    "need_item": 144103,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13201,
+      13208,
+      13209
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_daji_4",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300406,
+    "mate": 103004,
+    "show_quality": 5,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": true,
+    "up_quality_lv": 1,
+    "res_id": 10300406,
+    "spine_scale": 1017,
+    "audio": "audio/mate/daj",
+    "volume": 100,
+    "need_item": 144104,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5021,
+    "power_config": 5023,
+    "skills": [
+      13201,
+      13210,
+      13211
+    ],
+    "skill_configs": [
+      5022,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_daji_5",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300701,
+    "mate": 103007,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300701,
+    "spine_scale": 941,
+    "audio": "audio/mate/liss",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300801,
+    "mate": 103008,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300801,
+    "spine_scale": 941,
+    "audio": "audio/mate/zhongwy",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300802,
+    "mate": 103008,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300802,
+    "spine_scale": 990,
+    "audio": "audio/mate/zhongwy",
+    "volume": 100,
+    "need_item": 144007,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13501,
+      13502,
+      13503
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhongwuyan_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300803,
+    "mate": 103008,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300803,
+    "spine_scale": 995,
+    "audio": "audio/mate/zhongwy",
+    "volume": 100,
+    "need_item": 144110,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13501,
+      13504,
+      13505
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhongwuyan_2",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300804,
+    "mate": 103008,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300804,
+    "spine_scale": 942,
+    "audio": "audio/mate/zhongwy",
+    "volume": 100,
+    "need_item": 144111,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13501,
+      13506,
+      13507
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhongwuyan_3",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300805,
+    "mate": 103008,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300805,
+    "spine_scale": 942,
+    "audio": "audio/mate/zhongwy",
+    "volume": 100,
+    "need_item": 144112,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13501,
+      13508,
+      13509
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhongwuyan_4",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300806,
+    "mate": 103008,
+    "show_quality": 5,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": true,
+    "up_quality_lv": 1,
+    "res_id": 10300806,
+    "spine_scale": 950,
+    "audio": "audio/mate/zhongwy",
+    "volume": 100,
+    "need_item": 144113,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5021,
+    "power_config": 5023,
+    "skills": [
+      13501,
+      13510,
+      13511
+    ],
+    "skill_configs": [
+      5022,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhongwuyan_5",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10300901,
+    "mate": 103009,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10300901,
+    "spine_scale": 941,
+    "audio": "audio/mate/gaojl",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10300902,
+    "mate": 103009,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10300902,
+    "spine_scale": 945,
+    "audio": "audio/mate/gaojl",
+    "volume": 100,
+    "need_item": 144008,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13601,
+      13602,
+      13603
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_gaojianli_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301001,
+    "mate": 103010,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301001,
+    "spine_scale": 941,
+    "audio": "audio/mate/zhaofy",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301002,
+    "mate": 103010,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10301002,
+    "spine_scale": 998,
+    "audio": "audio/mate/zhaofy",
+    "volume": 100,
+    "need_item": 144004,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13301,
+      13302,
+      13303
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhaofeiyan_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301101,
+    "mate": 103011,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301101,
+    "spine_scale": 998,
+    "audio": "audio/mate/liurs",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301201,
+    "mate": 103012,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301201,
+    "spine_scale": 941,
+    "audio": "audio/mate/diaoc",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301202,
+    "mate": 103012,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10301202,
+    "spine_scale": 941,
+    "audio": "audio/mate/diaoc",
+    "volume": 100,
+    "need_item": 144009,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13701,
+      13702,
+      13703
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_diaochan_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301203,
+    "mate": 103012,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10301203,
+    "spine_scale": 942,
+    "audio": "audio/mate/diaoc",
+    "volume": 100,
+    "need_item": 144105,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13701,
+      13704,
+      13705
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_diaochan_2",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301204,
+    "mate": 103012,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10301204,
+    "spine_scale": 935,
+    "audio": "audio/mate/diaoc",
+    "volume": 100,
+    "need_item": 144106,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13701,
+      13706,
+      13707
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_diaochan_3",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301205,
+    "mate": 103012,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10301205,
+    "spine_scale": 1003,
+    "audio": "audio/mate/diaoc",
+    "volume": 100,
+    "need_item": 144107,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13701,
+      13708,
+      13709
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_diaochan_4",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301206,
+    "mate": 103012,
+    "show_quality": 5,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": true,
+    "up_quality_lv": 1,
+    "res_id": 10301206,
+    "spine_scale": 943,
+    "audio": "audio/mate/diaoc",
+    "volume": 100,
+    "need_item": 144108,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5021,
+    "power_config": 5023,
+    "skills": [
+      13701,
+      13710,
+      13711
+    ],
+    "skill_configs": [
+      5022,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_diaochan_5",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301301,
+    "mate": 103013,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301301,
+    "spine_scale": 941,
+    "audio": "audio/mate/wangzj",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301302,
+    "mate": 103013,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10301302,
+    "spine_scale": 990,
+    "audio": "audio/mate/wangzj",
+    "volume": 100,
+    "need_item": 144211,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13901,
+      13902,
+      13903
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10301401,
+    "mate": 103014,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301401,
+    "spine_scale": 950,
+    "audio": "audio/mate/yuj",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301501,
+    "mate": 103015,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301501,
+    "spine_scale": 990,
+    "audio": "audio/mate/yangyh",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301601,
+    "mate": 103016,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301601,
+    "spine_scale": 942,
+    "audio": "audio/mate/shanggwe",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301701,
+    "mate": 103017,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301701,
+    "spine_scale": 942,
+    "audio": "audio/mate/liqz",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301801,
+    "mate": 103018,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301801,
+    "spine_scale": 940,
+    "audio": "audio/mate/zhend",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10301901,
+    "mate": 103019,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10301901,
+    "spine_scale": 940,
+    "audio": "audio/mate/yekjln",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302101,
+    "mate": 103021,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302101,
+    "spine_scale": 998,
+    "audio": "audio/mate/kelaptl",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302001,
+    "mate": 103020,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302001,
+    "spine_scale": 960,
+    "audio": "audio/mate/yilsb",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302201,
+    "mate": 103022,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "jointTag/joyLife",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302201,
+    "spine_scale": 960,
+    "audio": "audio/mate/linwe",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302202,
+    "mate": 103022,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "jointTag/joyLife",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302202,
+    "spine_scale": 996,
+    "audio": "audio/mate/linwe",
+    "volume": 100,
+    "need_item": 144201,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      13801,
+      13802,
+      13803
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_diaochan_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10302301,
+    "mate": 103023,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "jointTag/joyLife",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302301,
+    "spine_scale": 1011,
+    "audio": "audio/mate/yeqm",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302401,
+    "mate": 103024,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302401,
+    "spine_scale": 953,
+    "audio": "audio/mate/niugls",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302501,
+    "mate": 103025,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302501,
+    "spine_scale": 1000,
+    "audio": "audio/mate/weidly",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302601,
+    "mate": 103026,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302601,
+    "spine_scale": 1020,
+    "audio": "audio/mate/change",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302602,
+    "mate": 103026,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10302602,
+    "spine_scale": 1056,
+    "audio": "audio/mate/change",
+    "volume": 100,
+    "need_item": 144221,
+    "need_count": 1,
+    "get_wine": 146003,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      14001,
+      14002,
+      14003
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_change_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10302603,
+    "mate": 103026,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10302603,
+    "spine_scale": 1248,
+    "audio": "audio/mate/change",
+    "volume": 100,
+    "need_item": 144222,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      14001,
+      14004,
+      14005
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_change_2",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10302604,
+    "mate": 103026,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10302604,
+    "spine_scale": 948,
+    "audio": "audio/mate/change",
+    "volume": 100,
+    "need_item": 144223,
+    "need_count": 1,
+    "get_wine": 146002,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      14001,
+      14006,
+      14007
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_change_3",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10302605,
+    "mate": 103026,
+    "show_quality": 0,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 1,
+    "res_id": 10302605,
+    "spine_scale": 997,
+    "audio": "audio/mate/change",
+    "volume": 100,
+    "need_item": 144224,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      14001,
+      14008,
+      14009
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_change_4",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10302606,
+    "mate": 103026,
+    "show_quality": 5,
+    "mate_quality": 5,
+    "ext_tag": "",
+    "is_rare": true,
+    "up_quality_lv": 1,
+    "res_id": 10302606,
+    "spine_scale": 1029,
+    "audio": "audio/mate/change",
+    "volume": 100,
+    "need_item": 144225,
+    "need_count": 1,
+    "get_wine": 146001,
+    "get_wine_count_cfg": 5021,
+    "power_config": 5023,
+    "skills": [
+      14001,
+      14010,
+      14011
+    ],
+    "skill_configs": [
+      5022,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        318,
+        [
+          13
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_change_5",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10302701,
+    "mate": 103027,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302701,
+    "spine_scale": 998,
+    "audio": "audio/mate/miy",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302801,
+    "mate": 103028,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302801,
+    "spine_scale": 1001,
+    "audio": "audio/mate/caiwj",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10302901,
+    "mate": 103029,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10302901,
+    "spine_scale": 998,
+    "audio": "audio/mate/xiedy",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303001,
+    "mate": 103030,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303001,
+    "spine_scale": 998,
+    "audio": "audio/mate/taipgz",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303101,
+    "mate": 103031,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303101,
+    "spine_scale": 998,
+    "audio": "audio/mate/zhuowj",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303201,
+    "mate": 103032,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303201,
+    "spine_scale": 998,
+    "audio": "audio/mate/qinly",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303301,
+    "mate": 103033,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303301,
+    "spine_scale": 998,
+    "audio": "audio/mate/yinlh",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303401,
+    "mate": 103034,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303401,
+    "spine_scale": 998,
+    "audio": "audio/mate/dugjl",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303501,
+    "mate": 103035,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303501,
+    "spine_scale": 998,
+    "audio": "audio/mate/huangyy",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303601,
+    "mate": 103036,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303601,
+    "spine_scale": 998,
+    "audio": "audio/mate/zhin",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  },
+  {
+    "tid": 10303602,
+    "mate": 103036,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303602,
+    "spine_scale": 998,
+    "audio": "audio/mate/zhin",
+    "volume": 100,
+    "need_item": 144251,
+    "need_count": 1,
+    "get_wine": 146000,
+    "get_wine_count_cfg": 5020,
+    "power_config": 5019,
+    "skills": [
+      14101,
+      14102,
+      14103
+    ],
+    "skill_configs": [
+      5018,
+      5018,
+      5018
+    ],
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ]
+    ],
+    "activity_enter": "activity/skin/mate_skin_zhinv_1",
+    "get_desc": "16550"
+  },
+  {
+    "tid": 10303701,
+    "mate": 103037,
+    "show_quality": 0,
+    "mate_quality": 0,
+    "ext_tag": "",
+    "is_rare": false,
+    "up_quality_lv": 0,
+    "res_id": 10303701,
+    "spine_scale": 998,
+    "audio": "audio/mate/hongfn",
+    "volume": 100,
+    "need_item": 0,
+    "need_count": 0,
+    "get_wine": 0,
+    "get_wine_count_cfg": 0,
+    "power_config": 0,
+    "skills": [],
+    "skill_configs": [],
+    "show_con": [],
+    "activity_enter": "",
+    "get_desc": "0"
+  }
+]

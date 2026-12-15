@@ -1,0 +1,122 @@
+[
+  {
+    "tid": 1,
+    "map": 1,
+    "show_name": "10936",
+    "banner": "fourSea/city/asia_business",
+    "desc": "10937",
+    "direction": 1
+  },
+  {
+    "tid": 2,
+    "map": 1,
+    "show_name": "10938",
+    "banner": "fourSea/city/asia_culture",
+    "desc": "10939",
+    "direction": 1
+  },
+  {
+    "tid": 3,
+    "map": 1,
+    "show_name": "10940",
+    "banner": "fourSea/city/asia_tech",
+    "desc": "10941",
+    "direction": 1
+  },
+  {
+    "tid": 4,
+    "map": 2,
+    "show_name": "10942",
+    "banner": "fourSea/city/india_business",
+    "desc": "10943",
+    "direction": 1
+  },
+  {
+    "tid": 5,
+    "map": 2,
+    "show_name": "10944",
+    "banner": "fourSea/city/india_culture",
+    "desc": "10945",
+    "direction": 1
+  },
+  {
+    "tid": 6,
+    "map": 2,
+    "show_name": "10946",
+    "banner": "fourSea/city/india_tech",
+    "desc": "10947",
+    "direction": 1
+  },
+  {
+    "tid": 7,
+    "map": 2,
+    "show_name": "10948",
+    "banner": "fourSea/city/india_business",
+    "desc": "10949",
+    "direction": 0
+  },
+  {
+    "tid": 8,
+    "map": 2,
+    "show_name": "10950",
+    "banner": "fourSea/city/india_culture",
+    "desc": "10951",
+    "direction": 0
+  },
+  {
+    "tid": 9,
+    "map": 2,
+    "show_name": "10952",
+    "banner": "fourSea/city/india_tech",
+    "desc": "10951",
+    "direction": 0
+  },
+  {
+    "tid": 10,
+    "map": 3,
+    "show_name": "10953",
+    "banner": "fourSea/city/africa_business",
+    "desc": "10954",
+    "direction": 0
+  },
+  {
+    "tid": 11,
+    "map": 3,
+    "show_name": "10955",
+    "banner": "fourSea/city/africa_culture",
+    "desc": "10956",
+    "direction": 1
+  },
+  {
+    "tid": 12,
+    "map": 3,
+    "show_name": "10957",
+    "banner": "fourSea/city/africa_tech",
+    "desc": "10958",
+    "direction": 1
+  },
+  {
+    "tid": 13,
+    "map": 3,
+    "show_name": "10959",
+    "banner": "fourSea/city/africa_business",
+    "desc": "10960",
+    "direction": 0
+  },
+  {
+    "tid": 14,
+    "map": 3,
+    "show_name": "10961",
+    "banner": "fourSea/city/africa_culture",
+    "desc": "10962",
+    "direction": 1
+  },
+  {
+    "tid": 15,
+    "map": 3,
+    "show_name": "10963",
+    "banner": "fourSea/city/africa_tech",
+    "desc": "10964",
+    "direction": 0
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "tid": 0,
+    "soldier": 0,
+    "extra": true,
+    "typeEmbattle": false
+  },
+  {
+    "tid": 1,
+    "soldier": 1,
+    "extra": false,
+    "typeEmbattle": false
+  },
+  {
+    "tid": 2,
+    "soldier": 2,
+    "extra": false,
+    "typeEmbattle": false
+  },
+  {
+    "tid": 3,
+    "soldier": 3,
+    "extra": false,
+    "typeEmbattle": false
+  },
+  {
+    "tid": 4,
+    "soldier": 4,
+    "extra": false,
+    "typeEmbattle": false
+  },
+  {
+    "tid": 5,
+    "soldier": 0,
+    "extra": true,
+    "typeEmbattle": true
+  },
+  {
+    "tid": 6,
+    "soldier": 0,
+    "extra": true,
+    "typeEmbattle": true
+  },
+  {
+    "tid": 7,
+    "soldier": 0,
+    "extra": true,
+    "typeEmbattle": true
+  },
+  {
+    "tid": 8,
+    "soldier": 0,
+    "extra": true,
+    "typeEmbattle": true
+  },
+  {
+    "tid": 9,
+    "soldier": 0,
+    "extra": false,
+    "typeEmbattle": false
+  }
+]

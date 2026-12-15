@@ -1,0 +1,17 @@
+{
+  "Version": 1,
+  "Stages": [
+    {"ID":1,"Cost":1,"Custom":true,"BigIndex":0},
+    {"ID":2,"Cost":1,"Custom":true,"BigIndex":0},
+    {"ID":3,"Cost":1,"Custom":false,"BigIndex":0},
+    {"ID":4,"Cost":1,"Custom":false,"BigIndex":1},
+    {"ID":5,"Cost":1,"Custom":false,"BigIndex":2},
+    {"ID":6,"Cost":1,"Custom":false,"BigIndex":3},
+    {"ID":7,"Cost":1,"Custom":false,"BigIndex":4},
+    {"ID":8,"Cost":1,"Custom":false,"BigIndex":5},
+    {"ID":9,"Cost":1,"Custom":false,"BigIndex":6},
+    {"ID":10,"Cost":1,"Custom":false,"BigIndex":7},
+    {"ID":11,"Cost":1,"Custom":false,"BigIndex":8},
+    {"ID":12,"Cost":1,"Custom":false,"BigIndex":9}
+  ]
+}

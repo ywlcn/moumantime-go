@@ -1,0 +1,62 @@
+[
+  {
+    "tid": 1,
+    "weight": 1000,
+    "icon": "horseRace/skill/1",
+    "show_name": "16990",
+    "desc": "16991",
+    "effectDesc": "16992",
+    "effectDescColor": "#ff7567",
+    "effectDescStrokeColor": "#421812",
+    "short_desc": "5223",
+    "short_desc_stroke": "#b85151"
+  },
+  {
+    "tid": 2,
+    "weight": 500,
+    "icon": "horseRace/skill/2",
+    "show_name": "16993",
+    "desc": "16994",
+    "effectDesc": "16995",
+    "effectDescColor": "#ffb6fc",
+    "effectDescStrokeColor": "#4a1b65",
+    "short_desc": "16996",
+    "short_desc_stroke": "#437352"
+  },
+  {
+    "tid": 3,
+    "weight": 500,
+    "icon": "horseRace/skill/3",
+    "show_name": "16997",
+    "desc": "16998",
+    "effectDesc": "16995",
+    "effectDescColor": "#ffb6fc",
+    "effectDescStrokeColor": "#4a1b65",
+    "short_desc": "16999",
+    "short_desc_stroke": "#665589"
+  },
+  {
+    "tid": 4,
+    "weight": 300,
+    "icon": "horseRace/skill/4",
+    "show_name": "17000",
+    "desc": "17001",
+    "effectDesc": "17002",
+    "effectDescColor": "#cee2e2",
+    "effectDescStrokeColor": "#2b2b2b",
+    "short_desc": "17003",
+    "short_desc_stroke": "#3e627a"
+  },
+  {
+    "tid": 5,
+    "weight": 500,
+    "icon": "horseRace/skill/5",
+    "show_name": "17004",
+    "desc": "17005",
+    "effectDesc": "17006",
+    "effectDescColor": "#cee2e2",
+    "effectDescStrokeColor": "#2b2b2b",
+    "short_desc": "17006",
+    "short_desc_stroke": "#985c23"
+  }
+]

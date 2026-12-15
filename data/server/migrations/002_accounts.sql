@@ -1,0 +1,13 @@
+CREATE TABLE accounts (
+ username VARCHAR(32) CHARACTER SET ascii COLLATE ascii_bin NOT NULL PRIMARY KEY,
+ password_hash VARCHAR(100) CHARACTER SET ascii NOT NULL,
+ role_account CHAR(68) CHARACTER SET ascii COLLATE ascii_bin NOT NULL UNIQUE,
+ created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE auth_sessions (
+ token_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL PRIMARY KEY,
+ username VARCHAR(32) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
+ expires BIGINT NOT NULL,
+ revoked TINYINT NOT NULL DEFAULT 0,
+ INDEX idx_session_expiry (expires)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

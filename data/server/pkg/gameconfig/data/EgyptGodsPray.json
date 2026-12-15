@@ -1,0 +1,162 @@
+[
+  {
+    "tid": 1,
+    "god": 1,
+    "quality": 6,
+    "weight": 2,
+    "faith_award": [
+      110210
+    ],
+    "faith_count": [
+      500
+    ],
+    "random_duration": 3600,
+    "award_item": 110209,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 2,
+    "god": 2,
+    "quality": 5,
+    "weight": 5,
+    "faith_award": [
+      110211
+    ],
+    "faith_count": [
+      200
+    ],
+    "random_duration": 3600,
+    "award_item": 122132,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 3,
+    "god": 3,
+    "quality": 5,
+    "weight": 5,
+    "faith_award": [
+      110212
+    ],
+    "faith_count": [
+      200
+    ],
+    "random_duration": 3600,
+    "award_item": 122132,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 4,
+    "god": 5,
+    "quality": 4,
+    "weight": 12,
+    "faith_award": [
+      110213
+    ],
+    "faith_count": [
+      80
+    ],
+    "random_duration": 3600,
+    "award_item": 110206,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 5,
+    "god": 4,
+    "quality": 4,
+    "weight": 12,
+    "faith_award": [
+      110214
+    ],
+    "faith_count": [
+      80
+    ],
+    "random_duration": 3600,
+    "award_item": 110206,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 6,
+    "god": 6,
+    "quality": 3,
+    "weight": 16,
+    "faith_award": [
+      110215
+    ],
+    "faith_count": [
+      60
+    ],
+    "random_duration": 3600,
+    "award_item": 122131,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 7,
+    "god": 7,
+    "quality": 3,
+    "weight": 16,
+    "faith_award": [
+      110216
+    ],
+    "faith_count": [
+      60
+    ],
+    "random_duration": 3600,
+    "award_item": 122131,
+    "award_count": 1,
+    "random_list": []
+  },
+  {
+    "tid": 8,
+    "god": 8,
+    "quality": 2,
+    "weight": 16,
+    "faith_award": [
+      110217
+    ],
+    "faith_count": [
+      60
+    ],
+    "random_duration": 3600,
+    "award_item": 110208,
+    "award_count": 20,
+    "random_list": []
+  },
+  {
+    "tid": 9,
+    "god": 9,
+    "quality": 2,
+    "weight": 16,
+    "faith_award": [
+      110218
+    ],
+    "faith_count": [
+      60
+    ],
+    "random_duration": 3600,
+    "award_item": 110208,
+    "award_count": 20,
+    "random_list": []
+  },
+  {
+    "tid": 40,
+    "god": 3,
+    "quality": 3,
+    "weight": 0,
+    "faith_award": [
+      110212
+    ],
+    "faith_count": [
+      1500
+    ],
+    "random_duration": 3600,
+    "award_item": 122001,
+    "award_count": 1000,
+    "random_list": []
+  }
+]

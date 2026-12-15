@@ -1,0 +1,32 @@
+[
+  {
+    "tid": 10001,
+    "quality": 2,
+    "award_item": 100011,
+    "count": 10
+  },
+  {
+    "tid": 10002,
+    "quality": 3,
+    "award_item": 100011,
+    "count": 100
+  },
+  {
+    "tid": 10003,
+    "quality": 4,
+    "award_item": 100011,
+    "count": 300
+  },
+  {
+    "tid": 10004,
+    "quality": 5,
+    "award_item": 100011,
+    "count": 1200
+  },
+  {
+    "tid": 10005,
+    "quality": 6,
+    "award_item": 100011,
+    "count": 6000
+  }
+]

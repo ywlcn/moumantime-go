@@ -1,0 +1,302 @@
+[
+  {
+    "tid": 1,
+    "belong": 115034,
+    "level_skills": [
+      85029,
+      85039
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      345,
+      516
+    ],
+    "show_name": "16940",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 2,
+    "belong": 115034,
+    "level_skills": [
+      85030,
+      85043
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      467,
+      422
+    ],
+    "show_name": "16941",
+    "special_attr_desc": "16942"
+  },
+  {
+    "tid": 3,
+    "belong": 115034,
+    "level_skills": [
+      85029
+    ],
+    "fight_skill_type": 1,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      638,
+      567
+    ],
+    "show_name": "12980",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 4,
+    "belong": 115034,
+    "level_skills": [
+      85030,
+      85041
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      486,
+      749
+    ],
+    "show_name": "16943",
+    "special_attr_desc": "16944"
+  },
+  {
+    "tid": 5,
+    "belong": 115034,
+    "level_skills": [
+      85029,
+      85044
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      164,
+      643
+    ],
+    "show_name": "16945",
+    "special_attr_desc": "16946"
+  },
+  {
+    "tid": 6,
+    "belong": 115034,
+    "level_skills": [
+      85030
+    ],
+    "fight_skill_type": 2,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      265,
+      799
+    ],
+    "show_name": "16947",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 7,
+    "belong": 115034,
+    "level_skills": [
+      85029,
+      85040
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      210,
+      917
+    ],
+    "show_name": "16948",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 8,
+    "belong": 115034,
+    "level_skills": [
+      85030,
+      85042
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      441,
+      1049
+    ],
+    "show_name": "16949",
+    "special_attr_desc": "16950"
+  },
+  {
+    "tid": 9,
+    "belong": 115034,
+    "level_skills": [
+      85029
+    ],
+    "fight_skill_type": 3,
+    "lv_cost": 3148,
+    "level_power": 3149,
+    "pos": [
+      643,
+      923
+    ],
+    "show_name": "16951",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 10,
+    "belong": 115036,
+    "level_skills": [
+      85046,
+      85039
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      176,
+      401
+    ],
+    "show_name": "16952",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 11,
+    "belong": 115036,
+    "level_skills": [
+      85045,
+      85043
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      108,
+      615
+    ],
+    "show_name": "16953",
+    "special_attr_desc": "16942"
+  },
+  {
+    "tid": 12,
+    "belong": 115036,
+    "level_skills": [
+      85046
+    ],
+    "fight_skill_type": 1,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      321,
+      736
+    ],
+    "show_name": "12980",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 13,
+    "belong": 115036,
+    "level_skills": [
+      85045,
+      85041
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      628,
+      546
+    ],
+    "show_name": "16954",
+    "special_attr_desc": "16944"
+  },
+  {
+    "tid": 14,
+    "belong": 115036,
+    "level_skills": [
+      85046,
+      85044
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      443,
+      837
+    ],
+    "show_name": "16955",
+    "special_attr_desc": "16946"
+  },
+  {
+    "tid": 15,
+    "belong": 115036,
+    "level_skills": [
+      85045
+    ],
+    "fight_skill_type": 2,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      550,
+      974
+    ],
+    "show_name": "16947",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 16,
+    "belong": 115036,
+    "level_skills": [
+      85046,
+      85040
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      410,
+      1086
+    ],
+    "show_name": "16956",
+    "special_attr_desc": "0"
+  },
+  {
+    "tid": 17,
+    "belong": 115036,
+    "level_skills": [
+      85045,
+      85042
+    ],
+    "fight_skill_type": 0,
+    "lv_cost": 3143,
+    "level_power": 3145,
+    "pos": [
+      224,
+      1061
+    ],
+    "show_name": "16957",
+    "special_attr_desc": "16950"
+  },
+  {
+    "tid": 18,
+    "belong": 115036,
+    "level_skills": [
+      85046
+    ],
+    "fight_skill_type": 3,
+    "lv_cost": 3148,
+    "level_power": 3149,
+    "pos": [
+      122,
+      909
+    ],
+    "show_name": "16951",
+    "special_attr_desc": "0"
+  }
+]

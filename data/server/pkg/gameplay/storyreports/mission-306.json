@@ -1,0 +1,120 @@
+{
+  "itemList": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      600,
+      2,
+      null,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      31
+    ],
+    [
+      8,
+      1,
+      [],
+      0,
+      0
+    ],
+    [
+      3,
+      31,
+      1,
+      1174,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      131
+    ],
+    [
+      3,
+      131,
+      1,
+      2226,
+      0,
+      0
+    ],
+    [
+      8,
+      1,
+      [
+        1
+      ],
+      1,
+      1
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "fighterList": [
+    {
+      "name": "我方",
+      "hp": 7491,
+      "maxHp": 7491,
+      "giants": [
+        {
+          "giantTid": 102001,
+          "slotTid": 1,
+          "skinTid": 10200101,
+          "skillProbability": 200,
+          "quality": 4,
+          "effectTid": 102001
+        },
+        {
+          "giantTid": 102010,
+          "slotTid": 2,
+          "skinTid": 10201001,
+          "skillProbability": 100000000,
+          "quality": 5,
+          "effectTid": 102010
+        }
+      ],
+      "leaderFigure": 1,
+      "carTid": 0,
+      "pets": [],
+      "assistPets": [],
+      "leadership": 50,
+      "roleId": 0
+    },
+    {
+      "name": "敌方",
+      "hp": 3400,
+      "maxHp": 3400,
+      "giants": [
+        {
+          "giantTid": 102013,
+          "slotTid": 1,
+          "skinTid": 0,
+          "skillProbability": 250,
+          "quality": 4,
+          "effectTid": 0
+        }
+      ],
+      "carTid": 0,
+      "pets": [],
+      "assistPets": [],
+      "leadership": 0
+    }
+  ]
+}

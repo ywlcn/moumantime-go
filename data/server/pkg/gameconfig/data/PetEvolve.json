@@ -1,0 +1,8537 @@
+[
+  {
+    "tid": 32,
+    "pet": 115018,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10100,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18000,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 66,
+    "pet": 115018,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14001,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18013,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 67,
+    "pet": 115018,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14002,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18014,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 68,
+    "pet": 115018,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14003,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18015,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 33,
+    "pet": 115018,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14000,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18012,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 69,
+    "pet": 115018,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14000,
+    "evolve_skill": 17000,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18012,
+    "assist_evolve_skill": 18068,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 70,
+    "pet": 115018,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14000,
+    "evolve_skill": 17007,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18012,
+    "assist_evolve_skill": 18075,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 71,
+    "pet": 115018,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14000,
+    "evolve_skill": 17008,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18012,
+    "assist_evolve_skill": 18076,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 48,
+    "pet": 115019,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10200,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18001,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 72,
+    "pet": 115019,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14102,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18018,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 73,
+    "pet": 115019,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14104,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18020,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 74,
+    "pet": 115019,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14106,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18022,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 49,
+    "pet": 115019,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14100,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18016,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 75,
+    "pet": 115019,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14100,
+    "evolve_skill": 17001,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18016,
+    "assist_evolve_skill": 18069,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 76,
+    "pet": 115019,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14100,
+    "evolve_skill": 17001,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18016,
+    "assist_evolve_skill": 18069,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 77,
+    "pet": 115019,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14100,
+    "evolve_skill": 17001,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18016,
+    "assist_evolve_skill": 18069,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 51,
+    "pet": 115020,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10300,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18003,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 78,
+    "pet": 115020,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14202,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18026,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 79,
+    "pet": 115020,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14204,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18028,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 80,
+    "pet": 115020,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14206,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18030,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 52,
+    "pet": 115020,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14200,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18024,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 81,
+    "pet": 115020,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14200,
+    "evolve_skill": 17002,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18024,
+    "assist_evolve_skill": 18070,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 82,
+    "pet": 115020,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14200,
+    "evolve_skill": 17002,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18024,
+    "assist_evolve_skill": 18070,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 83,
+    "pet": 115020,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14200,
+    "evolve_skill": 17002,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18024,
+    "assist_evolve_skill": 18070,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 54,
+    "pet": 115021,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10400,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18005,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 84,
+    "pet": 115021,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14303,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18035,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 85,
+    "pet": 115021,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14306,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18038,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 86,
+    "pet": 115021,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14309,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18041,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 55,
+    "pet": 115021,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14300,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18032,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 87,
+    "pet": 115021,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14300,
+    "evolve_skill": 17003,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18032,
+    "assist_evolve_skill": 18071,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 88,
+    "pet": 115021,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14300,
+    "evolve_skill": 17003,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18032,
+    "assist_evolve_skill": 18071,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 89,
+    "pet": 115021,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14300,
+    "evolve_skill": 17003,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18032,
+    "assist_evolve_skill": 18071,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 57,
+    "pet": 115022,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10500,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18007,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 90,
+    "pet": 115022,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14402,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18046,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 91,
+    "pet": 115022,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14404,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18048,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 92,
+    "pet": 115022,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14406,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18050,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 58,
+    "pet": 115022,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14400,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18044,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 93,
+    "pet": 115022,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14400,
+    "evolve_skill": 17004,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18044,
+    "assist_evolve_skill": 18072,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 94,
+    "pet": 115022,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14400,
+    "evolve_skill": 17004,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18044,
+    "assist_evolve_skill": 18072,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 95,
+    "pet": 115022,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14400,
+    "evolve_skill": 17004,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18044,
+    "assist_evolve_skill": 18072,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 60,
+    "pet": 115032,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 12300,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18009,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 96,
+    "pet": 115032,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14602,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18062,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 97,
+    "pet": 115032,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14604,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18064,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 98,
+    "pet": 115032,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14606,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18066,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 61,
+    "pet": 115032,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14600,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18060,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 99,
+    "pet": 115032,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14600,
+    "evolve_skill": 17005,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18060,
+    "assist_evolve_skill": 18073,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 100,
+    "pet": 115032,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14600,
+    "evolve_skill": 17005,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18060,
+    "assist_evolve_skill": 18073,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 101,
+    "pet": 115032,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14600,
+    "evolve_skill": 17005,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18060,
+    "assist_evolve_skill": 18073,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 63,
+    "pet": 115033,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 12400,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18011,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 102,
+    "pet": 115033,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14501,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18053,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 103,
+    "pet": 115033,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14502,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18054,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 104,
+    "pet": 115033,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14503,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18055,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 64,
+    "pet": 115033,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14500,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18052,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 105,
+    "pet": 115033,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14500,
+    "evolve_skill": 17006,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18052,
+    "assist_evolve_skill": 18074,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 106,
+    "pet": 115033,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14500,
+    "evolve_skill": 17006,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18052,
+    "assist_evolve_skill": 18074,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 107,
+    "pet": 115033,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 14500,
+    "evolve_skill": 17006,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18052,
+    "assist_evolve_skill": 18074,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 11,
+    "pet": 115011,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10600,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 108,
+    "pet": 115011,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14702,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 109,
+    "pet": 115011,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14704,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 110,
+    "pet": 115011,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14706,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 12,
+    "pet": 115011,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14700,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 14,
+    "pet": 115012,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10700,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 114,
+    "pet": 115012,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14802,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 115,
+    "pet": 115012,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14804,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 116,
+    "pet": 115012,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14806,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 15,
+    "pet": 115012,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14800,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 17,
+    "pet": 115013,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10800,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 120,
+    "pet": 115013,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14902,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 121,
+    "pet": 115013,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14904,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 122,
+    "pet": 115013,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14906,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 18,
+    "pet": 115013,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 14900,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 20,
+    "pet": 115014,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 10900,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 126,
+    "pet": 115014,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15001,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 127,
+    "pet": 115014,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15002,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 128,
+    "pet": 115014,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15003,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 21,
+    "pet": 115014,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15000,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 23,
+    "pet": 115015,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 11000,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 132,
+    "pet": 115015,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15102,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 133,
+    "pet": 115015,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15104,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 134,
+    "pet": 115015,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15106,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 24,
+    "pet": 115015,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15100,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 26,
+    "pet": 115016,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 11100,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 138,
+    "pet": 115016,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15202,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 139,
+    "pet": 115016,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15204,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 140,
+    "pet": 115016,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15206,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 27,
+    "pet": 115016,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15200,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 29,
+    "pet": 115017,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 11200,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 144,
+    "pet": 115017,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15302,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 145,
+    "pet": 115017,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15304,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 146,
+    "pet": 115017,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15306,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 30,
+    "pet": 115017,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15300,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 42,
+    "pet": 115030,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 12500,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 150,
+    "pet": 115030,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15402,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 151,
+    "pet": 115030,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15404,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 152,
+    "pet": 115030,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15406,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 43,
+    "pet": 115030,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15400,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 45,
+    "pet": 115031,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 12600,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 156,
+    "pet": 115031,
+    "lv": 1,
+    "add_power": 1250000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15502,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        25
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      25,
+      25
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 157,
+    "pet": 115031,
+    "lv": 2,
+    "add_power": 3750000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15504,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 158,
+    "pet": 115031,
+    "lv": 3,
+    "add_power": 10000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15506,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      75,
+      75
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 46,
+    "pet": 115031,
+    "lv": 4,
+    "add_power": 22500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15500,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 1,
+    "pet": 115001,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11800,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 2,
+    "pet": 115002,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11900,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 3,
+    "pet": 115003,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 13100,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 4,
+    "pet": 115004,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 13200,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 5,
+    "pet": 115005,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 13300,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 6,
+    "pet": 115006,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11300,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 7,
+    "pet": 115007,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11400,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 8,
+    "pet": 115008,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11500,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 9,
+    "pet": 115009,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11600,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 10,
+    "pet": 115010,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 11700,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 35,
+    "pet": 115023,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 12900,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 36,
+    "pet": 115024,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 13000,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 37,
+    "pet": 115025,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 12200,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 38,
+    "pet": 115026,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 12100,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 39,
+    "pet": 115027,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 12000,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 40,
+    "pet": 115028,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 12800,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 41,
+    "pet": 115029,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [],
+    "fight_skill": 12700,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 0,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [],
+    "effect_params": [],
+    "effect_values": [],
+    "effects_fake": [],
+    "effect_params_fake": [],
+    "effect_values_fake": []
+  },
+  {
+    "tid": 201,
+    "pet": 115034,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 1,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 13400,
+    "holy_skill_2": 13402,
+    "holy_skill_3": 13401,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 202,
+    "pet": 115034,
+    "lv": 1,
+    "add_power": 21000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 2,
+    "need_rise": 1,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19000,
+    "holy_skill_2": 13402,
+    "holy_skill_3": 13401,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      20,
+      20
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 203,
+    "pet": 115034,
+    "lv": 2,
+    "add_power": 24000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        240
+      ]
+    ],
+    "limit_rise": 3,
+    "need_rise": 2,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19000,
+    "holy_skill_2": 19007,
+    "holy_skill_3": 13401,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      40,
+      40
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 204,
+    "pet": 115034,
+    "lv": 3,
+    "add_power": 27000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        300
+      ]
+    ],
+    "limit_rise": 4,
+    "need_rise": 3,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19000,
+    "holy_skill_2": 19007,
+    "holy_skill_3": 19014,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      60,
+      60
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 205,
+    "pet": 115034,
+    "lv": 4,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 5,
+    "need_rise": 4,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19001,
+    "holy_skill_2": 19007,
+    "holy_skill_3": 19014,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      80,
+      80
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 206,
+    "pet": 115034,
+    "lv": 5,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 6,
+    "need_rise": 5,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19001,
+    "holy_skill_2": 19008,
+    "holy_skill_3": 19014,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 207,
+    "pet": 115034,
+    "lv": 6,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 7,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19001,
+    "holy_skill_2": 19008,
+    "holy_skill_3": 19015,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      120,
+      120
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 208,
+    "pet": 115034,
+    "lv": 7,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 8,
+    "need_rise": 7,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19002,
+    "holy_skill_2": 19008,
+    "holy_skill_3": 19015,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      140,
+      140
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 209,
+    "pet": 115034,
+    "lv": 8,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 9,
+    "need_rise": 8,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19002,
+    "holy_skill_2": 19009,
+    "holy_skill_3": 19015,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      160,
+      160
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 210,
+    "pet": 115034,
+    "lv": 9,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 10,
+    "need_rise": 9,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19002,
+    "holy_skill_2": 19009,
+    "holy_skill_3": 19016,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      180,
+      180
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 211,
+    "pet": 115034,
+    "lv": 10,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 11,
+    "need_rise": 10,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19003,
+    "holy_skill_2": 19009,
+    "holy_skill_3": 19016,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 212,
+    "pet": 115034,
+    "lv": 11,
+    "add_power": 57500000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 11,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19003,
+    "holy_skill_2": 19010,
+    "holy_skill_3": 19016,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      220,
+      220
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 213,
+    "pet": 115034,
+    "lv": 12,
+    "add_power": 65000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 13,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19003,
+    "holy_skill_2": 19010,
+    "holy_skill_3": 19017,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      240,
+      240
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 214,
+    "pet": 115034,
+    "lv": 13,
+    "add_power": 75000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 14,
+    "need_rise": 13,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19004,
+    "holy_skill_2": 19010,
+    "holy_skill_3": 19017,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      260,
+      260
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 215,
+    "pet": 115034,
+    "lv": 14,
+    "add_power": 85000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        600
+      ]
+    ],
+    "limit_rise": 15,
+    "need_rise": 14,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19004,
+    "holy_skill_2": 19011,
+    "holy_skill_3": 19017,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      280,
+      280
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 216,
+    "pet": 115034,
+    "lv": 15,
+    "add_power": 114000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        900
+      ]
+    ],
+    "limit_rise": 16,
+    "need_rise": 15,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19004,
+    "holy_skill_2": 19011,
+    "holy_skill_3": 19018,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      300,
+      300
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 217,
+    "pet": 115034,
+    "lv": 16,
+    "add_power": 126000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        1080
+      ]
+    ],
+    "limit_rise": 17,
+    "need_rise": 16,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19005,
+    "holy_skill_2": 19011,
+    "holy_skill_3": 19018,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      320,
+      320
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 218,
+    "pet": 115034,
+    "lv": 17,
+    "add_power": 138000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        1200
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 17,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19005,
+    "holy_skill_2": 19012,
+    "holy_skill_3": 19018,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      340,
+      340
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 219,
+    "pet": 115034,
+    "lv": 18,
+    "add_power": 150000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        1800
+      ]
+    ],
+    "limit_rise": 19,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19005,
+    "holy_skill_2": 19012,
+    "holy_skill_3": 19019,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      360,
+      360
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 220,
+    "pet": 115034,
+    "lv": 19,
+    "add_power": 192500000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        2800
+      ]
+    ],
+    "limit_rise": 20,
+    "need_rise": 19,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19006,
+    "holy_skill_2": 19012,
+    "holy_skill_3": 19019,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      380,
+      380
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 221,
+    "pet": 115034,
+    "lv": 20,
+    "add_power": 240000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        4000
+      ]
+    ],
+    "limit_rise": 0,
+    "need_rise": 20,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19006,
+    "holy_skill_2": 19013,
+    "holy_skill_3": 19019,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      400,
+      400
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 222,
+    "pet": 115035,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 13405,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 6,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18079,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 223,
+    "pet": 115035,
+    "lv": 1,
+    "add_power": 2500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15508,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        50
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18080,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 224,
+    "pet": 115035,
+    "lv": 2,
+    "add_power": 7500000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15509,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        100
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18081,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 225,
+    "pet": 115035,
+    "lv": 3,
+    "add_power": 20000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15510,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        250
+      ]
+    ],
+    "limit_rise": 25,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18082,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 226,
+    "pet": 115035,
+    "lv": 4,
+    "add_power": 45000000,
+    "effects_name": [
+      "27077",
+      "27078"
+    ],
+    "fight_skill": 15511,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 35,
+    "need_rise": 25,
+    "need_star": 26,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18083,
+    "assist_evolve_skill": 0,
+    "effects": [
+      1014,
+      1114
+    ],
+    "effect_params": [
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      1014,
+      1114
+    ],
+    "effect_params_fake": [
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 227,
+    "pet": 115035,
+    "lv": 5,
+    "add_power": 110000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 15511,
+    "evolve_skill": 17011,
+    "evolve_skill_lv": 1,
+    "cost_items": [
+      [
+        110232,
+        1000
+      ]
+    ],
+    "limit_rise": 50,
+    "need_rise": 35,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18083,
+    "assist_evolve_skill": 18084,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      50,
+      50
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 228,
+    "pet": 115035,
+    "lv": 6,
+    "add_power": 200000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 15511,
+    "evolve_skill": 17011,
+    "evolve_skill_lv": 2,
+    "cost_items": [
+      [
+        110232,
+        2000
+      ]
+    ],
+    "limit_rise": 65,
+    "need_rise": 50,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18083,
+    "assist_evolve_skill": 18084,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      100,
+      100
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 229,
+    "pet": 115035,
+    "lv": 7,
+    "add_power": 325000000,
+    "effects_name": [
+      "27077",
+      "27078",
+      "27079",
+      "27080"
+    ],
+    "fight_skill": 15511,
+    "evolve_skill": 17011,
+    "evolve_skill_lv": 3,
+    "cost_items": [
+      [
+        110232,
+        3000
+      ]
+    ],
+    "limit_rise": 80,
+    "need_rise": 65,
+    "need_star": 53,
+    "up_star": true,
+    "holy_skill_1": 0,
+    "holy_skill_2": 0,
+    "holy_skill_3": 0,
+    "assist_fight_skill": 18083,
+    "assist_evolve_skill": 18084,
+    "effects": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values": [
+      200,
+      200,
+      150,
+      150
+    ],
+    "effects_fake": [
+      1014,
+      1114,
+      1513,
+      1613
+    ],
+    "effect_params_fake": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "effect_values_fake": [
+      40,
+      40,
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 231,
+    "pet": 115036,
+    "lv": 0,
+    "add_power": 0,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [],
+    "limit_rise": 1,
+    "need_rise": 0,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 13406,
+    "holy_skill_2": 13407,
+    "holy_skill_3": 13408,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      0,
+      0
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 232,
+    "pet": 115036,
+    "lv": 1,
+    "add_power": 21000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        150
+      ]
+    ],
+    "limit_rise": 2,
+    "need_rise": 1,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19100,
+    "holy_skill_2": 13407,
+    "holy_skill_3": 13408,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      20,
+      20
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 233,
+    "pet": 115036,
+    "lv": 2,
+    "add_power": 24000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        240
+      ]
+    ],
+    "limit_rise": 3,
+    "need_rise": 2,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19100,
+    "holy_skill_2": 19107,
+    "holy_skill_3": 13408,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      40,
+      40
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 234,
+    "pet": 115036,
+    "lv": 3,
+    "add_power": 27000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        300
+      ]
+    ],
+    "limit_rise": 4,
+    "need_rise": 3,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19100,
+    "holy_skill_2": 19107,
+    "holy_skill_3": 19114,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      60,
+      60
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 235,
+    "pet": 115036,
+    "lv": 4,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 5,
+    "need_rise": 4,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19101,
+    "holy_skill_2": 19107,
+    "holy_skill_3": 19114,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      80,
+      80
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 236,
+    "pet": 115036,
+    "lv": 5,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 6,
+    "need_rise": 5,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19101,
+    "holy_skill_2": 19108,
+    "holy_skill_3": 19114,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      100,
+      100
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 237,
+    "pet": 115036,
+    "lv": 6,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 7,
+    "need_rise": 6,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19101,
+    "holy_skill_2": 19108,
+    "holy_skill_3": 19115,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      120,
+      120
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 238,
+    "pet": 115036,
+    "lv": 7,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 8,
+    "need_rise": 7,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19102,
+    "holy_skill_2": 19108,
+    "holy_skill_3": 19115,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      140,
+      140
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 239,
+    "pet": 115036,
+    "lv": 8,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 9,
+    "need_rise": 8,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19102,
+    "holy_skill_2": 19109,
+    "holy_skill_3": 19115,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      160,
+      160
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 240,
+    "pet": 115036,
+    "lv": 9,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 10,
+    "need_rise": 9,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19102,
+    "holy_skill_2": 19109,
+    "holy_skill_3": 19116,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      180,
+      180
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 241,
+    "pet": 115036,
+    "lv": 10,
+    "add_power": 40000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        400
+      ]
+    ],
+    "limit_rise": 11,
+    "need_rise": 10,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19103,
+    "holy_skill_2": 19109,
+    "holy_skill_3": 19116,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      200,
+      200
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 242,
+    "pet": 115036,
+    "lv": 11,
+    "add_power": 57500000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 12,
+    "need_rise": 11,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19103,
+    "holy_skill_2": 19110,
+    "holy_skill_3": 19116,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      220,
+      220
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 243,
+    "pet": 115036,
+    "lv": 12,
+    "add_power": 65000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 13,
+    "need_rise": 12,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19103,
+    "holy_skill_2": 19110,
+    "holy_skill_3": 19117,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      240,
+      240
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 244,
+    "pet": 115036,
+    "lv": 13,
+    "add_power": 75000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        500
+      ]
+    ],
+    "limit_rise": 14,
+    "need_rise": 13,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19104,
+    "holy_skill_2": 19110,
+    "holy_skill_3": 19117,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      260,
+      260
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 245,
+    "pet": 115036,
+    "lv": 14,
+    "add_power": 85000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        600
+      ]
+    ],
+    "limit_rise": 15,
+    "need_rise": 14,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19104,
+    "holy_skill_2": 19111,
+    "holy_skill_3": 19117,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      280,
+      280
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 246,
+    "pet": 115036,
+    "lv": 15,
+    "add_power": 114000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        900
+      ]
+    ],
+    "limit_rise": 16,
+    "need_rise": 15,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19104,
+    "holy_skill_2": 19111,
+    "holy_skill_3": 19118,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      300,
+      300
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 247,
+    "pet": 115036,
+    "lv": 16,
+    "add_power": 126000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        1080
+      ]
+    ],
+    "limit_rise": 17,
+    "need_rise": 16,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19105,
+    "holy_skill_2": 19111,
+    "holy_skill_3": 19118,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      320,
+      320
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 248,
+    "pet": 115036,
+    "lv": 17,
+    "add_power": 138000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        1200
+      ]
+    ],
+    "limit_rise": 18,
+    "need_rise": 17,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19105,
+    "holy_skill_2": 19112,
+    "holy_skill_3": 19118,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      340,
+      340
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 249,
+    "pet": 115036,
+    "lv": 18,
+    "add_power": 150000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        1800
+      ]
+    ],
+    "limit_rise": 19,
+    "need_rise": 18,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19105,
+    "holy_skill_2": 19112,
+    "holy_skill_3": 19119,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      360,
+      360
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 250,
+    "pet": 115036,
+    "lv": 19,
+    "add_power": 192500000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        2800
+      ]
+    ],
+    "limit_rise": 20,
+    "need_rise": 19,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19106,
+    "holy_skill_2": 19112,
+    "holy_skill_3": 19119,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      380,
+      380
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 251,
+    "pet": 115036,
+    "lv": 20,
+    "add_power": 240000000,
+    "effects_name": [
+      "10724",
+      "10725"
+    ],
+    "fight_skill": 0,
+    "evolve_skill": 0,
+    "evolve_skill_lv": 0,
+    "cost_items": [
+      [
+        110232,
+        4000
+      ]
+    ],
+    "limit_rise": 0,
+    "need_rise": 20,
+    "need_star": 0,
+    "up_star": false,
+    "holy_skill_1": 19106,
+    "holy_skill_2": 19113,
+    "holy_skill_3": 19119,
+    "assist_fight_skill": 0,
+    "assist_evolve_skill": 0,
+    "effects": [
+      6008,
+      6008
+    ],
+    "effect_params": [
+      103,
+      104
+    ],
+    "effect_values": [
+      400,
+      400
+    ],
+    "effects_fake": [
+      6008,
+      6008
+    ],
+    "effect_params_fake": [
+      103,
+      104
+    ],
+    "effect_values_fake": [
+      0,
+      0
+    ]
+  }
+]

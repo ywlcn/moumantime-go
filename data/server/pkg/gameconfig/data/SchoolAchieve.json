@@ -1,0 +1,9569 @@
+[
+  {
+    "tid": 100001,
+    "need_count": 1,
+    "quality": 2,
+    "prop_values": [
+      50,
+      500
+    ]
+  },
+  {
+    "tid": 100002,
+    "need_count": 3,
+    "quality": 2,
+    "prop_values": [
+      100,
+      1000
+    ]
+  },
+  {
+    "tid": 100003,
+    "need_count": 5,
+    "quality": 2,
+    "prop_values": [
+      150,
+      1500
+    ]
+  },
+  {
+    "tid": 100004,
+    "need_count": 11,
+    "quality": 2,
+    "prop_values": [
+      200,
+      2000
+    ]
+  },
+  {
+    "tid": 100005,
+    "need_count": 18,
+    "quality": 2,
+    "prop_values": [
+      250,
+      2500
+    ]
+  },
+  {
+    "tid": 100006,
+    "need_count": 30,
+    "quality": 2,
+    "prop_values": [
+      300,
+      3000
+    ]
+  },
+  {
+    "tid": 100007,
+    "need_count": 50,
+    "quality": 2,
+    "prop_values": [
+      350,
+      3500
+    ]
+  },
+  {
+    "tid": 100008,
+    "need_count": 70,
+    "quality": 2,
+    "prop_values": [
+      400,
+      4000
+    ]
+  },
+  {
+    "tid": 100009,
+    "need_count": 90,
+    "quality": 2,
+    "prop_values": [
+      450,
+      4500
+    ]
+  },
+  {
+    "tid": 100010,
+    "need_count": 150,
+    "quality": 2,
+    "prop_values": [
+      500,
+      5000
+    ]
+  },
+  {
+    "tid": 100011,
+    "need_count": 220,
+    "quality": 2,
+    "prop_values": [
+      550,
+      5500
+    ]
+  },
+  {
+    "tid": 100012,
+    "need_count": 310,
+    "quality": 2,
+    "prop_values": [
+      600,
+      6000
+    ]
+  },
+  {
+    "tid": 100013,
+    "need_count": 400,
+    "quality": 2,
+    "prop_values": [
+      650,
+      6500
+    ]
+  },
+  {
+    "tid": 100014,
+    "need_count": 600,
+    "quality": 2,
+    "prop_values": [
+      700,
+      7000
+    ]
+  },
+  {
+    "tid": 100015,
+    "need_count": 700,
+    "quality": 2,
+    "prop_values": [
+      750,
+      7500
+    ]
+  },
+  {
+    "tid": 100016,
+    "need_count": 900,
+    "quality": 2,
+    "prop_values": [
+      800,
+      8000
+    ]
+  },
+  {
+    "tid": 100017,
+    "need_count": 1200,
+    "quality": 2,
+    "prop_values": [
+      850,
+      8500
+    ]
+  },
+  {
+    "tid": 100018,
+    "need_count": 1400,
+    "quality": 2,
+    "prop_values": [
+      900,
+      9000
+    ]
+  },
+  {
+    "tid": 100019,
+    "need_count": 1900,
+    "quality": 2,
+    "prop_values": [
+      950,
+      9500
+    ]
+  },
+  {
+    "tid": 100020,
+    "need_count": 2400,
+    "quality": 2,
+    "prop_values": [
+      1000,
+      10000
+    ]
+  },
+  {
+    "tid": 100021,
+    "need_count": 2900,
+    "quality": 2,
+    "prop_values": [
+      1050,
+      10500
+    ]
+  },
+  {
+    "tid": 100022,
+    "need_count": 3900,
+    "quality": 2,
+    "prop_values": [
+      1100,
+      11000
+    ]
+  },
+  {
+    "tid": 100023,
+    "need_count": 5000,
+    "quality": 2,
+    "prop_values": [
+      1150,
+      11500
+    ]
+  },
+  {
+    "tid": 100024,
+    "need_count": 6000,
+    "quality": 2,
+    "prop_values": [
+      1200,
+      12000
+    ]
+  },
+  {
+    "tid": 100025,
+    "need_count": 8000,
+    "quality": 2,
+    "prop_values": [
+      1250,
+      12500
+    ]
+  },
+  {
+    "tid": 100026,
+    "need_count": 9000,
+    "quality": 2,
+    "prop_values": [
+      1300,
+      13000
+    ]
+  },
+  {
+    "tid": 100027,
+    "need_count": 11000,
+    "quality": 2,
+    "prop_values": [
+      1350,
+      13500
+    ]
+  },
+  {
+    "tid": 100028,
+    "need_count": 13000,
+    "quality": 2,
+    "prop_values": [
+      1400,
+      14000
+    ]
+  },
+  {
+    "tid": 100029,
+    "need_count": 15000,
+    "quality": 2,
+    "prop_values": [
+      1450,
+      14500
+    ]
+  },
+  {
+    "tid": 100030,
+    "need_count": 18000,
+    "quality": 2,
+    "prop_values": [
+      1500,
+      15000
+    ]
+  },
+  {
+    "tid": 100031,
+    "need_count": 21000,
+    "quality": 2,
+    "prop_values": [
+      1550,
+      15500
+    ]
+  },
+  {
+    "tid": 100032,
+    "need_count": 24000,
+    "quality": 2,
+    "prop_values": [
+      1600,
+      16000
+    ]
+  },
+  {
+    "tid": 100033,
+    "need_count": 27000,
+    "quality": 2,
+    "prop_values": [
+      1650,
+      16500
+    ]
+  },
+  {
+    "tid": 100034,
+    "need_count": 31000,
+    "quality": 2,
+    "prop_values": [
+      1700,
+      17000
+    ]
+  },
+  {
+    "tid": 100035,
+    "need_count": 35000,
+    "quality": 2,
+    "prop_values": [
+      1750,
+      17500
+    ]
+  },
+  {
+    "tid": 100036,
+    "need_count": 39000,
+    "quality": 2,
+    "prop_values": [
+      1800,
+      18000
+    ]
+  },
+  {
+    "tid": 100037,
+    "need_count": 45000,
+    "quality": 2,
+    "prop_values": [
+      1850,
+      18500
+    ]
+  },
+  {
+    "tid": 100038,
+    "need_count": 51000,
+    "quality": 2,
+    "prop_values": [
+      1900,
+      19000
+    ]
+  },
+  {
+    "tid": 100039,
+    "need_count": 58000,
+    "quality": 2,
+    "prop_values": [
+      1950,
+      19500
+    ]
+  },
+  {
+    "tid": 100040,
+    "need_count": 65000,
+    "quality": 2,
+    "prop_values": [
+      2000,
+      20000
+    ]
+  },
+  {
+    "tid": 100041,
+    "need_count": 73000,
+    "quality": 2,
+    "prop_values": [
+      2050,
+      20500
+    ]
+  },
+  {
+    "tid": 100042,
+    "need_count": 81000,
+    "quality": 2,
+    "prop_values": [
+      2100,
+      21000
+    ]
+  },
+  {
+    "tid": 100043,
+    "need_count": 89000,
+    "quality": 2,
+    "prop_values": [
+      2150,
+      21500
+    ]
+  },
+  {
+    "tid": 100044,
+    "need_count": 99000,
+    "quality": 2,
+    "prop_values": [
+      2200,
+      22000
+    ]
+  },
+  {
+    "tid": 100045,
+    "need_count": 108000,
+    "quality": 2,
+    "prop_values": [
+      2250,
+      22500
+    ]
+  },
+  {
+    "tid": 100046,
+    "need_count": 120000,
+    "quality": 2,
+    "prop_values": [
+      2300,
+      23000
+    ]
+  },
+  {
+    "tid": 100047,
+    "need_count": 130000,
+    "quality": 2,
+    "prop_values": [
+      2350,
+      23500
+    ]
+  },
+  {
+    "tid": 100048,
+    "need_count": 140000,
+    "quality": 2,
+    "prop_values": [
+      2400,
+      24000
+    ]
+  },
+  {
+    "tid": 100049,
+    "need_count": 150000,
+    "quality": 2,
+    "prop_values": [
+      2450,
+      24500
+    ]
+  },
+  {
+    "tid": 100050,
+    "need_count": 170000,
+    "quality": 2,
+    "prop_values": [
+      2500,
+      25000
+    ]
+  },
+  {
+    "tid": 100051,
+    "need_count": 180000,
+    "quality": 2,
+    "prop_values": [
+      2550,
+      25500
+    ]
+  },
+  {
+    "tid": 100052,
+    "need_count": 200000,
+    "quality": 2,
+    "prop_values": [
+      2600,
+      26000
+    ]
+  },
+  {
+    "tid": 100053,
+    "need_count": 220000,
+    "quality": 2,
+    "prop_values": [
+      2650,
+      26500
+    ]
+  },
+  {
+    "tid": 100054,
+    "need_count": 240000,
+    "quality": 2,
+    "prop_values": [
+      2700,
+      27000
+    ]
+  },
+  {
+    "tid": 100055,
+    "need_count": 260000,
+    "quality": 2,
+    "prop_values": [
+      2750,
+      27500
+    ]
+  },
+  {
+    "tid": 100056,
+    "need_count": 280000,
+    "quality": 2,
+    "prop_values": [
+      2800,
+      28000
+    ]
+  },
+  {
+    "tid": 100057,
+    "need_count": 300000,
+    "quality": 2,
+    "prop_values": [
+      2850,
+      28500
+    ]
+  },
+  {
+    "tid": 100058,
+    "need_count": 330000,
+    "quality": 2,
+    "prop_values": [
+      2900,
+      29000
+    ]
+  },
+  {
+    "tid": 100059,
+    "need_count": 350000,
+    "quality": 2,
+    "prop_values": [
+      2950,
+      29500
+    ]
+  },
+  {
+    "tid": 100060,
+    "need_count": 380000,
+    "quality": 2,
+    "prop_values": [
+      3000,
+      30000
+    ]
+  },
+  {
+    "tid": 100061,
+    "need_count": 410000,
+    "quality": 2,
+    "prop_values": [
+      3050,
+      30500
+    ]
+  },
+  {
+    "tid": 100062,
+    "need_count": 440000,
+    "quality": 2,
+    "prop_values": [
+      3100,
+      31000
+    ]
+  },
+  {
+    "tid": 100063,
+    "need_count": 470000,
+    "quality": 2,
+    "prop_values": [
+      3150,
+      31500
+    ]
+  },
+  {
+    "tid": 100064,
+    "need_count": 500000,
+    "quality": 2,
+    "prop_values": [
+      3200,
+      32000
+    ]
+  },
+  {
+    "tid": 100065,
+    "need_count": 530000,
+    "quality": 2,
+    "prop_values": [
+      3250,
+      32500
+    ]
+  },
+  {
+    "tid": 100066,
+    "need_count": 570000,
+    "quality": 2,
+    "prop_values": [
+      3300,
+      33000
+    ]
+  },
+  {
+    "tid": 100067,
+    "need_count": 610000,
+    "quality": 2,
+    "prop_values": [
+      3350,
+      33500
+    ]
+  },
+  {
+    "tid": 100068,
+    "need_count": 640000,
+    "quality": 2,
+    "prop_values": [
+      3400,
+      34000
+    ]
+  },
+  {
+    "tid": 100069,
+    "need_count": 680000,
+    "quality": 2,
+    "prop_values": [
+      3450,
+      34500
+    ]
+  },
+  {
+    "tid": 100070,
+    "need_count": 730000,
+    "quality": 2,
+    "prop_values": [
+      3500,
+      35000
+    ]
+  },
+  {
+    "tid": 100071,
+    "need_count": 770000,
+    "quality": 2,
+    "prop_values": [
+      3550,
+      35500
+    ]
+  },
+  {
+    "tid": 100072,
+    "need_count": 820000,
+    "quality": 2,
+    "prop_values": [
+      3600,
+      36000
+    ]
+  },
+  {
+    "tid": 100073,
+    "need_count": 860000,
+    "quality": 2,
+    "prop_values": [
+      3650,
+      36500
+    ]
+  },
+  {
+    "tid": 100074,
+    "need_count": 910000,
+    "quality": 2,
+    "prop_values": [
+      3700,
+      37000
+    ]
+  },
+  {
+    "tid": 100075,
+    "need_count": 960000,
+    "quality": 2,
+    "prop_values": [
+      3750,
+      37500
+    ]
+  },
+  {
+    "tid": 100076,
+    "need_count": 1020000,
+    "quality": 2,
+    "prop_values": [
+      3800,
+      38000
+    ]
+  },
+  {
+    "tid": 100077,
+    "need_count": 1080000,
+    "quality": 2,
+    "prop_values": [
+      3850,
+      38500
+    ]
+  },
+  {
+    "tid": 100078,
+    "need_count": 1130000,
+    "quality": 2,
+    "prop_values": [
+      3900,
+      39000
+    ]
+  },
+  {
+    "tid": 100079,
+    "need_count": 1190000,
+    "quality": 2,
+    "prop_values": [
+      3950,
+      39500
+    ]
+  },
+  {
+    "tid": 100080,
+    "need_count": 1260000,
+    "quality": 2,
+    "prop_values": [
+      4000,
+      40000
+    ]
+  },
+  {
+    "tid": 100081,
+    "need_count": 1320000,
+    "quality": 2,
+    "prop_values": [
+      4050,
+      40500
+    ]
+  },
+  {
+    "tid": 100082,
+    "need_count": 1390000,
+    "quality": 2,
+    "prop_values": [
+      4100,
+      41000
+    ]
+  },
+  {
+    "tid": 100083,
+    "need_count": 1460000,
+    "quality": 2,
+    "prop_values": [
+      4150,
+      41500
+    ]
+  },
+  {
+    "tid": 100084,
+    "need_count": 1530000,
+    "quality": 2,
+    "prop_values": [
+      4200,
+      42000
+    ]
+  },
+  {
+    "tid": 100085,
+    "need_count": 1610000,
+    "quality": 2,
+    "prop_values": [
+      4250,
+      42500
+    ]
+  },
+  {
+    "tid": 100086,
+    "need_count": 1690000,
+    "quality": 2,
+    "prop_values": [
+      4300,
+      43000
+    ]
+  },
+  {
+    "tid": 100087,
+    "need_count": 1770000,
+    "quality": 2,
+    "prop_values": [
+      4350,
+      43500
+    ]
+  },
+  {
+    "tid": 100088,
+    "need_count": 1850000,
+    "quality": 2,
+    "prop_values": [
+      4400,
+      44000
+    ]
+  },
+  {
+    "tid": 100089,
+    "need_count": 1940000,
+    "quality": 2,
+    "prop_values": [
+      4450,
+      44500
+    ]
+  },
+  {
+    "tid": 100090,
+    "need_count": 2030000,
+    "quality": 2,
+    "prop_values": [
+      4500,
+      45000
+    ]
+  },
+  {
+    "tid": 100091,
+    "need_count": 2120000,
+    "quality": 2,
+    "prop_values": [
+      4550,
+      45500
+    ]
+  },
+  {
+    "tid": 100092,
+    "need_count": 2220000,
+    "quality": 2,
+    "prop_values": [
+      4600,
+      46000
+    ]
+  },
+  {
+    "tid": 100093,
+    "need_count": 2320000,
+    "quality": 2,
+    "prop_values": [
+      4650,
+      46500
+    ]
+  },
+  {
+    "tid": 100094,
+    "need_count": 2400000,
+    "quality": 2,
+    "prop_values": [
+      4700,
+      47000
+    ]
+  },
+  {
+    "tid": 100095,
+    "need_count": 2500000,
+    "quality": 2,
+    "prop_values": [
+      4750,
+      47500
+    ]
+  },
+  {
+    "tid": 100096,
+    "need_count": 2600000,
+    "quality": 2,
+    "prop_values": [
+      4800,
+      48000
+    ]
+  },
+  {
+    "tid": 100097,
+    "need_count": 2800000,
+    "quality": 2,
+    "prop_values": [
+      4850,
+      48500
+    ]
+  },
+  {
+    "tid": 100098,
+    "need_count": 3000000,
+    "quality": 2,
+    "prop_values": [
+      4900,
+      49000
+    ]
+  },
+  {
+    "tid": 100099,
+    "need_count": 3300000,
+    "quality": 2,
+    "prop_values": [
+      4950,
+      49500
+    ]
+  },
+  {
+    "tid": 100100,
+    "need_count": 3500000,
+    "quality": 2,
+    "prop_values": [
+      5000,
+      50000
+    ]
+  },
+  {
+    "tid": 100101,
+    "need_count": 3800000,
+    "quality": 2,
+    "prop_values": [
+      5050,
+      50500
+    ]
+  },
+  {
+    "tid": 100102,
+    "need_count": 4100000,
+    "quality": 2,
+    "prop_values": [
+      5100,
+      51000
+    ]
+  },
+  {
+    "tid": 100103,
+    "need_count": 4400000,
+    "quality": 2,
+    "prop_values": [
+      5150,
+      51500
+    ]
+  },
+  {
+    "tid": 100104,
+    "need_count": 4800000,
+    "quality": 2,
+    "prop_values": [
+      5200,
+      52000
+    ]
+  },
+  {
+    "tid": 100105,
+    "need_count": 5200000,
+    "quality": 2,
+    "prop_values": [
+      5250,
+      52500
+    ]
+  },
+  {
+    "tid": 100106,
+    "need_count": 5500000,
+    "quality": 2,
+    "prop_values": [
+      5300,
+      53000
+    ]
+  },
+  {
+    "tid": 100107,
+    "need_count": 5900000,
+    "quality": 2,
+    "prop_values": [
+      5350,
+      53500
+    ]
+  },
+  {
+    "tid": 100108,
+    "need_count": 6400000,
+    "quality": 2,
+    "prop_values": [
+      5400,
+      54000
+    ]
+  },
+  {
+    "tid": 100109,
+    "need_count": 6800000,
+    "quality": 2,
+    "prop_values": [
+      5450,
+      54500
+    ]
+  },
+  {
+    "tid": 100110,
+    "need_count": 7300000,
+    "quality": 2,
+    "prop_values": [
+      5500,
+      55000
+    ]
+  },
+  {
+    "tid": 100111,
+    "need_count": 7800000,
+    "quality": 2,
+    "prop_values": [
+      5550,
+      55500
+    ]
+  },
+  {
+    "tid": 100112,
+    "need_count": 8400000,
+    "quality": 2,
+    "prop_values": [
+      5600,
+      56000
+    ]
+  },
+  {
+    "tid": 100113,
+    "need_count": 8900000,
+    "quality": 2,
+    "prop_values": [
+      5650,
+      56500
+    ]
+  },
+  {
+    "tid": 100114,
+    "need_count": 9500000,
+    "quality": 2,
+    "prop_values": [
+      5700,
+      57000
+    ]
+  },
+  {
+    "tid": 100115,
+    "need_count": 10100000,
+    "quality": 2,
+    "prop_values": [
+      5750,
+      57500
+    ]
+  },
+  {
+    "tid": 100116,
+    "need_count": 10800000,
+    "quality": 2,
+    "prop_values": [
+      5800,
+      58000
+    ]
+  },
+  {
+    "tid": 100117,
+    "need_count": 11500000,
+    "quality": 2,
+    "prop_values": [
+      5850,
+      58500
+    ]
+  },
+  {
+    "tid": 100118,
+    "need_count": 12200000,
+    "quality": 2,
+    "prop_values": [
+      5900,
+      59000
+    ]
+  },
+  {
+    "tid": 100119,
+    "need_count": 12900000,
+    "quality": 2,
+    "prop_values": [
+      5950,
+      59500
+    ]
+  },
+  {
+    "tid": 100120,
+    "need_count": 13700000,
+    "quality": 2,
+    "prop_values": [
+      6000,
+      60000
+    ]
+  },
+  {
+    "tid": 100121,
+    "need_count": 14600000,
+    "quality": 2,
+    "prop_values": [
+      6050,
+      60500
+    ]
+  },
+  {
+    "tid": 100122,
+    "need_count": 15400000,
+    "quality": 2,
+    "prop_values": [
+      6100,
+      61000
+    ]
+  },
+  {
+    "tid": 100123,
+    "need_count": 16300000,
+    "quality": 2,
+    "prop_values": [
+      6150,
+      61500
+    ]
+  },
+  {
+    "tid": 100124,
+    "need_count": 17300000,
+    "quality": 2,
+    "prop_values": [
+      6200,
+      62000
+    ]
+  },
+  {
+    "tid": 100125,
+    "need_count": 18300000,
+    "quality": 2,
+    "prop_values": [
+      6250,
+      62500
+    ]
+  },
+  {
+    "tid": 100126,
+    "need_count": 19300000,
+    "quality": 2,
+    "prop_values": [
+      6300,
+      63000
+    ]
+  },
+  {
+    "tid": 100127,
+    "need_count": 20400000,
+    "quality": 2,
+    "prop_values": [
+      6350,
+      63500
+    ]
+  },
+  {
+    "tid": 100128,
+    "need_count": 21500000,
+    "quality": 2,
+    "prop_values": [
+      6400,
+      64000
+    ]
+  },
+  {
+    "tid": 100129,
+    "need_count": 22700000,
+    "quality": 2,
+    "prop_values": [
+      6450,
+      64500
+    ]
+  },
+  {
+    "tid": 100130,
+    "need_count": 23900000,
+    "quality": 2,
+    "prop_values": [
+      6500,
+      65000
+    ]
+  },
+  {
+    "tid": 100131,
+    "need_count": 25200000,
+    "quality": 2,
+    "prop_values": [
+      6550,
+      65500
+    ]
+  },
+  {
+    "tid": 100132,
+    "need_count": 26500000,
+    "quality": 2,
+    "prop_values": [
+      6600,
+      66000
+    ]
+  },
+  {
+    "tid": 100133,
+    "need_count": 27900000,
+    "quality": 2,
+    "prop_values": [
+      6650,
+      66500
+    ]
+  },
+  {
+    "tid": 100134,
+    "need_count": 29300000,
+    "quality": 2,
+    "prop_values": [
+      6700,
+      67000
+    ]
+  },
+  {
+    "tid": 100135,
+    "need_count": 30800000,
+    "quality": 2,
+    "prop_values": [
+      6750,
+      67500
+    ]
+  },
+  {
+    "tid": 100136,
+    "need_count": 32400000,
+    "quality": 2,
+    "prop_values": [
+      6800,
+      68000
+    ]
+  },
+  {
+    "tid": 100137,
+    "need_count": 34000000,
+    "quality": 2,
+    "prop_values": [
+      6850,
+      68500
+    ]
+  },
+  {
+    "tid": 100138,
+    "need_count": 35700000,
+    "quality": 2,
+    "prop_values": [
+      6900,
+      69000
+    ]
+  },
+  {
+    "tid": 100139,
+    "need_count": 37400000,
+    "quality": 2,
+    "prop_values": [
+      6950,
+      69500
+    ]
+  },
+  {
+    "tid": 100140,
+    "need_count": 39200000,
+    "quality": 2,
+    "prop_values": [
+      7000,
+      70000
+    ]
+  },
+  {
+    "tid": 100141,
+    "need_count": 41100000,
+    "quality": 2,
+    "prop_values": [
+      7050,
+      70500
+    ]
+  },
+  {
+    "tid": 100142,
+    "need_count": 43100000,
+    "quality": 2,
+    "prop_values": [
+      7100,
+      71000
+    ]
+  },
+  {
+    "tid": 100143,
+    "need_count": 45000000,
+    "quality": 2,
+    "prop_values": [
+      7150,
+      71500
+    ]
+  },
+  {
+    "tid": 100144,
+    "need_count": 47000000,
+    "quality": 2,
+    "prop_values": [
+      7200,
+      72000
+    ]
+  },
+  {
+    "tid": 100145,
+    "need_count": 49000000,
+    "quality": 2,
+    "prop_values": [
+      7250,
+      72500
+    ]
+  },
+  {
+    "tid": 100146,
+    "need_count": 52000000,
+    "quality": 2,
+    "prop_values": [
+      7300,
+      73000
+    ]
+  },
+  {
+    "tid": 100147,
+    "need_count": 54000000,
+    "quality": 2,
+    "prop_values": [
+      7350,
+      73500
+    ]
+  },
+  {
+    "tid": 100148,
+    "need_count": 56000000,
+    "quality": 2,
+    "prop_values": [
+      7400,
+      74000
+    ]
+  },
+  {
+    "tid": 100149,
+    "need_count": 59000000,
+    "quality": 2,
+    "prop_values": [
+      7450,
+      74500
+    ]
+  },
+  {
+    "tid": 100150,
+    "need_count": 61000000,
+    "quality": 2,
+    "prop_values": [
+      7500,
+      75000
+    ]
+  },
+  {
+    "tid": 100151,
+    "need_count": 64000000,
+    "quality": 2,
+    "prop_values": [
+      7550,
+      75500
+    ]
+  },
+  {
+    "tid": 100152,
+    "need_count": 67000000,
+    "quality": 2,
+    "prop_values": [
+      7600,
+      76000
+    ]
+  },
+  {
+    "tid": 100153,
+    "need_count": 70000000,
+    "quality": 2,
+    "prop_values": [
+      7650,
+      76500
+    ]
+  },
+  {
+    "tid": 100154,
+    "need_count": 73000000,
+    "quality": 2,
+    "prop_values": [
+      7700,
+      77000
+    ]
+  },
+  {
+    "tid": 100155,
+    "need_count": 76000000,
+    "quality": 2,
+    "prop_values": [
+      7750,
+      77500
+    ]
+  },
+  {
+    "tid": 100156,
+    "need_count": 79000000,
+    "quality": 2,
+    "prop_values": [
+      7800,
+      78000
+    ]
+  },
+  {
+    "tid": 100157,
+    "need_count": 82000000,
+    "quality": 2,
+    "prop_values": [
+      7850,
+      78500
+    ]
+  },
+  {
+    "tid": 100158,
+    "need_count": 86000000,
+    "quality": 2,
+    "prop_values": [
+      7900,
+      79000
+    ]
+  },
+  {
+    "tid": 100159,
+    "need_count": 89000000,
+    "quality": 2,
+    "prop_values": [
+      7950,
+      79500
+    ]
+  },
+  {
+    "tid": 100160,
+    "need_count": 93000000,
+    "quality": 2,
+    "prop_values": [
+      8000,
+      80000
+    ]
+  },
+  {
+    "tid": 100161,
+    "need_count": 96000000,
+    "quality": 2,
+    "prop_values": [
+      8050,
+      80500
+    ]
+  },
+  {
+    "tid": 100162,
+    "need_count": 100000000,
+    "quality": 2,
+    "prop_values": [
+      8100,
+      81000
+    ]
+  },
+  {
+    "tid": 100163,
+    "need_count": 104000000,
+    "quality": 2,
+    "prop_values": [
+      8150,
+      81500
+    ]
+  },
+  {
+    "tid": 100164,
+    "need_count": 108000000,
+    "quality": 2,
+    "prop_values": [
+      8200,
+      82000
+    ]
+  },
+  {
+    "tid": 100165,
+    "need_count": 112000000,
+    "quality": 2,
+    "prop_values": [
+      8250,
+      82500
+    ]
+  },
+  {
+    "tid": 100166,
+    "need_count": 117000000,
+    "quality": 2,
+    "prop_values": [
+      8300,
+      83000
+    ]
+  },
+  {
+    "tid": 100167,
+    "need_count": 121000000,
+    "quality": 2,
+    "prop_values": [
+      8350,
+      83500
+    ]
+  },
+  {
+    "tid": 100168,
+    "need_count": 126000000,
+    "quality": 2,
+    "prop_values": [
+      8400,
+      84000
+    ]
+  },
+  {
+    "tid": 100169,
+    "need_count": 130000000,
+    "quality": 2,
+    "prop_values": [
+      8450,
+      84500
+    ]
+  },
+  {
+    "tid": 100170,
+    "need_count": 135000000,
+    "quality": 2,
+    "prop_values": [
+      8500,
+      85000
+    ]
+  },
+  {
+    "tid": 100171,
+    "need_count": 140000000,
+    "quality": 2,
+    "prop_values": [
+      8550,
+      85500
+    ]
+  },
+  {
+    "tid": 100172,
+    "need_count": 145000000,
+    "quality": 2,
+    "prop_values": [
+      8600,
+      86000
+    ]
+  },
+  {
+    "tid": 100173,
+    "need_count": 151000000,
+    "quality": 2,
+    "prop_values": [
+      8650,
+      86500
+    ]
+  },
+  {
+    "tid": 100174,
+    "need_count": 156000000,
+    "quality": 2,
+    "prop_values": [
+      8700,
+      87000
+    ]
+  },
+  {
+    "tid": 100175,
+    "need_count": 162000000,
+    "quality": 2,
+    "prop_values": [
+      8750,
+      87500
+    ]
+  },
+  {
+    "tid": 100176,
+    "need_count": 167000000,
+    "quality": 2,
+    "prop_values": [
+      8800,
+      88000
+    ]
+  },
+  {
+    "tid": 100177,
+    "need_count": 173000000,
+    "quality": 2,
+    "prop_values": [
+      8850,
+      88500
+    ]
+  },
+  {
+    "tid": 100178,
+    "need_count": 179000000,
+    "quality": 2,
+    "prop_values": [
+      8900,
+      89000
+    ]
+  },
+  {
+    "tid": 100179,
+    "need_count": 185000000,
+    "quality": 2,
+    "prop_values": [
+      8950,
+      89500
+    ]
+  },
+  {
+    "tid": 100180,
+    "need_count": 192000000,
+    "quality": 2,
+    "prop_values": [
+      9000,
+      90000
+    ]
+  },
+  {
+    "tid": 100181,
+    "need_count": 198000000,
+    "quality": 2,
+    "prop_values": [
+      9050,
+      90500
+    ]
+  },
+  {
+    "tid": 100182,
+    "need_count": 205000000,
+    "quality": 2,
+    "prop_values": [
+      9100,
+      91000
+    ]
+  },
+  {
+    "tid": 100183,
+    "need_count": 212000000,
+    "quality": 2,
+    "prop_values": [
+      9150,
+      91500
+    ]
+  },
+  {
+    "tid": 100184,
+    "need_count": 219000000,
+    "quality": 2,
+    "prop_values": [
+      9200,
+      92000
+    ]
+  },
+  {
+    "tid": 100185,
+    "need_count": 227000000,
+    "quality": 2,
+    "prop_values": [
+      9250,
+      92500
+    ]
+  },
+  {
+    "tid": 100186,
+    "need_count": 234000000,
+    "quality": 2,
+    "prop_values": [
+      9300,
+      93000
+    ]
+  },
+  {
+    "tid": 100187,
+    "need_count": 242000000,
+    "quality": 2,
+    "prop_values": [
+      9350,
+      93500
+    ]
+  },
+  {
+    "tid": 100188,
+    "need_count": 250000000,
+    "quality": 2,
+    "prop_values": [
+      9400,
+      94000
+    ]
+  },
+  {
+    "tid": 100189,
+    "need_count": 258000000,
+    "quality": 2,
+    "prop_values": [
+      9450,
+      94500
+    ]
+  },
+  {
+    "tid": 100190,
+    "need_count": 266000000,
+    "quality": 2,
+    "prop_values": [
+      9500,
+      95000
+    ]
+  },
+  {
+    "tid": 100191,
+    "need_count": 274000000,
+    "quality": 2,
+    "prop_values": [
+      9550,
+      95500
+    ]
+  },
+  {
+    "tid": 100192,
+    "need_count": 283000000,
+    "quality": 2,
+    "prop_values": [
+      9600,
+      96000
+    ]
+  },
+  {
+    "tid": 100193,
+    "need_count": 292000000,
+    "quality": 2,
+    "prop_values": [
+      9650,
+      96500
+    ]
+  },
+  {
+    "tid": 100194,
+    "need_count": 301000000,
+    "quality": 2,
+    "prop_values": [
+      9700,
+      97000
+    ]
+  },
+  {
+    "tid": 100195,
+    "need_count": 311000000,
+    "quality": 2,
+    "prop_values": [
+      9750,
+      97500
+    ]
+  },
+  {
+    "tid": 100196,
+    "need_count": 320000000,
+    "quality": 2,
+    "prop_values": [
+      9800,
+      98000
+    ]
+  },
+  {
+    "tid": 100197,
+    "need_count": 330000000,
+    "quality": 2,
+    "prop_values": [
+      9850,
+      98500
+    ]
+  },
+  {
+    "tid": 200001,
+    "need_count": 1,
+    "quality": 3,
+    "prop_values": [
+      150,
+      1500
+    ]
+  },
+  {
+    "tid": 200002,
+    "need_count": 2,
+    "quality": 3,
+    "prop_values": [
+      300,
+      3000
+    ]
+  },
+  {
+    "tid": 200003,
+    "need_count": 3,
+    "quality": 3,
+    "prop_values": [
+      450,
+      4500
+    ]
+  },
+  {
+    "tid": 200004,
+    "need_count": 4,
+    "quality": 3,
+    "prop_values": [
+      600,
+      6000
+    ]
+  },
+  {
+    "tid": 200005,
+    "need_count": 6,
+    "quality": 3,
+    "prop_values": [
+      750,
+      7500
+    ]
+  },
+  {
+    "tid": 200006,
+    "need_count": 9,
+    "quality": 3,
+    "prop_values": [
+      900,
+      9000
+    ]
+  },
+  {
+    "tid": 200007,
+    "need_count": 11,
+    "quality": 3,
+    "prop_values": [
+      1050,
+      10500
+    ]
+  },
+  {
+    "tid": 200008,
+    "need_count": 16,
+    "quality": 3,
+    "prop_values": [
+      1200,
+      12000
+    ]
+  },
+  {
+    "tid": 200009,
+    "need_count": 22,
+    "quality": 3,
+    "prop_values": [
+      1350,
+      13500
+    ]
+  },
+  {
+    "tid": 200010,
+    "need_count": 28,
+    "quality": 3,
+    "prop_values": [
+      1500,
+      15000
+    ]
+  },
+  {
+    "tid": 200011,
+    "need_count": 40,
+    "quality": 3,
+    "prop_values": [
+      1650,
+      16500
+    ]
+  },
+  {
+    "tid": 200012,
+    "need_count": 50,
+    "quality": 3,
+    "prop_values": [
+      1800,
+      18000
+    ]
+  },
+  {
+    "tid": 200013,
+    "need_count": 70,
+    "quality": 3,
+    "prop_values": [
+      1950,
+      19500
+    ]
+  },
+  {
+    "tid": 200014,
+    "need_count": 100,
+    "quality": 3,
+    "prop_values": [
+      2100,
+      21000
+    ]
+  },
+  {
+    "tid": 200015,
+    "need_count": 130,
+    "quality": 3,
+    "prop_values": [
+      2250,
+      22500
+    ]
+  },
+  {
+    "tid": 200016,
+    "need_count": 160,
+    "quality": 3,
+    "prop_values": [
+      2400,
+      24000
+    ]
+  },
+  {
+    "tid": 200017,
+    "need_count": 210,
+    "quality": 3,
+    "prop_values": [
+      2550,
+      25500
+    ]
+  },
+  {
+    "tid": 200018,
+    "need_count": 270,
+    "quality": 3,
+    "prop_values": [
+      2700,
+      27000
+    ]
+  },
+  {
+    "tid": 200019,
+    "need_count": 330,
+    "quality": 3,
+    "prop_values": [
+      2850,
+      28500
+    ]
+  },
+  {
+    "tid": 200020,
+    "need_count": 410,
+    "quality": 3,
+    "prop_values": [
+      3000,
+      30000
+    ]
+  },
+  {
+    "tid": 200021,
+    "need_count": 490,
+    "quality": 3,
+    "prop_values": [
+      3150,
+      31500
+    ]
+  },
+  {
+    "tid": 200022,
+    "need_count": 580,
+    "quality": 3,
+    "prop_values": [
+      3300,
+      33000
+    ]
+  },
+  {
+    "tid": 200023,
+    "need_count": 700,
+    "quality": 3,
+    "prop_values": [
+      3450,
+      34500
+    ]
+  },
+  {
+    "tid": 200024,
+    "need_count": 800,
+    "quality": 3,
+    "prop_values": [
+      3600,
+      36000
+    ]
+  },
+  {
+    "tid": 200025,
+    "need_count": 1000,
+    "quality": 3,
+    "prop_values": [
+      3750,
+      37500
+    ]
+  },
+  {
+    "tid": 200026,
+    "need_count": 1200,
+    "quality": 3,
+    "prop_values": [
+      3900,
+      39000
+    ]
+  },
+  {
+    "tid": 200027,
+    "need_count": 1300,
+    "quality": 3,
+    "prop_values": [
+      4050,
+      40500
+    ]
+  },
+  {
+    "tid": 200028,
+    "need_count": 1500,
+    "quality": 3,
+    "prop_values": [
+      4200,
+      42000
+    ]
+  },
+  {
+    "tid": 200029,
+    "need_count": 1800,
+    "quality": 3,
+    "prop_values": [
+      4350,
+      43500
+    ]
+  },
+  {
+    "tid": 200030,
+    "need_count": 2100,
+    "quality": 3,
+    "prop_values": [
+      4500,
+      45000
+    ]
+  },
+  {
+    "tid": 200031,
+    "need_count": 2400,
+    "quality": 3,
+    "prop_values": [
+      4650,
+      46500
+    ]
+  },
+  {
+    "tid": 200032,
+    "need_count": 2800,
+    "quality": 3,
+    "prop_values": [
+      4800,
+      48000
+    ]
+  },
+  {
+    "tid": 200033,
+    "need_count": 3200,
+    "quality": 3,
+    "prop_values": [
+      4950,
+      49500
+    ]
+  },
+  {
+    "tid": 200034,
+    "need_count": 3600,
+    "quality": 3,
+    "prop_values": [
+      5100,
+      51000
+    ]
+  },
+  {
+    "tid": 200035,
+    "need_count": 4100,
+    "quality": 3,
+    "prop_values": [
+      5250,
+      52500
+    ]
+  },
+  {
+    "tid": 200036,
+    "need_count": 4600,
+    "quality": 3,
+    "prop_values": [
+      5400,
+      54000
+    ]
+  },
+  {
+    "tid": 200037,
+    "need_count": 5100,
+    "quality": 3,
+    "prop_values": [
+      5550,
+      55500
+    ]
+  },
+  {
+    "tid": 200038,
+    "need_count": 5700,
+    "quality": 3,
+    "prop_values": [
+      5700,
+      57000
+    ]
+  },
+  {
+    "tid": 200039,
+    "need_count": 6400,
+    "quality": 3,
+    "prop_values": [
+      5850,
+      58500
+    ]
+  },
+  {
+    "tid": 200040,
+    "need_count": 7000,
+    "quality": 3,
+    "prop_values": [
+      6000,
+      60000
+    ]
+  },
+  {
+    "tid": 200041,
+    "need_count": 7800,
+    "quality": 3,
+    "prop_values": [
+      6150,
+      61500
+    ]
+  },
+  {
+    "tid": 200042,
+    "need_count": 8600,
+    "quality": 3,
+    "prop_values": [
+      6300,
+      63000
+    ]
+  },
+  {
+    "tid": 200043,
+    "need_count": 9400,
+    "quality": 3,
+    "prop_values": [
+      6450,
+      64500
+    ]
+  },
+  {
+    "tid": 200044,
+    "need_count": 11000,
+    "quality": 3,
+    "prop_values": [
+      6600,
+      66000
+    ]
+  },
+  {
+    "tid": 200045,
+    "need_count": 12000,
+    "quality": 3,
+    "prop_values": [
+      6750,
+      67500
+    ]
+  },
+  {
+    "tid": 200046,
+    "need_count": 13000,
+    "quality": 3,
+    "prop_values": [
+      6900,
+      69000
+    ]
+  },
+  {
+    "tid": 200047,
+    "need_count": 14000,
+    "quality": 3,
+    "prop_values": [
+      7050,
+      70500
+    ]
+  },
+  {
+    "tid": 200048,
+    "need_count": 16000,
+    "quality": 3,
+    "prop_values": [
+      7200,
+      72000
+    ]
+  },
+  {
+    "tid": 200049,
+    "need_count": 17000,
+    "quality": 3,
+    "prop_values": [
+      7350,
+      73500
+    ]
+  },
+  {
+    "tid": 200050,
+    "need_count": 19000,
+    "quality": 3,
+    "prop_values": [
+      7500,
+      75000
+    ]
+  },
+  {
+    "tid": 200051,
+    "need_count": 21000,
+    "quality": 3,
+    "prop_values": [
+      7650,
+      76500
+    ]
+  },
+  {
+    "tid": 200052,
+    "need_count": 23000,
+    "quality": 3,
+    "prop_values": [
+      7800,
+      78000
+    ]
+  },
+  {
+    "tid": 200053,
+    "need_count": 25000,
+    "quality": 3,
+    "prop_values": [
+      7950,
+      79500
+    ]
+  },
+  {
+    "tid": 200054,
+    "need_count": 27000,
+    "quality": 3,
+    "prop_values": [
+      8100,
+      81000
+    ]
+  },
+  {
+    "tid": 200055,
+    "need_count": 29000,
+    "quality": 3,
+    "prop_values": [
+      8250,
+      82500
+    ]
+  },
+  {
+    "tid": 200056,
+    "need_count": 31000,
+    "quality": 3,
+    "prop_values": [
+      8400,
+      84000
+    ]
+  },
+  {
+    "tid": 200057,
+    "need_count": 34000,
+    "quality": 3,
+    "prop_values": [
+      8550,
+      85500
+    ]
+  },
+  {
+    "tid": 200058,
+    "need_count": 36000,
+    "quality": 3,
+    "prop_values": [
+      8700,
+      87000
+    ]
+  },
+  {
+    "tid": 200059,
+    "need_count": 39000,
+    "quality": 3,
+    "prop_values": [
+      8850,
+      88500
+    ]
+  },
+  {
+    "tid": 200060,
+    "need_count": 42000,
+    "quality": 3,
+    "prop_values": [
+      9000,
+      90000
+    ]
+  },
+  {
+    "tid": 200061,
+    "need_count": 45000,
+    "quality": 3,
+    "prop_values": [
+      9150,
+      91500
+    ]
+  },
+  {
+    "tid": 200062,
+    "need_count": 49000,
+    "quality": 3,
+    "prop_values": [
+      9300,
+      93000
+    ]
+  },
+  {
+    "tid": 200063,
+    "need_count": 52000,
+    "quality": 3,
+    "prop_values": [
+      9450,
+      94500
+    ]
+  },
+  {
+    "tid": 200064,
+    "need_count": 56000,
+    "quality": 3,
+    "prop_values": [
+      9600,
+      96000
+    ]
+  },
+  {
+    "tid": 200065,
+    "need_count": 59000,
+    "quality": 3,
+    "prop_values": [
+      9750,
+      97500
+    ]
+  },
+  {
+    "tid": 200066,
+    "need_count": 64000,
+    "quality": 3,
+    "prop_values": [
+      9900,
+      99000
+    ]
+  },
+  {
+    "tid": 200067,
+    "need_count": 68000,
+    "quality": 3,
+    "prop_values": [
+      10050,
+      100500
+    ]
+  },
+  {
+    "tid": 200068,
+    "need_count": 72000,
+    "quality": 3,
+    "prop_values": [
+      10200,
+      102000
+    ]
+  },
+  {
+    "tid": 200069,
+    "need_count": 77000,
+    "quality": 3,
+    "prop_values": [
+      10350,
+      103500
+    ]
+  },
+  {
+    "tid": 200070,
+    "need_count": 82000,
+    "quality": 3,
+    "prop_values": [
+      10500,
+      105000
+    ]
+  },
+  {
+    "tid": 200071,
+    "need_count": 87000,
+    "quality": 3,
+    "prop_values": [
+      10650,
+      106500
+    ]
+  },
+  {
+    "tid": 200072,
+    "need_count": 92000,
+    "quality": 3,
+    "prop_values": [
+      10800,
+      108000
+    ]
+  },
+  {
+    "tid": 200073,
+    "need_count": 98000,
+    "quality": 3,
+    "prop_values": [
+      10950,
+      109500
+    ]
+  },
+  {
+    "tid": 200074,
+    "need_count": 104000,
+    "quality": 3,
+    "prop_values": [
+      11100,
+      111000
+    ]
+  },
+  {
+    "tid": 200075,
+    "need_count": 110000,
+    "quality": 3,
+    "prop_values": [
+      11250,
+      112500
+    ]
+  },
+  {
+    "tid": 200076,
+    "need_count": 116000,
+    "quality": 3,
+    "prop_values": [
+      11400,
+      114000
+    ]
+  },
+  {
+    "tid": 200077,
+    "need_count": 123000,
+    "quality": 3,
+    "prop_values": [
+      11550,
+      115500
+    ]
+  },
+  {
+    "tid": 200078,
+    "need_count": 130000,
+    "quality": 3,
+    "prop_values": [
+      11700,
+      117000
+    ]
+  },
+  {
+    "tid": 200079,
+    "need_count": 137000,
+    "quality": 3,
+    "prop_values": [
+      11850,
+      118500
+    ]
+  },
+  {
+    "tid": 200080,
+    "need_count": 145000,
+    "quality": 3,
+    "prop_values": [
+      12000,
+      120000
+    ]
+  },
+  {
+    "tid": 200081,
+    "need_count": 153000,
+    "quality": 3,
+    "prop_values": [
+      12150,
+      121500
+    ]
+  },
+  {
+    "tid": 200082,
+    "need_count": 161000,
+    "quality": 3,
+    "prop_values": [
+      12300,
+      123000
+    ]
+  },
+  {
+    "tid": 200083,
+    "need_count": 170000,
+    "quality": 3,
+    "prop_values": [
+      12450,
+      124500
+    ]
+  },
+  {
+    "tid": 200084,
+    "need_count": 179000,
+    "quality": 3,
+    "prop_values": [
+      12600,
+      126000
+    ]
+  },
+  {
+    "tid": 200085,
+    "need_count": 189000,
+    "quality": 3,
+    "prop_values": [
+      12750,
+      127500
+    ]
+  },
+  {
+    "tid": 200086,
+    "need_count": 200000,
+    "quality": 3,
+    "prop_values": [
+      12900,
+      129000
+    ]
+  },
+  {
+    "tid": 200087,
+    "need_count": 210000,
+    "quality": 3,
+    "prop_values": [
+      13050,
+      130500
+    ]
+  },
+  {
+    "tid": 200088,
+    "need_count": 220000,
+    "quality": 3,
+    "prop_values": [
+      13200,
+      132000
+    ]
+  },
+  {
+    "tid": 200089,
+    "need_count": 230000,
+    "quality": 3,
+    "prop_values": [
+      13350,
+      133500
+    ]
+  },
+  {
+    "tid": 200090,
+    "need_count": 250000,
+    "quality": 3,
+    "prop_values": [
+      13500,
+      135000
+    ]
+  },
+  {
+    "tid": 200091,
+    "need_count": 280000,
+    "quality": 3,
+    "prop_values": [
+      13650,
+      136500
+    ]
+  },
+  {
+    "tid": 200092,
+    "need_count": 310000,
+    "quality": 3,
+    "prop_values": [
+      13800,
+      138000
+    ]
+  },
+  {
+    "tid": 200093,
+    "need_count": 340000,
+    "quality": 3,
+    "prop_values": [
+      13950,
+      139500
+    ]
+  },
+  {
+    "tid": 200094,
+    "need_count": 370000,
+    "quality": 3,
+    "prop_values": [
+      14100,
+      141000
+    ]
+  },
+  {
+    "tid": 200095,
+    "need_count": 400000,
+    "quality": 3,
+    "prop_values": [
+      14250,
+      142500
+    ]
+  },
+  {
+    "tid": 200096,
+    "need_count": 440000,
+    "quality": 3,
+    "prop_values": [
+      14400,
+      144000
+    ]
+  },
+  {
+    "tid": 200097,
+    "need_count": 480000,
+    "quality": 3,
+    "prop_values": [
+      14550,
+      145500
+    ]
+  },
+  {
+    "tid": 200098,
+    "need_count": 520000,
+    "quality": 3,
+    "prop_values": [
+      14700,
+      147000
+    ]
+  },
+  {
+    "tid": 200099,
+    "need_count": 560000,
+    "quality": 3,
+    "prop_values": [
+      14850,
+      148500
+    ]
+  },
+  {
+    "tid": 200100,
+    "need_count": 610000,
+    "quality": 3,
+    "prop_values": [
+      15000,
+      150000
+    ]
+  },
+  {
+    "tid": 200101,
+    "need_count": 660000,
+    "quality": 3,
+    "prop_values": [
+      15150,
+      151500
+    ]
+  },
+  {
+    "tid": 200102,
+    "need_count": 710000,
+    "quality": 3,
+    "prop_values": [
+      15300,
+      153000
+    ]
+  },
+  {
+    "tid": 200103,
+    "need_count": 770000,
+    "quality": 3,
+    "prop_values": [
+      15450,
+      154500
+    ]
+  },
+  {
+    "tid": 200104,
+    "need_count": 830000,
+    "quality": 3,
+    "prop_values": [
+      15600,
+      156000
+    ]
+  },
+  {
+    "tid": 200105,
+    "need_count": 890000,
+    "quality": 3,
+    "prop_values": [
+      15750,
+      157500
+    ]
+  },
+  {
+    "tid": 200106,
+    "need_count": 960000,
+    "quality": 3,
+    "prop_values": [
+      15900,
+      159000
+    ]
+  },
+  {
+    "tid": 200107,
+    "need_count": 1040000,
+    "quality": 3,
+    "prop_values": [
+      16050,
+      160500
+    ]
+  },
+  {
+    "tid": 200108,
+    "need_count": 1110000,
+    "quality": 3,
+    "prop_values": [
+      16200,
+      162000
+    ]
+  },
+  {
+    "tid": 200109,
+    "need_count": 1190000,
+    "quality": 3,
+    "prop_values": [
+      16350,
+      163500
+    ]
+  },
+  {
+    "tid": 200110,
+    "need_count": 1280000,
+    "quality": 3,
+    "prop_values": [
+      16500,
+      165000
+    ]
+  },
+  {
+    "tid": 200111,
+    "need_count": 1370000,
+    "quality": 3,
+    "prop_values": [
+      16650,
+      166500
+    ]
+  },
+  {
+    "tid": 200112,
+    "need_count": 1460000,
+    "quality": 3,
+    "prop_values": [
+      16800,
+      168000
+    ]
+  },
+  {
+    "tid": 200113,
+    "need_count": 1570000,
+    "quality": 3,
+    "prop_values": [
+      16950,
+      169500
+    ]
+  },
+  {
+    "tid": 200114,
+    "need_count": 1670000,
+    "quality": 3,
+    "prop_values": [
+      17100,
+      171000
+    ]
+  },
+  {
+    "tid": 200115,
+    "need_count": 1780000,
+    "quality": 3,
+    "prop_values": [
+      17250,
+      172500
+    ]
+  },
+  {
+    "tid": 200116,
+    "need_count": 1900000,
+    "quality": 3,
+    "prop_values": [
+      17400,
+      174000
+    ]
+  },
+  {
+    "tid": 200117,
+    "need_count": 2020000,
+    "quality": 3,
+    "prop_values": [
+      17550,
+      175500
+    ]
+  },
+  {
+    "tid": 200118,
+    "need_count": 2150000,
+    "quality": 3,
+    "prop_values": [
+      17700,
+      177000
+    ]
+  },
+  {
+    "tid": 200119,
+    "need_count": 2290000,
+    "quality": 3,
+    "prop_values": [
+      17850,
+      178500
+    ]
+  },
+  {
+    "tid": 200120,
+    "need_count": 2430000,
+    "quality": 3,
+    "prop_values": [
+      18000,
+      180000
+    ]
+  },
+  {
+    "tid": 200121,
+    "need_count": 2590000,
+    "quality": 3,
+    "prop_values": [
+      18150,
+      181500
+    ]
+  },
+  {
+    "tid": 200122,
+    "need_count": 2740000,
+    "quality": 3,
+    "prop_values": [
+      18300,
+      183000
+    ]
+  },
+  {
+    "tid": 200123,
+    "need_count": 2910000,
+    "quality": 3,
+    "prop_values": [
+      18450,
+      184500
+    ]
+  },
+  {
+    "tid": 200124,
+    "need_count": 3080000,
+    "quality": 3,
+    "prop_values": [
+      18600,
+      186000
+    ]
+  },
+  {
+    "tid": 200125,
+    "need_count": 3270000,
+    "quality": 3,
+    "prop_values": [
+      18750,
+      187500
+    ]
+  },
+  {
+    "tid": 200126,
+    "need_count": 3460000,
+    "quality": 3,
+    "prop_values": [
+      18900,
+      189000
+    ]
+  },
+  {
+    "tid": 200127,
+    "need_count": 3700000,
+    "quality": 3,
+    "prop_values": [
+      19050,
+      190500
+    ]
+  },
+  {
+    "tid": 200128,
+    "need_count": 3900000,
+    "quality": 3,
+    "prop_values": [
+      19200,
+      192000
+    ]
+  },
+  {
+    "tid": 200129,
+    "need_count": 4100000,
+    "quality": 3,
+    "prop_values": [
+      19350,
+      193500
+    ]
+  },
+  {
+    "tid": 200130,
+    "need_count": 4300000,
+    "quality": 3,
+    "prop_values": [
+      19500,
+      195000
+    ]
+  },
+  {
+    "tid": 200131,
+    "need_count": 4500000,
+    "quality": 3,
+    "prop_values": [
+      19650,
+      196500
+    ]
+  },
+  {
+    "tid": 200132,
+    "need_count": 4800000,
+    "quality": 3,
+    "prop_values": [
+      19800,
+      198000
+    ]
+  },
+  {
+    "tid": 200133,
+    "need_count": 5100000,
+    "quality": 3,
+    "prop_values": [
+      19950,
+      199500
+    ]
+  },
+  {
+    "tid": 200134,
+    "need_count": 5300000,
+    "quality": 3,
+    "prop_values": [
+      20100,
+      201000
+    ]
+  },
+  {
+    "tid": 200135,
+    "need_count": 5600000,
+    "quality": 3,
+    "prop_values": [
+      20250,
+      202500
+    ]
+  },
+  {
+    "tid": 200136,
+    "need_count": 5900000,
+    "quality": 3,
+    "prop_values": [
+      20400,
+      204000
+    ]
+  },
+  {
+    "tid": 200137,
+    "need_count": 6200000,
+    "quality": 3,
+    "prop_values": [
+      20550,
+      205500
+    ]
+  },
+  {
+    "tid": 200138,
+    "need_count": 6500000,
+    "quality": 3,
+    "prop_values": [
+      20700,
+      207000
+    ]
+  },
+  {
+    "tid": 200139,
+    "need_count": 6800000,
+    "quality": 3,
+    "prop_values": [
+      20850,
+      208500
+    ]
+  },
+  {
+    "tid": 200140,
+    "need_count": 7200000,
+    "quality": 3,
+    "prop_values": [
+      21000,
+      210000
+    ]
+  },
+  {
+    "tid": 200141,
+    "need_count": 7500000,
+    "quality": 3,
+    "prop_values": [
+      21150,
+      211500
+    ]
+  },
+  {
+    "tid": 200142,
+    "need_count": 7900000,
+    "quality": 3,
+    "prop_values": [
+      21300,
+      213000
+    ]
+  },
+  {
+    "tid": 200143,
+    "need_count": 8300000,
+    "quality": 3,
+    "prop_values": [
+      21450,
+      214500
+    ]
+  },
+  {
+    "tid": 200144,
+    "need_count": 8700000,
+    "quality": 3,
+    "prop_values": [
+      21600,
+      216000
+    ]
+  },
+  {
+    "tid": 200145,
+    "need_count": 9100000,
+    "quality": 3,
+    "prop_values": [
+      21750,
+      217500
+    ]
+  },
+  {
+    "tid": 200146,
+    "need_count": 9500000,
+    "quality": 3,
+    "prop_values": [
+      21900,
+      219000
+    ]
+  },
+  {
+    "tid": 200147,
+    "need_count": 10000000,
+    "quality": 3,
+    "prop_values": [
+      22050,
+      220500
+    ]
+  },
+  {
+    "tid": 200148,
+    "need_count": 10400000,
+    "quality": 3,
+    "prop_values": [
+      22200,
+      222000
+    ]
+  },
+  {
+    "tid": 200149,
+    "need_count": 10900000,
+    "quality": 3,
+    "prop_values": [
+      22350,
+      223500
+    ]
+  },
+  {
+    "tid": 200150,
+    "need_count": 11400000,
+    "quality": 3,
+    "prop_values": [
+      22500,
+      225000
+    ]
+  },
+  {
+    "tid": 200151,
+    "need_count": 11900000,
+    "quality": 3,
+    "prop_values": [
+      22650,
+      226500
+    ]
+  },
+  {
+    "tid": 200152,
+    "need_count": 12500000,
+    "quality": 3,
+    "prop_values": [
+      22800,
+      228000
+    ]
+  },
+  {
+    "tid": 200153,
+    "need_count": 13000000,
+    "quality": 3,
+    "prop_values": [
+      22950,
+      229500
+    ]
+  },
+  {
+    "tid": 200154,
+    "need_count": 13600000,
+    "quality": 3,
+    "prop_values": [
+      23100,
+      231000
+    ]
+  },
+  {
+    "tid": 200155,
+    "need_count": 14200000,
+    "quality": 3,
+    "prop_values": [
+      23250,
+      232500
+    ]
+  },
+  {
+    "tid": 200156,
+    "need_count": 14800000,
+    "quality": 3,
+    "prop_values": [
+      23400,
+      234000
+    ]
+  },
+  {
+    "tid": 200157,
+    "need_count": 15400000,
+    "quality": 3,
+    "prop_values": [
+      23550,
+      235500
+    ]
+  },
+  {
+    "tid": 200158,
+    "need_count": 16100000,
+    "quality": 3,
+    "prop_values": [
+      23700,
+      237000
+    ]
+  },
+  {
+    "tid": 200159,
+    "need_count": 16800000,
+    "quality": 3,
+    "prop_values": [
+      23850,
+      238500
+    ]
+  },
+  {
+    "tid": 200160,
+    "need_count": 17500000,
+    "quality": 3,
+    "prop_values": [
+      24000,
+      240000
+    ]
+  },
+  {
+    "tid": 200161,
+    "need_count": 18200000,
+    "quality": 3,
+    "prop_values": [
+      24150,
+      241500
+    ]
+  },
+  {
+    "tid": 200162,
+    "need_count": 18900000,
+    "quality": 3,
+    "prop_values": [
+      24300,
+      243000
+    ]
+  },
+  {
+    "tid": 200163,
+    "need_count": 19700000,
+    "quality": 3,
+    "prop_values": [
+      24450,
+      244500
+    ]
+  },
+  {
+    "tid": 200164,
+    "need_count": 20500000,
+    "quality": 3,
+    "prop_values": [
+      24600,
+      246000
+    ]
+  },
+  {
+    "tid": 200165,
+    "need_count": 21300000,
+    "quality": 3,
+    "prop_values": [
+      24750,
+      247500
+    ]
+  },
+  {
+    "tid": 200166,
+    "need_count": 22200000,
+    "quality": 3,
+    "prop_values": [
+      24900,
+      249000
+    ]
+  },
+  {
+    "tid": 200167,
+    "need_count": 23000000,
+    "quality": 3,
+    "prop_values": [
+      25050,
+      250500
+    ]
+  },
+  {
+    "tid": 200168,
+    "need_count": 23900000,
+    "quality": 3,
+    "prop_values": [
+      25200,
+      252000
+    ]
+  },
+  {
+    "tid": 200169,
+    "need_count": 24900000,
+    "quality": 3,
+    "prop_values": [
+      25350,
+      253500
+    ]
+  },
+  {
+    "tid": 200170,
+    "need_count": 25800000,
+    "quality": 3,
+    "prop_values": [
+      25500,
+      255000
+    ]
+  },
+  {
+    "tid": 200171,
+    "need_count": 26800000,
+    "quality": 3,
+    "prop_values": [
+      25650,
+      256500
+    ]
+  },
+  {
+    "tid": 200172,
+    "need_count": 27800000,
+    "quality": 3,
+    "prop_values": [
+      25800,
+      258000
+    ]
+  },
+  {
+    "tid": 200173,
+    "need_count": 28900000,
+    "quality": 3,
+    "prop_values": [
+      25950,
+      259500
+    ]
+  },
+  {
+    "tid": 200174,
+    "need_count": 29900000,
+    "quality": 3,
+    "prop_values": [
+      26100,
+      261000
+    ]
+  },
+  {
+    "tid": 200175,
+    "need_count": 31000000,
+    "quality": 3,
+    "prop_values": [
+      26250,
+      262500
+    ]
+  },
+  {
+    "tid": 200176,
+    "need_count": 32200000,
+    "quality": 3,
+    "prop_values": [
+      26400,
+      264000
+    ]
+  },
+  {
+    "tid": 200177,
+    "need_count": 33400000,
+    "quality": 3,
+    "prop_values": [
+      26550,
+      265500
+    ]
+  },
+  {
+    "tid": 200178,
+    "need_count": 34600000,
+    "quality": 3,
+    "prop_values": [
+      26700,
+      267000
+    ]
+  },
+  {
+    "tid": 200179,
+    "need_count": 35800000,
+    "quality": 3,
+    "prop_values": [
+      26850,
+      268500
+    ]
+  },
+  {
+    "tid": 200180,
+    "need_count": 37100000,
+    "quality": 3,
+    "prop_values": [
+      27000,
+      270000
+    ]
+  },
+  {
+    "tid": 200181,
+    "need_count": 38400000,
+    "quality": 3,
+    "prop_values": [
+      27150,
+      271500
+    ]
+  },
+  {
+    "tid": 200182,
+    "need_count": 39800000,
+    "quality": 3,
+    "prop_values": [
+      27300,
+      273000
+    ]
+  },
+  {
+    "tid": 200183,
+    "need_count": 41100000,
+    "quality": 3,
+    "prop_values": [
+      27450,
+      274500
+    ]
+  },
+  {
+    "tid": 200184,
+    "need_count": 42600000,
+    "quality": 3,
+    "prop_values": [
+      27600,
+      276000
+    ]
+  },
+  {
+    "tid": 200185,
+    "need_count": 44000000,
+    "quality": 3,
+    "prop_values": [
+      27750,
+      277500
+    ]
+  },
+  {
+    "tid": 200186,
+    "need_count": 45500000,
+    "quality": 3,
+    "prop_values": [
+      27900,
+      279000
+    ]
+  },
+  {
+    "tid": 200187,
+    "need_count": 47100000,
+    "quality": 3,
+    "prop_values": [
+      28050,
+      280500
+    ]
+  },
+  {
+    "tid": 200188,
+    "need_count": 48700000,
+    "quality": 3,
+    "prop_values": [
+      28200,
+      282000
+    ]
+  },
+  {
+    "tid": 200189,
+    "need_count": 50300000,
+    "quality": 3,
+    "prop_values": [
+      28350,
+      283500
+    ]
+  },
+  {
+    "tid": 300001,
+    "need_count": 1,
+    "quality": 4,
+    "prop_values": [
+      300,
+      3000
+    ]
+  },
+  {
+    "tid": 300002,
+    "need_count": 2,
+    "quality": 4,
+    "prop_values": [
+      600,
+      6000
+    ]
+  },
+  {
+    "tid": 300003,
+    "need_count": 3,
+    "quality": 4,
+    "prop_values": [
+      900,
+      9000
+    ]
+  },
+  {
+    "tid": 300004,
+    "need_count": 4,
+    "quality": 4,
+    "prop_values": [
+      1200,
+      12000
+    ]
+  },
+  {
+    "tid": 300005,
+    "need_count": 5,
+    "quality": 4,
+    "prop_values": [
+      1500,
+      15000
+    ]
+  },
+  {
+    "tid": 300006,
+    "need_count": 6,
+    "quality": 4,
+    "prop_values": [
+      1800,
+      18000
+    ]
+  },
+  {
+    "tid": 300007,
+    "need_count": 7,
+    "quality": 4,
+    "prop_values": [
+      2100,
+      21000
+    ]
+  },
+  {
+    "tid": 300008,
+    "need_count": 8,
+    "quality": 4,
+    "prop_values": [
+      2400,
+      24000
+    ]
+  },
+  {
+    "tid": 300009,
+    "need_count": 12,
+    "quality": 4,
+    "prop_values": [
+      2700,
+      27000
+    ]
+  },
+  {
+    "tid": 300010,
+    "need_count": 16,
+    "quality": 4,
+    "prop_values": [
+      3000,
+      30000
+    ]
+  },
+  {
+    "tid": 300011,
+    "need_count": 20,
+    "quality": 4,
+    "prop_values": [
+      3300,
+      33000
+    ]
+  },
+  {
+    "tid": 300012,
+    "need_count": 29,
+    "quality": 4,
+    "prop_values": [
+      3600,
+      36000
+    ]
+  },
+  {
+    "tid": 300013,
+    "need_count": 40,
+    "quality": 4,
+    "prop_values": [
+      3900,
+      39000
+    ]
+  },
+  {
+    "tid": 300014,
+    "need_count": 50,
+    "quality": 4,
+    "prop_values": [
+      4200,
+      42000
+    ]
+  },
+  {
+    "tid": 300015,
+    "need_count": 60,
+    "quality": 4,
+    "prop_values": [
+      4500,
+      45000
+    ]
+  },
+  {
+    "tid": 300016,
+    "need_count": 80,
+    "quality": 4,
+    "prop_values": [
+      4800,
+      48000
+    ]
+  },
+  {
+    "tid": 300017,
+    "need_count": 100,
+    "quality": 4,
+    "prop_values": [
+      5100,
+      51000
+    ]
+  },
+  {
+    "tid": 300018,
+    "need_count": 120,
+    "quality": 4,
+    "prop_values": [
+      5400,
+      54000
+    ]
+  },
+  {
+    "tid": 300019,
+    "need_count": 150,
+    "quality": 4,
+    "prop_values": [
+      5700,
+      57000
+    ]
+  },
+  {
+    "tid": 300020,
+    "need_count": 180,
+    "quality": 4,
+    "prop_values": [
+      6000,
+      60000
+    ]
+  },
+  {
+    "tid": 300021,
+    "need_count": 210,
+    "quality": 4,
+    "prop_values": [
+      6300,
+      63000
+    ]
+  },
+  {
+    "tid": 300022,
+    "need_count": 250,
+    "quality": 4,
+    "prop_values": [
+      6600,
+      66000
+    ]
+  },
+  {
+    "tid": 300023,
+    "need_count": 290,
+    "quality": 4,
+    "prop_values": [
+      6900,
+      69000
+    ]
+  },
+  {
+    "tid": 300024,
+    "need_count": 350,
+    "quality": 4,
+    "prop_values": [
+      7200,
+      72000
+    ]
+  },
+  {
+    "tid": 300025,
+    "need_count": 400,
+    "quality": 4,
+    "prop_values": [
+      7500,
+      75000
+    ]
+  },
+  {
+    "tid": 300026,
+    "need_count": 460,
+    "quality": 4,
+    "prop_values": [
+      7800,
+      78000
+    ]
+  },
+  {
+    "tid": 300027,
+    "need_count": 540,
+    "quality": 4,
+    "prop_values": [
+      8100,
+      81000
+    ]
+  },
+  {
+    "tid": 300028,
+    "need_count": 630,
+    "quality": 4,
+    "prop_values": [
+      8400,
+      84000
+    ]
+  },
+  {
+    "tid": 300029,
+    "need_count": 730,
+    "quality": 4,
+    "prop_values": [
+      8700,
+      87000
+    ]
+  },
+  {
+    "tid": 300030,
+    "need_count": 800,
+    "quality": 4,
+    "prop_values": [
+      9000,
+      90000
+    ]
+  },
+  {
+    "tid": 300031,
+    "need_count": 1000,
+    "quality": 4,
+    "prop_values": [
+      9300,
+      93000
+    ]
+  },
+  {
+    "tid": 300032,
+    "need_count": 1100,
+    "quality": 4,
+    "prop_values": [
+      9600,
+      96000
+    ]
+  },
+  {
+    "tid": 300033,
+    "need_count": 1200,
+    "quality": 4,
+    "prop_values": [
+      9900,
+      99000
+    ]
+  },
+  {
+    "tid": 300034,
+    "need_count": 1400,
+    "quality": 4,
+    "prop_values": [
+      10200,
+      102000
+    ]
+  },
+  {
+    "tid": 300035,
+    "need_count": 1500,
+    "quality": 4,
+    "prop_values": [
+      10500,
+      105000
+    ]
+  },
+  {
+    "tid": 300036,
+    "need_count": 1700,
+    "quality": 4,
+    "prop_values": [
+      10800,
+      108000
+    ]
+  },
+  {
+    "tid": 300037,
+    "need_count": 1900,
+    "quality": 4,
+    "prop_values": [
+      11100,
+      111000
+    ]
+  },
+  {
+    "tid": 300038,
+    "need_count": 2100,
+    "quality": 4,
+    "prop_values": [
+      11400,
+      114000
+    ]
+  },
+  {
+    "tid": 300039,
+    "need_count": 2300,
+    "quality": 4,
+    "prop_values": [
+      11700,
+      117000
+    ]
+  },
+  {
+    "tid": 300040,
+    "need_count": 2600,
+    "quality": 4,
+    "prop_values": [
+      12000,
+      120000
+    ]
+  },
+  {
+    "tid": 300041,
+    "need_count": 2800,
+    "quality": 4,
+    "prop_values": [
+      12300,
+      123000
+    ]
+  },
+  {
+    "tid": 300042,
+    "need_count": 3200,
+    "quality": 4,
+    "prop_values": [
+      12600,
+      126000
+    ]
+  },
+  {
+    "tid": 300043,
+    "need_count": 3500,
+    "quality": 4,
+    "prop_values": [
+      12900,
+      129000
+    ]
+  },
+  {
+    "tid": 300044,
+    "need_count": 3900,
+    "quality": 4,
+    "prop_values": [
+      13200,
+      132000
+    ]
+  },
+  {
+    "tid": 300045,
+    "need_count": 4300,
+    "quality": 4,
+    "prop_values": [
+      13500,
+      135000
+    ]
+  },
+  {
+    "tid": 300046,
+    "need_count": 4800,
+    "quality": 4,
+    "prop_values": [
+      13800,
+      138000
+    ]
+  },
+  {
+    "tid": 300047,
+    "need_count": 5200,
+    "quality": 4,
+    "prop_values": [
+      14100,
+      141000
+    ]
+  },
+  {
+    "tid": 300048,
+    "need_count": 5700,
+    "quality": 4,
+    "prop_values": [
+      14400,
+      144000
+    ]
+  },
+  {
+    "tid": 300049,
+    "need_count": 6200,
+    "quality": 4,
+    "prop_values": [
+      14700,
+      147000
+    ]
+  },
+  {
+    "tid": 300050,
+    "need_count": 6800,
+    "quality": 4,
+    "prop_values": [
+      15000,
+      150000
+    ]
+  },
+  {
+    "tid": 300051,
+    "need_count": 7400,
+    "quality": 4,
+    "prop_values": [
+      15300,
+      153000
+    ]
+  },
+  {
+    "tid": 300052,
+    "need_count": 8000,
+    "quality": 4,
+    "prop_values": [
+      15600,
+      156000
+    ]
+  },
+  {
+    "tid": 300053,
+    "need_count": 8700,
+    "quality": 4,
+    "prop_values": [
+      15900,
+      159000
+    ]
+  },
+  {
+    "tid": 300054,
+    "need_count": 9400,
+    "quality": 4,
+    "prop_values": [
+      16200,
+      162000
+    ]
+  },
+  {
+    "tid": 300055,
+    "need_count": 10100,
+    "quality": 4,
+    "prop_values": [
+      16500,
+      165000
+    ]
+  },
+  {
+    "tid": 300056,
+    "need_count": 10900,
+    "quality": 4,
+    "prop_values": [
+      16800,
+      168000
+    ]
+  },
+  {
+    "tid": 300057,
+    "need_count": 11800,
+    "quality": 4,
+    "prop_values": [
+      17100,
+      171000
+    ]
+  },
+  {
+    "tid": 300058,
+    "need_count": 12700,
+    "quality": 4,
+    "prop_values": [
+      17400,
+      174000
+    ]
+  },
+  {
+    "tid": 300059,
+    "need_count": 13600,
+    "quality": 4,
+    "prop_values": [
+      17700,
+      177000
+    ]
+  },
+  {
+    "tid": 300060,
+    "need_count": 15000,
+    "quality": 4,
+    "prop_values": [
+      18000,
+      180000
+    ]
+  },
+  {
+    "tid": 300061,
+    "need_count": 16000,
+    "quality": 4,
+    "prop_values": [
+      18300,
+      183000
+    ]
+  },
+  {
+    "tid": 300062,
+    "need_count": 17000,
+    "quality": 4,
+    "prop_values": [
+      18600,
+      186000
+    ]
+  },
+  {
+    "tid": 300063,
+    "need_count": 18000,
+    "quality": 4,
+    "prop_values": [
+      18900,
+      189000
+    ]
+  },
+  {
+    "tid": 300064,
+    "need_count": 19000,
+    "quality": 4,
+    "prop_values": [
+      19200,
+      192000
+    ]
+  },
+  {
+    "tid": 300065,
+    "need_count": 20000,
+    "quality": 4,
+    "prop_values": [
+      19500,
+      195000
+    ]
+  },
+  {
+    "tid": 300066,
+    "need_count": 22000,
+    "quality": 4,
+    "prop_values": [
+      19800,
+      198000
+    ]
+  },
+  {
+    "tid": 300067,
+    "need_count": 23000,
+    "quality": 4,
+    "prop_values": [
+      20100,
+      201000
+    ]
+  },
+  {
+    "tid": 300068,
+    "need_count": 24000,
+    "quality": 4,
+    "prop_values": [
+      20400,
+      204000
+    ]
+  },
+  {
+    "tid": 300069,
+    "need_count": 26000,
+    "quality": 4,
+    "prop_values": [
+      20700,
+      207000
+    ]
+  },
+  {
+    "tid": 300070,
+    "need_count": 28000,
+    "quality": 4,
+    "prop_values": [
+      21000,
+      210000
+    ]
+  },
+  {
+    "tid": 300071,
+    "need_count": 29000,
+    "quality": 4,
+    "prop_values": [
+      21300,
+      213000
+    ]
+  },
+  {
+    "tid": 300072,
+    "need_count": 31000,
+    "quality": 4,
+    "prop_values": [
+      21600,
+      216000
+    ]
+  },
+  {
+    "tid": 300073,
+    "need_count": 33000,
+    "quality": 4,
+    "prop_values": [
+      21900,
+      219000
+    ]
+  },
+  {
+    "tid": 300074,
+    "need_count": 35000,
+    "quality": 4,
+    "prop_values": [
+      22200,
+      222000
+    ]
+  },
+  {
+    "tid": 300075,
+    "need_count": 37000,
+    "quality": 4,
+    "prop_values": [
+      22500,
+      225000
+    ]
+  },
+  {
+    "tid": 300076,
+    "need_count": 39000,
+    "quality": 4,
+    "prop_values": [
+      22800,
+      228000
+    ]
+  },
+  {
+    "tid": 300077,
+    "need_count": 41000,
+    "quality": 4,
+    "prop_values": [
+      23100,
+      231000
+    ]
+  },
+  {
+    "tid": 300078,
+    "need_count": 44000,
+    "quality": 4,
+    "prop_values": [
+      23400,
+      234000
+    ]
+  },
+  {
+    "tid": 300079,
+    "need_count": 46000,
+    "quality": 4,
+    "prop_values": [
+      23700,
+      237000
+    ]
+  },
+  {
+    "tid": 300080,
+    "need_count": 48000,
+    "quality": 4,
+    "prop_values": [
+      24000,
+      240000
+    ]
+  },
+  {
+    "tid": 300081,
+    "need_count": 51000,
+    "quality": 4,
+    "prop_values": [
+      24300,
+      243000
+    ]
+  },
+  {
+    "tid": 300082,
+    "need_count": 54000,
+    "quality": 4,
+    "prop_values": [
+      24600,
+      246000
+    ]
+  },
+  {
+    "tid": 300083,
+    "need_count": 57000,
+    "quality": 4,
+    "prop_values": [
+      24900,
+      249000
+    ]
+  },
+  {
+    "tid": 300084,
+    "need_count": 60000,
+    "quality": 4,
+    "prop_values": [
+      25200,
+      252000
+    ]
+  },
+  {
+    "tid": 300085,
+    "need_count": 63000,
+    "quality": 4,
+    "prop_values": [
+      25500,
+      255000
+    ]
+  },
+  {
+    "tid": 300086,
+    "need_count": 66000,
+    "quality": 4,
+    "prop_values": [
+      25800,
+      258000
+    ]
+  },
+  {
+    "tid": 300087,
+    "need_count": 69000,
+    "quality": 4,
+    "prop_values": [
+      26100,
+      261000
+    ]
+  },
+  {
+    "tid": 300088,
+    "need_count": 76000,
+    "quality": 4,
+    "prop_values": [
+      26400,
+      264000
+    ]
+  },
+  {
+    "tid": 300089,
+    "need_count": 84000,
+    "quality": 4,
+    "prop_values": [
+      26700,
+      267000
+    ]
+  },
+  {
+    "tid": 300090,
+    "need_count": 92000,
+    "quality": 4,
+    "prop_values": [
+      27000,
+      270000
+    ]
+  },
+  {
+    "tid": 300091,
+    "need_count": 101000,
+    "quality": 4,
+    "prop_values": [
+      27300,
+      273000
+    ]
+  },
+  {
+    "tid": 300092,
+    "need_count": 110000,
+    "quality": 4,
+    "prop_values": [
+      27600,
+      276000
+    ]
+  },
+  {
+    "tid": 300093,
+    "need_count": 120000,
+    "quality": 4,
+    "prop_values": [
+      27900,
+      279000
+    ]
+  },
+  {
+    "tid": 300094,
+    "need_count": 131000,
+    "quality": 4,
+    "prop_values": [
+      28200,
+      282000
+    ]
+  },
+  {
+    "tid": 300095,
+    "need_count": 143000,
+    "quality": 4,
+    "prop_values": [
+      28500,
+      285000
+    ]
+  },
+  {
+    "tid": 300096,
+    "need_count": 155000,
+    "quality": 4,
+    "prop_values": [
+      28800,
+      288000
+    ]
+  },
+  {
+    "tid": 300097,
+    "need_count": 168000,
+    "quality": 4,
+    "prop_values": [
+      29100,
+      291000
+    ]
+  },
+  {
+    "tid": 300098,
+    "need_count": 183000,
+    "quality": 4,
+    "prop_values": [
+      29400,
+      294000
+    ]
+  },
+  {
+    "tid": 300099,
+    "need_count": 198000,
+    "quality": 4,
+    "prop_values": [
+      29700,
+      297000
+    ]
+  },
+  {
+    "tid": 300100,
+    "need_count": 214000,
+    "quality": 4,
+    "prop_values": [
+      30000,
+      300000
+    ]
+  },
+  {
+    "tid": 300101,
+    "need_count": 231000,
+    "quality": 4,
+    "prop_values": [
+      30300,
+      303000
+    ]
+  },
+  {
+    "tid": 300102,
+    "need_count": 249000,
+    "quality": 4,
+    "prop_values": [
+      30600,
+      306000
+    ]
+  },
+  {
+    "tid": 300103,
+    "need_count": 268000,
+    "quality": 4,
+    "prop_values": [
+      30900,
+      309000
+    ]
+  },
+  {
+    "tid": 300104,
+    "need_count": 290000,
+    "quality": 4,
+    "prop_values": [
+      31200,
+      312000
+    ]
+  },
+  {
+    "tid": 300105,
+    "need_count": 310000,
+    "quality": 4,
+    "prop_values": [
+      31500,
+      315000
+    ]
+  },
+  {
+    "tid": 300106,
+    "need_count": 330000,
+    "quality": 4,
+    "prop_values": [
+      31800,
+      318000
+    ]
+  },
+  {
+    "tid": 300107,
+    "need_count": 360000,
+    "quality": 4,
+    "prop_values": [
+      32100,
+      321000
+    ]
+  },
+  {
+    "tid": 300108,
+    "need_count": 380000,
+    "quality": 4,
+    "prop_values": [
+      32400,
+      324000
+    ]
+  },
+  {
+    "tid": 300109,
+    "need_count": 410000,
+    "quality": 4,
+    "prop_values": [
+      32700,
+      327000
+    ]
+  },
+  {
+    "tid": 300110,
+    "need_count": 440000,
+    "quality": 4,
+    "prop_values": [
+      33000,
+      330000
+    ]
+  },
+  {
+    "tid": 300111,
+    "need_count": 470000,
+    "quality": 4,
+    "prop_values": [
+      33300,
+      333000
+    ]
+  },
+  {
+    "tid": 300112,
+    "need_count": 500000,
+    "quality": 4,
+    "prop_values": [
+      33600,
+      336000
+    ]
+  },
+  {
+    "tid": 300113,
+    "need_count": 530000,
+    "quality": 4,
+    "prop_values": [
+      33900,
+      339000
+    ]
+  },
+  {
+    "tid": 300114,
+    "need_count": 570000,
+    "quality": 4,
+    "prop_values": [
+      34200,
+      342000
+    ]
+  },
+  {
+    "tid": 300115,
+    "need_count": 610000,
+    "quality": 4,
+    "prop_values": [
+      34500,
+      345000
+    ]
+  },
+  {
+    "tid": 300116,
+    "need_count": 650000,
+    "quality": 4,
+    "prop_values": [
+      34800,
+      348000
+    ]
+  },
+  {
+    "tid": 300117,
+    "need_count": 690000,
+    "quality": 4,
+    "prop_values": [
+      35100,
+      351000
+    ]
+  },
+  {
+    "tid": 300118,
+    "need_count": 730000,
+    "quality": 4,
+    "prop_values": [
+      35400,
+      354000
+    ]
+  },
+  {
+    "tid": 300119,
+    "need_count": 780000,
+    "quality": 4,
+    "prop_values": [
+      35700,
+      357000
+    ]
+  },
+  {
+    "tid": 300120,
+    "need_count": 820000,
+    "quality": 4,
+    "prop_values": [
+      36000,
+      360000
+    ]
+  },
+  {
+    "tid": 300121,
+    "need_count": 870000,
+    "quality": 4,
+    "prop_values": [
+      36300,
+      363000
+    ]
+  },
+  {
+    "tid": 300122,
+    "need_count": 930000,
+    "quality": 4,
+    "prop_values": [
+      36600,
+      366000
+    ]
+  },
+  {
+    "tid": 300123,
+    "need_count": 980000,
+    "quality": 4,
+    "prop_values": [
+      36900,
+      369000
+    ]
+  },
+  {
+    "tid": 300124,
+    "need_count": 1040000,
+    "quality": 4,
+    "prop_values": [
+      37200,
+      372000
+    ]
+  },
+  {
+    "tid": 300125,
+    "need_count": 1100000,
+    "quality": 4,
+    "prop_values": [
+      37500,
+      375000
+    ]
+  },
+  {
+    "tid": 300126,
+    "need_count": 1160000,
+    "quality": 4,
+    "prop_values": [
+      37800,
+      378000
+    ]
+  },
+  {
+    "tid": 300127,
+    "need_count": 1220000,
+    "quality": 4,
+    "prop_values": [
+      38100,
+      381000
+    ]
+  },
+  {
+    "tid": 300128,
+    "need_count": 1290000,
+    "quality": 4,
+    "prop_values": [
+      38400,
+      384000
+    ]
+  },
+  {
+    "tid": 300129,
+    "need_count": 1360000,
+    "quality": 4,
+    "prop_values": [
+      38700,
+      387000
+    ]
+  },
+  {
+    "tid": 300130,
+    "need_count": 1440000,
+    "quality": 4,
+    "prop_values": [
+      39000,
+      390000
+    ]
+  },
+  {
+    "tid": 300131,
+    "need_count": 1520000,
+    "quality": 4,
+    "prop_values": [
+      39300,
+      393000
+    ]
+  },
+  {
+    "tid": 300132,
+    "need_count": 1600000,
+    "quality": 4,
+    "prop_values": [
+      39600,
+      396000
+    ]
+  },
+  {
+    "tid": 300133,
+    "need_count": 1680000,
+    "quality": 4,
+    "prop_values": [
+      39900,
+      399000
+    ]
+  },
+  {
+    "tid": 300134,
+    "need_count": 1770000,
+    "quality": 4,
+    "prop_values": [
+      40200,
+      402000
+    ]
+  },
+  {
+    "tid": 300135,
+    "need_count": 1860000,
+    "quality": 4,
+    "prop_values": [
+      40500,
+      405000
+    ]
+  },
+  {
+    "tid": 300136,
+    "need_count": 1950000,
+    "quality": 4,
+    "prop_values": [
+      40800,
+      408000
+    ]
+  },
+  {
+    "tid": 300137,
+    "need_count": 2050000,
+    "quality": 4,
+    "prop_values": [
+      41100,
+      411000
+    ]
+  },
+  {
+    "tid": 300138,
+    "need_count": 2160000,
+    "quality": 4,
+    "prop_values": [
+      41400,
+      414000
+    ]
+  },
+  {
+    "tid": 300139,
+    "need_count": 2260000,
+    "quality": 4,
+    "prop_values": [
+      41700,
+      417000
+    ]
+  },
+  {
+    "tid": 300140,
+    "need_count": 2370000,
+    "quality": 4,
+    "prop_values": [
+      42000,
+      420000
+    ]
+  },
+  {
+    "tid": 300141,
+    "need_count": 2490000,
+    "quality": 4,
+    "prop_values": [
+      42300,
+      423000
+    ]
+  },
+  {
+    "tid": 300142,
+    "need_count": 2610000,
+    "quality": 4,
+    "prop_values": [
+      42600,
+      426000
+    ]
+  },
+  {
+    "tid": 300143,
+    "need_count": 2730000,
+    "quality": 4,
+    "prop_values": [
+      42900,
+      429000
+    ]
+  },
+  {
+    "tid": 300144,
+    "need_count": 2860000,
+    "quality": 4,
+    "prop_values": [
+      43200,
+      432000
+    ]
+  },
+  {
+    "tid": 300145,
+    "need_count": 3000000,
+    "quality": 4,
+    "prop_values": [
+      43500,
+      435000
+    ]
+  },
+  {
+    "tid": 300146,
+    "need_count": 3130000,
+    "quality": 4,
+    "prop_values": [
+      43800,
+      438000
+    ]
+  },
+  {
+    "tid": 300147,
+    "need_count": 3280000,
+    "quality": 4,
+    "prop_values": [
+      44100,
+      441000
+    ]
+  },
+  {
+    "tid": 300148,
+    "need_count": 3430000,
+    "quality": 4,
+    "prop_values": [
+      44400,
+      444000
+    ]
+  },
+  {
+    "tid": 300149,
+    "need_count": 3580000,
+    "quality": 4,
+    "prop_values": [
+      44700,
+      447000
+    ]
+  },
+  {
+    "tid": 300150,
+    "need_count": 3740000,
+    "quality": 4,
+    "prop_values": [
+      45000,
+      450000
+    ]
+  },
+  {
+    "tid": 300151,
+    "need_count": 3910000,
+    "quality": 4,
+    "prop_values": [
+      45300,
+      453000
+    ]
+  },
+  {
+    "tid": 300152,
+    "need_count": 4080000,
+    "quality": 4,
+    "prop_values": [
+      45600,
+      456000
+    ]
+  },
+  {
+    "tid": 300153,
+    "need_count": 4260000,
+    "quality": 4,
+    "prop_values": [
+      45900,
+      459000
+    ]
+  },
+  {
+    "tid": 300154,
+    "need_count": 4440000,
+    "quality": 4,
+    "prop_values": [
+      46200,
+      462000
+    ]
+  },
+  {
+    "tid": 300155,
+    "need_count": 4630000,
+    "quality": 4,
+    "prop_values": [
+      46500,
+      465000
+    ]
+  },
+  {
+    "tid": 300156,
+    "need_count": 4830000,
+    "quality": 4,
+    "prop_values": [
+      46800,
+      468000
+    ]
+  },
+  {
+    "tid": 300157,
+    "need_count": 5000000,
+    "quality": 4,
+    "prop_values": [
+      47100,
+      471000
+    ]
+  },
+  {
+    "tid": 300158,
+    "need_count": 5200000,
+    "quality": 4,
+    "prop_values": [
+      47400,
+      474000
+    ]
+  },
+  {
+    "tid": 300159,
+    "need_count": 5500000,
+    "quality": 4,
+    "prop_values": [
+      47700,
+      477000
+    ]
+  },
+  {
+    "tid": 300160,
+    "need_count": 5700000,
+    "quality": 4,
+    "prop_values": [
+      48000,
+      480000
+    ]
+  },
+  {
+    "tid": 300161,
+    "need_count": 5900000,
+    "quality": 4,
+    "prop_values": [
+      48300,
+      483000
+    ]
+  },
+  {
+    "tid": 300162,
+    "need_count": 6100000,
+    "quality": 4,
+    "prop_values": [
+      48600,
+      486000
+    ]
+  },
+  {
+    "tid": 300163,
+    "need_count": 6400000,
+    "quality": 4,
+    "prop_values": [
+      48900,
+      489000
+    ]
+  },
+  {
+    "tid": 300164,
+    "need_count": 6600000,
+    "quality": 4,
+    "prop_values": [
+      49200,
+      492000
+    ]
+  },
+  {
+    "tid": 300165,
+    "need_count": 6900000,
+    "quality": 4,
+    "prop_values": [
+      49500,
+      495000
+    ]
+  },
+  {
+    "tid": 300166,
+    "need_count": 7200000,
+    "quality": 4,
+    "prop_values": [
+      49800,
+      498000
+    ]
+  },
+  {
+    "tid": 300167,
+    "need_count": 7500000,
+    "quality": 4,
+    "prop_values": [
+      50100,
+      501000
+    ]
+  },
+  {
+    "tid": 300168,
+    "need_count": 7700000,
+    "quality": 4,
+    "prop_values": [
+      50400,
+      504000
+    ]
+  },
+  {
+    "tid": 300169,
+    "need_count": 8000000,
+    "quality": 4,
+    "prop_values": [
+      50700,
+      507000
+    ]
+  },
+  {
+    "tid": 300170,
+    "need_count": 8300000,
+    "quality": 4,
+    "prop_values": [
+      51000,
+      510000
+    ]
+  },
+  {
+    "tid": 300171,
+    "need_count": 8700000,
+    "quality": 4,
+    "prop_values": [
+      51300,
+      513000
+    ]
+  },
+  {
+    "tid": 300172,
+    "need_count": 9000000,
+    "quality": 4,
+    "prop_values": [
+      51600,
+      516000
+    ]
+  },
+  {
+    "tid": 300173,
+    "need_count": 9300000,
+    "quality": 4,
+    "prop_values": [
+      51900,
+      519000
+    ]
+  },
+  {
+    "tid": 300174,
+    "need_count": 9700000,
+    "quality": 4,
+    "prop_values": [
+      52200,
+      522000
+    ]
+  },
+  {
+    "tid": 300175,
+    "need_count": 10000000,
+    "quality": 4,
+    "prop_values": [
+      52500,
+      525000
+    ]
+  },
+  {
+    "tid": 300176,
+    "need_count": 10400000,
+    "quality": 4,
+    "prop_values": [
+      52800,
+      528000
+    ]
+  },
+  {
+    "tid": 300177,
+    "need_count": 10700000,
+    "quality": 4,
+    "prop_values": [
+      53100,
+      531000
+    ]
+  },
+  {
+    "tid": 300178,
+    "need_count": 11100000,
+    "quality": 4,
+    "prop_values": [
+      53400,
+      534000
+    ]
+  },
+  {
+    "tid": 300179,
+    "need_count": 11500000,
+    "quality": 4,
+    "prop_values": [
+      53700,
+      537000
+    ]
+  },
+  {
+    "tid": 300180,
+    "need_count": 11900000,
+    "quality": 4,
+    "prop_values": [
+      54000,
+      540000
+    ]
+  },
+  {
+    "tid": 300181,
+    "need_count": 12300000,
+    "quality": 4,
+    "prop_values": [
+      54300,
+      543000
+    ]
+  },
+  {
+    "tid": 300182,
+    "need_count": 12800000,
+    "quality": 4,
+    "prop_values": [
+      54600,
+      546000
+    ]
+  },
+  {
+    "tid": 300183,
+    "need_count": 13200000,
+    "quality": 4,
+    "prop_values": [
+      54900,
+      549000
+    ]
+  },
+  {
+    "tid": 300184,
+    "need_count": 13700000,
+    "quality": 4,
+    "prop_values": [
+      55200,
+      552000
+    ]
+  },
+  {
+    "tid": 300185,
+    "need_count": 14100000,
+    "quality": 4,
+    "prop_values": [
+      55500,
+      555000
+    ]
+  },
+  {
+    "tid": 300186,
+    "need_count": 14600000,
+    "quality": 4,
+    "prop_values": [
+      55800,
+      558000
+    ]
+  },
+  {
+    "tid": 300187,
+    "need_count": 15100000,
+    "quality": 4,
+    "prop_values": [
+      56100,
+      561000
+    ]
+  },
+  {
+    "tid": 400001,
+    "need_count": 1,
+    "quality": 5,
+    "prop_values": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 400002,
+    "need_count": 2,
+    "quality": 5,
+    "prop_values": [
+      2,
+      2
+    ]
+  },
+  {
+    "tid": 400003,
+    "need_count": 3,
+    "quality": 5,
+    "prop_values": [
+      3,
+      3
+    ]
+  },
+  {
+    "tid": 400004,
+    "need_count": 4,
+    "quality": 5,
+    "prop_values": [
+      4,
+      4
+    ]
+  },
+  {
+    "tid": 400005,
+    "need_count": 6,
+    "quality": 5,
+    "prop_values": [
+      5,
+      5
+    ]
+  },
+  {
+    "tid": 400006,
+    "need_count": 8,
+    "quality": 5,
+    "prop_values": [
+      6,
+      6
+    ]
+  },
+  {
+    "tid": 400007,
+    "need_count": 11,
+    "quality": 5,
+    "prop_values": [
+      7,
+      7
+    ]
+  },
+  {
+    "tid": 400008,
+    "need_count": 14,
+    "quality": 5,
+    "prop_values": [
+      8,
+      8
+    ]
+  },
+  {
+    "tid": 400009,
+    "need_count": 18,
+    "quality": 5,
+    "prop_values": [
+      9,
+      9
+    ]
+  },
+  {
+    "tid": 400010,
+    "need_count": 23,
+    "quality": 5,
+    "prop_values": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 400011,
+    "need_count": 28,
+    "quality": 5,
+    "prop_values": [
+      11,
+      11
+    ]
+  },
+  {
+    "tid": 400012,
+    "need_count": 33,
+    "quality": 5,
+    "prop_values": [
+      12,
+      12
+    ]
+  },
+  {
+    "tid": 400013,
+    "need_count": 41,
+    "quality": 5,
+    "prop_values": [
+      13,
+      13
+    ]
+  },
+  {
+    "tid": 400014,
+    "need_count": 49,
+    "quality": 5,
+    "prop_values": [
+      14,
+      14
+    ]
+  },
+  {
+    "tid": 400015,
+    "need_count": 57,
+    "quality": 5,
+    "prop_values": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 400016,
+    "need_count": 70,
+    "quality": 5,
+    "prop_values": [
+      16,
+      16
+    ]
+  },
+  {
+    "tid": 400017,
+    "need_count": 80,
+    "quality": 5,
+    "prop_values": [
+      17,
+      17
+    ]
+  },
+  {
+    "tid": 400018,
+    "need_count": 90,
+    "quality": 5,
+    "prop_values": [
+      18,
+      18
+    ]
+  },
+  {
+    "tid": 400019,
+    "need_count": 110,
+    "quality": 5,
+    "prop_values": [
+      19,
+      19
+    ]
+  },
+  {
+    "tid": 400020,
+    "need_count": 130,
+    "quality": 5,
+    "prop_values": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 400021,
+    "need_count": 140,
+    "quality": 5,
+    "prop_values": [
+      21,
+      21
+    ]
+  },
+  {
+    "tid": 400022,
+    "need_count": 170,
+    "quality": 5,
+    "prop_values": [
+      22,
+      22
+    ]
+  },
+  {
+    "tid": 400023,
+    "need_count": 190,
+    "quality": 5,
+    "prop_values": [
+      23,
+      23
+    ]
+  },
+  {
+    "tid": 400024,
+    "need_count": 220,
+    "quality": 5,
+    "prop_values": [
+      24,
+      24
+    ]
+  },
+  {
+    "tid": 400025,
+    "need_count": 240,
+    "quality": 5,
+    "prop_values": [
+      25,
+      25
+    ]
+  },
+  {
+    "tid": 400026,
+    "need_count": 270,
+    "quality": 5,
+    "prop_values": [
+      26,
+      26
+    ]
+  },
+  {
+    "tid": 400027,
+    "need_count": 310,
+    "quality": 5,
+    "prop_values": [
+      27,
+      27
+    ]
+  },
+  {
+    "tid": 400028,
+    "need_count": 340,
+    "quality": 5,
+    "prop_values": [
+      28,
+      28
+    ]
+  },
+  {
+    "tid": 400029,
+    "need_count": 380,
+    "quality": 5,
+    "prop_values": [
+      29,
+      29
+    ]
+  },
+  {
+    "tid": 400030,
+    "need_count": 420,
+    "quality": 5,
+    "prop_values": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 400031,
+    "need_count": 470,
+    "quality": 5,
+    "prop_values": [
+      31,
+      31
+    ]
+  },
+  {
+    "tid": 400032,
+    "need_count": 520,
+    "quality": 5,
+    "prop_values": [
+      32,
+      32
+    ]
+  },
+  {
+    "tid": 400033,
+    "need_count": 570,
+    "quality": 5,
+    "prop_values": [
+      33,
+      33
+    ]
+  },
+  {
+    "tid": 400034,
+    "need_count": 630,
+    "quality": 5,
+    "prop_values": [
+      34,
+      34
+    ]
+  },
+  {
+    "tid": 400035,
+    "need_count": 710,
+    "quality": 5,
+    "prop_values": [
+      35,
+      35
+    ]
+  },
+  {
+    "tid": 400036,
+    "need_count": 780,
+    "quality": 5,
+    "prop_values": [
+      36,
+      36
+    ]
+  },
+  {
+    "tid": 400037,
+    "need_count": 860,
+    "quality": 5,
+    "prop_values": [
+      37,
+      37
+    ]
+  },
+  {
+    "tid": 400038,
+    "need_count": 950,
+    "quality": 5,
+    "prop_values": [
+      38,
+      38
+    ]
+  },
+  {
+    "tid": 400039,
+    "need_count": 1040,
+    "quality": 5,
+    "prop_values": [
+      39,
+      39
+    ]
+  },
+  {
+    "tid": 400040,
+    "need_count": 1100,
+    "quality": 5,
+    "prop_values": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 400041,
+    "need_count": 1200,
+    "quality": 5,
+    "prop_values": [
+      41,
+      41
+    ]
+  },
+  {
+    "tid": 400042,
+    "need_count": 1400,
+    "quality": 5,
+    "prop_values": [
+      42,
+      42
+    ]
+  },
+  {
+    "tid": 400043,
+    "need_count": 1500,
+    "quality": 5,
+    "prop_values": [
+      43,
+      43
+    ]
+  },
+  {
+    "tid": 400044,
+    "need_count": 1600,
+    "quality": 5,
+    "prop_values": [
+      44,
+      44
+    ]
+  },
+  {
+    "tid": 400045,
+    "need_count": 1700,
+    "quality": 5,
+    "prop_values": [
+      45,
+      45
+    ]
+  },
+  {
+    "tid": 400046,
+    "need_count": 1900,
+    "quality": 5,
+    "prop_values": [
+      46,
+      46
+    ]
+  },
+  {
+    "tid": 400047,
+    "need_count": 2000,
+    "quality": 5,
+    "prop_values": [
+      47,
+      47
+    ]
+  },
+  {
+    "tid": 400048,
+    "need_count": 2200,
+    "quality": 5,
+    "prop_values": [
+      48,
+      48
+    ]
+  },
+  {
+    "tid": 400049,
+    "need_count": 2400,
+    "quality": 5,
+    "prop_values": [
+      49,
+      49
+    ]
+  },
+  {
+    "tid": 400050,
+    "need_count": 2500,
+    "quality": 5,
+    "prop_values": [
+      50,
+      50
+    ]
+  },
+  {
+    "tid": 400051,
+    "need_count": 2700,
+    "quality": 5,
+    "prop_values": [
+      51,
+      51
+    ]
+  },
+  {
+    "tid": 400052,
+    "need_count": 2900,
+    "quality": 5,
+    "prop_values": [
+      52,
+      52
+    ]
+  },
+  {
+    "tid": 400053,
+    "need_count": 3100,
+    "quality": 5,
+    "prop_values": [
+      53,
+      53
+    ]
+  },
+  {
+    "tid": 400054,
+    "need_count": 3300,
+    "quality": 5,
+    "prop_values": [
+      54,
+      54
+    ]
+  },
+  {
+    "tid": 400055,
+    "need_count": 3600,
+    "quality": 5,
+    "prop_values": [
+      55,
+      55
+    ]
+  },
+  {
+    "tid": 400056,
+    "need_count": 3800,
+    "quality": 5,
+    "prop_values": [
+      56,
+      56
+    ]
+  },
+  {
+    "tid": 400057,
+    "need_count": 4100,
+    "quality": 5,
+    "prop_values": [
+      57,
+      57
+    ]
+  },
+  {
+    "tid": 400058,
+    "need_count": 4300,
+    "quality": 5,
+    "prop_values": [
+      58,
+      58
+    ]
+  },
+  {
+    "tid": 400059,
+    "need_count": 4600,
+    "quality": 5,
+    "prop_values": [
+      59,
+      59
+    ]
+  },
+  {
+    "tid": 400060,
+    "need_count": 4900,
+    "quality": 5,
+    "prop_values": [
+      60,
+      60
+    ]
+  },
+  {
+    "tid": 400061,
+    "need_count": 5200,
+    "quality": 5,
+    "prop_values": [
+      61,
+      61
+    ]
+  },
+  {
+    "tid": 400062,
+    "need_count": 5500,
+    "quality": 5,
+    "prop_values": [
+      62,
+      62
+    ]
+  },
+  {
+    "tid": 400063,
+    "need_count": 5900,
+    "quality": 5,
+    "prop_values": [
+      63,
+      63
+    ]
+  },
+  {
+    "tid": 400064,
+    "need_count": 6200,
+    "quality": 5,
+    "prop_values": [
+      64,
+      64
+    ]
+  },
+  {
+    "tid": 400065,
+    "need_count": 6600,
+    "quality": 5,
+    "prop_values": [
+      65,
+      65
+    ]
+  },
+  {
+    "tid": 400066,
+    "need_count": 7000,
+    "quality": 5,
+    "prop_values": [
+      66,
+      66
+    ]
+  },
+  {
+    "tid": 400067,
+    "need_count": 7400,
+    "quality": 5,
+    "prop_values": [
+      67,
+      67
+    ]
+  },
+  {
+    "tid": 400068,
+    "need_count": 7800,
+    "quality": 5,
+    "prop_values": [
+      68,
+      68
+    ]
+  },
+  {
+    "tid": 400069,
+    "need_count": 8200,
+    "quality": 5,
+    "prop_values": [
+      69,
+      69
+    ]
+  },
+  {
+    "tid": 400070,
+    "need_count": 8700,
+    "quality": 5,
+    "prop_values": [
+      70,
+      70
+    ]
+  },
+  {
+    "tid": 400071,
+    "need_count": 9200,
+    "quality": 5,
+    "prop_values": [
+      71,
+      71
+    ]
+  },
+  {
+    "tid": 400072,
+    "need_count": 9700,
+    "quality": 5,
+    "prop_values": [
+      72,
+      72
+    ]
+  },
+  {
+    "tid": 400073,
+    "need_count": 10200,
+    "quality": 5,
+    "prop_values": [
+      73,
+      73
+    ]
+  },
+  {
+    "tid": 400074,
+    "need_count": 10800,
+    "quality": 5,
+    "prop_values": [
+      74,
+      74
+    ]
+  },
+  {
+    "tid": 400075,
+    "need_count": 11300,
+    "quality": 5,
+    "prop_values": [
+      75,
+      75
+    ]
+  },
+  {
+    "tid": 400076,
+    "need_count": 11900,
+    "quality": 5,
+    "prop_values": [
+      76,
+      76
+    ]
+  },
+  {
+    "tid": 400077,
+    "need_count": 12500,
+    "quality": 5,
+    "prop_values": [
+      77,
+      77
+    ]
+  },
+  {
+    "tid": 400078,
+    "need_count": 13200,
+    "quality": 5,
+    "prop_values": [
+      78,
+      78
+    ]
+  },
+  {
+    "tid": 400079,
+    "need_count": 13800,
+    "quality": 5,
+    "prop_values": [
+      79,
+      79
+    ]
+  },
+  {
+    "tid": 400080,
+    "need_count": 15200,
+    "quality": 5,
+    "prop_values": [
+      80,
+      80
+    ]
+  },
+  {
+    "tid": 400081,
+    "need_count": 16800,
+    "quality": 5,
+    "prop_values": [
+      81,
+      81
+    ]
+  },
+  {
+    "tid": 400082,
+    "need_count": 18400,
+    "quality": 5,
+    "prop_values": [
+      82,
+      82
+    ]
+  },
+  {
+    "tid": 400083,
+    "need_count": 20100,
+    "quality": 5,
+    "prop_values": [
+      83,
+      83
+    ]
+  },
+  {
+    "tid": 400084,
+    "need_count": 22000,
+    "quality": 5,
+    "prop_values": [
+      84,
+      84
+    ]
+  },
+  {
+    "tid": 400085,
+    "need_count": 24000,
+    "quality": 5,
+    "prop_values": [
+      85,
+      85
+    ]
+  },
+  {
+    "tid": 400086,
+    "need_count": 26000,
+    "quality": 5,
+    "prop_values": [
+      86,
+      86
+    ]
+  },
+  {
+    "tid": 400087,
+    "need_count": 29000,
+    "quality": 5,
+    "prop_values": [
+      87,
+      87
+    ]
+  },
+  {
+    "tid": 400088,
+    "need_count": 31000,
+    "quality": 5,
+    "prop_values": [
+      88,
+      88
+    ]
+  },
+  {
+    "tid": 400089,
+    "need_count": 34000,
+    "quality": 5,
+    "prop_values": [
+      89,
+      89
+    ]
+  },
+  {
+    "tid": 400090,
+    "need_count": 37000,
+    "quality": 5,
+    "prop_values": [
+      90,
+      90
+    ]
+  },
+  {
+    "tid": 400091,
+    "need_count": 40000,
+    "quality": 5,
+    "prop_values": [
+      91,
+      91
+    ]
+  },
+  {
+    "tid": 400092,
+    "need_count": 43000,
+    "quality": 5,
+    "prop_values": [
+      92,
+      92
+    ]
+  },
+  {
+    "tid": 400093,
+    "need_count": 46000,
+    "quality": 5,
+    "prop_values": [
+      93,
+      93
+    ]
+  },
+  {
+    "tid": 400094,
+    "need_count": 50000,
+    "quality": 5,
+    "prop_values": [
+      94,
+      94
+    ]
+  },
+  {
+    "tid": 400095,
+    "need_count": 54000,
+    "quality": 5,
+    "prop_values": [
+      95,
+      95
+    ]
+  },
+  {
+    "tid": 400096,
+    "need_count": 58000,
+    "quality": 5,
+    "prop_values": [
+      96,
+      96
+    ]
+  },
+  {
+    "tid": 400097,
+    "need_count": 62000,
+    "quality": 5,
+    "prop_values": [
+      97,
+      97
+    ]
+  },
+  {
+    "tid": 400098,
+    "need_count": 67000,
+    "quality": 5,
+    "prop_values": [
+      98,
+      98
+    ]
+  },
+  {
+    "tid": 400099,
+    "need_count": 72000,
+    "quality": 5,
+    "prop_values": [
+      99,
+      99
+    ]
+  },
+  {
+    "tid": 400100,
+    "need_count": 77000,
+    "quality": 5,
+    "prop_values": [
+      100,
+      100
+    ]
+  },
+  {
+    "tid": 400101,
+    "need_count": 82000,
+    "quality": 5,
+    "prop_values": [
+      101,
+      101
+    ]
+  },
+  {
+    "tid": 400102,
+    "need_count": 88000,
+    "quality": 5,
+    "prop_values": [
+      102,
+      102
+    ]
+  },
+  {
+    "tid": 400103,
+    "need_count": 94000,
+    "quality": 5,
+    "prop_values": [
+      103,
+      103
+    ]
+  },
+  {
+    "tid": 400104,
+    "need_count": 100000,
+    "quality": 5,
+    "prop_values": [
+      104,
+      104
+    ]
+  },
+  {
+    "tid": 400105,
+    "need_count": 107000,
+    "quality": 5,
+    "prop_values": [
+      105,
+      105
+    ]
+  },
+  {
+    "tid": 400106,
+    "need_count": 114000,
+    "quality": 5,
+    "prop_values": [
+      106,
+      106
+    ]
+  },
+  {
+    "tid": 400107,
+    "need_count": 121000,
+    "quality": 5,
+    "prop_values": [
+      107,
+      107
+    ]
+  },
+  {
+    "tid": 400108,
+    "need_count": 129000,
+    "quality": 5,
+    "prop_values": [
+      108,
+      108
+    ]
+  },
+  {
+    "tid": 400109,
+    "need_count": 138000,
+    "quality": 5,
+    "prop_values": [
+      109,
+      109
+    ]
+  },
+  {
+    "tid": 400110,
+    "need_count": 146000,
+    "quality": 5,
+    "prop_values": [
+      110,
+      110
+    ]
+  },
+  {
+    "tid": 400111,
+    "need_count": 155000,
+    "quality": 5,
+    "prop_values": [
+      111,
+      111
+    ]
+  },
+  {
+    "tid": 400112,
+    "need_count": 165000,
+    "quality": 5,
+    "prop_values": [
+      112,
+      112
+    ]
+  },
+  {
+    "tid": 400113,
+    "need_count": 175000,
+    "quality": 5,
+    "prop_values": [
+      113,
+      113
+    ]
+  },
+  {
+    "tid": 400114,
+    "need_count": 185000,
+    "quality": 5,
+    "prop_values": [
+      114,
+      114
+    ]
+  },
+  {
+    "tid": 400115,
+    "need_count": 196000,
+    "quality": 5,
+    "prop_values": [
+      115,
+      115
+    ]
+  },
+  {
+    "tid": 400116,
+    "need_count": 207000,
+    "quality": 5,
+    "prop_values": [
+      116,
+      116
+    ]
+  },
+  {
+    "tid": 400117,
+    "need_count": 219000,
+    "quality": 5,
+    "prop_values": [
+      117,
+      117
+    ]
+  },
+  {
+    "tid": 400118,
+    "need_count": 232000,
+    "quality": 5,
+    "prop_values": [
+      118,
+      118
+    ]
+  },
+  {
+    "tid": 400119,
+    "need_count": 245000,
+    "quality": 5,
+    "prop_values": [
+      119,
+      119
+    ]
+  },
+  {
+    "tid": 400120,
+    "need_count": 258000,
+    "quality": 5,
+    "prop_values": [
+      120,
+      120
+    ]
+  },
+  {
+    "tid": 400121,
+    "need_count": 273000,
+    "quality": 5,
+    "prop_values": [
+      121,
+      121
+    ]
+  },
+  {
+    "tid": 400122,
+    "need_count": 287000,
+    "quality": 5,
+    "prop_values": [
+      122,
+      122
+    ]
+  },
+  {
+    "tid": 400123,
+    "need_count": 303000,
+    "quality": 5,
+    "prop_values": [
+      123,
+      123
+    ]
+  },
+  {
+    "tid": 400124,
+    "need_count": 319000,
+    "quality": 5,
+    "prop_values": [
+      124,
+      124
+    ]
+  },
+  {
+    "tid": 400125,
+    "need_count": 336000,
+    "quality": 5,
+    "prop_values": [
+      125,
+      125
+    ]
+  },
+  {
+    "tid": 400126,
+    "need_count": 354000,
+    "quality": 5,
+    "prop_values": [
+      126,
+      126
+    ]
+  },
+  {
+    "tid": 400127,
+    "need_count": 372000,
+    "quality": 5,
+    "prop_values": [
+      127,
+      127
+    ]
+  },
+  {
+    "tid": 400128,
+    "need_count": 391000,
+    "quality": 5,
+    "prop_values": [
+      128,
+      128
+    ]
+  },
+  {
+    "tid": 400129,
+    "need_count": 411000,
+    "quality": 5,
+    "prop_values": [
+      129,
+      129
+    ]
+  },
+  {
+    "tid": 400130,
+    "need_count": 430000,
+    "quality": 5,
+    "prop_values": [
+      130,
+      130
+    ]
+  },
+  {
+    "tid": 400131,
+    "need_count": 450000,
+    "quality": 5,
+    "prop_values": [
+      131,
+      131
+    ]
+  },
+  {
+    "tid": 400132,
+    "need_count": 470000,
+    "quality": 5,
+    "prop_values": [
+      132,
+      132
+    ]
+  },
+  {
+    "tid": 400133,
+    "need_count": 500000,
+    "quality": 5,
+    "prop_values": [
+      133,
+      133
+    ]
+  },
+  {
+    "tid": 400134,
+    "need_count": 520000,
+    "quality": 5,
+    "prop_values": [
+      134,
+      134
+    ]
+  },
+  {
+    "tid": 400135,
+    "need_count": 550000,
+    "quality": 5,
+    "prop_values": [
+      135,
+      135
+    ]
+  },
+  {
+    "tid": 400136,
+    "need_count": 570000,
+    "quality": 5,
+    "prop_values": [
+      136,
+      136
+    ]
+  },
+  {
+    "tid": 400137,
+    "need_count": 600000,
+    "quality": 5,
+    "prop_values": [
+      137,
+      137
+    ]
+  },
+  {
+    "tid": 400138,
+    "need_count": 630000,
+    "quality": 5,
+    "prop_values": [
+      138,
+      138
+    ]
+  },
+  {
+    "tid": 400139,
+    "need_count": 660000,
+    "quality": 5,
+    "prop_values": [
+      139,
+      139
+    ]
+  },
+  {
+    "tid": 400140,
+    "need_count": 690000,
+    "quality": 5,
+    "prop_values": [
+      140,
+      140
+    ]
+  },
+  {
+    "tid": 400141,
+    "need_count": 720000,
+    "quality": 5,
+    "prop_values": [
+      141,
+      141
+    ]
+  },
+  {
+    "tid": 400142,
+    "need_count": 750000,
+    "quality": 5,
+    "prop_values": [
+      142,
+      142
+    ]
+  },
+  {
+    "tid": 400143,
+    "need_count": 780000,
+    "quality": 5,
+    "prop_values": [
+      143,
+      143
+    ]
+  },
+  {
+    "tid": 400144,
+    "need_count": 820000,
+    "quality": 5,
+    "prop_values": [
+      144,
+      144
+    ]
+  },
+  {
+    "tid": 400145,
+    "need_count": 850000,
+    "quality": 5,
+    "prop_values": [
+      145,
+      145
+    ]
+  },
+  {
+    "tid": 400146,
+    "need_count": 890000,
+    "quality": 5,
+    "prop_values": [
+      146,
+      146
+    ]
+  },
+  {
+    "tid": 400147,
+    "need_count": 930000,
+    "quality": 5,
+    "prop_values": [
+      147,
+      147
+    ]
+  },
+  {
+    "tid": 400148,
+    "need_count": 970000,
+    "quality": 5,
+    "prop_values": [
+      148,
+      148
+    ]
+  },
+  {
+    "tid": 400149,
+    "need_count": 1010000,
+    "quality": 5,
+    "prop_values": [
+      149,
+      149
+    ]
+  },
+  {
+    "tid": 400150,
+    "need_count": 1050000,
+    "quality": 5,
+    "prop_values": [
+      150,
+      150
+    ]
+  },
+  {
+    "tid": 400151,
+    "need_count": 1090000,
+    "quality": 5,
+    "prop_values": [
+      151,
+      151
+    ]
+  },
+  {
+    "tid": 400152,
+    "need_count": 1140000,
+    "quality": 5,
+    "prop_values": [
+      152,
+      152
+    ]
+  },
+  {
+    "tid": 400153,
+    "need_count": 1180000,
+    "quality": 5,
+    "prop_values": [
+      153,
+      153
+    ]
+  },
+  {
+    "tid": 400154,
+    "need_count": 1230000,
+    "quality": 5,
+    "prop_values": [
+      154,
+      154
+    ]
+  },
+  {
+    "tid": 400155,
+    "need_count": 1280000,
+    "quality": 5,
+    "prop_values": [
+      155,
+      155
+    ]
+  },
+  {
+    "tid": 400156,
+    "need_count": 1330000,
+    "quality": 5,
+    "prop_values": [
+      156,
+      156
+    ]
+  },
+  {
+    "tid": 400157,
+    "need_count": 1380000,
+    "quality": 5,
+    "prop_values": [
+      157,
+      157
+    ]
+  },
+  {
+    "tid": 400158,
+    "need_count": 1440000,
+    "quality": 5,
+    "prop_values": [
+      158,
+      158
+    ]
+  },
+  {
+    "tid": 400159,
+    "need_count": 1490000,
+    "quality": 5,
+    "prop_values": [
+      159,
+      159
+    ]
+  },
+  {
+    "tid": 400160,
+    "need_count": 1550000,
+    "quality": 5,
+    "prop_values": [
+      160,
+      160
+    ]
+  },
+  {
+    "tid": 400161,
+    "need_count": 1610000,
+    "quality": 5,
+    "prop_values": [
+      161,
+      161
+    ]
+  },
+  {
+    "tid": 400162,
+    "need_count": 1670000,
+    "quality": 5,
+    "prop_values": [
+      162,
+      162
+    ]
+  },
+  {
+    "tid": 400163,
+    "need_count": 1730000,
+    "quality": 5,
+    "prop_values": [
+      163,
+      163
+    ]
+  },
+  {
+    "tid": 400164,
+    "need_count": 1800000,
+    "quality": 5,
+    "prop_values": [
+      164,
+      164
+    ]
+  },
+  {
+    "tid": 400165,
+    "need_count": 1860000,
+    "quality": 5,
+    "prop_values": [
+      165,
+      165
+    ]
+  },
+  {
+    "tid": 400166,
+    "need_count": 1930000,
+    "quality": 5,
+    "prop_values": [
+      166,
+      166
+    ]
+  },
+  {
+    "tid": 400167,
+    "need_count": 2000000,
+    "quality": 5,
+    "prop_values": [
+      167,
+      167
+    ]
+  },
+  {
+    "tid": 400168,
+    "need_count": 2070000,
+    "quality": 5,
+    "prop_values": [
+      168,
+      168
+    ]
+  },
+  {
+    "tid": 400169,
+    "need_count": 2150000,
+    "quality": 5,
+    "prop_values": [
+      169,
+      169
+    ]
+  },
+  {
+    "tid": 400170,
+    "need_count": 2230000,
+    "quality": 5,
+    "prop_values": [
+      170,
+      170
+    ]
+  },
+  {
+    "tid": 400171,
+    "need_count": 2300000,
+    "quality": 5,
+    "prop_values": [
+      171,
+      171
+    ]
+  },
+  {
+    "tid": 400172,
+    "need_count": 2390000,
+    "quality": 5,
+    "prop_values": [
+      172,
+      172
+    ]
+  },
+  {
+    "tid": 400173,
+    "need_count": 2470000,
+    "quality": 5,
+    "prop_values": [
+      173,
+      173
+    ]
+  },
+  {
+    "tid": 400174,
+    "need_count": 2550000,
+    "quality": 5,
+    "prop_values": [
+      174,
+      174
+    ]
+  },
+  {
+    "tid": 400175,
+    "need_count": 2640000,
+    "quality": 5,
+    "prop_values": [
+      175,
+      175
+    ]
+  },
+  {
+    "tid": 400176,
+    "need_count": 2730000,
+    "quality": 5,
+    "prop_values": [
+      176,
+      176
+    ]
+  },
+  {
+    "tid": 400177,
+    "need_count": 2830000,
+    "quality": 5,
+    "prop_values": [
+      177,
+      177
+    ]
+  },
+  {
+    "tid": 400178,
+    "need_count": 2920000,
+    "quality": 5,
+    "prop_values": [
+      178,
+      178
+    ]
+  },
+  {
+    "tid": 400179,
+    "need_count": 3020000,
+    "quality": 5,
+    "prop_values": [
+      179,
+      179
+    ]
+  },
+  {
+    "tid": 500001,
+    "need_count": 1,
+    "quality": 6,
+    "prop_values": [
+      2,
+      2
+    ]
+  },
+  {
+    "tid": 500002,
+    "need_count": 2,
+    "quality": 6,
+    "prop_values": [
+      4,
+      4
+    ]
+  },
+  {
+    "tid": 500003,
+    "need_count": 3,
+    "quality": 6,
+    "prop_values": [
+      6,
+      6
+    ]
+  },
+  {
+    "tid": 500004,
+    "need_count": 4,
+    "quality": 6,
+    "prop_values": [
+      8,
+      8
+    ]
+  },
+  {
+    "tid": 500005,
+    "need_count": 5,
+    "quality": 6,
+    "prop_values": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 500006,
+    "need_count": 6,
+    "quality": 6,
+    "prop_values": [
+      12,
+      12
+    ]
+  },
+  {
+    "tid": 500007,
+    "need_count": 7,
+    "quality": 6,
+    "prop_values": [
+      14,
+      14
+    ]
+  },
+  {
+    "tid": 500008,
+    "need_count": 9,
+    "quality": 6,
+    "prop_values": [
+      16,
+      16
+    ]
+  },
+  {
+    "tid": 500009,
+    "need_count": 11,
+    "quality": 6,
+    "prop_values": [
+      18,
+      18
+    ]
+  },
+  {
+    "tid": 500010,
+    "need_count": 13,
+    "quality": 6,
+    "prop_values": [
+      20,
+      20
+    ]
+  },
+  {
+    "tid": 500011,
+    "need_count": 16,
+    "quality": 6,
+    "prop_values": [
+      22,
+      22
+    ]
+  },
+  {
+    "tid": 500012,
+    "need_count": 18,
+    "quality": 6,
+    "prop_values": [
+      24,
+      24
+    ]
+  },
+  {
+    "tid": 500013,
+    "need_count": 21,
+    "quality": 6,
+    "prop_values": [
+      26,
+      26
+    ]
+  },
+  {
+    "tid": 500014,
+    "need_count": 24,
+    "quality": 6,
+    "prop_values": [
+      28,
+      28
+    ]
+  },
+  {
+    "tid": 500015,
+    "need_count": 27,
+    "quality": 6,
+    "prop_values": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 500016,
+    "need_count": 31,
+    "quality": 6,
+    "prop_values": [
+      32,
+      32
+    ]
+  },
+  {
+    "tid": 500017,
+    "need_count": 35,
+    "quality": 6,
+    "prop_values": [
+      34,
+      34
+    ]
+  },
+  {
+    "tid": 500018,
+    "need_count": 39,
+    "quality": 6,
+    "prop_values": [
+      36,
+      36
+    ]
+  },
+  {
+    "tid": 500019,
+    "need_count": 43,
+    "quality": 6,
+    "prop_values": [
+      38,
+      38
+    ]
+  },
+  {
+    "tid": 500020,
+    "need_count": 48,
+    "quality": 6,
+    "prop_values": [
+      40,
+      40
+    ]
+  },
+  {
+    "tid": 500021,
+    "need_count": 53,
+    "quality": 6,
+    "prop_values": [
+      42,
+      42
+    ]
+  },
+  {
+    "tid": 500022,
+    "need_count": 60,
+    "quality": 6,
+    "prop_values": [
+      44,
+      44
+    ]
+  },
+  {
+    "tid": 500023,
+    "need_count": 67,
+    "quality": 6,
+    "prop_values": [
+      46,
+      46
+    ]
+  },
+  {
+    "tid": 500024,
+    "need_count": 75,
+    "quality": 6,
+    "prop_values": [
+      48,
+      48
+    ]
+  },
+  {
+    "tid": 500025,
+    "need_count": 83,
+    "quality": 6,
+    "prop_values": [
+      50,
+      50
+    ]
+  },
+  {
+    "tid": 500026,
+    "need_count": 92,
+    "quality": 6,
+    "prop_values": [
+      52,
+      52
+    ]
+  },
+  {
+    "tid": 500027,
+    "need_count": 101,
+    "quality": 6,
+    "prop_values": [
+      54,
+      54
+    ]
+  },
+  {
+    "tid": 500028,
+    "need_count": 110,
+    "quality": 6,
+    "prop_values": [
+      56,
+      56
+    ]
+  },
+  {
+    "tid": 500029,
+    "need_count": 120,
+    "quality": 6,
+    "prop_values": [
+      58,
+      58
+    ]
+  },
+  {
+    "tid": 500030,
+    "need_count": 130,
+    "quality": 6,
+    "prop_values": [
+      60,
+      60
+    ]
+  },
+  {
+    "tid": 500031,
+    "need_count": 140,
+    "quality": 6,
+    "prop_values": [
+      62,
+      62
+    ]
+  },
+  {
+    "tid": 500032,
+    "need_count": 160,
+    "quality": 6,
+    "prop_values": [
+      64,
+      64
+    ]
+  },
+  {
+    "tid": 500033,
+    "need_count": 170,
+    "quality": 6,
+    "prop_values": [
+      66,
+      66
+    ]
+  },
+  {
+    "tid": 500034,
+    "need_count": 180,
+    "quality": 6,
+    "prop_values": [
+      68,
+      68
+    ]
+  },
+  {
+    "tid": 500035,
+    "need_count": 200,
+    "quality": 6,
+    "prop_values": [
+      70,
+      70
+    ]
+  },
+  {
+    "tid": 500036,
+    "need_count": 220,
+    "quality": 6,
+    "prop_values": [
+      72,
+      72
+    ]
+  },
+  {
+    "tid": 500037,
+    "need_count": 230,
+    "quality": 6,
+    "prop_values": [
+      74,
+      74
+    ]
+  },
+  {
+    "tid": 500038,
+    "need_count": 250,
+    "quality": 6,
+    "prop_values": [
+      76,
+      76
+    ]
+  },
+  {
+    "tid": 500039,
+    "need_count": 270,
+    "quality": 6,
+    "prop_values": [
+      78,
+      78
+    ]
+  },
+  {
+    "tid": 500040,
+    "need_count": 290,
+    "quality": 6,
+    "prop_values": [
+      80,
+      80
+    ]
+  },
+  {
+    "tid": 500041,
+    "need_count": 310,
+    "quality": 6,
+    "prop_values": [
+      82,
+      82
+    ]
+  },
+  {
+    "tid": 500042,
+    "need_count": 330,
+    "quality": 6,
+    "prop_values": [
+      84,
+      84
+    ]
+  },
+  {
+    "tid": 500043,
+    "need_count": 350,
+    "quality": 6,
+    "prop_values": [
+      86,
+      86
+    ]
+  },
+  {
+    "tid": 500044,
+    "need_count": 380,
+    "quality": 6,
+    "prop_values": [
+      88,
+      88
+    ]
+  },
+  {
+    "tid": 500045,
+    "need_count": 400,
+    "quality": 6,
+    "prop_values": [
+      90,
+      90
+    ]
+  },
+  {
+    "tid": 500046,
+    "need_count": 430,
+    "quality": 6,
+    "prop_values": [
+      92,
+      92
+    ]
+  },
+  {
+    "tid": 500047,
+    "need_count": 460,
+    "quality": 6,
+    "prop_values": [
+      94,
+      94
+    ]
+  },
+  {
+    "tid": 500048,
+    "need_count": 490,
+    "quality": 6,
+    "prop_values": [
+      96,
+      96
+    ]
+  },
+  {
+    "tid": 500049,
+    "need_count": 520,
+    "quality": 6,
+    "prop_values": [
+      98,
+      98
+    ]
+  },
+  {
+    "tid": 500050,
+    "need_count": 550,
+    "quality": 6,
+    "prop_values": [
+      100,
+      100
+    ]
+  },
+  {
+    "tid": 500051,
+    "need_count": 580,
+    "quality": 6,
+    "prop_values": [
+      102,
+      102
+    ]
+  },
+  {
+    "tid": 500052,
+    "need_count": 620,
+    "quality": 6,
+    "prop_values": [
+      104,
+      104
+    ]
+  },
+  {
+    "tid": 500053,
+    "need_count": 660,
+    "quality": 6,
+    "prop_values": [
+      106,
+      106
+    ]
+  },
+  {
+    "tid": 500054,
+    "need_count": 690,
+    "quality": 6,
+    "prop_values": [
+      108,
+      108
+    ]
+  },
+  {
+    "tid": 500055,
+    "need_count": 740,
+    "quality": 6,
+    "prop_values": [
+      110,
+      110
+    ]
+  },
+  {
+    "tid": 500056,
+    "need_count": 780,
+    "quality": 6,
+    "prop_values": [
+      112,
+      112
+    ]
+  },
+  {
+    "tid": 500057,
+    "need_count": 820,
+    "quality": 6,
+    "prop_values": [
+      114,
+      114
+    ]
+  },
+  {
+    "tid": 500058,
+    "need_count": 870,
+    "quality": 6,
+    "prop_values": [
+      116,
+      116
+    ]
+  },
+  {
+    "tid": 500059,
+    "need_count": 920,
+    "quality": 6,
+    "prop_values": [
+      118,
+      118
+    ]
+  },
+  {
+    "tid": 500060,
+    "need_count": 970,
+    "quality": 6,
+    "prop_values": [
+      120,
+      120
+    ]
+  },
+  {
+    "tid": 500061,
+    "need_count": 1020,
+    "quality": 6,
+    "prop_values": [
+      122,
+      122
+    ]
+  },
+  {
+    "tid": 500062,
+    "need_count": 1070,
+    "quality": 6,
+    "prop_values": [
+      124,
+      124
+    ]
+  },
+  {
+    "tid": 500063,
+    "need_count": 1130,
+    "quality": 6,
+    "prop_values": [
+      126,
+      126
+    ]
+  },
+  {
+    "tid": 500064,
+    "need_count": 1190,
+    "quality": 6,
+    "prop_values": [
+      128,
+      128
+    ]
+  },
+  {
+    "tid": 500065,
+    "need_count": 1250,
+    "quality": 6,
+    "prop_values": [
+      130,
+      130
+    ]
+  },
+  {
+    "tid": 500066,
+    "need_count": 1310,
+    "quality": 6,
+    "prop_values": [
+      132,
+      132
+    ]
+  },
+  {
+    "tid": 500067,
+    "need_count": 1380,
+    "quality": 6,
+    "prop_values": [
+      134,
+      134
+    ]
+  },
+  {
+    "tid": 500068,
+    "need_count": 1520,
+    "quality": 6,
+    "prop_values": [
+      136,
+      136
+    ]
+  },
+  {
+    "tid": 500069,
+    "need_count": 1670,
+    "quality": 6,
+    "prop_values": [
+      138,
+      138
+    ]
+  },
+  {
+    "tid": 500070,
+    "need_count": 1840,
+    "quality": 6,
+    "prop_values": [
+      140,
+      140
+    ]
+  },
+  {
+    "tid": 500071,
+    "need_count": 2010,
+    "quality": 6,
+    "prop_values": [
+      142,
+      142
+    ]
+  },
+  {
+    "tid": 500072,
+    "need_count": 2200,
+    "quality": 6,
+    "prop_values": [
+      144,
+      144
+    ]
+  },
+  {
+    "tid": 500073,
+    "need_count": 2400,
+    "quality": 6,
+    "prop_values": [
+      146,
+      146
+    ]
+  },
+  {
+    "tid": 500074,
+    "need_count": 2600,
+    "quality": 6,
+    "prop_values": [
+      148,
+      148
+    ]
+  },
+  {
+    "tid": 500075,
+    "need_count": 2900,
+    "quality": 6,
+    "prop_values": [
+      150,
+      150
+    ]
+  },
+  {
+    "tid": 500076,
+    "need_count": 3100,
+    "quality": 6,
+    "prop_values": [
+      152,
+      152
+    ]
+  },
+  {
+    "tid": 500077,
+    "need_count": 3400,
+    "quality": 6,
+    "prop_values": [
+      154,
+      154
+    ]
+  },
+  {
+    "tid": 500078,
+    "need_count": 3700,
+    "quality": 6,
+    "prop_values": [
+      156,
+      156
+    ]
+  },
+  {
+    "tid": 500079,
+    "need_count": 4000,
+    "quality": 6,
+    "prop_values": [
+      158,
+      158
+    ]
+  },
+  {
+    "tid": 500080,
+    "need_count": 4300,
+    "quality": 6,
+    "prop_values": [
+      160,
+      160
+    ]
+  },
+  {
+    "tid": 500081,
+    "need_count": 4600,
+    "quality": 6,
+    "prop_values": [
+      162,
+      162
+    ]
+  },
+  {
+    "tid": 500082,
+    "need_count": 5000,
+    "quality": 6,
+    "prop_values": [
+      164,
+      164
+    ]
+  },
+  {
+    "tid": 500083,
+    "need_count": 5400,
+    "quality": 6,
+    "prop_values": [
+      166,
+      166
+    ]
+  },
+  {
+    "tid": 500084,
+    "need_count": 5800,
+    "quality": 6,
+    "prop_values": [
+      168,
+      168
+    ]
+  },
+  {
+    "tid": 500085,
+    "need_count": 6200,
+    "quality": 6,
+    "prop_values": [
+      170,
+      170
+    ]
+  },
+  {
+    "tid": 500086,
+    "need_count": 6700,
+    "quality": 6,
+    "prop_values": [
+      172,
+      172
+    ]
+  },
+  {
+    "tid": 500087,
+    "need_count": 7200,
+    "quality": 6,
+    "prop_values": [
+      174,
+      174
+    ]
+  },
+  {
+    "tid": 500088,
+    "need_count": 7700,
+    "quality": 6,
+    "prop_values": [
+      176,
+      176
+    ]
+  },
+  {
+    "tid": 500089,
+    "need_count": 8200,
+    "quality": 6,
+    "prop_values": [
+      178,
+      178
+    ]
+  },
+  {
+    "tid": 500090,
+    "need_count": 8800,
+    "quality": 6,
+    "prop_values": [
+      180,
+      180
+    ]
+  },
+  {
+    "tid": 500091,
+    "need_count": 9400,
+    "quality": 6,
+    "prop_values": [
+      182,
+      182
+    ]
+  },
+  {
+    "tid": 500092,
+    "need_count": 10000,
+    "quality": 6,
+    "prop_values": [
+      184,
+      184
+    ]
+  },
+  {
+    "tid": 500093,
+    "need_count": 10700,
+    "quality": 6,
+    "prop_values": [
+      186,
+      186
+    ]
+  },
+  {
+    "tid": 500094,
+    "need_count": 11400,
+    "quality": 6,
+    "prop_values": [
+      188,
+      188
+    ]
+  },
+  {
+    "tid": 500095,
+    "need_count": 12100,
+    "quality": 6,
+    "prop_values": [
+      190,
+      190
+    ]
+  },
+  {
+    "tid": 500096,
+    "need_count": 12900,
+    "quality": 6,
+    "prop_values": [
+      192,
+      192
+    ]
+  },
+  {
+    "tid": 500097,
+    "need_count": 13700,
+    "quality": 6,
+    "prop_values": [
+      194,
+      194
+    ]
+  },
+  {
+    "tid": 500098,
+    "need_count": 14600,
+    "quality": 6,
+    "prop_values": [
+      196,
+      196
+    ]
+  },
+  {
+    "tid": 500099,
+    "need_count": 15500,
+    "quality": 6,
+    "prop_values": [
+      198,
+      198
+    ]
+  },
+  {
+    "tid": 500100,
+    "need_count": 16500,
+    "quality": 6,
+    "prop_values": [
+      200,
+      200
+    ]
+  },
+  {
+    "tid": 500101,
+    "need_count": 17500,
+    "quality": 6,
+    "prop_values": [
+      202,
+      202
+    ]
+  },
+  {
+    "tid": 500102,
+    "need_count": 18500,
+    "quality": 6,
+    "prop_values": [
+      204,
+      204
+    ]
+  },
+  {
+    "tid": 500103,
+    "need_count": 19600,
+    "quality": 6,
+    "prop_values": [
+      206,
+      206
+    ]
+  },
+  {
+    "tid": 500104,
+    "need_count": 20700,
+    "quality": 6,
+    "prop_values": [
+      208,
+      208
+    ]
+  },
+  {
+    "tid": 500105,
+    "need_count": 21900,
+    "quality": 6,
+    "prop_values": [
+      210,
+      210
+    ]
+  },
+  {
+    "tid": 500106,
+    "need_count": 23200,
+    "quality": 6,
+    "prop_values": [
+      212,
+      212
+    ]
+  },
+  {
+    "tid": 500107,
+    "need_count": 24500,
+    "quality": 6,
+    "prop_values": [
+      214,
+      214
+    ]
+  },
+  {
+    "tid": 500108,
+    "need_count": 25800,
+    "quality": 6,
+    "prop_values": [
+      216,
+      216
+    ]
+  },
+  {
+    "tid": 500109,
+    "need_count": 27300,
+    "quality": 6,
+    "prop_values": [
+      218,
+      218
+    ]
+  },
+  {
+    "tid": 500110,
+    "need_count": 28700,
+    "quality": 6,
+    "prop_values": [
+      220,
+      220
+    ]
+  },
+  {
+    "tid": 500111,
+    "need_count": 30300,
+    "quality": 6,
+    "prop_values": [
+      222,
+      222
+    ]
+  },
+  {
+    "tid": 500112,
+    "need_count": 31900,
+    "quality": 6,
+    "prop_values": [
+      224,
+      224
+    ]
+  },
+  {
+    "tid": 500113,
+    "need_count": 33600,
+    "quality": 6,
+    "prop_values": [
+      226,
+      226
+    ]
+  },
+  {
+    "tid": 500114,
+    "need_count": 35400,
+    "quality": 6,
+    "prop_values": [
+      228,
+      228
+    ]
+  },
+  {
+    "tid": 500115,
+    "need_count": 37200,
+    "quality": 6,
+    "prop_values": [
+      230,
+      230
+    ]
+  },
+  {
+    "tid": 500116,
+    "need_count": 39100,
+    "quality": 6,
+    "prop_values": [
+      232,
+      232
+    ]
+  },
+  {
+    "tid": 500117,
+    "need_count": 41100,
+    "quality": 6,
+    "prop_values": [
+      234,
+      234
+    ]
+  },
+  {
+    "tid": 500118,
+    "need_count": 43000,
+    "quality": 6,
+    "prop_values": [
+      236,
+      236
+    ]
+  },
+  {
+    "tid": 500119,
+    "need_count": 45000,
+    "quality": 6,
+    "prop_values": [
+      238,
+      238
+    ]
+  },
+  {
+    "tid": 500120,
+    "need_count": 47000,
+    "quality": 6,
+    "prop_values": [
+      240,
+      240
+    ]
+  },
+  {
+    "tid": 500121,
+    "need_count": 50000,
+    "quality": 6,
+    "prop_values": [
+      242,
+      242
+    ]
+  },
+  {
+    "tid": 500122,
+    "need_count": 52000,
+    "quality": 6,
+    "prop_values": [
+      244,
+      244
+    ]
+  },
+  {
+    "tid": 500123,
+    "need_count": 55000,
+    "quality": 6,
+    "prop_values": [
+      246,
+      246
+    ]
+  },
+  {
+    "tid": 500124,
+    "need_count": 57000,
+    "quality": 6,
+    "prop_values": [
+      248,
+      248
+    ]
+  },
+  {
+    "tid": 500125,
+    "need_count": 60000,
+    "quality": 6,
+    "prop_values": [
+      250,
+      250
+    ]
+  },
+  {
+    "tid": 500126,
+    "need_count": 63000,
+    "quality": 6,
+    "prop_values": [
+      252,
+      252
+    ]
+  },
+  {
+    "tid": 500127,
+    "need_count": 66000,
+    "quality": 6,
+    "prop_values": [
+      254,
+      254
+    ]
+  },
+  {
+    "tid": 500128,
+    "need_count": 69000,
+    "quality": 6,
+    "prop_values": [
+      256,
+      256
+    ]
+  },
+  {
+    "tid": 500129,
+    "need_count": 72000,
+    "quality": 6,
+    "prop_values": [
+      258,
+      258
+    ]
+  },
+  {
+    "tid": 500130,
+    "need_count": 75000,
+    "quality": 6,
+    "prop_values": [
+      260,
+      260
+    ]
+  },
+  {
+    "tid": 500131,
+    "need_count": 78000,
+    "quality": 6,
+    "prop_values": [
+      262,
+      262
+    ]
+  },
+  {
+    "tid": 500132,
+    "need_count": 82000,
+    "quality": 6,
+    "prop_values": [
+      264,
+      264
+    ]
+  },
+  {
+    "tid": 500133,
+    "need_count": 85000,
+    "quality": 6,
+    "prop_values": [
+      266,
+      266
+    ]
+  },
+  {
+    "tid": 500134,
+    "need_count": 89000,
+    "quality": 6,
+    "prop_values": [
+      268,
+      268
+    ]
+  },
+  {
+    "tid": 500135,
+    "need_count": 93000,
+    "quality": 6,
+    "prop_values": [
+      270,
+      270
+    ]
+  },
+  {
+    "tid": 500136,
+    "need_count": 97000,
+    "quality": 6,
+    "prop_values": [
+      272,
+      272
+    ]
+  },
+  {
+    "tid": 500137,
+    "need_count": 101000,
+    "quality": 6,
+    "prop_values": [
+      274,
+      274
+    ]
+  },
+  {
+    "tid": 500138,
+    "need_count": 105000,
+    "quality": 6,
+    "prop_values": [
+      276,
+      276
+    ]
+  },
+  {
+    "tid": 500139,
+    "need_count": 109000,
+    "quality": 6,
+    "prop_values": [
+      278,
+      278
+    ]
+  },
+  {
+    "tid": 500140,
+    "need_count": 114000,
+    "quality": 6,
+    "prop_values": [
+      280,
+      280
+    ]
+  },
+  {
+    "tid": 500141,
+    "need_count": 118000,
+    "quality": 6,
+    "prop_values": [
+      282,
+      282
+    ]
+  },
+  {
+    "tid": 500142,
+    "need_count": 123000,
+    "quality": 6,
+    "prop_values": [
+      284,
+      284
+    ]
+  },
+  {
+    "tid": 500143,
+    "need_count": 128000,
+    "quality": 6,
+    "prop_values": [
+      286,
+      286
+    ]
+  },
+  {
+    "tid": 500144,
+    "need_count": 133000,
+    "quality": 6,
+    "prop_values": [
+      288,
+      288
+    ]
+  },
+  {
+    "tid": 500145,
+    "need_count": 138000,
+    "quality": 6,
+    "prop_values": [
+      290,
+      290
+    ]
+  },
+  {
+    "tid": 500146,
+    "need_count": 144000,
+    "quality": 6,
+    "prop_values": [
+      292,
+      292
+    ]
+  },
+  {
+    "tid": 500147,
+    "need_count": 149000,
+    "quality": 6,
+    "prop_values": [
+      294,
+      294
+    ]
+  },
+  {
+    "tid": 500148,
+    "need_count": 155000,
+    "quality": 6,
+    "prop_values": [
+      296,
+      296
+    ]
+  },
+  {
+    "tid": 500149,
+    "need_count": 161000,
+    "quality": 6,
+    "prop_values": [
+      298,
+      298
+    ]
+  },
+  {
+    "tid": 500150,
+    "need_count": 167000,
+    "quality": 6,
+    "prop_values": [
+      300,
+      300
+    ]
+  },
+  {
+    "tid": 500151,
+    "need_count": 173000,
+    "quality": 6,
+    "prop_values": [
+      302,
+      302
+    ]
+  },
+  {
+    "tid": 500152,
+    "need_count": 180000,
+    "quality": 6,
+    "prop_values": [
+      304,
+      304
+    ]
+  },
+  {
+    "tid": 500153,
+    "need_count": 186000,
+    "quality": 6,
+    "prop_values": [
+      306,
+      306
+    ]
+  },
+  {
+    "tid": 500154,
+    "need_count": 193000,
+    "quality": 6,
+    "prop_values": [
+      308,
+      308
+    ]
+  },
+  {
+    "tid": 500155,
+    "need_count": 200000,
+    "quality": 6,
+    "prop_values": [
+      310,
+      310
+    ]
+  },
+  {
+    "tid": 500156,
+    "need_count": 207000,
+    "quality": 6,
+    "prop_values": [
+      312,
+      312
+    ]
+  },
+  {
+    "tid": 500157,
+    "need_count": 215000,
+    "quality": 6,
+    "prop_values": [
+      314,
+      314
+    ]
+  },
+  {
+    "tid": 500158,
+    "need_count": 223000,
+    "quality": 6,
+    "prop_values": [
+      316,
+      316
+    ]
+  },
+  {
+    "tid": 500159,
+    "need_count": 230000,
+    "quality": 6,
+    "prop_values": [
+      318,
+      318
+    ]
+  },
+  {
+    "tid": 500160,
+    "need_count": 239000,
+    "quality": 6,
+    "prop_values": [
+      320,
+      320
+    ]
+  },
+  {
+    "tid": 500161,
+    "need_count": 247000,
+    "quality": 6,
+    "prop_values": [
+      322,
+      322
+    ]
+  },
+  {
+    "tid": 500162,
+    "need_count": 255000,
+    "quality": 6,
+    "prop_values": [
+      324,
+      324
+    ]
+  },
+  {
+    "tid": 500163,
+    "need_count": 264000,
+    "quality": 6,
+    "prop_values": [
+      326,
+      326
+    ]
+  },
+  {
+    "tid": 500164,
+    "need_count": 273000,
+    "quality": 6,
+    "prop_values": [
+      328,
+      328
+    ]
+  },
+  {
+    "tid": 500165,
+    "need_count": 283000,
+    "quality": 6,
+    "prop_values": [
+      330,
+      330
+    ]
+  },
+  {
+    "tid": 500166,
+    "need_count": 292000,
+    "quality": 6,
+    "prop_values": [
+      332,
+      332
+    ]
+  },
+  {
+    "tid": 500167,
+    "need_count": 302000,
+    "quality": 6,
+    "prop_values": [
+      334,
+      334
+    ]
+  },
+  {
+    "tid": 600001,
+    "need_count": 1,
+    "quality": 7,
+    "prop_values": [
+      3,
+      3
+    ]
+  },
+  {
+    "tid": 600002,
+    "need_count": 2,
+    "quality": 7,
+    "prop_values": [
+      6,
+      6
+    ]
+  },
+  {
+    "tid": 600003,
+    "need_count": 3,
+    "quality": 7,
+    "prop_values": [
+      9,
+      9
+    ]
+  },
+  {
+    "tid": 600004,
+    "need_count": 4,
+    "quality": 7,
+    "prop_values": [
+      12,
+      12
+    ]
+  },
+  {
+    "tid": 600005,
+    "need_count": 5,
+    "quality": 7,
+    "prop_values": [
+      15,
+      15
+    ]
+  },
+  {
+    "tid": 600006,
+    "need_count": 6,
+    "quality": 7,
+    "prop_values": [
+      18,
+      18
+    ]
+  },
+  {
+    "tid": 600007,
+    "need_count": 7,
+    "quality": 7,
+    "prop_values": [
+      21,
+      21
+    ]
+  },
+  {
+    "tid": 600008,
+    "need_count": 8,
+    "quality": 7,
+    "prop_values": [
+      24,
+      24
+    ]
+  },
+  {
+    "tid": 600009,
+    "need_count": 9,
+    "quality": 7,
+    "prop_values": [
+      27,
+      27
+    ]
+  },
+  {
+    "tid": 600010,
+    "need_count": 10,
+    "quality": 7,
+    "prop_values": [
+      30,
+      30
+    ]
+  },
+  {
+    "tid": 600011,
+    "need_count": 11,
+    "quality": 7,
+    "prop_values": [
+      33,
+      33
+    ]
+  },
+  {
+    "tid": 600012,
+    "need_count": 12,
+    "quality": 7,
+    "prop_values": [
+      36,
+      36
+    ]
+  },
+  {
+    "tid": 600013,
+    "need_count": 13,
+    "quality": 7,
+    "prop_values": [
+      39,
+      39
+    ]
+  },
+  {
+    "tid": 600014,
+    "need_count": 14,
+    "quality": 7,
+    "prop_values": [
+      42,
+      42
+    ]
+  },
+  {
+    "tid": 600015,
+    "need_count": 15,
+    "quality": 7,
+    "prop_values": [
+      45,
+      45
+    ]
+  },
+  {
+    "tid": 600016,
+    "need_count": 16,
+    "quality": 7,
+    "prop_values": [
+      48,
+      48
+    ]
+  },
+  {
+    "tid": 600017,
+    "need_count": 17,
+    "quality": 7,
+    "prop_values": [
+      51,
+      51
+    ]
+  },
+  {
+    "tid": 600018,
+    "need_count": 18,
+    "quality": 7,
+    "prop_values": [
+      54,
+      54
+    ]
+  },
+  {
+    "tid": 600019,
+    "need_count": 19,
+    "quality": 7,
+    "prop_values": [
+      57,
+      57
+    ]
+  },
+  {
+    "tid": 600020,
+    "need_count": 20,
+    "quality": 7,
+    "prop_values": [
+      60,
+      60
+    ]
+  },
+  {
+    "tid": 600021,
+    "need_count": 21,
+    "quality": 7,
+    "prop_values": [
+      63,
+      63
+    ]
+  },
+  {
+    "tid": 600022,
+    "need_count": 22,
+    "quality": 7,
+    "prop_values": [
+      66,
+      66
+    ]
+  },
+  {
+    "tid": 600023,
+    "need_count": 23,
+    "quality": 7,
+    "prop_values": [
+      69,
+      69
+    ]
+  },
+  {
+    "tid": 600024,
+    "need_count": 24,
+    "quality": 7,
+    "prop_values": [
+      72,
+      72
+    ]
+  },
+  {
+    "tid": 600025,
+    "need_count": 25,
+    "quality": 7,
+    "prop_values": [
+      75,
+      75
+    ]
+  },
+  {
+    "tid": 600026,
+    "need_count": 26,
+    "quality": 7,
+    "prop_values": [
+      78,
+      78
+    ]
+  },
+  {
+    "tid": 600027,
+    "need_count": 27,
+    "quality": 7,
+    "prop_values": [
+      81,
+      81
+    ]
+  },
+  {
+    "tid": 600028,
+    "need_count": 28,
+    "quality": 7,
+    "prop_values": [
+      84,
+      84
+    ]
+  },
+  {
+    "tid": 600029,
+    "need_count": 29,
+    "quality": 7,
+    "prop_values": [
+      87,
+      87
+    ]
+  },
+  {
+    "tid": 600030,
+    "need_count": 30,
+    "quality": 7,
+    "prop_values": [
+      90,
+      90
+    ]
+  },
+  {
+    "tid": 600031,
+    "need_count": 31,
+    "quality": 7,
+    "prop_values": [
+      93,
+      93
+    ]
+  },
+  {
+    "tid": 600032,
+    "need_count": 32,
+    "quality": 7,
+    "prop_values": [
+      96,
+      96
+    ]
+  },
+  {
+    "tid": 600033,
+    "need_count": 33,
+    "quality": 7,
+    "prop_values": [
+      99,
+      99
+    ]
+  },
+  {
+    "tid": 600034,
+    "need_count": 34,
+    "quality": 7,
+    "prop_values": [
+      102,
+      102
+    ]
+  },
+  {
+    "tid": 600035,
+    "need_count": 35,
+    "quality": 7,
+    "prop_values": [
+      105,
+      105
+    ]
+  },
+  {
+    "tid": 600036,
+    "need_count": 36,
+    "quality": 7,
+    "prop_values": [
+      108,
+      108
+    ]
+  },
+  {
+    "tid": 600037,
+    "need_count": 37,
+    "quality": 7,
+    "prop_values": [
+      111,
+      111
+    ]
+  },
+  {
+    "tid": 600038,
+    "need_count": 38,
+    "quality": 7,
+    "prop_values": [
+      114,
+      114
+    ]
+  },
+  {
+    "tid": 600039,
+    "need_count": 39,
+    "quality": 7,
+    "prop_values": [
+      117,
+      117
+    ]
+  },
+  {
+    "tid": 600040,
+    "need_count": 40,
+    "quality": 7,
+    "prop_values": [
+      120,
+      120
+    ]
+  },
+  {
+    "tid": 600041,
+    "need_count": 41,
+    "quality": 7,
+    "prop_values": [
+      123,
+      123
+    ]
+  },
+  {
+    "tid": 600042,
+    "need_count": 42,
+    "quality": 7,
+    "prop_values": [
+      126,
+      126
+    ]
+  },
+  {
+    "tid": 600043,
+    "need_count": 43,
+    "quality": 7,
+    "prop_values": [
+      129,
+      129
+    ]
+  },
+  {
+    "tid": 600044,
+    "need_count": 44,
+    "quality": 7,
+    "prop_values": [
+      132,
+      132
+    ]
+  },
+  {
+    "tid": 600045,
+    "need_count": 45,
+    "quality": 7,
+    "prop_values": [
+      135,
+      135
+    ]
+  },
+  {
+    "tid": 600046,
+    "need_count": 47,
+    "quality": 7,
+    "prop_values": [
+      138,
+      138
+    ]
+  },
+  {
+    "tid": 600047,
+    "need_count": 51,
+    "quality": 7,
+    "prop_values": [
+      141,
+      141
+    ]
+  },
+  {
+    "tid": 600048,
+    "need_count": 56,
+    "quality": 7,
+    "prop_values": [
+      144,
+      144
+    ]
+  },
+  {
+    "tid": 600049,
+    "need_count": 62,
+    "quality": 7,
+    "prop_values": [
+      147,
+      147
+    ]
+  },
+  {
+    "tid": 600050,
+    "need_count": 67,
+    "quality": 7,
+    "prop_values": [
+      150,
+      150
+    ]
+  },
+  {
+    "tid": 600051,
+    "need_count": 74,
+    "quality": 7,
+    "prop_values": [
+      153,
+      153
+    ]
+  },
+  {
+    "tid": 600052,
+    "need_count": 80,
+    "quality": 7,
+    "prop_values": [
+      156,
+      156
+    ]
+  },
+  {
+    "tid": 600053,
+    "need_count": 88,
+    "quality": 7,
+    "prop_values": [
+      159,
+      159
+    ]
+  },
+  {
+    "tid": 600054,
+    "need_count": 95,
+    "quality": 7,
+    "prop_values": [
+      162,
+      162
+    ]
+  },
+  {
+    "tid": 600055,
+    "need_count": 104,
+    "quality": 7,
+    "prop_values": [
+      165,
+      165
+    ]
+  },
+  {
+    "tid": 600056,
+    "need_count": 112,
+    "quality": 7,
+    "prop_values": [
+      168,
+      168
+    ]
+  },
+  {
+    "tid": 600057,
+    "need_count": 122,
+    "quality": 7,
+    "prop_values": [
+      171,
+      171
+    ]
+  },
+  {
+    "tid": 600058,
+    "need_count": 132,
+    "quality": 7,
+    "prop_values": [
+      174,
+      174
+    ]
+  },
+  {
+    "tid": 600059,
+    "need_count": 142,
+    "quality": 7,
+    "prop_values": [
+      177,
+      177
+    ]
+  },
+  {
+    "tid": 600060,
+    "need_count": 154,
+    "quality": 7,
+    "prop_values": [
+      180,
+      180
+    ]
+  },
+  {
+    "tid": 600061,
+    "need_count": 165,
+    "quality": 7,
+    "prop_values": [
+      183,
+      183
+    ]
+  },
+  {
+    "tid": 600062,
+    "need_count": 178,
+    "quality": 7,
+    "prop_values": [
+      186,
+      186
+    ]
+  },
+  {
+    "tid": 600063,
+    "need_count": 191,
+    "quality": 7,
+    "prop_values": [
+      189,
+      189
+    ]
+  },
+  {
+    "tid": 600064,
+    "need_count": 206,
+    "quality": 7,
+    "prop_values": [
+      192,
+      192
+    ]
+  },
+  {
+    "tid": 600065,
+    "need_count": 221,
+    "quality": 7,
+    "prop_values": [
+      195,
+      195
+    ]
+  },
+  {
+    "tid": 600066,
+    "need_count": 236,
+    "quality": 7,
+    "prop_values": [
+      198,
+      198
+    ]
+  },
+  {
+    "tid": 600067,
+    "need_count": 253,
+    "quality": 7,
+    "prop_values": [
+      201,
+      201
+    ]
+  },
+  {
+    "tid": 600068,
+    "need_count": 271,
+    "quality": 7,
+    "prop_values": [
+      204,
+      204
+    ]
+  },
+  {
+    "tid": 600069,
+    "need_count": 289,
+    "quality": 7,
+    "prop_values": [
+      207,
+      207
+    ]
+  },
+  {
+    "tid": 600070,
+    "need_count": 310,
+    "quality": 7,
+    "prop_values": [
+      210,
+      210
+    ]
+  },
+  {
+    "tid": 600071,
+    "need_count": 330,
+    "quality": 7,
+    "prop_values": [
+      213,
+      213
+    ]
+  },
+  {
+    "tid": 600072,
+    "need_count": 350,
+    "quality": 7,
+    "prop_values": [
+      216,
+      216
+    ]
+  },
+  {
+    "tid": 600073,
+    "need_count": 370,
+    "quality": 7,
+    "prop_values": [
+      219,
+      219
+    ]
+  },
+  {
+    "tid": 600074,
+    "need_count": 400,
+    "quality": 7,
+    "prop_values": [
+      222,
+      222
+    ]
+  },
+  {
+    "tid": 600075,
+    "need_count": 420,
+    "quality": 7,
+    "prop_values": [
+      225,
+      225
+    ]
+  },
+  {
+    "tid": 600076,
+    "need_count": 450,
+    "quality": 7,
+    "prop_values": [
+      228,
+      228
+    ]
+  },
+  {
+    "tid": 600077,
+    "need_count": 480,
+    "quality": 7,
+    "prop_values": [
+      231,
+      231
+    ]
+  },
+  {
+    "tid": 600078,
+    "need_count": 510,
+    "quality": 7,
+    "prop_values": [
+      234,
+      234
+    ]
+  },
+  {
+    "tid": 600079,
+    "need_count": 540,
+    "quality": 7,
+    "prop_values": [
+      237,
+      237
+    ]
+  },
+  {
+    "tid": 600080,
+    "need_count": 570,
+    "quality": 7,
+    "prop_values": [
+      240,
+      240
+    ]
+  },
+  {
+    "tid": 600081,
+    "need_count": 600,
+    "quality": 7,
+    "prop_values": [
+      243,
+      243
+    ]
+  },
+  {
+    "tid": 600082,
+    "need_count": 640,
+    "quality": 7,
+    "prop_values": [
+      246,
+      246
+    ]
+  },
+  {
+    "tid": 600083,
+    "need_count": 680,
+    "quality": 7,
+    "prop_values": [
+      249,
+      249
+    ]
+  },
+  {
+    "tid": 600084,
+    "need_count": 710,
+    "quality": 7,
+    "prop_values": [
+      252,
+      252
+    ]
+  },
+  {
+    "tid": 600085,
+    "need_count": 750,
+    "quality": 7,
+    "prop_values": [
+      255,
+      255
+    ]
+  },
+  {
+    "tid": 600086,
+    "need_count": 800,
+    "quality": 7,
+    "prop_values": [
+      258,
+      258
+    ]
+  },
+  {
+    "tid": 600087,
+    "need_count": 840,
+    "quality": 7,
+    "prop_values": [
+      261,
+      261
+    ]
+  },
+  {
+    "tid": 600088,
+    "need_count": 880,
+    "quality": 7,
+    "prop_values": [
+      264,
+      264
+    ]
+  },
+  {
+    "tid": 600089,
+    "need_count": 930,
+    "quality": 7,
+    "prop_values": [
+      267,
+      267
+    ]
+  },
+  {
+    "tid": 600090,
+    "need_count": 980,
+    "quality": 7,
+    "prop_values": [
+      270,
+      270
+    ]
+  },
+  {
+    "tid": 600091,
+    "need_count": 1030,
+    "quality": 7,
+    "prop_values": [
+      273,
+      273
+    ]
+  },
+  {
+    "tid": 600092,
+    "need_count": 1090,
+    "quality": 7,
+    "prop_values": [
+      276,
+      276
+    ]
+  },
+  {
+    "tid": 600093,
+    "need_count": 1140,
+    "quality": 7,
+    "prop_values": [
+      279,
+      279
+    ]
+  },
+  {
+    "tid": 600094,
+    "need_count": 1200,
+    "quality": 7,
+    "prop_values": [
+      282,
+      282
+    ]
+  },
+  {
+    "tid": 600095,
+    "need_count": 1260,
+    "quality": 7,
+    "prop_values": [
+      285,
+      285
+    ]
+  },
+  {
+    "tid": 600096,
+    "need_count": 1320,
+    "quality": 7,
+    "prop_values": [
+      288,
+      288
+    ]
+  },
+  {
+    "tid": 600097,
+    "need_count": 1390,
+    "quality": 7,
+    "prop_values": [
+      291,
+      291
+    ]
+  },
+  {
+    "tid": 600098,
+    "need_count": 1460,
+    "quality": 7,
+    "prop_values": [
+      294,
+      294
+    ]
+  },
+  {
+    "tid": 600099,
+    "need_count": 1530,
+    "quality": 7,
+    "prop_values": [
+      297,
+      297
+    ]
+  },
+  {
+    "tid": 600100,
+    "need_count": 1600,
+    "quality": 7,
+    "prop_values": [
+      300,
+      300
+    ]
+  },
+  {
+    "tid": 600101,
+    "need_count": 1680,
+    "quality": 7,
+    "prop_values": [
+      303,
+      303
+    ]
+  },
+  {
+    "tid": 600102,
+    "need_count": 1760,
+    "quality": 7,
+    "prop_values": [
+      306,
+      306
+    ]
+  },
+  {
+    "tid": 600103,
+    "need_count": 1840,
+    "quality": 7,
+    "prop_values": [
+      309,
+      309
+    ]
+  },
+  {
+    "tid": 600104,
+    "need_count": 1920,
+    "quality": 7,
+    "prop_values": [
+      312,
+      312
+    ]
+  },
+  {
+    "tid": 600105,
+    "need_count": 2010,
+    "quality": 7,
+    "prop_values": [
+      315,
+      315
+    ]
+  },
+  {
+    "tid": 600106,
+    "need_count": 2100,
+    "quality": 7,
+    "prop_values": [
+      318,
+      318
+    ]
+  },
+  {
+    "tid": 600107,
+    "need_count": 2200,
+    "quality": 7,
+    "prop_values": [
+      321,
+      321
+    ]
+  },
+  {
+    "tid": 600108,
+    "need_count": 2290,
+    "quality": 7,
+    "prop_values": [
+      324,
+      324
+    ]
+  },
+  {
+    "tid": 600109,
+    "need_count": 2390,
+    "quality": 7,
+    "prop_values": [
+      327,
+      327
+    ]
+  },
+  {
+    "tid": 600110,
+    "need_count": 2500,
+    "quality": 7,
+    "prop_values": [
+      330,
+      330
+    ]
+  },
+  {
+    "tid": 600111,
+    "need_count": 2610,
+    "quality": 7,
+    "prop_values": [
+      333,
+      333
+    ]
+  },
+  {
+    "tid": 600112,
+    "need_count": 2720,
+    "quality": 7,
+    "prop_values": [
+      336,
+      336
+    ]
+  },
+  {
+    "tid": 600113,
+    "need_count": 2830,
+    "quality": 7,
+    "prop_values": [
+      339,
+      339
+    ]
+  },
+  {
+    "tid": 600114,
+    "need_count": 2960,
+    "quality": 7,
+    "prop_values": [
+      342,
+      342
+    ]
+  },
+  {
+    "tid": 600115,
+    "need_count": 3080,
+    "quality": 7,
+    "prop_values": [
+      345,
+      345
+    ]
+  },
+  {
+    "tid": 600116,
+    "need_count": 3210,
+    "quality": 7,
+    "prop_values": [
+      348,
+      348
+    ]
+  },
+  {
+    "tid": 600117,
+    "need_count": 3340,
+    "quality": 7,
+    "prop_values": [
+      351,
+      351
+    ]
+  },
+  {
+    "tid": 600118,
+    "need_count": 3470,
+    "quality": 7,
+    "prop_values": [
+      354,
+      354
+    ]
+  },
+  {
+    "tid": 600119,
+    "need_count": 3620,
+    "quality": 7,
+    "prop_values": [
+      357,
+      357
+    ]
+  },
+  {
+    "tid": 600120,
+    "need_count": 3760,
+    "quality": 7,
+    "prop_values": [
+      360,
+      360
+    ]
+  },
+  {
+    "tid": 600121,
+    "need_count": 3910,
+    "quality": 7,
+    "prop_values": [
+      363,
+      363
+    ]
+  },
+  {
+    "tid": 600122,
+    "need_count": 4060,
+    "quality": 7,
+    "prop_values": [
+      366,
+      366
+    ]
+  },
+  {
+    "tid": 600123,
+    "need_count": 4220,
+    "quality": 7,
+    "prop_values": [
+      369,
+      369
+    ]
+  },
+  {
+    "tid": 600124,
+    "need_count": 4390,
+    "quality": 7,
+    "prop_values": [
+      372,
+      372
+    ]
+  },
+  {
+    "tid": 600125,
+    "need_count": 4560,
+    "quality": 7,
+    "prop_values": [
+      375,
+      375
+    ]
+  },
+  {
+    "tid": 600126,
+    "need_count": 4730,
+    "quality": 7,
+    "prop_values": [
+      378,
+      378
+    ]
+  },
+  {
+    "tid": 600127,
+    "need_count": 4910,
+    "quality": 7,
+    "prop_values": [
+      381,
+      381
+    ]
+  },
+  {
+    "tid": 600128,
+    "need_count": 5100,
+    "quality": 7,
+    "prop_values": [
+      384,
+      384
+    ]
+  },
+  {
+    "tid": 600129,
+    "need_count": 5290,
+    "quality": 7,
+    "prop_values": [
+      387,
+      387
+    ]
+  },
+  {
+    "tid": 600130,
+    "need_count": 5500,
+    "quality": 7,
+    "prop_values": [
+      390,
+      390
+    ]
+  },
+  {
+    "tid": 600131,
+    "need_count": 5700,
+    "quality": 7,
+    "prop_values": [
+      393,
+      393
+    ]
+  },
+  {
+    "tid": 600132,
+    "need_count": 5900,
+    "quality": 7,
+    "prop_values": [
+      396,
+      396
+    ]
+  },
+  {
+    "tid": 600133,
+    "need_count": 6100,
+    "quality": 7,
+    "prop_values": [
+      399,
+      399
+    ]
+  },
+  {
+    "tid": 600134,
+    "need_count": 6300,
+    "quality": 7,
+    "prop_values": [
+      402,
+      402
+    ]
+  },
+  {
+    "tid": 600135,
+    "need_count": 6600,
+    "quality": 7,
+    "prop_values": [
+      405,
+      405
+    ]
+  },
+  {
+    "tid": 600136,
+    "need_count": 6800,
+    "quality": 7,
+    "prop_values": [
+      408,
+      408
+    ]
+  },
+  {
+    "tid": 600137,
+    "need_count": 7000,
+    "quality": 7,
+    "prop_values": [
+      411,
+      411
+    ]
+  },
+  {
+    "tid": 600138,
+    "need_count": 7300,
+    "quality": 7,
+    "prop_values": [
+      414,
+      414
+    ]
+  },
+  {
+    "tid": 600139,
+    "need_count": 7500,
+    "quality": 7,
+    "prop_values": [
+      417,
+      417
+    ]
+  },
+  {
+    "tid": 600140,
+    "need_count": 7800,
+    "quality": 7,
+    "prop_values": [
+      420,
+      420
+    ]
+  },
+  {
+    "tid": 600141,
+    "need_count": 8100,
+    "quality": 7,
+    "prop_values": [
+      423,
+      423
+    ]
+  },
+  {
+    "tid": 600142,
+    "need_count": 8300,
+    "quality": 7,
+    "prop_values": [
+      426,
+      426
+    ]
+  },
+  {
+    "tid": 600143,
+    "need_count": 8600,
+    "quality": 7,
+    "prop_values": [
+      429,
+      429
+    ]
+  },
+  {
+    "tid": 600144,
+    "need_count": 8900,
+    "quality": 7,
+    "prop_values": [
+      432,
+      432
+    ]
+  }
+]

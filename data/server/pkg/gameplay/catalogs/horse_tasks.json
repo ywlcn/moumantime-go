@@ -1,0 +1,783 @@
+{
+  "Version": 1,
+  "Conditions": [
+    {
+      "ID": 35101,
+      "Type": 351,
+      "Target": 10,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 20
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35201,
+      "Type": 352,
+      "Target": 10,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 30
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 60
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35102,
+      "Type": 351,
+      "Target": 30,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 30
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35202,
+      "Type": 352,
+      "Target": 30,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 15
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 40
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 80
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35103,
+      "Type": 351,
+      "Target": 60,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 40
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35203,
+      "Type": 352,
+      "Target": 60,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 20
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 50
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 100
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35104,
+      "Type": 351,
+      "Target": 100,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 50
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35204,
+      "Type": 352,
+      "Target": 100,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 25
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 60
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 120
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35105,
+      "Type": 351,
+      "Target": 160,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 60
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35205,
+      "Type": 352,
+      "Target": 160,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 30
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 70
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 140
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35106,
+      "Type": 351,
+      "Target": 240,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 70
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35206,
+      "Type": 352,
+      "Target": 240,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 35
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 80
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 160
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35107,
+      "Type": 351,
+      "Target": 350,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 80
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35207,
+      "Type": 352,
+      "Target": 350,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 40
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 90
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 180
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35108,
+      "Type": 351,
+      "Target": 500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 90
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35208,
+      "Type": 352,
+      "Target": 500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 45
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 100
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 200
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35109,
+      "Type": 351,
+      "Target": 700,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 100
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35209,
+      "Type": 352,
+      "Target": 700,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 50
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 110
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 220
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35110,
+      "Type": 351,
+      "Target": 1000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 110
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35210,
+      "Type": 352,
+      "Target": 1000,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 55
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 120
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 240
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35111,
+      "Type": 351,
+      "Target": 1500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 120
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35211,
+      "Type": 352,
+      "Target": 1500,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 60
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 130
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 260
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "ID": 35112,
+      "Type": 351,
+      "Target": 2200,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 168001,
+            "Count": 130
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 35212,
+      "Type": 352,
+      "Target": 2200,
+      "Client": true,
+      "Normal": [
+        [
+          {
+            "Item": 101000,
+            "Count": 65
+          }
+        ]
+      ],
+      "Paid": [
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 140
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "Item": 101000,
+              "Count": 280
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "Mall": [
+    {
+      "ID": 1,
+      "Name": "勇健祝福",
+      "CostItem": 101000,
+      "Cost": 300,
+      "Limit": 1,
+      "Tier": 1,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 100
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 2,
+      "Name": "凯旋祝福",
+      "CostItem": 101000,
+      "Cost": 600,
+      "Limit": 1,
+      "Tier": 2,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 200
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 101,
+      "Name": "每日赛马补给",
+      "CostItem": 101000,
+      "Cost": 0,
+      "Limit": 1,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168002,
+            "Count": 1
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 102,
+      "Name": "争锋补给1",
+      "CostItem": 101000,
+      "Cost": 5,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 20
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 103,
+      "Name": "争锋补给2",
+      "CostItem": 101000,
+      "Cost": 10,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168002,
+            "Count": 1
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 104,
+      "Name": "争锋补给3",
+      "CostItem": 101000,
+      "Cost": 15,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 60
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 105,
+      "Name": "争锋补给4",
+      "CostItem": 101000,
+      "Cost": 20,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168002,
+            "Count": 2
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 106,
+      "Name": "争锋补给5",
+      "CostItem": 101000,
+      "Cost": 25,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 100
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 107,
+      "Name": "争锋补给6",
+      "CostItem": 101000,
+      "Cost": 30,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168002,
+            "Count": 2
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 108,
+      "Name": "争锋补给7",
+      "CostItem": 101000,
+      "Cost": 35,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 140
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 109,
+      "Name": "争锋补给8",
+      "CostItem": 101000,
+      "Cost": 40,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168002,
+            "Count": 3
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 110,
+      "Name": "争锋补给9",
+      "CostItem": 101000,
+      "Cost": 45,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 180
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 111,
+      "Name": "争锋补给10",
+      "CostItem": 101000,
+      "Cost": 50,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168002,
+            "Count": 3
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 112,
+      "Name": "争锋补给11",
+      "CostItem": 101000,
+      "Cost": 55,
+      "Limit": 3,
+      "Daily": true,
+      "Rewards": [
+        [
+          {
+            "Item": 168001,
+            "Count": 220
+          }
+        ]
+      ]
+    }
+  ]
+}

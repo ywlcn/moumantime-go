@@ -1,0 +1,1702 @@
+[
+  {
+    "tid": 1,
+    "need_exp": 1,
+    "add_skill_level": [
+      1,
+      1
+    ],
+    "add_power": 0,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 2,
+    "need_exp": 3,
+    "add_skill_level": [
+      2,
+      2
+    ],
+    "add_power": 8000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 3,
+    "need_exp": 6,
+    "add_skill_level": [
+      3,
+      3
+    ],
+    "add_power": 18000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 4,
+    "need_exp": 10,
+    "add_skill_level": [
+      4,
+      4
+    ],
+    "add_power": 48000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 5,
+    "need_exp": 15,
+    "add_skill_level": [
+      5,
+      5
+    ],
+    "add_power": 60000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 6,
+    "need_exp": 25,
+    "add_skill_level": [
+      6,
+      6
+    ],
+    "add_power": 288000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 7,
+    "need_exp": 35,
+    "add_skill_level": [
+      7,
+      7
+    ],
+    "add_power": 420000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 8,
+    "need_exp": 45,
+    "add_skill_level": [
+      8,
+      8
+    ],
+    "add_power": 576000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 9,
+    "need_exp": 55,
+    "add_skill_level": [
+      9,
+      9
+    ],
+    "add_power": 756000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 10,
+    "need_exp": 65,
+    "add_skill_level": [
+      10,
+      10
+    ],
+    "add_power": 960000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 11,
+    "need_exp": 85,
+    "add_skill_level": [
+      11,
+      11
+    ],
+    "add_power": 1188000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 12,
+    "need_exp": 105,
+    "add_skill_level": [
+      12,
+      12
+    ],
+    "add_power": 1440000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 13,
+    "need_exp": 125,
+    "add_skill_level": [
+      13,
+      13
+    ],
+    "add_power": 1560000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 14,
+    "need_exp": 145,
+    "add_skill_level": [
+      14,
+      14
+    ],
+    "add_power": 1848000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 15,
+    "need_exp": 165,
+    "add_skill_level": [
+      15,
+      15
+    ],
+    "add_power": 2160000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 16,
+    "need_exp": 185,
+    "add_skill_level": [
+      16,
+      16
+    ],
+    "add_power": 2304000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 17,
+    "need_exp": 205,
+    "add_skill_level": [
+      17,
+      17
+    ],
+    "add_power": 2652000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 18,
+    "need_exp": 225,
+    "add_skill_level": [
+      18,
+      18
+    ],
+    "add_power": 2808000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 19,
+    "need_exp": 245,
+    "add_skill_level": [
+      19,
+      19
+    ],
+    "add_power": 3192000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      20,
+      1
+    ]
+  },
+  {
+    "tid": 20,
+    "need_exp": 265,
+    "add_skill_level": [
+      20,
+      20
+    ],
+    "add_power": 3360000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 21,
+    "need_exp": 305,
+    "add_skill_level": [
+      22,
+      22
+    ],
+    "add_power": 3696000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 22,
+    "need_exp": 345,
+    "add_skill_level": [
+      24,
+      24
+    ],
+    "add_power": 4032000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 23,
+    "need_exp": 385,
+    "add_skill_level": [
+      26,
+      26
+    ],
+    "add_power": 4680000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 24,
+    "need_exp": 425,
+    "add_skill_level": [
+      28,
+      28
+    ],
+    "add_power": 5040000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 25,
+    "need_exp": 465,
+    "add_skill_level": [
+      30,
+      30
+    ],
+    "add_power": 5400000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 26,
+    "need_exp": 525,
+    "add_skill_level": [
+      33,
+      33
+    ],
+    "add_power": 5940000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 27,
+    "need_exp": 585,
+    "add_skill_level": [
+      36,
+      36
+    ],
+    "add_power": 6480000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 28,
+    "need_exp": 645,
+    "add_skill_level": [
+      39,
+      39
+    ],
+    "add_power": 7020000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 29,
+    "need_exp": 705,
+    "add_skill_level": [
+      42,
+      42
+    ],
+    "add_power": 7560000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      50,
+      2
+    ]
+  },
+  {
+    "tid": 30,
+    "need_exp": 765,
+    "add_skill_level": [
+      45,
+      45
+    ],
+    "add_power": 8100000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 31,
+    "need_exp": 825,
+    "add_skill_level": [
+      48,
+      48
+    ],
+    "add_power": 8640000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 32,
+    "need_exp": 885,
+    "add_skill_level": [
+      51,
+      51
+    ],
+    "add_power": 9180000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 33,
+    "need_exp": 945,
+    "add_skill_level": [
+      54,
+      54
+    ],
+    "add_power": 9720000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 34,
+    "need_exp": 1005,
+    "add_skill_level": [
+      57,
+      57
+    ],
+    "add_power": 10944000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 35,
+    "need_exp": 1065,
+    "add_skill_level": [
+      60,
+      60
+    ],
+    "add_power": 11520000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 36,
+    "need_exp": 1125,
+    "add_skill_level": [
+      63,
+      63
+    ],
+    "add_power": 12096000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 37,
+    "need_exp": 1205,
+    "add_skill_level": [
+      67,
+      67
+    ],
+    "add_power": 12864000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 38,
+    "need_exp": 1285,
+    "add_skill_level": [
+      71,
+      71
+    ],
+    "add_power": 13632000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 39,
+    "need_exp": 1365,
+    "add_skill_level": [
+      75,
+      75
+    ],
+    "add_power": 14850000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      70,
+      3
+    ]
+  },
+  {
+    "tid": 40,
+    "need_exp": 1445,
+    "add_skill_level": [
+      79,
+      79
+    ],
+    "add_power": 15642000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 41,
+    "need_exp": 1525,
+    "add_skill_level": [
+      83,
+      83
+    ],
+    "add_power": 16434000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 42,
+    "need_exp": 1605,
+    "add_skill_level": [
+      87,
+      87
+    ],
+    "add_power": 17226000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 43,
+    "need_exp": 1685,
+    "add_skill_level": [
+      91,
+      91
+    ],
+    "add_power": 18018000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 44,
+    "need_exp": 1765,
+    "add_skill_level": [
+      95,
+      95
+    ],
+    "add_power": 18810000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 45,
+    "need_exp": 1845,
+    "add_skill_level": [
+      99,
+      99
+    ],
+    "add_power": 19602000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 46,
+    "need_exp": 1945,
+    "add_skill_level": [
+      104,
+      104
+    ],
+    "add_power": 20592000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 47,
+    "need_exp": 2045,
+    "add_skill_level": [
+      109,
+      109
+    ],
+    "add_power": 22236000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 48,
+    "need_exp": 2145,
+    "add_skill_level": [
+      114,
+      114
+    ],
+    "add_power": 23256000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 49,
+    "need_exp": 2245,
+    "add_skill_level": [
+      119,
+      119
+    ],
+    "add_power": 24276000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      90,
+      5
+    ]
+  },
+  {
+    "tid": 50,
+    "need_exp": 2345,
+    "add_skill_level": [
+      124,
+      124
+    ],
+    "add_power": 25296000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 51,
+    "need_exp": 2445,
+    "add_skill_level": [
+      129,
+      129
+    ],
+    "add_power": 26316000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 52,
+    "need_exp": 2545,
+    "add_skill_level": [
+      134,
+      134
+    ],
+    "add_power": 27336000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 53,
+    "need_exp": 2645,
+    "add_skill_level": [
+      139,
+      139
+    ],
+    "add_power": 28356000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 54,
+    "need_exp": 2745,
+    "add_skill_level": [
+      144,
+      144
+    ],
+    "add_power": 29376000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 55,
+    "need_exp": 2845,
+    "add_skill_level": [
+      149,
+      149
+    ],
+    "add_power": 31290000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 56,
+    "need_exp": 2965,
+    "add_skill_level": [
+      155,
+      155
+    ],
+    "add_power": 32550000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 57,
+    "need_exp": 3085,
+    "add_skill_level": [
+      161,
+      161
+    ],
+    "add_power": 33810000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 58,
+    "need_exp": 3205,
+    "add_skill_level": [
+      167,
+      167
+    ],
+    "add_power": 35070000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 59,
+    "need_exp": 3325,
+    "add_skill_level": [
+      173,
+      173
+    ],
+    "add_power": 36330000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      110,
+      6
+    ]
+  },
+  {
+    "tid": 60,
+    "need_exp": 3445,
+    "add_skill_level": [
+      179,
+      179
+    ],
+    "add_power": 37590000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 61,
+    "need_exp": 3565,
+    "add_skill_level": [
+      185,
+      185
+    ],
+    "add_power": 38850000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 62,
+    "need_exp": 3685,
+    "add_skill_level": [
+      191,
+      191
+    ],
+    "add_power": 40110000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 63,
+    "need_exp": 3805,
+    "add_skill_level": [
+      197,
+      197
+    ],
+    "add_power": 42552000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 64,
+    "need_exp": 3925,
+    "add_skill_level": [
+      203,
+      203
+    ],
+    "add_power": 43848000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 65,
+    "need_exp": 4045,
+    "add_skill_level": [
+      209,
+      209
+    ],
+    "add_power": 45144000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 66,
+    "need_exp": 4185,
+    "add_skill_level": [
+      216,
+      216
+    ],
+    "add_power": 46656000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 67,
+    "need_exp": 4325,
+    "add_skill_level": [
+      223,
+      223
+    ],
+    "add_power": 48168000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 68,
+    "need_exp": 4465,
+    "add_skill_level": [
+      230,
+      230
+    ],
+    "add_power": 49680000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 69,
+    "need_exp": 4605,
+    "add_skill_level": [
+      237,
+      237
+    ],
+    "add_power": 51192000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      130,
+      7
+    ]
+  },
+  {
+    "tid": 70,
+    "need_exp": 4745,
+    "add_skill_level": [
+      244,
+      244
+    ],
+    "add_power": 52704000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 71,
+    "need_exp": 4885,
+    "add_skill_level": [
+      251,
+      251
+    ],
+    "add_power": 54216000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 72,
+    "need_exp": 5025,
+    "add_skill_level": [
+      258,
+      258
+    ],
+    "add_power": 55728000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 73,
+    "need_exp": 5165,
+    "add_skill_level": [
+      265,
+      265
+    ],
+    "add_power": 57240000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 74,
+    "need_exp": 5305,
+    "add_skill_level": [
+      272,
+      272
+    ],
+    "add_power": 60384000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 75,
+    "need_exp": 5445,
+    "add_skill_level": [
+      279,
+      279
+    ],
+    "add_power": 61938000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 76,
+    "need_exp": 5605,
+    "add_skill_level": [
+      287,
+      287
+    ],
+    "add_power": 63714000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 77,
+    "need_exp": 5765,
+    "add_skill_level": [
+      295,
+      295
+    ],
+    "add_power": 65490000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 78,
+    "need_exp": 5925,
+    "add_skill_level": [
+      303,
+      303
+    ],
+    "add_power": 67266000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 79,
+    "need_exp": 6085,
+    "add_skill_level": [
+      311,
+      311
+    ],
+    "add_power": 69042000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      150,
+      8
+    ]
+  },
+  {
+    "tid": 80,
+    "need_exp": 6295,
+    "add_skill_level": [
+      319,
+      319
+    ],
+    "add_power": 70818000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 81,
+    "need_exp": 6520,
+    "add_skill_level": [
+      327,
+      327
+    ],
+    "add_power": 72594000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 82,
+    "need_exp": 6760,
+    "add_skill_level": [
+      335,
+      335
+    ],
+    "add_power": 74370000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 83,
+    "need_exp": 7000,
+    "add_skill_level": [
+      343,
+      343
+    ],
+    "add_power": 76146000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 84,
+    "need_exp": 7240,
+    "add_skill_level": [
+      351,
+      351
+    ],
+    "add_power": 77922000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 85,
+    "need_exp": 7480,
+    "add_skill_level": [
+      360,
+      360
+    ],
+    "add_power": 79920000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 86,
+    "need_exp": 7750,
+    "add_skill_level": [
+      369,
+      369
+    ],
+    "add_power": 84132000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 87,
+    "need_exp": 8020,
+    "add_skill_level": [
+      378,
+      378
+    ],
+    "add_power": 86184000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 88,
+    "need_exp": 8290,
+    "add_skill_level": [
+      387,
+      387
+    ],
+    "add_power": 88236000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 89,
+    "need_exp": 8560,
+    "add_skill_level": [
+      396,
+      396
+    ],
+    "add_power": 90288000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      170,
+      9
+    ]
+  },
+  {
+    "tid": 90,
+    "need_exp": 8830,
+    "add_skill_level": [
+      405,
+      405
+    ],
+    "add_power": 92340000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 91,
+    "need_exp": 9100,
+    "add_skill_level": [
+      414,
+      414
+    ],
+    "add_power": 94392000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 92,
+    "need_exp": 9370,
+    "add_skill_level": [
+      423,
+      423
+    ],
+    "add_power": 96444000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 93,
+    "need_exp": 9640,
+    "add_skill_level": [
+      432,
+      432
+    ],
+    "add_power": 98496000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 94,
+    "need_exp": 9910,
+    "add_skill_level": [
+      441,
+      441
+    ],
+    "add_power": 100548000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 95,
+    "need_exp": 10200,
+    "add_skill_level": [
+      450,
+      450
+    ],
+    "add_power": 102600000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 96,
+    "need_exp": 10560,
+    "add_skill_level": [
+      459,
+      459
+    ],
+    "add_power": 104652000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 97,
+    "need_exp": 10920,
+    "add_skill_level": [
+      469,
+      469
+    ],
+    "add_power": 106932000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 98,
+    "need_exp": 11320,
+    "add_skill_level": [
+      479,
+      479
+    ],
+    "add_power": 112086000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 99,
+    "need_exp": 11720,
+    "add_skill_level": [
+      489,
+      489
+    ],
+    "add_power": 114426000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  },
+  {
+    "tid": 100,
+    "need_exp": 12120,
+    "add_skill_level": [
+      499,
+      499
+    ],
+    "add_power": 116766000,
+    "reward_item": [
+      101000,
+      110130
+    ],
+    "reward_count": [
+      180,
+      9
+    ]
+  }
+]

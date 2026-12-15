@@ -1,0 +1,1026 @@
+[
+  {
+    "tid": 101,
+    "slot": 1,
+    "index": 1,
+    "effect": 6,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 102,
+    "slot": 1,
+    "index": 2,
+    "effect": 6,
+    "effect_arg": 2,
+    "need_lv": 1
+  },
+  {
+    "tid": 103,
+    "slot": 1,
+    "index": 3,
+    "effect": 1,
+    "effect_arg": 3,
+    "need_lv": 1
+  },
+  {
+    "tid": 104,
+    "slot": 1,
+    "index": 4,
+    "effect": 1,
+    "effect_arg": 4,
+    "need_lv": 1
+  },
+  {
+    "tid": 201,
+    "slot": 2,
+    "index": 1,
+    "effect": 6,
+    "effect_arg": 3,
+    "need_lv": 1
+  },
+  {
+    "tid": 202,
+    "slot": 2,
+    "index": 2,
+    "effect": 6,
+    "effect_arg": 4,
+    "need_lv": 1
+  },
+  {
+    "tid": 203,
+    "slot": 2,
+    "index": 3,
+    "effect": 1,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 204,
+    "slot": 2,
+    "index": 4,
+    "effect": 1,
+    "effect_arg": 2,
+    "need_lv": 1
+  },
+  {
+    "tid": 301,
+    "slot": 3,
+    "index": 1,
+    "effect": 4,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 302,
+    "slot": 3,
+    "index": 2,
+    "effect": 2,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 303,
+    "slot": 3,
+    "index": 3,
+    "effect": 5,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 304,
+    "slot": 3,
+    "index": 4,
+    "effect": 3,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 401,
+    "slot": 4,
+    "index": 1,
+    "effect": 6,
+    "effect_arg": 3,
+    "need_lv": 1
+  },
+  {
+    "tid": 402,
+    "slot": 4,
+    "index": 2,
+    "effect": 6,
+    "effect_arg": 4,
+    "need_lv": 1
+  },
+  {
+    "tid": 403,
+    "slot": 4,
+    "index": 3,
+    "effect": 1,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 404,
+    "slot": 4,
+    "index": 4,
+    "effect": 1,
+    "effect_arg": 2,
+    "need_lv": 1
+  },
+  {
+    "tid": 501,
+    "slot": 5,
+    "index": 1,
+    "effect": 6,
+    "effect_arg": 3,
+    "need_lv": 1
+  },
+  {
+    "tid": 502,
+    "slot": 5,
+    "index": 2,
+    "effect": 6,
+    "effect_arg": 4,
+    "need_lv": 1
+  },
+  {
+    "tid": 503,
+    "slot": 5,
+    "index": 3,
+    "effect": 1,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 504,
+    "slot": 5,
+    "index": 4,
+    "effect": 1,
+    "effect_arg": 2,
+    "need_lv": 1
+  },
+  {
+    "tid": 601,
+    "slot": 6,
+    "index": 1,
+    "effect": 4,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 602,
+    "slot": 6,
+    "index": 2,
+    "effect": 2,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 603,
+    "slot": 6,
+    "index": 3,
+    "effect": 5,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 604,
+    "slot": 6,
+    "index": 4,
+    "effect": 3,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 701,
+    "slot": 7,
+    "index": 1,
+    "effect": 6,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 702,
+    "slot": 7,
+    "index": 2,
+    "effect": 6,
+    "effect_arg": 2,
+    "need_lv": 1
+  },
+  {
+    "tid": 703,
+    "slot": 7,
+    "index": 3,
+    "effect": 1,
+    "effect_arg": 3,
+    "need_lv": 1
+  },
+  {
+    "tid": 704,
+    "slot": 7,
+    "index": 4,
+    "effect": 1,
+    "effect_arg": 4,
+    "need_lv": 1
+  },
+  {
+    "tid": 801,
+    "slot": 8,
+    "index": 1,
+    "effect": 6,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 802,
+    "slot": 8,
+    "index": 2,
+    "effect": 6,
+    "effect_arg": 2,
+    "need_lv": 1
+  },
+  {
+    "tid": 803,
+    "slot": 8,
+    "index": 3,
+    "effect": 1,
+    "effect_arg": 3,
+    "need_lv": 1
+  },
+  {
+    "tid": 804,
+    "slot": 8,
+    "index": 4,
+    "effect": 1,
+    "effect_arg": 4,
+    "need_lv": 1
+  },
+  {
+    "tid": 901,
+    "slot": 9,
+    "index": 1,
+    "effect": 4,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 902,
+    "slot": 9,
+    "index": 2,
+    "effect": 2,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 903,
+    "slot": 9,
+    "index": 3,
+    "effect": 5,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 904,
+    "slot": 9,
+    "index": 4,
+    "effect": 3,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1001,
+    "slot": 10,
+    "index": 1,
+    "effect": 4,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1002,
+    "slot": 10,
+    "index": 2,
+    "effect": 2,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1003,
+    "slot": 10,
+    "index": 3,
+    "effect": 5,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1004,
+    "slot": 10,
+    "index": 4,
+    "effect": 3,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1101,
+    "slot": 11,
+    "index": 1,
+    "effect": 4,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1102,
+    "slot": 11,
+    "index": 2,
+    "effect": 2,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1103,
+    "slot": 11,
+    "index": 3,
+    "effect": 5,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1104,
+    "slot": 11,
+    "index": 4,
+    "effect": 3,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1201,
+    "slot": 12,
+    "index": 1,
+    "effect": 4,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1202,
+    "slot": 12,
+    "index": 2,
+    "effect": 2,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1203,
+    "slot": 12,
+    "index": 3,
+    "effect": 5,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 1204,
+    "slot": 12,
+    "index": 4,
+    "effect": 3,
+    "effect_arg": 1,
+    "need_lv": 1
+  },
+  {
+    "tid": 10101,
+    "slot": 101,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10102,
+    "slot": 101,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10103,
+    "slot": 101,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10104,
+    "slot": 101,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10201,
+    "slot": 102,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10202,
+    "slot": 102,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10203,
+    "slot": 102,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10204,
+    "slot": 102,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10301,
+    "slot": 103,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10302,
+    "slot": 103,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10303,
+    "slot": 103,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10304,
+    "slot": 103,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10401,
+    "slot": 104,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10402,
+    "slot": 104,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10403,
+    "slot": 104,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10404,
+    "slot": 104,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10501,
+    "slot": 105,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10502,
+    "slot": 105,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10503,
+    "slot": 105,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10504,
+    "slot": 105,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10601,
+    "slot": 106,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10602,
+    "slot": 106,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10603,
+    "slot": 106,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10604,
+    "slot": 106,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10701,
+    "slot": 107,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10702,
+    "slot": 107,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10703,
+    "slot": 107,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10704,
+    "slot": 107,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10801,
+    "slot": 108,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10802,
+    "slot": 108,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10803,
+    "slot": 108,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10804,
+    "slot": 108,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10901,
+    "slot": 109,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10902,
+    "slot": 109,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10903,
+    "slot": 109,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 10904,
+    "slot": 109,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11001,
+    "slot": 110,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11002,
+    "slot": 110,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11003,
+    "slot": 110,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11004,
+    "slot": 110,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11101,
+    "slot": 111,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11102,
+    "slot": 111,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11103,
+    "slot": 111,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11104,
+    "slot": 111,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11201,
+    "slot": 112,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11202,
+    "slot": 112,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11203,
+    "slot": 112,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11204,
+    "slot": 112,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11301,
+    "slot": 113,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11302,
+    "slot": 113,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11303,
+    "slot": 113,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11304,
+    "slot": 113,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11401,
+    "slot": 114,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11402,
+    "slot": 114,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11403,
+    "slot": 114,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11404,
+    "slot": 114,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11501,
+    "slot": 115,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11502,
+    "slot": 115,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11503,
+    "slot": 115,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11504,
+    "slot": 115,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11601,
+    "slot": 116,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11602,
+    "slot": 116,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11603,
+    "slot": 116,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11604,
+    "slot": 116,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11701,
+    "slot": 117,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11702,
+    "slot": 117,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11703,
+    "slot": 117,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11704,
+    "slot": 117,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11801,
+    "slot": 118,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11802,
+    "slot": 118,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11803,
+    "slot": 118,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11804,
+    "slot": 118,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11901,
+    "slot": 119,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11902,
+    "slot": 119,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11903,
+    "slot": 119,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 11904,
+    "slot": 119,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 12001,
+    "slot": 120,
+    "index": 1,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 12002,
+    "slot": 120,
+    "index": 2,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 12003,
+    "slot": 120,
+    "index": 3,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  },
+  {
+    "tid": 12004,
+    "slot": 120,
+    "index": 4,
+    "effect": 0,
+    "effect_arg": 0,
+    "need_lv": 0
+  }
+]

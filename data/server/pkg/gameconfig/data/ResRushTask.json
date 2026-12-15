@@ -1,0 +1,1952 @@
+[
+  {
+    "tid": 1,
+    "type": 100001,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100001
+      ]
+    ],
+    "award": [
+      119802,
+      119301
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 2,
+    "type": 100001,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100001
+      ]
+    ],
+    "award": [
+      119802
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 3,
+    "type": 100001,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100001
+      ]
+    ],
+    "award": [
+      119802
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 4,
+    "type": 100001,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        20000,
+        100001
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 5,
+    "type": 100002,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100002
+      ]
+    ],
+    "award": [
+      119803,
+      119302
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 6,
+    "type": 100002,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100002
+      ]
+    ],
+    "award": [
+      119803
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 7,
+    "type": 100002,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100002
+      ]
+    ],
+    "award": [
+      119803
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 8,
+    "type": 100002,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        35000,
+        100002
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 9,
+    "type": 100003,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100003
+      ]
+    ],
+    "award": [
+      119804,
+      119303
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 10,
+    "type": 100003,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100003
+      ]
+    ],
+    "award": [
+      119804
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 11,
+    "type": 100003,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100003
+      ]
+    ],
+    "award": [
+      119804
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 12,
+    "type": 100003,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        55000,
+        100003
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 13,
+    "type": 100004,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100004
+      ]
+    ],
+    "award": [
+      119805,
+      119304
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 14,
+    "type": 100004,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100004
+      ]
+    ],
+    "award": [
+      119805
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 15,
+    "type": 100004,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100004
+      ]
+    ],
+    "award": [
+      119805
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 16,
+    "type": 100004,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        85000,
+        100004
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 17,
+    "type": 100006,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100006
+      ]
+    ],
+    "award": [
+      119806,
+      119305
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 18,
+    "type": 100006,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100006
+      ]
+    ],
+    "award": [
+      119806
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 19,
+    "type": 100006,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100006
+      ]
+    ],
+    "award": [
+      119806
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 20,
+    "type": 100006,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        90000,
+        100006
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 21,
+    "type": 100005,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100005
+      ]
+    ],
+    "award": [
+      119807,
+      119306
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 22,
+    "type": 100005,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100005
+      ]
+    ],
+    "award": [
+      119807
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 23,
+    "type": 100005,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100005
+      ]
+    ],
+    "award": [
+      119807
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 24,
+    "type": 100005,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        100000,
+        100005
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 25,
+    "type": 100007,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100007
+      ]
+    ],
+    "award": [
+      119808,
+      119307
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 26,
+    "type": 100007,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100007
+      ]
+    ],
+    "award": [
+      119808
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 27,
+    "type": 100007,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100007
+      ]
+    ],
+    "award": [
+      119808
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 28,
+    "type": 100007,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        150000,
+        100007
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 29,
+    "type": 100009,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100009
+      ]
+    ],
+    "award": [
+      119809,
+      119308
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 30,
+    "type": 100009,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100009
+      ]
+    ],
+    "award": [
+      119809
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 31,
+    "type": 100009,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100009
+      ]
+    ],
+    "award": [
+      119809
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 32,
+    "type": 100009,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        150000,
+        100009
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 33,
+    "type": 100008,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100008
+      ]
+    ],
+    "award": [
+      119810,
+      119309
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 34,
+    "type": 100008,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100008
+      ]
+    ],
+    "award": [
+      119810
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 35,
+    "type": 100008,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100008
+      ]
+    ],
+    "award": [
+      119810
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 36,
+    "type": 100008,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        200000,
+        100008
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 37,
+    "type": 100010,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100010
+      ]
+    ],
+    "award": [
+      119811,
+      119310
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 38,
+    "type": 100010,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100010
+      ]
+    ],
+    "award": [
+      119811
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 39,
+    "type": 100010,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100010
+      ]
+    ],
+    "award": [
+      119811
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 40,
+    "type": 100010,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        150000,
+        100010
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 41,
+    "type": 100016,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100016
+      ]
+    ],
+    "award": [
+      119812,
+      119311
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 42,
+    "type": 100016,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100016
+      ]
+    ],
+    "award": [
+      119812
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 43,
+    "type": 100016,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100016
+      ]
+    ],
+    "award": [
+      119812
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 44,
+    "type": 100016,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        100000,
+        100016
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 45,
+    "type": 100015,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100015
+      ]
+    ],
+    "award": [
+      119813,
+      119312
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 46,
+    "type": 100015,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100015
+      ]
+    ],
+    "award": [
+      119813
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 47,
+    "type": 100015,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100015
+      ]
+    ],
+    "award": [
+      119813
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 48,
+    "type": 100015,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100015
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 49,
+    "type": 100014,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100014
+      ]
+    ],
+    "award": [
+      119814,
+      119313
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 50,
+    "type": 100014,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100014
+      ]
+    ],
+    "award": [
+      119814
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 51,
+    "type": 100014,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100014
+      ]
+    ],
+    "award": [
+      119814
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 52,
+    "type": 100014,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100014
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 53,
+    "type": 100013,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100013
+      ]
+    ],
+    "award": [
+      119815,
+      119314
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 54,
+    "type": 100013,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100013
+      ]
+    ],
+    "award": [
+      119815
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 55,
+    "type": 100013,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100013
+      ]
+    ],
+    "award": [
+      119815
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 56,
+    "type": 100013,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100013
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 57,
+    "type": 100023,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100023
+      ]
+    ],
+    "award": [
+      119817,
+      119316
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 58,
+    "type": 100023,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100023
+      ]
+    ],
+    "award": [
+      119817
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 59,
+    "type": 100023,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100023
+      ]
+    ],
+    "award": [
+      119817
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 60,
+    "type": 100023,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100023
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 61,
+    "type": 100018,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100018
+      ]
+    ],
+    "award": [
+      119816,
+      119315
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 62,
+    "type": 100018,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100018
+      ]
+    ],
+    "award": [
+      119816
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 63,
+    "type": 100018,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100018
+      ]
+    ],
+    "award": [
+      119816
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 64,
+    "type": 100018,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100018
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 65,
+    "type": 100029,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100029
+      ]
+    ],
+    "award": [
+      119818,
+      119317
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 66,
+    "type": 100029,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100029
+      ]
+    ],
+    "award": [
+      119818
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 67,
+    "type": 100029,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100029
+      ]
+    ],
+    "award": [
+      119818
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 68,
+    "type": 100029,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100029
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 69,
+    "type": 100030,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100030
+      ]
+    ],
+    "award": [
+      119819,
+      119318
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 70,
+    "type": 100030,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100030
+      ]
+    ],
+    "award": [
+      119819
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 71,
+    "type": 100030,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100030
+      ]
+    ],
+    "award": [
+      119819
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 72,
+    "type": 100030,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100030
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 73,
+    "type": 100031,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100031
+      ]
+    ],
+    "award": [
+      119833,
+      119319
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 74,
+    "type": 100031,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100031
+      ]
+    ],
+    "award": [
+      119833
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 75,
+    "type": 100031,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100031
+      ]
+    ],
+    "award": [
+      119833
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 76,
+    "type": 100031,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100031
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 77,
+    "type": 100032,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100032
+      ]
+    ],
+    "award": [
+      119834,
+      119320
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 78,
+    "type": 100032,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100032
+      ]
+    ],
+    "award": [
+      119834
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 79,
+    "type": 100032,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100032
+      ]
+    ],
+    "award": [
+      119834
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 80,
+    "type": 100032,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100032
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 81,
+    "type": 100033,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100033
+      ]
+    ],
+    "award": [
+      119843,
+      119321
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 82,
+    "type": 100033,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100033
+      ]
+    ],
+    "award": [
+      119843
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 83,
+    "type": 100033,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100033
+      ]
+    ],
+    "award": [
+      119843
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 84,
+    "type": 100033,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100033
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 85,
+    "type": 100034,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100034
+      ]
+    ],
+    "award": [
+      119844,
+      119322
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 86,
+    "type": 100034,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100034
+      ]
+    ],
+    "award": [
+      119844
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 87,
+    "type": 100034,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100034
+      ]
+    ],
+    "award": [
+      119844
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 88,
+    "type": 100034,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100034
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 89,
+    "type": 100035,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100035
+      ]
+    ],
+    "award": [
+      119855,
+      119323
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 90,
+    "type": 100035,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100035
+      ]
+    ],
+    "award": [
+      119855
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 91,
+    "type": 100035,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100035
+      ]
+    ],
+    "award": [
+      119855
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 92,
+    "type": 100035,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100035
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 93,
+    "type": 100036,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100036
+      ]
+    ],
+    "award": [
+      119856,
+      119324
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 94,
+    "type": 100036,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100036
+      ]
+    ],
+    "award": [
+      119856
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 95,
+    "type": 100036,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100036
+      ]
+    ],
+    "award": [
+      119856
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 96,
+    "type": 100036,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100036
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  },
+  {
+    "tid": 97,
+    "type": 100037,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        1,
+        100037
+      ]
+    ],
+    "award": [
+      119863,
+      119325
+    ],
+    "award_count": [
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 98,
+    "type": 100037,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        2,
+        100037
+      ]
+    ],
+    "award": [
+      119863
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 99,
+    "type": 100037,
+    "spec_show": false,
+    "show_name": "27828",
+    "con": [
+      166,
+      [
+        3,
+        100037
+      ]
+    ],
+    "award": [
+      119863
+    ],
+    "award_count": [
+      1
+    ]
+  },
+  {
+    "tid": 100,
+    "type": 100037,
+    "spec_show": true,
+    "show_name": "27829",
+    "con": [
+      179,
+      [
+        60000,
+        100037
+      ]
+    ],
+    "award": [
+      101000
+    ],
+    "award_count": [
+      666
+    ]
+  }
+]

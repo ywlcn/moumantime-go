@@ -1,0 +1,123 @@
+[
+  {
+    "tid": 1,
+    "show_name": "23701",
+    "city": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "buff_desc": "23702",
+    "buff_num": 200,
+    "show_desc": "23703",
+    "line_length": 50000000,
+    "loss_speed": 80,
+    "defend_fight_add": 0,
+    "fight_loss_dec": 0,
+    "speed_ratio": 0,
+    "terrain": "23704"
+  },
+  {
+    "tid": 2,
+    "show_name": "23705",
+    "city": [
+      8,
+      9,
+      12,
+      13,
+      14
+    ],
+    "buff_desc": "23706",
+    "buff_num": 50,
+    "show_desc": "23707",
+    "line_length": 47500000,
+    "loss_speed": 100,
+    "defend_fight_add": 0,
+    "fight_loss_dec": 0,
+    "speed_ratio": 0,
+    "terrain": "23704"
+  },
+  {
+    "tid": 3,
+    "show_name": "23708",
+    "city": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "buff_desc": "23709",
+    "buff_num": 200,
+    "show_desc": "23710",
+    "line_length": 50000000,
+    "loss_speed": 100,
+    "defend_fight_add": 200,
+    "fight_loss_dec": 0,
+    "speed_ratio": 0,
+    "terrain": "23711"
+  },
+  {
+    "tid": 4,
+    "show_name": "23712",
+    "city": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "buff_desc": "23713",
+    "buff_num": 80,
+    "show_desc": "23714",
+    "line_length": 50000000,
+    "loss_speed": 100,
+    "defend_fight_add": 0,
+    "fight_loss_dec": 0,
+    "speed_ratio": 80,
+    "terrain": "23715"
+  },
+  {
+    "tid": 5,
+    "show_name": "23716",
+    "city": [
+      15,
+      16,
+      17,
+      20,
+      21
+    ],
+    "buff_desc": "23717",
+    "buff_num": 200,
+    "show_desc": "23718",
+    "line_length": 50000000,
+    "loss_speed": 100,
+    "defend_fight_add": 0,
+    "fight_loss_dec": 200,
+    "speed_ratio": 0,
+    "terrain": "10704"
+  },
+  {
+    "tid": 6,
+    "show_name": "23719",
+    "city": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "buff_desc": "23720",
+    "buff_num": 0,
+    "show_desc": "23721",
+    "line_length": 50000000,
+    "loss_speed": 100,
+    "defend_fight_add": 0,
+    "fight_loss_dec": 0,
+    "speed_ratio": 0,
+    "terrain": "10704"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "": 2,
+  "mod": "user",
+  "op": "login",
+  "data": {
+    "playerId": 10000000001,
+    "userId": 10000000001,
+    "token": "fixture-token",
+    "serverId": 1,
+    "deviceId": "dev",
+    "devicePlate": "Windows",
+    "language": "zh_cn",
+    "ver": "2026101201.556"
+  }
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "tid": 1,
+    "build": 1001,
+    "lv": 1,
+    "need_value": 1,
+    "power_lv": 1,
+    "penetration_lv": 1,
+    "accuracy_lv": 1,
+    "type": 1001
+  },
+  {
+    "tid": 2,
+    "build": 1001,
+    "lv": 2,
+    "need_value": 2000,
+    "power_lv": 2,
+    "penetration_lv": 1,
+    "accuracy_lv": 1,
+    "type": 1001
+  },
+  {
+    "tid": 3,
+    "build": 1001,
+    "lv": 3,
+    "need_value": 3000,
+    "power_lv": 2,
+    "penetration_lv": 1,
+    "accuracy_lv": 2,
+    "type": 1001
+  },
+  {
+    "tid": 4,
+    "build": 1001,
+    "lv": 4,
+    "need_value": 4000,
+    "power_lv": 2,
+    "penetration_lv": 2,
+    "accuracy_lv": 2,
+    "type": 1002
+  },
+  {
+    "tid": 5,
+    "build": 1001,
+    "lv": 5,
+    "need_value": 6000,
+    "power_lv": 3,
+    "penetration_lv": 2,
+    "accuracy_lv": 2,
+    "type": 1002
+  },
+  {
+    "tid": 6,
+    "build": 1001,
+    "lv": 6,
+    "need_value": 8000,
+    "power_lv": 3,
+    "penetration_lv": 2,
+    "accuracy_lv": 3,
+    "type": 1002
+  },
+  {
+    "tid": 7,
+    "build": 1001,
+    "lv": 7,
+    "need_value": 10000,
+    "power_lv": 3,
+    "penetration_lv": 3,
+    "accuracy_lv": 3,
+    "type": 1003
+  },
+  {
+    "tid": 8,
+    "build": 1001,
+    "lv": 8,
+    "need_value": 12000,
+    "power_lv": 4,
+    "penetration_lv": 3,
+    "accuracy_lv": 3,
+    "type": 1003
+  },
+  {
+    "tid": 9,
+    "build": 1001,
+    "lv": 9,
+    "need_value": 16000,
+    "power_lv": 4,
+    "penetration_lv": 3,
+    "accuracy_lv": 4,
+    "type": 1003
+  },
+  {
+    "tid": 10,
+    "build": 1001,
+    "lv": 10,
+    "need_value": 20000,
+    "power_lv": 4,
+    "penetration_lv": 4,
+    "accuracy_lv": 4,
+    "type": 1004
+  },
+  {
+    "tid": 11,
+    "build": 1001,
+    "lv": 11,
+    "need_value": 22000,
+    "power_lv": 5,
+    "penetration_lv": 4,
+    "accuracy_lv": 4,
+    "type": 1004
+  },
+  {
+    "tid": 12,
+    "build": 1001,
+    "lv": 12,
+    "need_value": 28000,
+    "power_lv": 5,
+    "penetration_lv": 4,
+    "accuracy_lv": 5,
+    "type": 1004
+  },
+  {
+    "tid": 13,
+    "build": 1001,
+    "lv": 13,
+    "need_value": 34000,
+    "power_lv": 5,
+    "penetration_lv": 5,
+    "accuracy_lv": 5,
+    "type": 1005
+  },
+  {
+    "tid": 14,
+    "build": 1001,
+    "lv": 14,
+    "need_value": 36000,
+    "power_lv": 6,
+    "penetration_lv": 5,
+    "accuracy_lv": 5,
+    "type": 1005
+  },
+  {
+    "tid": 15,
+    "build": 1001,
+    "lv": 15,
+    "need_value": 45000,
+    "power_lv": 6,
+    "penetration_lv": 5,
+    "accuracy_lv": 6,
+    "type": 1005
+  },
+  {
+    "tid": 16,
+    "build": 1001,
+    "lv": 16,
+    "need_value": 54000,
+    "power_lv": 6,
+    "penetration_lv": 6,
+    "accuracy_lv": 6,
+    "type": 1006
+  },
+  {
+    "tid": 17,
+    "build": 1001,
+    "lv": 17,
+    "need_value": 56000,
+    "power_lv": 7,
+    "penetration_lv": 6,
+    "accuracy_lv": 6,
+    "type": 1006
+  },
+  {
+    "tid": 18,
+    "build": 1001,
+    "lv": 18,
+    "need_value": 68000,
+    "power_lv": 7,
+    "penetration_lv": 6,
+    "accuracy_lv": 7,
+    "type": 1006
+  },
+  {
+    "tid": 19,
+    "build": 1001,
+    "lv": 19,
+    "need_value": 80000,
+    "power_lv": 7,
+    "penetration_lv": 7,
+    "accuracy_lv": 7,
+    "type": 1006
+  },
+  {
+    "tid": 20,
+    "build": 1001,
+    "lv": 20,
+    "need_value": 100000,
+    "power_lv": 8,
+    "penetration_lv": 7,
+    "accuracy_lv": 7,
+    "type": 1007
+  },
+  {
+    "tid": 21,
+    "build": 1001,
+    "lv": 21,
+    "need_value": 120000,
+    "power_lv": 8,
+    "penetration_lv": 7,
+    "accuracy_lv": 8,
+    "type": 1007
+  },
+  {
+    "tid": 22,
+    "build": 1001,
+    "lv": 22,
+    "need_value": 140000,
+    "power_lv": 8,
+    "penetration_lv": 8,
+    "accuracy_lv": 8,
+    "type": 1007
+  },
+  {
+    "tid": 23,
+    "build": 1001,
+    "lv": 23,
+    "need_value": 160000,
+    "power_lv": 9,
+    "penetration_lv": 8,
+    "accuracy_lv": 8,
+    "type": 1007
+  },
+  {
+    "tid": 24,
+    "build": 1001,
+    "lv": 24,
+    "need_value": 190000,
+    "power_lv": 9,
+    "penetration_lv": 8,
+    "accuracy_lv": 9,
+    "type": 1008
+  },
+  {
+    "tid": 25,
+    "build": 1001,
+    "lv": 25,
+    "need_value": 220000,
+    "power_lv": 9,
+    "penetration_lv": 9,
+    "accuracy_lv": 9,
+    "type": 1008
+  },
+  {
+    "tid": 26,
+    "build": 1001,
+    "lv": 26,
+    "need_value": 250000,
+    "power_lv": 10,
+    "penetration_lv": 9,
+    "accuracy_lv": 9,
+    "type": 1008
+  },
+  {
+    "tid": 27,
+    "build": 1001,
+    "lv": 27,
+    "need_value": 280000,
+    "power_lv": 10,
+    "penetration_lv": 9,
+    "accuracy_lv": 10,
+    "type": 1008
+  },
+  {
+    "tid": 28,
+    "build": 1001,
+    "lv": 28,
+    "need_value": 310000,
+    "power_lv": 10,
+    "penetration_lv": 10,
+    "accuracy_lv": 10,
+    "type": 1008
+  },
+  {
+    "tid": 29,
+    "build": 2001,
+    "lv": 1,
+    "need_value": 4,
+    "power_lv": 1,
+    "penetration_lv": 1,
+    "accuracy_lv": 1,
+    "type": 2001
+  },
+  {
+    "tid": 30,
+    "build": 2001,
+    "lv": 2,
+    "need_value": 8000,
+    "power_lv": 2,
+    "penetration_lv": 1,
+    "accuracy_lv": 1,
+    "type": 2001
+  },
+  {
+    "tid": 31,
+    "build": 2001,
+    "lv": 3,
+    "need_value": 12000,
+    "power_lv": 2,
+    "penetration_lv": 1,
+    "accuracy_lv": 2,
+    "type": 2001
+  },
+  {
+    "tid": 32,
+    "build": 2001,
+    "lv": 4,
+    "need_value": 16000,
+    "power_lv": 2,
+    "penetration_lv": 2,
+    "accuracy_lv": 2,
+    "type": 2002
+  },
+  {
+    "tid": 33,
+    "build": 2001,
+    "lv": 5,
+    "need_value": 24000,
+    "power_lv": 3,
+    "penetration_lv": 2,
+    "accuracy_lv": 2,
+    "type": 2002
+  },
+  {
+    "tid": 34,
+    "build": 2001,
+    "lv": 6,
+    "need_value": 32000,
+    "power_lv": 3,
+    "penetration_lv": 2,
+    "accuracy_lv": 3,
+    "type": 2002
+  },
+  {
+    "tid": 35,
+    "build": 2001,
+    "lv": 7,
+    "need_value": 40000,
+    "power_lv": 3,
+    "penetration_lv": 3,
+    "accuracy_lv": 3,
+    "type": 2003
+  },
+  {
+    "tid": 36,
+    "build": 2001,
+    "lv": 8,
+    "need_value": 48000,
+    "power_lv": 4,
+    "penetration_lv": 3,
+    "accuracy_lv": 3,
+    "type": 2003
+  },
+  {
+    "tid": 37,
+    "build": 2001,
+    "lv": 9,
+    "need_value": 64000,
+    "power_lv": 4,
+    "penetration_lv": 3,
+    "accuracy_lv": 4,
+    "type": 2003
+  },
+  {
+    "tid": 38,
+    "build": 2001,
+    "lv": 10,
+    "need_value": 80000,
+    "power_lv": 4,
+    "penetration_lv": 4,
+    "accuracy_lv": 4,
+    "type": 2004
+  },
+  {
+    "tid": 39,
+    "build": 2001,
+    "lv": 11,
+    "need_value": 88000,
+    "power_lv": 5,
+    "penetration_lv": 4,
+    "accuracy_lv": 4,
+    "type": 2004
+  },
+  {
+    "tid": 40,
+    "build": 2001,
+    "lv": 12,
+    "need_value": 112000,
+    "power_lv": 5,
+    "penetration_lv": 4,
+    "accuracy_lv": 5,
+    "type": 2004
+  },
+  {
+    "tid": 41,
+    "build": 2001,
+    "lv": 13,
+    "need_value": 136000,
+    "power_lv": 5,
+    "penetration_lv": 5,
+    "accuracy_lv": 5,
+    "type": 2005
+  },
+  {
+    "tid": 42,
+    "build": 2001,
+    "lv": 14,
+    "need_value": 144000,
+    "power_lv": 6,
+    "penetration_lv": 5,
+    "accuracy_lv": 5,
+    "type": 2005
+  },
+  {
+    "tid": 43,
+    "build": 2001,
+    "lv": 15,
+    "need_value": 180000,
+    "power_lv": 6,
+    "penetration_lv": 5,
+    "accuracy_lv": 6,
+    "type": 2005
+  },
+  {
+    "tid": 44,
+    "build": 2001,
+    "lv": 16,
+    "need_value": 216000,
+    "power_lv": 6,
+    "penetration_lv": 6,
+    "accuracy_lv": 6,
+    "type": 2006
+  },
+  {
+    "tid": 45,
+    "build": 2001,
+    "lv": 17,
+    "need_value": 224000,
+    "power_lv": 7,
+    "penetration_lv": 6,
+    "accuracy_lv": 6,
+    "type": 2006
+  },
+  {
+    "tid": 46,
+    "build": 2001,
+    "lv": 18,
+    "need_value": 272000,
+    "power_lv": 7,
+    "penetration_lv": 6,
+    "accuracy_lv": 7,
+    "type": 2006
+  },
+  {
+    "tid": 47,
+    "build": 2001,
+    "lv": 19,
+    "need_value": 320000,
+    "power_lv": 7,
+    "penetration_lv": 7,
+    "accuracy_lv": 7,
+    "type": 2006
+  },
+  {
+    "tid": 48,
+    "build": 2001,
+    "lv": 20,
+    "need_value": 400000,
+    "power_lv": 8,
+    "penetration_lv": 7,
+    "accuracy_lv": 7,
+    "type": 2007
+  },
+  {
+    "tid": 49,
+    "build": 2001,
+    "lv": 21,
+    "need_value": 480000,
+    "power_lv": 8,
+    "penetration_lv": 7,
+    "accuracy_lv": 8,
+    "type": 2007
+  },
+  {
+    "tid": 50,
+    "build": 2001,
+    "lv": 22,
+    "need_value": 560000,
+    "power_lv": 8,
+    "penetration_lv": 8,
+    "accuracy_lv": 8,
+    "type": 2007
+  },
+  {
+    "tid": 51,
+    "build": 2001,
+    "lv": 23,
+    "need_value": 640000,
+    "power_lv": 9,
+    "penetration_lv": 8,
+    "accuracy_lv": 8,
+    "type": 2007
+  },
+  {
+    "tid": 52,
+    "build": 2001,
+    "lv": 24,
+    "need_value": 760000,
+    "power_lv": 9,
+    "penetration_lv": 8,
+    "accuracy_lv": 9,
+    "type": 2008
+  },
+  {
+    "tid": 53,
+    "build": 2001,
+    "lv": 25,
+    "need_value": 880000,
+    "power_lv": 9,
+    "penetration_lv": 9,
+    "accuracy_lv": 9,
+    "type": 2008
+  },
+  {
+    "tid": 54,
+    "build": 2001,
+    "lv": 26,
+    "need_value": 1000000,
+    "power_lv": 10,
+    "penetration_lv": 9,
+    "accuracy_lv": 9,
+    "type": 2008
+  },
+  {
+    "tid": 55,
+    "build": 2001,
+    "lv": 27,
+    "need_value": 1120000,
+    "power_lv": 10,
+    "penetration_lv": 9,
+    "accuracy_lv": 10,
+    "type": 2008
+  },
+  {
+    "tid": 56,
+    "build": 2001,
+    "lv": 28,
+    "need_value": 1240000,
+    "power_lv": 10,
+    "penetration_lv": 10,
+    "accuracy_lv": 10,
+    "type": 2008
+  }
+]

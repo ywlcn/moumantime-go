@@ -1,0 +1,1082 @@
+[
+  {
+    "tid": 1,
+    "need_assets": 0,
+    "estates_max": 3,
+    "energy": 1,
+    "sell": [
+      0,
+      2
+    ],
+    "worker": [
+      0,
+      0,
+      0
+    ],
+    "hype_agent": [
+      0,
+      0,
+      0
+    ],
+    "tea_master": [
+      0,
+      0
+    ],
+    "show_name": "8705",
+    "banner": "evergrande/storeHall/banner/1",
+    "bg": "evergrande/bg/1"
+  },
+  {
+    "tid": 2,
+    "need_assets": 6000,
+    "estates_max": 4,
+    "energy": 1,
+    "sell": [
+      6000,
+      2
+    ],
+    "worker": [
+      1,
+      1,
+      1
+    ],
+    "hype_agent": [
+      0,
+      0,
+      0
+    ],
+    "tea_master": [
+      0,
+      0
+    ],
+    "show_name": "8705",
+    "banner": "evergrande/storeHall/banner/1",
+    "bg": "evergrande/bg/1"
+  },
+  {
+    "tid": 3,
+    "need_assets": 10000,
+    "estates_max": 5,
+    "energy": 1,
+    "sell": [
+      10000,
+      2
+    ],
+    "worker": [
+      1,
+      1,
+      1
+    ],
+    "hype_agent": [
+      1,
+      1,
+      1
+    ],
+    "tea_master": [
+      0,
+      0
+    ],
+    "show_name": "8705",
+    "banner": "evergrande/storeHall/banner/1",
+    "bg": "evergrande/bg/1"
+  },
+  {
+    "tid": 4,
+    "need_assets": 16000,
+    "estates_max": 6,
+    "energy": 1,
+    "sell": [
+      16000,
+      2
+    ],
+    "worker": [
+      2,
+      1,
+      1
+    ],
+    "hype_agent": [
+      1,
+      1,
+      1
+    ],
+    "tea_master": [
+      1,
+      10
+    ],
+    "show_name": "8705",
+    "banner": "evergrande/storeHall/banner/1",
+    "bg": "evergrande/bg/1"
+  },
+  {
+    "tid": 5,
+    "need_assets": 26000,
+    "estates_max": 7,
+    "energy": 2,
+    "sell": [
+      26000,
+      2
+    ],
+    "worker": [
+      2,
+      1,
+      1
+    ],
+    "hype_agent": [
+      2,
+      2,
+      1
+    ],
+    "tea_master": [
+      1,
+      10
+    ],
+    "show_name": "8706",
+    "banner": "evergrande/storeHall/banner/2",
+    "bg": "evergrande/bg/2"
+  },
+  {
+    "tid": 6,
+    "need_assets": 42000,
+    "estates_max": 8,
+    "energy": 2,
+    "sell": [
+      42000,
+      2
+    ],
+    "worker": [
+      2,
+      1,
+      1
+    ],
+    "hype_agent": [
+      2,
+      2,
+      1
+    ],
+    "tea_master": [
+      2,
+      12
+    ],
+    "show_name": "8706",
+    "banner": "evergrande/storeHall/banner/2",
+    "bg": "evergrande/bg/2"
+  },
+  {
+    "tid": 7,
+    "need_assets": 70000,
+    "estates_max": 9,
+    "energy": 2,
+    "sell": [
+      70000,
+      2
+    ],
+    "worker": [
+      3,
+      2,
+      1
+    ],
+    "hype_agent": [
+      2,
+      2,
+      1
+    ],
+    "tea_master": [
+      2,
+      12
+    ],
+    "show_name": "8706",
+    "banner": "evergrande/storeHall/banner/2",
+    "bg": "evergrande/bg/2"
+  },
+  {
+    "tid": 8,
+    "need_assets": 100000,
+    "estates_max": 10,
+    "energy": 2,
+    "sell": [
+      100000,
+      2
+    ],
+    "worker": [
+      3,
+      2,
+      1
+    ],
+    "hype_agent": [
+      3,
+      2,
+      2
+    ],
+    "tea_master": [
+      2,
+      12
+    ],
+    "show_name": "8706",
+    "banner": "evergrande/storeHall/banner/2",
+    "bg": "evergrande/bg/2"
+  },
+  {
+    "tid": 9,
+    "need_assets": 200000,
+    "estates_max": 11,
+    "energy": 2,
+    "sell": [
+      200000,
+      2
+    ],
+    "worker": [
+      3,
+      2,
+      1
+    ],
+    "hype_agent": [
+      3,
+      2,
+      2
+    ],
+    "tea_master": [
+      3,
+      14
+    ],
+    "show_name": "8706",
+    "banner": "evergrande/storeHall/banner/2",
+    "bg": "evergrande/bg/2"
+  },
+  {
+    "tid": 10,
+    "need_assets": 340000,
+    "estates_max": 12,
+    "energy": 3,
+    "sell": [
+      340000,
+      2
+    ],
+    "worker": [
+      4,
+      2,
+      2
+    ],
+    "hype_agent": [
+      3,
+      2,
+      2
+    ],
+    "tea_master": [
+      3,
+      14
+    ],
+    "show_name": "8707",
+    "banner": "evergrande/storeHall/banner/3",
+    "bg": "evergrande/bg/3"
+  },
+  {
+    "tid": 11,
+    "need_assets": 560000,
+    "estates_max": 13,
+    "energy": 3,
+    "sell": [
+      560000,
+      2
+    ],
+    "worker": [
+      4,
+      2,
+      2
+    ],
+    "hype_agent": [
+      4,
+      3,
+      2
+    ],
+    "tea_master": [
+      3,
+      14
+    ],
+    "show_name": "8707",
+    "banner": "evergrande/storeHall/banner/3",
+    "bg": "evergrande/bg/3"
+  },
+  {
+    "tid": 12,
+    "need_assets": 900000,
+    "estates_max": 14,
+    "energy": 3,
+    "sell": [
+      900000,
+      2
+    ],
+    "worker": [
+      4,
+      2,
+      2
+    ],
+    "hype_agent": [
+      4,
+      3,
+      2
+    ],
+    "tea_master": [
+      4,
+      16
+    ],
+    "show_name": "8707",
+    "banner": "evergrande/storeHall/banner/3",
+    "bg": "evergrande/bg/3"
+  },
+  {
+    "tid": 13,
+    "need_assets": 1400000,
+    "estates_max": 15,
+    "energy": 3,
+    "sell": [
+      1400000,
+      2
+    ],
+    "worker": [
+      5,
+      3,
+      2
+    ],
+    "hype_agent": [
+      4,
+      3,
+      2
+    ],
+    "tea_master": [
+      4,
+      16
+    ],
+    "show_name": "8707",
+    "banner": "evergrande/storeHall/banner/3",
+    "bg": "evergrande/bg/3"
+  },
+  {
+    "tid": 14,
+    "need_assets": 2400000,
+    "estates_max": 16,
+    "energy": 3,
+    "sell": [
+      2400000,
+      2
+    ],
+    "worker": [
+      5,
+      3,
+      2
+    ],
+    "hype_agent": [
+      5,
+      3,
+      3
+    ],
+    "tea_master": [
+      4,
+      16
+    ],
+    "show_name": "8707",
+    "banner": "evergrande/storeHall/banner/3",
+    "bg": "evergrande/bg/3"
+  },
+  {
+    "tid": 15,
+    "need_assets": 4000000,
+    "estates_max": 17,
+    "energy": 4,
+    "sell": [
+      4000000,
+      2
+    ],
+    "worker": [
+      5,
+      3,
+      2
+    ],
+    "hype_agent": [
+      5,
+      3,
+      3
+    ],
+    "tea_master": [
+      5,
+      18
+    ],
+    "show_name": "8708",
+    "banner": "evergrande/storeHall/banner/4",
+    "bg": "evergrande/bg/4"
+  },
+  {
+    "tid": 16,
+    "need_assets": 6800000,
+    "estates_max": 18,
+    "energy": 4,
+    "sell": [
+      6800000,
+      2
+    ],
+    "worker": [
+      6,
+      3,
+      3
+    ],
+    "hype_agent": [
+      5,
+      3,
+      3
+    ],
+    "tea_master": [
+      5,
+      18
+    ],
+    "show_name": "8708",
+    "banner": "evergrande/storeHall/banner/4",
+    "bg": "evergrande/bg/4"
+  },
+  {
+    "tid": 17,
+    "need_assets": 10000000,
+    "estates_max": 19,
+    "energy": 4,
+    "sell": [
+      10000000,
+      2
+    ],
+    "worker": [
+      6,
+      3,
+      3
+    ],
+    "hype_agent": [
+      6,
+      4,
+      3
+    ],
+    "tea_master": [
+      5,
+      18
+    ],
+    "show_name": "8708",
+    "banner": "evergrande/storeHall/banner/4",
+    "bg": "evergrande/bg/4"
+  },
+  {
+    "tid": 18,
+    "need_assets": 18000000,
+    "estates_max": 20,
+    "energy": 4,
+    "sell": [
+      18000000,
+      2
+    ],
+    "worker": [
+      6,
+      3,
+      3
+    ],
+    "hype_agent": [
+      6,
+      4,
+      3
+    ],
+    "tea_master": [
+      6,
+      20
+    ],
+    "show_name": "8708",
+    "banner": "evergrande/storeHall/banner/4",
+    "bg": "evergrande/bg/4"
+  },
+  {
+    "tid": 19,
+    "need_assets": 30000000,
+    "estates_max": 20,
+    "energy": 4,
+    "sell": [
+      30000000,
+      2
+    ],
+    "worker": [
+      7,
+      4,
+      3
+    ],
+    "hype_agent": [
+      6,
+      4,
+      3
+    ],
+    "tea_master": [
+      6,
+      20
+    ],
+    "show_name": "8708",
+    "banner": "evergrande/storeHall/banner/4",
+    "bg": "evergrande/bg/4"
+  },
+  {
+    "tid": 20,
+    "need_assets": 50000000,
+    "estates_max": 20,
+    "energy": 5,
+    "sell": [
+      50000000,
+      2
+    ],
+    "worker": [
+      7,
+      4,
+      3
+    ],
+    "hype_agent": [
+      7,
+      4,
+      4
+    ],
+    "tea_master": [
+      6,
+      20
+    ],
+    "show_name": "8709",
+    "banner": "evergrande/storeHall/banner/5",
+    "bg": "evergrande/bg/5"
+  },
+  {
+    "tid": 21,
+    "need_assets": 100000000,
+    "estates_max": 20,
+    "energy": 5,
+    "sell": [
+      100000000,
+      2
+    ],
+    "worker": [
+      7,
+      4,
+      3
+    ],
+    "hype_agent": [
+      7,
+      4,
+      4
+    ],
+    "tea_master": [
+      7,
+      22
+    ],
+    "show_name": "8709",
+    "banner": "evergrande/storeHall/banner/5",
+    "bg": "evergrande/bg/5"
+  },
+  {
+    "tid": 22,
+    "need_assets": 200000000,
+    "estates_max": 20,
+    "energy": 5,
+    "sell": [
+      200000000,
+      2
+    ],
+    "worker": [
+      8,
+      4,
+      4
+    ],
+    "hype_agent": [
+      7,
+      4,
+      4
+    ],
+    "tea_master": [
+      7,
+      22
+    ],
+    "show_name": "8709",
+    "banner": "evergrande/storeHall/banner/5",
+    "bg": "evergrande/bg/5"
+  },
+  {
+    "tid": 23,
+    "need_assets": 360000000,
+    "estates_max": 20,
+    "energy": 5,
+    "sell": [
+      360000000,
+      2
+    ],
+    "worker": [
+      8,
+      4,
+      4
+    ],
+    "hype_agent": [
+      8,
+      5,
+      4
+    ],
+    "tea_master": [
+      7,
+      22
+    ],
+    "show_name": "8709",
+    "banner": "evergrande/storeHall/banner/5",
+    "bg": "evergrande/bg/5"
+  },
+  {
+    "tid": 24,
+    "need_assets": 600000000,
+    "estates_max": 20,
+    "energy": 5,
+    "sell": [
+      600000000,
+      2
+    ],
+    "worker": [
+      8,
+      4,
+      4
+    ],
+    "hype_agent": [
+      8,
+      5,
+      4
+    ],
+    "tea_master": [
+      8,
+      24
+    ],
+    "show_name": "8709",
+    "banner": "evergrande/storeHall/banner/5",
+    "bg": "evergrande/bg/5"
+  },
+  {
+    "tid": 25,
+    "need_assets": 940000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      940000000,
+      2
+    ],
+    "worker": [
+      9,
+      5,
+      4
+    ],
+    "hype_agent": [
+      8,
+      5,
+      4
+    ],
+    "tea_master": [
+      8,
+      24
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 26,
+    "need_assets": 1400000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      1400000000,
+      2
+    ],
+    "worker": [
+      9,
+      5,
+      4
+    ],
+    "hype_agent": [
+      9,
+      6,
+      4
+    ],
+    "tea_master": [
+      8,
+      24
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 27,
+    "need_assets": 2200000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      2200000000,
+      2
+    ],
+    "worker": [
+      9,
+      5,
+      4
+    ],
+    "hype_agent": [
+      9,
+      6,
+      4
+    ],
+    "tea_master": [
+      9,
+      26
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 28,
+    "need_assets": 3400000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      3400000000,
+      2
+    ],
+    "worker": [
+      10,
+      6,
+      4
+    ],
+    "hype_agent": [
+      9,
+      6,
+      4
+    ],
+    "tea_master": [
+      9,
+      26
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 29,
+    "need_assets": 5400000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      5400000000,
+      2
+    ],
+    "worker": [
+      10,
+      6,
+      4
+    ],
+    "hype_agent": [
+      10,
+      7,
+      4
+    ],
+    "tea_master": [
+      9,
+      26
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 30,
+    "need_assets": 8200000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      8200000000,
+      2
+    ],
+    "worker": [
+      10,
+      6,
+      4
+    ],
+    "hype_agent": [
+      10,
+      7,
+      4
+    ],
+    "tea_master": [
+      10,
+      28
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 31,
+    "need_assets": 12000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      12000000000,
+      2
+    ],
+    "worker": [
+      10,
+      6,
+      4
+    ],
+    "hype_agent": [
+      10,
+      7,
+      4
+    ],
+    "tea_master": [
+      10,
+      28
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 32,
+    "need_assets": 18000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      18000000000,
+      2
+    ],
+    "worker": [
+      11,
+      7,
+      4
+    ],
+    "hype_agent": [
+      10,
+      7,
+      4
+    ],
+    "tea_master": [
+      10,
+      28
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 33,
+    "need_assets": 26000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      26000000000,
+      2
+    ],
+    "worker": [
+      11,
+      7,
+      4
+    ],
+    "hype_agent": [
+      10,
+      7,
+      4
+    ],
+    "tea_master": [
+      10,
+      28
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 34,
+    "need_assets": 36000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      36000000000,
+      2
+    ],
+    "worker": [
+      11,
+      7,
+      4
+    ],
+    "hype_agent": [
+      11,
+      8,
+      5
+    ],
+    "tea_master": [
+      10,
+      28
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 35,
+    "need_assets": 52000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      52000000000,
+      2
+    ],
+    "worker": [
+      11,
+      7,
+      4
+    ],
+    "hype_agent": [
+      11,
+      8,
+      5
+    ],
+    "tea_master": [
+      10,
+      28
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 36,
+    "need_assets": 76000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      76000000000,
+      2
+    ],
+    "worker": [
+      11,
+      7,
+      4
+    ],
+    "hype_agent": [
+      11,
+      8,
+      5
+    ],
+    "tea_master": [
+      11,
+      30
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 37,
+    "need_assets": 100000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      100000000000,
+      2
+    ],
+    "worker": [
+      12,
+      8,
+      5
+    ],
+    "hype_agent": [
+      11,
+      8,
+      5
+    ],
+    "tea_master": [
+      11,
+      30
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 38,
+    "need_assets": 140000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      140000000000,
+      2
+    ],
+    "worker": [
+      12,
+      8,
+      5
+    ],
+    "hype_agent": [
+      12,
+      9,
+      5
+    ],
+    "tea_master": [
+      11,
+      30
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 39,
+    "need_assets": 200000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      200000000000,
+      2
+    ],
+    "worker": [
+      12,
+      8,
+      5
+    ],
+    "hype_agent": [
+      12,
+      9,
+      5
+    ],
+    "tea_master": [
+      12,
+      32
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  },
+  {
+    "tid": 40,
+    "need_assets": 300000000000,
+    "estates_max": 20,
+    "energy": 6,
+    "sell": [
+      300000000000,
+      2
+    ],
+    "worker": [
+      12,
+      8,
+      5
+    ],
+    "hype_agent": [
+      12,
+      9,
+      5
+    ],
+    "tea_master": [
+      12,
+      32
+    ],
+    "show_name": "8710",
+    "banner": "evergrande/storeHall/banner/6",
+    "bg": "evergrande/bg/6"
+  }
+]

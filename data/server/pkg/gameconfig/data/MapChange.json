@@ -1,0 +1,160 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "enter_age_pos1": [
+      372,
+      1066
+    ],
+    "enter_age_pos2": [
+      618,
+      1111
+    ],
+    "enter_age_dialog": [
+      "24200",
+      "24201",
+      "24202"
+    ]
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "enter_age_pos1": [
+      915,
+      959
+    ],
+    "enter_age_pos2": [
+      915,
+      959
+    ],
+    "enter_age_dialog": [
+      "24203",
+      "24204",
+      "24205"
+    ]
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "enter_age_pos1": [
+      1824,
+      979
+    ],
+    "enter_age_pos2": [
+      1824,
+      979
+    ],
+    "enter_age_dialog": [
+      "24206",
+      "24207",
+      "24208"
+    ]
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "enter_age_pos1": [
+      2056,
+      994
+    ],
+    "enter_age_pos2": [
+      2056,
+      994
+    ],
+    "enter_age_dialog": [
+      "24206",
+      "24207",
+      "24208"
+    ]
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "enter_age_pos1": [
+      2568,
+      975
+    ],
+    "enter_age_pos2": [
+      2568,
+      975
+    ],
+    "enter_age_dialog": [
+      "24206",
+      "24207",
+      "24208"
+    ]
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "enter_age_pos1": [
+      0,
+      0
+    ],
+    "enter_age_pos2": [
+      0,
+      0
+    ],
+    "enter_age_dialog": []
+  },
+  {
+    "tid": 7,
+    "type": 2,
+    "enter_age_pos1": [
+      815,
+      953
+    ],
+    "enter_age_pos2": [
+      815,
+      953
+    ],
+    "enter_age_dialog": [
+      "24206",
+      "24207",
+      "24208"
+    ]
+  },
+  {
+    "tid": 8,
+    "type": 2,
+    "enter_age_pos1": [
+      1634,
+      953
+    ],
+    "enter_age_pos2": [
+      1634,
+      953
+    ],
+    "enter_age_dialog": [
+      "24206",
+      "24207",
+      "24208"
+    ]
+  },
+  {
+    "tid": 9,
+    "type": 2,
+    "enter_age_pos1": [
+      0,
+      0
+    ],
+    "enter_age_pos2": [
+      0,
+      0
+    ],
+    "enter_age_dialog": []
+  },
+  {
+    "tid": 10,
+    "type": 6,
+    "enter_age_pos1": [
+      0,
+      0
+    ],
+    "enter_age_pos2": [
+      0,
+      0
+    ],
+    "enter_age_dialog": []
+  }
+]

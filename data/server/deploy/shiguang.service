@@ -1,0 +1,23 @@
+[Unit]
+Description=Shiguang compatibility game service
+After=network.target redis.service
+
+[Service]
+User=shiguang
+Group=shiguang
+WorkingDirectory=/data/server
+# CentOS 7 的 systemd 219 不支持 LoadCredential / %d / ProtectSystem=strict / ReadWritePaths
+ExecStart=/data/server/bin/shiguang -addr 127.0.0.1:18880 -root /data -public-url http://118.89.152.165:81 -storage-config /etc/shiguang/storage.json -progression -server-id 1 -group-id 1 -server-list 1 -admin-token-file /etc/shiguang/admin-token -admin-addr 127.0.0.1:18890
+# 进程退出就拉起。systemctl stop 不会被拉起。
+Restart=always
+RestartSec=3
+StartLimitInterval=0
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWriteDirectories=/data/server/runtime /var/lib/shiguang-admin
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

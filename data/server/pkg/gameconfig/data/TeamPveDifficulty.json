@@ -1,0 +1,62 @@
+[
+  {
+    "tid": 1,
+    "age": 601,
+    "age_max": 603,
+    "level_limit": 160,
+    "show_name": "8998",
+    "show_banner": "19206",
+    "bg_color": "4c885c",
+    "font_color": "a8ec7c",
+    "award": [
+      169001,
+      119244,
+      119852
+    ],
+    "award_count": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 2,
+    "age": 701,
+    "age_max": 703,
+    "level_limit": 250,
+    "show_name": "33262",
+    "show_banner": "19207",
+    "bg_color": "8a63a8",
+    "font_color": "c5a6ec",
+    "award": [
+      169001,
+      119245,
+      119853
+    ],
+    "award_count": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "tid": 3,
+    "age": 801,
+    "age_max": 1503,
+    "level_limit": 400,
+    "show_name": "33263",
+    "show_banner": "19208",
+    "bg_color": "bb5454",
+    "font_color": "ff5b5b",
+    "award": [
+      169001,
+      119246,
+      119854
+    ],
+    "award_count": [
+      1,
+      1,
+      1
+    ]
+  }
+]

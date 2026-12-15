@@ -1,0 +1,203 @@
+[
+  {
+    "tid": 501,
+    "type": 5,
+    "show_name": "6645",
+    "res_id": 501,
+    "dmg": 60,
+    "hp": 600,
+    "unlock_cons": [
+      97,
+      [
+        1,
+        809
+      ]
+    ],
+    "cost_items": [
+      122006,
+      122004
+    ],
+    "cost_counts": [
+      12000,
+      3000
+    ]
+  },
+  {
+    "tid": 502,
+    "type": 5,
+    "show_name": "6646",
+    "res_id": 502,
+    "dmg": 90,
+    "hp": 900,
+    "unlock_cons": [
+      98,
+      [
+        39
+      ]
+    ],
+    "cost_items": [
+      122006,
+      122004
+    ],
+    "cost_counts": [
+      40000,
+      10000
+    ]
+  },
+  {
+    "tid": 503,
+    "type": 5,
+    "show_name": "6647",
+    "res_id": 503,
+    "dmg": 150,
+    "hp": 1500,
+    "unlock_cons": [
+      98,
+      [
+        53
+      ]
+    ],
+    "cost_items": [
+      122006,
+      122004
+    ],
+    "cost_counts": [
+      80000,
+      50000
+    ]
+  },
+  {
+    "tid": 601,
+    "type": 6,
+    "show_name": "6648",
+    "res_id": 601,
+    "dmg": 60,
+    "hp": 600,
+    "unlock_cons": [
+      97,
+      [
+        1,
+        810
+      ]
+    ],
+    "cost_items": [
+      122001,
+      122002
+    ],
+    "cost_counts": [
+      6000,
+      2000
+    ]
+  },
+  {
+    "tid": 602,
+    "type": 6,
+    "show_name": "6649",
+    "res_id": 602,
+    "dmg": 90,
+    "hp": 900,
+    "unlock_cons": [
+      98,
+      [
+        20
+      ]
+    ],
+    "cost_items": [
+      122001,
+      122002
+    ],
+    "cost_counts": [
+      30000,
+      10000
+    ]
+  },
+  {
+    "tid": 603,
+    "type": 6,
+    "show_name": "6650",
+    "res_id": 603,
+    "dmg": 150,
+    "hp": 1500,
+    "unlock_cons": [
+      98,
+      [
+        44
+      ]
+    ],
+    "cost_items": [
+      122001,
+      122002
+    ],
+    "cost_counts": [
+      80000,
+      50000
+    ]
+  },
+  {
+    "tid": 701,
+    "type": 7,
+    "show_name": "6651",
+    "res_id": 701,
+    "dmg": 60,
+    "hp": 600,
+    "unlock_cons": [
+      97,
+      [
+        1,
+        811
+      ]
+    ],
+    "cost_items": [
+      122005,
+      122007
+    ],
+    "cost_counts": [
+      10000,
+      3000
+    ]
+  },
+  {
+    "tid": 702,
+    "type": 7,
+    "show_name": "6652",
+    "res_id": 702,
+    "dmg": 90,
+    "hp": 900,
+    "unlock_cons": [
+      98,
+      [
+        28
+      ]
+    ],
+    "cost_items": [
+      122005,
+      122007
+    ],
+    "cost_counts": [
+      50000,
+      10000
+    ]
+  },
+  {
+    "tid": 703,
+    "type": 7,
+    "show_name": "6653",
+    "res_id": 703,
+    "dmg": 150,
+    "hp": 1500,
+    "unlock_cons": [
+      98,
+      [
+        48
+      ]
+    ],
+    "cost_items": [
+      122005,
+      122007
+    ],
+    "cost_counts": [
+      80000,
+      30000
+    ]
+  }
+]

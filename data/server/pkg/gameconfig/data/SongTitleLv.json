@@ -1,0 +1,3811 @@
+[
+  {
+    "tid": 0,
+    "show_name": "31140",
+    "dot_count": 0,
+    "title_color": "#5d6462",
+    "res_id": 1,
+    "skill": [],
+    "skill_lv": [],
+    "giant_effect_skill_lv": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          30000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 1,
+    "show_name": "31141",
+    "dot_count": 0,
+    "title_color": "#6c807b",
+    "res_id": 2,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      2000
+    ],
+    "giant_effect_skill_lv": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          45000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 2,
+    "show_name": "4215",
+    "dot_count": 0,
+    "title_color": "#6c807b",
+    "res_id": 2,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      2200
+    ],
+    "giant_effect_skill_lv": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          67500
+        ]
+      ],
+      [
+        255,
+        [
+          100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 3,
+    "show_name": "31142",
+    "dot_count": 0,
+    "title_color": "#387658",
+    "res_id": 3,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      2400
+    ],
+    "giant_effect_skill_lv": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          130000
+        ]
+      ],
+      [
+        255,
+        [
+          250
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 4,
+    "show_name": "31142",
+    "dot_count": 1,
+    "title_color": "#387658",
+    "res_id": 3,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      2600
+    ],
+    "giant_effect_skill_lv": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          190000
+        ]
+      ],
+      [
+        255,
+        [
+          400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 5,
+    "show_name": "31142",
+    "dot_count": 2,
+    "title_color": "#387658",
+    "res_id": 3,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      2800
+    ],
+    "giant_effect_skill_lv": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          460000
+        ]
+      ],
+      [
+        255,
+        [
+          550
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 6,
+    "show_name": "31143",
+    "dot_count": 0,
+    "title_color": "#3e7178",
+    "res_id": 4,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      3000
+    ],
+    "giant_effect_skill_lv": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          540000
+        ]
+      ],
+      [
+        255,
+        [
+          900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 7,
+    "show_name": "31143",
+    "dot_count": 1,
+    "title_color": "#3e7178",
+    "res_id": 4,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      3300
+    ],
+    "giant_effect_skill_lv": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          670000
+        ]
+      ],
+      [
+        255,
+        [
+          1400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 8,
+    "show_name": "31143",
+    "dot_count": 2,
+    "title_color": "#3e7178",
+    "res_id": 4,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      3600
+    ],
+    "giant_effect_skill_lv": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          890000
+        ]
+      ],
+      [
+        255,
+        [
+          1600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 9,
+    "show_name": "31144",
+    "dot_count": 0,
+    "title_color": "#535fa8",
+    "res_id": 5,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      3900
+    ],
+    "giant_effect_skill_lv": [
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          1800000
+        ]
+      ],
+      [
+        255,
+        [
+          1800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 10,
+    "show_name": "31144",
+    "dot_count": 1,
+    "title_color": "#535fa8",
+    "res_id": 5,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      4200
+    ],
+    "giant_effect_skill_lv": [
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          2800000
+        ]
+      ],
+      [
+        255,
+        [
+          3100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 11,
+    "show_name": "31144",
+    "dot_count": 2,
+    "title_color": "#535fa8",
+    "res_id": 5,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      4600
+    ],
+    "giant_effect_skill_lv": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          5100000
+        ]
+      ],
+      [
+        255,
+        [
+          3400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 12,
+    "show_name": "31145",
+    "dot_count": 0,
+    "title_color": "#b36531",
+    "res_id": 6,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      5000
+    ],
+    "giant_effect_skill_lv": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          10000000
+        ]
+      ],
+      [
+        255,
+        [
+          3700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 13,
+    "show_name": "31145",
+    "dot_count": 1,
+    "title_color": "#b36531",
+    "res_id": 6,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      5500
+    ],
+    "giant_effect_skill_lv": [
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          22000000
+        ]
+      ],
+      [
+        255,
+        [
+          4100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 14,
+    "show_name": "31145",
+    "dot_count": 2,
+    "title_color": "#b36531",
+    "res_id": 6,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      6000
+    ],
+    "giant_effect_skill_lv": [
+      4,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          43000000
+        ]
+      ],
+      [
+        255,
+        [
+          4400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 15,
+    "show_name": "31146",
+    "dot_count": 0,
+    "title_color": "#b4391d",
+    "res_id": 7,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      6600
+    ],
+    "giant_effect_skill_lv": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      3
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          82000000
+        ]
+      ],
+      [
+        255,
+        [
+          6800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 16,
+    "show_name": "31146",
+    "dot_count": 1,
+    "title_color": "#b4391d",
+    "res_id": 7,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      7200
+    ],
+    "giant_effect_skill_lv": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          110000000
+        ]
+      ],
+      [
+        255,
+        [
+          7400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 17,
+    "show_name": "31146",
+    "dot_count": 2,
+    "title_color": "#b4391d",
+    "res_id": 7,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      7900
+    ],
+    "giant_effect_skill_lv": [
+      5,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          150000000
+        ]
+      ],
+      [
+        255,
+        [
+          7900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 18,
+    "show_name": "31147",
+    "dot_count": 0,
+    "title_color": "#b4730d",
+    "res_id": 8,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      8600
+    ],
+    "giant_effect_skill_lv": [
+      5,
+      5,
+      5,
+      5,
+      4,
+      4,
+      4,
+      4
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          200000000
+        ]
+      ],
+      [
+        255,
+        [
+          8400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 19,
+    "show_name": "31147",
+    "dot_count": 1,
+    "title_color": "#b4730d",
+    "res_id": 8,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      9400
+    ],
+    "giant_effect_skill_lv": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      4
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          310000000
+        ]
+      ],
+      [
+        255,
+        [
+          8900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 20,
+    "show_name": "31147",
+    "dot_count": 2,
+    "title_color": "#b4730d",
+    "res_id": 8,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      10000
+    ],
+    "giant_effect_skill_lv": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          440000000
+        ]
+      ],
+      [
+        255,
+        [
+          12000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 21,
+    "show_name": "31148",
+    "dot_count": 0,
+    "title_color": "#387658",
+    "res_id": 9,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      11000
+    ],
+    "giant_effect_skill_lv": [
+      6,
+      6,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          530000000
+        ]
+      ],
+      [
+        255,
+        [
+          12700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 22,
+    "show_name": "31148",
+    "dot_count": 1,
+    "title_color": "#387658",
+    "res_id": 9,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      12000
+    ],
+    "giant_effect_skill_lv": [
+      6,
+      6,
+      6,
+      6,
+      5,
+      5,
+      5,
+      5
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          590000000
+        ]
+      ],
+      [
+        255,
+        [
+          13300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 23,
+    "show_name": "31148",
+    "dot_count": 2,
+    "title_color": "#387658",
+    "res_id": 9,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      13000
+    ],
+    "giant_effect_skill_lv": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      5,
+      5
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          680000000
+        ]
+      ],
+      [
+        255,
+        [
+          13900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 24,
+    "show_name": "31148",
+    "dot_count": 3,
+    "title_color": "#387658",
+    "res_id": 9,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      14000
+    ],
+    "giant_effect_skill_lv": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          1000000000
+        ]
+      ],
+      [
+        255,
+        [
+          14500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 25,
+    "show_name": "31149",
+    "dot_count": 0,
+    "title_color": "#387658",
+    "res_id": 10,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      15000
+    ],
+    "giant_effect_skill_lv": [
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          1200000000
+        ]
+      ],
+      [
+        255,
+        [
+          17400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 26,
+    "show_name": "31149",
+    "dot_count": 1,
+    "title_color": "#387658",
+    "res_id": 10,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      16000
+    ],
+    "giant_effect_skill_lv": [
+      7,
+      7,
+      7,
+      7,
+      6,
+      6,
+      6,
+      6
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          1400000000
+        ]
+      ],
+      [
+        255,
+        [
+          18100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 27,
+    "show_name": "31149",
+    "dot_count": 2,
+    "title_color": "#387658",
+    "res_id": 10,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      17000
+    ],
+    "giant_effect_skill_lv": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      6
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          1700000000
+        ]
+      ],
+      [
+        255,
+        [
+          18800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 28,
+    "show_name": "31149",
+    "dot_count": 3,
+    "title_color": "#387658",
+    "res_id": 10,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      18000
+    ],
+    "giant_effect_skill_lv": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          1900000000
+        ]
+      ],
+      [
+        255,
+        [
+          19500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 29,
+    "show_name": "31150",
+    "dot_count": 0,
+    "title_color": "#3e7178",
+    "res_id": 11,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      19000
+    ],
+    "giant_effect_skill_lv": [
+      8,
+      8,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          2700000000
+        ]
+      ],
+      [
+        255,
+        [
+          20200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 30,
+    "show_name": "31150",
+    "dot_count": 1,
+    "title_color": "#3e7178",
+    "res_id": 11,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      20000
+    ],
+    "giant_effect_skill_lv": [
+      8,
+      8,
+      8,
+      8,
+      7,
+      7,
+      7,
+      7
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          3200000000
+        ]
+      ],
+      [
+        255,
+        [
+          23200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 31,
+    "show_name": "31150",
+    "dot_count": 2,
+    "title_color": "#3e7178",
+    "res_id": 11,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      21000
+    ],
+    "giant_effect_skill_lv": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      7,
+      7
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          3600000000
+        ]
+      ],
+      [
+        255,
+        [
+          24000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 32,
+    "show_name": "31150",
+    "dot_count": 3,
+    "title_color": "#3e7178",
+    "res_id": 11,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      22000
+    ],
+    "giant_effect_skill_lv": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          4000000000
+        ]
+      ],
+      [
+        255,
+        [
+          24800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 33,
+    "show_name": "31151",
+    "dot_count": 0,
+    "title_color": "#3e7178",
+    "res_id": 12,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      23000
+    ],
+    "giant_effect_skill_lv": [
+      9,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          4500000000
+        ]
+      ],
+      [
+        255,
+        [
+          25500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 34,
+    "show_name": "31151",
+    "dot_count": 1,
+    "title_color": "#3e7178",
+    "res_id": 12,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      24000
+    ],
+    "giant_effect_skill_lv": [
+      9,
+      9,
+      9,
+      9,
+      8,
+      8,
+      8,
+      8
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          6300000000
+        ]
+      ],
+      [
+        255,
+        [
+          26300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 35,
+    "show_name": "31151",
+    "dot_count": 2,
+    "title_color": "#3e7178",
+    "res_id": 12,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      25000
+    ],
+    "giant_effect_skill_lv": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      8,
+      8
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          7200000000
+        ]
+      ],
+      [
+        255,
+        [
+          29800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 36,
+    "show_name": "31151",
+    "dot_count": 3,
+    "title_color": "#3e7178",
+    "res_id": 12,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      26000
+    ],
+    "giant_effect_skill_lv": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          8000000000
+        ]
+      ],
+      [
+        255,
+        [
+          30600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 37,
+    "show_name": "31152",
+    "dot_count": 0,
+    "title_color": "#535fa8",
+    "res_id": 13,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      27000
+    ],
+    "giant_effect_skill_lv": [
+      10,
+      10,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          8900000000
+        ]
+      ],
+      [
+        255,
+        [
+          31500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 38,
+    "show_name": "31152",
+    "dot_count": 1,
+    "title_color": "#535fa8",
+    "res_id": 13,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      28000
+    ],
+    "giant_effect_skill_lv": [
+      10,
+      10,
+      10,
+      10,
+      9,
+      9,
+      9,
+      9
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          9800000000
+        ]
+      ],
+      [
+        255,
+        [
+          32300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 39,
+    "show_name": "31152",
+    "dot_count": 2,
+    "title_color": "#535fa8",
+    "res_id": 13,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      29000
+    ],
+    "giant_effect_skill_lv": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      9,
+      9
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          10000000000
+        ]
+      ],
+      [
+        255,
+        [
+          33200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 40,
+    "show_name": "31152",
+    "dot_count": 3,
+    "title_color": "#535fa8",
+    "res_id": 13,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      30000
+    ],
+    "giant_effect_skill_lv": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          12000000000
+        ]
+      ],
+      [
+        255,
+        [
+          34000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 41,
+    "show_name": "31153",
+    "dot_count": 0,
+    "title_color": "#535fa8",
+    "res_id": 14,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      31000
+    ],
+    "giant_effect_skill_lv": [
+      11,
+      11,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          13000000000
+        ]
+      ],
+      [
+        255,
+        [
+          34900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 42,
+    "show_name": "31153",
+    "dot_count": 1,
+    "title_color": "#535fa8",
+    "res_id": 14,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      32000
+    ],
+    "giant_effect_skill_lv": [
+      11,
+      11,
+      11,
+      11,
+      10,
+      10,
+      10,
+      10
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          15000000000
+        ]
+      ],
+      [
+        255,
+        [
+          35700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 43,
+    "show_name": "31153",
+    "dot_count": 2,
+    "title_color": "#535fa8",
+    "res_id": 14,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      33000
+    ],
+    "giant_effect_skill_lv": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      10,
+      10
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          16000000000
+        ]
+      ],
+      [
+        255,
+        [
+          36600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 44,
+    "show_name": "31153",
+    "dot_count": 3,
+    "title_color": "#535fa8",
+    "res_id": 14,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      34000
+    ],
+    "giant_effect_skill_lv": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          18000000000
+        ]
+      ],
+      [
+        255,
+        [
+          37400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 45,
+    "show_name": "31154",
+    "dot_count": 0,
+    "title_color": "#b36531",
+    "res_id": 15,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      35000
+    ],
+    "giant_effect_skill_lv": [
+      12,
+      12,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          20000000000
+        ]
+      ],
+      [
+        255,
+        [
+          38300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 46,
+    "show_name": "31154",
+    "dot_count": 1,
+    "title_color": "#b36531",
+    "res_id": 15,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      36000
+    ],
+    "giant_effect_skill_lv": [
+      12,
+      12,
+      12,
+      12,
+      11,
+      11,
+      11,
+      11
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          22000000000
+        ]
+      ],
+      [
+        255,
+        [
+          39100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 47,
+    "show_name": "31154",
+    "dot_count": 2,
+    "title_color": "#b36531",
+    "res_id": 15,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      37000
+    ],
+    "giant_effect_skill_lv": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      11,
+      11
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          24000000000
+        ]
+      ],
+      [
+        255,
+        [
+          40000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 48,
+    "show_name": "31154",
+    "dot_count": 3,
+    "title_color": "#b36531",
+    "res_id": 15,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      38000
+    ],
+    "giant_effect_skill_lv": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          26000000000
+        ]
+      ],
+      [
+        255,
+        [
+          40800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 49,
+    "show_name": "31155",
+    "dot_count": 0,
+    "title_color": "#b36531",
+    "res_id": 16,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      39000
+    ],
+    "giant_effect_skill_lv": [
+      13,
+      13,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          29000000000
+        ]
+      ],
+      [
+        255,
+        [
+          41700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 50,
+    "show_name": "31155",
+    "dot_count": 1,
+    "title_color": "#b36531",
+    "res_id": 16,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      40000
+    ],
+    "giant_effect_skill_lv": [
+      13,
+      13,
+      13,
+      13,
+      12,
+      12,
+      12,
+      12
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          32000000000
+        ]
+      ],
+      [
+        255,
+        [
+          42500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 51,
+    "show_name": "31155",
+    "dot_count": 2,
+    "title_color": "#b36531",
+    "res_id": 16,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      41000
+    ],
+    "giant_effect_skill_lv": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      12,
+      12
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          35000000000
+        ]
+      ],
+      [
+        255,
+        [
+          43400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 52,
+    "show_name": "31155",
+    "dot_count": 3,
+    "title_color": "#b36531",
+    "res_id": 16,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      42000
+    ],
+    "giant_effect_skill_lv": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          38000000000
+        ]
+      ],
+      [
+        255,
+        [
+          44200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 53,
+    "show_name": "31156",
+    "dot_count": 0,
+    "title_color": "#b4391d",
+    "res_id": 17,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      43000
+    ],
+    "giant_effect_skill_lv": [
+      14,
+      14,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          40000000000
+        ]
+      ],
+      [
+        255,
+        [
+          45100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 54,
+    "show_name": "31156",
+    "dot_count": 1,
+    "title_color": "#b4391d",
+    "res_id": 17,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      44000
+    ],
+    "giant_effect_skill_lv": [
+      14,
+      14,
+      14,
+      14,
+      13,
+      13,
+      13,
+      13
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          43000000000
+        ]
+      ],
+      [
+        255,
+        [
+          45900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 55,
+    "show_name": "31156",
+    "dot_count": 2,
+    "title_color": "#b4391d",
+    "res_id": 17,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      45000
+    ],
+    "giant_effect_skill_lv": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      13,
+      13
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          46000000000
+        ]
+      ],
+      [
+        255,
+        [
+          46800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 56,
+    "show_name": "31156",
+    "dot_count": 3,
+    "title_color": "#b4391d",
+    "res_id": 17,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      46000
+    ],
+    "giant_effect_skill_lv": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          49000000000
+        ]
+      ],
+      [
+        255,
+        [
+          47600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 57,
+    "show_name": "31157",
+    "dot_count": 0,
+    "title_color": "#b4391d",
+    "res_id": 18,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      47000
+    ],
+    "giant_effect_skill_lv": [
+      15,
+      15,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          52000000000
+        ]
+      ],
+      [
+        255,
+        [
+          48500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 58,
+    "show_name": "31157",
+    "dot_count": 1,
+    "title_color": "#b4391d",
+    "res_id": 18,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      48000
+    ],
+    "giant_effect_skill_lv": [
+      15,
+      15,
+      15,
+      15,
+      14,
+      14,
+      14,
+      14
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          56000000000
+        ]
+      ],
+      [
+        255,
+        [
+          49300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 59,
+    "show_name": "31157",
+    "dot_count": 2,
+    "title_color": "#b4391d",
+    "res_id": 18,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      49000
+    ],
+    "giant_effect_skill_lv": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      14,
+      14
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          60000000000
+        ]
+      ],
+      [
+        255,
+        [
+          50200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 60,
+    "show_name": "31157",
+    "dot_count": 3,
+    "title_color": "#b4391d",
+    "res_id": 18,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      50000
+    ],
+    "giant_effect_skill_lv": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          64000000000
+        ]
+      ],
+      [
+        255,
+        [
+          51000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 61,
+    "show_name": "31158",
+    "dot_count": 0,
+    "title_color": "#b4730d",
+    "res_id": 19,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      51000
+    ],
+    "giant_effect_skill_lv": [
+      16,
+      16,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          68000000000
+        ]
+      ],
+      [
+        255,
+        [
+          51900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 62,
+    "show_name": "31158",
+    "dot_count": 1,
+    "title_color": "#b4730d",
+    "res_id": 19,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      52000
+    ],
+    "giant_effect_skill_lv": [
+      16,
+      16,
+      16,
+      16,
+      15,
+      15,
+      15,
+      15
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          73000000000
+        ]
+      ],
+      [
+        255,
+        [
+          52700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 63,
+    "show_name": "31158",
+    "dot_count": 2,
+    "title_color": "#b4730d",
+    "res_id": 19,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      53000
+    ],
+    "giant_effect_skill_lv": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      15,
+      15
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          78000000000
+        ]
+      ],
+      [
+        255,
+        [
+          53600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 64,
+    "show_name": "31158",
+    "dot_count": 3,
+    "title_color": "#b4730d",
+    "res_id": 19,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      54000
+    ],
+    "giant_effect_skill_lv": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          83000000000
+        ]
+      ],
+      [
+        255,
+        [
+          54400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 65,
+    "show_name": "31159",
+    "dot_count": 0,
+    "title_color": "#b4730d",
+    "res_id": 20,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      55000
+    ],
+    "giant_effect_skill_lv": [
+      17,
+      17,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          89000000000
+        ]
+      ],
+      [
+        255,
+        [
+          55300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 66,
+    "show_name": "31159",
+    "dot_count": 1,
+    "title_color": "#b4730d",
+    "res_id": 20,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      56000
+    ],
+    "giant_effect_skill_lv": [
+      17,
+      17,
+      17,
+      17,
+      16,
+      16,
+      16,
+      16
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          94000000000
+        ]
+      ],
+      [
+        255,
+        [
+          56100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 67,
+    "show_name": "31159",
+    "dot_count": 2,
+    "title_color": "#b4730d",
+    "res_id": 20,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      57000
+    ],
+    "giant_effect_skill_lv": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      16,
+      16
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          100000000000
+        ]
+      ],
+      [
+        255,
+        [
+          57000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 68,
+    "show_name": "31159",
+    "dot_count": 3,
+    "title_color": "#b4730d",
+    "res_id": 20,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      58000
+    ],
+    "giant_effect_skill_lv": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          100000000000
+        ]
+      ],
+      [
+        255,
+        [
+          57800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 69,
+    "show_name": "31159",
+    "dot_count": 4,
+    "title_color": "#b4730d",
+    "res_id": 20,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      59000
+    ],
+    "giant_effect_skill_lv": [
+      18,
+      18,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          110000000000
+        ]
+      ],
+      [
+        255,
+        [
+          58700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 70,
+    "show_name": "31160",
+    "dot_count": 0,
+    "title_color": "#1f9a83",
+    "res_id": 21,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      60000
+    ],
+    "giant_effect_skill_lv": [
+      18,
+      18,
+      18,
+      18,
+      17,
+      17,
+      17,
+      17
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          110000000000
+        ]
+      ],
+      [
+        255,
+        [
+          59500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 71,
+    "show_name": "31160",
+    "dot_count": 1,
+    "title_color": "#1f9a83",
+    "res_id": 21,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      61000
+    ],
+    "giant_effect_skill_lv": [
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      17,
+      17
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          120000000000
+        ]
+      ],
+      [
+        255,
+        [
+          60400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 72,
+    "show_name": "31160",
+    "dot_count": 2,
+    "title_color": "#1f9a83",
+    "res_id": 21,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      62000
+    ],
+    "giant_effect_skill_lv": [
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          130000000000
+        ]
+      ],
+      [
+        255,
+        [
+          61200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 73,
+    "show_name": "31160",
+    "dot_count": 3,
+    "title_color": "#1f9a83",
+    "res_id": 21,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      63000
+    ],
+    "giant_effect_skill_lv": [
+      19,
+      19,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          130000000000
+        ]
+      ],
+      [
+        255,
+        [
+          62100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 74,
+    "show_name": "31160",
+    "dot_count": 4,
+    "title_color": "#1f9a83",
+    "res_id": 21,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      64000
+    ],
+    "giant_effect_skill_lv": [
+      19,
+      19,
+      19,
+      19,
+      18,
+      18,
+      18,
+      18
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          140000000000
+        ]
+      ],
+      [
+        255,
+        [
+          62900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 75,
+    "show_name": "31161",
+    "dot_count": 0,
+    "title_color": "#1f9a83",
+    "res_id": 22,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      65000
+    ],
+    "giant_effect_skill_lv": [
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      18,
+      18
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          150000000000
+        ]
+      ],
+      [
+        255,
+        [
+          63800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 76,
+    "show_name": "31161",
+    "dot_count": 1,
+    "title_color": "#1f9a83",
+    "res_id": 22,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      66000
+    ],
+    "giant_effect_skill_lv": [
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          160000000000
+        ]
+      ],
+      [
+        255,
+        [
+          64600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 77,
+    "show_name": "31161",
+    "dot_count": 2,
+    "title_color": "#1f9a83",
+    "res_id": 22,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      67000
+    ],
+    "giant_effect_skill_lv": [
+      20,
+      20,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          160000000000
+        ]
+      ],
+      [
+        255,
+        [
+          65500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 78,
+    "show_name": "31161",
+    "dot_count": 3,
+    "title_color": "#1f9a83",
+    "res_id": 22,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      68000
+    ],
+    "giant_effect_skill_lv": [
+      20,
+      20,
+      20,
+      20,
+      19,
+      19,
+      19,
+      19
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          170000000000
+        ]
+      ],
+      [
+        255,
+        [
+          66300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 79,
+    "show_name": "31161",
+    "dot_count": 4,
+    "title_color": "#1f9a83",
+    "res_id": 22,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      69000
+    ],
+    "giant_effect_skill_lv": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      19,
+      19
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          180000000000
+        ]
+      ],
+      [
+        255,
+        [
+          67200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 80,
+    "show_name": "31162",
+    "dot_count": 0,
+    "title_color": "#716bce",
+    "res_id": 23,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      70000
+    ],
+    "giant_effect_skill_lv": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          190000000000
+        ]
+      ],
+      [
+        255,
+        [
+          68000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 81,
+    "show_name": "31162",
+    "dot_count": 1,
+    "title_color": "#716bce",
+    "res_id": 23,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      71000
+    ],
+    "giant_effect_skill_lv": [
+      21,
+      21,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          200000000000
+        ]
+      ],
+      [
+        255,
+        [
+          68900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 82,
+    "show_name": "31162",
+    "dot_count": 2,
+    "title_color": "#716bce",
+    "res_id": 23,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      72000
+    ],
+    "giant_effect_skill_lv": [
+      21,
+      21,
+      21,
+      21,
+      20,
+      20,
+      20,
+      20
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          210000000000
+        ]
+      ],
+      [
+        255,
+        [
+          69700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 83,
+    "show_name": "31162",
+    "dot_count": 3,
+    "title_color": "#716bce",
+    "res_id": 23,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      73000
+    ],
+    "giant_effect_skill_lv": [
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      20,
+      20
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          220000000000
+        ]
+      ],
+      [
+        255,
+        [
+          70600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 84,
+    "show_name": "31162",
+    "dot_count": 4,
+    "title_color": "#716bce",
+    "res_id": 23,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      74000
+    ],
+    "giant_effect_skill_lv": [
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          230000000000
+        ]
+      ],
+      [
+        255,
+        [
+          71400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 85,
+    "show_name": "31163",
+    "dot_count": 0,
+    "title_color": "#716bce",
+    "res_id": 24,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      75000
+    ],
+    "giant_effect_skill_lv": [
+      22,
+      22,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          240000000000
+        ]
+      ],
+      [
+        255,
+        [
+          72300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 86,
+    "show_name": "31163",
+    "dot_count": 1,
+    "title_color": "#716bce",
+    "res_id": 24,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      76000
+    ],
+    "giant_effect_skill_lv": [
+      22,
+      22,
+      22,
+      22,
+      21,
+      21,
+      21,
+      21
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          250000000000
+        ]
+      ],
+      [
+        255,
+        [
+          73100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 87,
+    "show_name": "31163",
+    "dot_count": 2,
+    "title_color": "#716bce",
+    "res_id": 24,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      77000
+    ],
+    "giant_effect_skill_lv": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      21,
+      21
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          260000000000
+        ]
+      ],
+      [
+        255,
+        [
+          74000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 88,
+    "show_name": "31163",
+    "dot_count": 3,
+    "title_color": "#716bce",
+    "res_id": 24,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      78000
+    ],
+    "giant_effect_skill_lv": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          270000000000
+        ]
+      ],
+      [
+        255,
+        [
+          74800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 89,
+    "show_name": "31163",
+    "dot_count": 4,
+    "title_color": "#716bce",
+    "res_id": 24,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      79000
+    ],
+    "giant_effect_skill_lv": [
+      23,
+      23,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          280000000000
+        ]
+      ],
+      [
+        255,
+        [
+          75700
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 90,
+    "show_name": "31164",
+    "dot_count": 0,
+    "title_color": "#d95542",
+    "res_id": 25,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      80000
+    ],
+    "giant_effect_skill_lv": [
+      23,
+      23,
+      23,
+      23,
+      22,
+      22,
+      22,
+      22
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          300000000000
+        ]
+      ],
+      [
+        255,
+        [
+          76500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 91,
+    "show_name": "31164",
+    "dot_count": 1,
+    "title_color": "#d95542",
+    "res_id": 25,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      81000
+    ],
+    "giant_effect_skill_lv": [
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      22,
+      22
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          310000000000
+        ]
+      ],
+      [
+        255,
+        [
+          77400
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 92,
+    "show_name": "31164",
+    "dot_count": 2,
+    "title_color": "#d95542",
+    "res_id": 25,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      82000
+    ],
+    "giant_effect_skill_lv": [
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          320000000000
+        ]
+      ],
+      [
+        255,
+        [
+          78200
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 93,
+    "show_name": "31164",
+    "dot_count": 3,
+    "title_color": "#d95542",
+    "res_id": 25,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      83000
+    ],
+    "giant_effect_skill_lv": [
+      24,
+      24,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          330000000000
+        ]
+      ],
+      [
+        255,
+        [
+          79100
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 94,
+    "show_name": "31164",
+    "dot_count": 4,
+    "title_color": "#d95542",
+    "res_id": 25,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      84000
+    ],
+    "giant_effect_skill_lv": [
+      24,
+      24,
+      24,
+      24,
+      23,
+      23,
+      23,
+      23
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          350000000000
+        ]
+      ],
+      [
+        255,
+        [
+          79900
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 95,
+    "show_name": "31165",
+    "dot_count": 0,
+    "title_color": "#d95542",
+    "res_id": 26,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      85000
+    ],
+    "giant_effect_skill_lv": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      23,
+      23
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          360000000000
+        ]
+      ],
+      [
+        255,
+        [
+          80800
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 96,
+    "show_name": "31165",
+    "dot_count": 1,
+    "title_color": "#d95542",
+    "res_id": 26,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      86000
+    ],
+    "giant_effect_skill_lv": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          370000000000
+        ]
+      ],
+      [
+        255,
+        [
+          81600
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 97,
+    "show_name": "31165",
+    "dot_count": 2,
+    "title_color": "#d95542",
+    "res_id": 26,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      87000
+    ],
+    "giant_effect_skill_lv": [
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          390000000000
+        ]
+      ],
+      [
+        255,
+        [
+          82500
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 98,
+    "show_name": "31165",
+    "dot_count": 3,
+    "title_color": "#d95542",
+    "res_id": 26,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      88000
+    ],
+    "giant_effect_skill_lv": [
+      25,
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          390000000000
+        ]
+      ],
+      [
+        255,
+        [
+          83300
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 99,
+    "show_name": "31165",
+    "dot_count": 4,
+    "title_color": "#d95542",
+    "res_id": 26,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      89000
+    ],
+    "giant_effect_skill_lv": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      24,
+      24
+    ],
+    "upgrade_con": [
+      [
+        251,
+        [
+          390000000000
+        ]
+      ],
+      [
+        255,
+        [
+          85000
+        ]
+      ]
+    ],
+    "guarantee_money": 10000
+  },
+  {
+    "tid": 100,
+    "show_name": "31166",
+    "dot_count": 0,
+    "title_color": "#b5521b",
+    "res_id": 27,
+    "skill": [
+      251114
+    ],
+    "skill_lv": [
+      90000
+    ],
+    "giant_effect_skill_lv": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "upgrade_con": [],
+    "guarantee_money": 10000
+  }
+]

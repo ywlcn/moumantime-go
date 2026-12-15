@@ -1,0 +1,183 @@
+{
+  "itemList": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      100
+    ],
+    [
+      3,
+      3,
+      1,
+      396,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      20,
+      100001
+    ],
+    [
+      1,
+      1,
+      0,
+      700
+    ],
+    [
+      3,
+      1,
+      0,
+      3000,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      8,
+      0,
+      [
+        1
+      ]
+    ],
+    [
+      20,
+      100002
+    ],
+    [
+      21,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      600,
+      2,
+      null,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      31
+    ],
+    [
+      8,
+      1,
+      [],
+      0,
+      0
+    ],
+    [
+      3,
+      31,
+      1,
+      1000,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      131
+    ],
+    [
+      3,
+      131,
+      1,
+      2000,
+      0,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      8,
+      1,
+      [
+        1
+      ]
+    ],
+    [
+      20,
+      100003
+    ]
+  ],
+  "fighterList": [
+    {
+      "name": "我方",
+      "hp": 2626,
+      "maxHp": 2626,
+      "giants": [
+        {
+          "giantTid": 102001,
+          "slotTid": 1,
+          "skinTid": 10200101,
+          "skillProbability": 200,
+          "quality": 4,
+          "effectTid": 0
+        },
+        {
+          "giantTid": 102010,
+          "slotTid": 2,
+          "skinTid": 10201001,
+          "skillProbability": 200,
+          "quality": 5,
+          "effectTid": 0,
+          "hide": true
+        }
+      ],
+      "pets": [],
+      "assistPets": [],
+      "leadership": 20,
+      "leaderFigure": 1
+    },
+    {
+      "name": "敌方",
+      "hp": 2340,
+      "maxHp": 2340,
+      "giants": [
+        {
+          "giantTid": 102035,
+          "slotTid": 1,
+          "skinTid": 0,
+          "skillProbability": 200,
+          "quality": 4,
+          "effectTid": 0
+        }
+      ],
+      "pets": [],
+      "assistPets": [],
+      "ployList": [
+        null,
+        null,
+        null
+      ],
+      "leadership": 0
+    }
+  ]
+}

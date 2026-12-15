@@ -1,0 +1,1676 @@
+[
+  {
+    "tid": 1,
+    "event": 20,
+    "map_event": 0,
+    "show_name": "4544",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4545",
+    "result_joke_desc": "4546",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 2,
+    "event": 20,
+    "map_event": 0,
+    "show_name": "4547",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4548",
+    "result_joke_desc": "4549",
+    "award_item": [
+      100001
+    ],
+    "award_count": [
+      100
+    ]
+  },
+  {
+    "tid": 3,
+    "event": 21,
+    "map_event": 0,
+    "show_name": "4550",
+    "banner": "map/choose_event/banner_1",
+    "result": 1,
+    "result_desc": "4551",
+    "result_joke_desc": "4552",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 4,
+    "event": 21,
+    "map_event": 0,
+    "show_name": "4553",
+    "banner": "map/choose_event/banner_2",
+    "result": 0,
+    "result_desc": "4554",
+    "result_joke_desc": "4555",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 5,
+    "event": 22,
+    "map_event": 0,
+    "show_name": "4556",
+    "banner": "map/choose_event/banner_3",
+    "result": 1,
+    "result_desc": "4557",
+    "result_joke_desc": "4558",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 6,
+    "event": 22,
+    "map_event": 0,
+    "show_name": "4559",
+    "banner": "map/choose_event/banner_4",
+    "result": 0,
+    "result_desc": "4560",
+    "result_joke_desc": "4561",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 7,
+    "event": 23,
+    "map_event": 0,
+    "show_name": "4562",
+    "banner": "map/choose_event/banner_1",
+    "result": 1,
+    "result_desc": "4563",
+    "result_joke_desc": "4564",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 8,
+    "event": 23,
+    "map_event": 0,
+    "show_name": "4565",
+    "banner": "map/choose_event/banner_2",
+    "result": 0,
+    "result_desc": "4566",
+    "result_joke_desc": "4567",
+    "award_item": [
+      101000,
+      101000
+    ],
+    "award_count": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 9,
+    "event": 24,
+    "map_event": 0,
+    "show_name": "4568",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4569",
+    "result_joke_desc": "4570",
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      5
+    ]
+  },
+  {
+    "tid": 10,
+    "event": 24,
+    "map_event": 0,
+    "show_name": "4571",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4572",
+    "result_joke_desc": "4573",
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      5
+    ]
+  },
+  {
+    "tid": 11,
+    "event": 25,
+    "map_event": 0,
+    "show_name": "4574",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4575",
+    "result_joke_desc": "4576",
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 12,
+    "event": 25,
+    "map_event": 0,
+    "show_name": "4577",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4578",
+    "result_joke_desc": "4579",
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 13,
+    "event": 30,
+    "map_event": 0,
+    "show_name": "4580",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4581",
+    "result_joke_desc": "4582",
+    "award_item": [
+      100000,
+      100001,
+      100002
+    ],
+    "award_count": [
+      20,
+      5000,
+      5000
+    ]
+  },
+  {
+    "tid": 14,
+    "event": 30,
+    "map_event": 0,
+    "show_name": "4583",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4584",
+    "result_joke_desc": "4585",
+    "award_item": [
+      100000,
+      100001,
+      100002
+    ],
+    "award_count": [
+      20,
+      5000,
+      5000
+    ]
+  },
+  {
+    "tid": 15,
+    "event": 1401,
+    "map_event": 0,
+    "show_name": "4586",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4587",
+    "result_joke_desc": "4588",
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      2,
+      5
+    ]
+  },
+  {
+    "tid": 16,
+    "event": 1401,
+    "map_event": 0,
+    "show_name": "4589",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4590",
+    "result_joke_desc": "4591",
+    "award_item": [
+      110022
+    ],
+    "award_count": [
+      5
+    ]
+  },
+  {
+    "tid": 17,
+    "event": 1403,
+    "map_event": 0,
+    "show_name": "4550",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4551",
+    "result_joke_desc": "0",
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 18,
+    "event": 1403,
+    "map_event": 0,
+    "show_name": "4553",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4554",
+    "result_joke_desc": "0",
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 19,
+    "event": 31,
+    "map_event": 0,
+    "show_name": "4592",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4593",
+    "result_joke_desc": "4594",
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      250
+    ]
+  },
+  {
+    "tid": 20,
+    "event": 31,
+    "map_event": 0,
+    "show_name": "4595",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4596",
+    "result_joke_desc": "4597",
+    "award_item": [
+      100000
+    ],
+    "award_count": [
+      250
+    ]
+  },
+  {
+    "tid": 21,
+    "event": 1402,
+    "map_event": 0,
+    "show_name": "4598",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4599",
+    "result_joke_desc": "4600",
+    "award_item": [
+      110124,
+      110022
+    ],
+    "award_count": [
+      1,
+      5
+    ]
+  },
+  {
+    "tid": 22,
+    "event": 1402,
+    "map_event": 0,
+    "show_name": "4601",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4602",
+    "result_joke_desc": "4603",
+    "award_item": [
+      110022
+    ],
+    "award_count": [
+      5
+    ]
+  },
+  {
+    "tid": 23,
+    "event": 102,
+    "map_event": 0,
+    "show_name": "4604",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4605",
+    "result_joke_desc": "4606",
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 24,
+    "event": 102,
+    "map_event": 0,
+    "show_name": "4607",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4608",
+    "result_joke_desc": "4609",
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 25,
+    "event": 32,
+    "map_event": 0,
+    "show_name": "4610",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4611",
+    "result_joke_desc": "4612",
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 26,
+    "event": 32,
+    "map_event": 0,
+    "show_name": "4613",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4614",
+    "result_joke_desc": "4612",
+    "award_item": [
+      101000
+    ],
+    "award_count": [
+      10
+    ]
+  },
+  {
+    "tid": 27,
+    "event": 2101,
+    "map_event": 0,
+    "show_name": "4615",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4616",
+    "result_joke_desc": "4617",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 28,
+    "event": 2101,
+    "map_event": 0,
+    "show_name": "4618",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4619",
+    "result_joke_desc": "4620",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 29,
+    "event": 2102,
+    "map_event": 0,
+    "show_name": "4621",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4622",
+    "result_joke_desc": "4617",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 30,
+    "event": 2102,
+    "map_event": 0,
+    "show_name": "4623",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4624",
+    "result_joke_desc": "4620",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 31,
+    "event": 2103,
+    "map_event": 0,
+    "show_name": "4625",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4626",
+    "result_joke_desc": "4617",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 32,
+    "event": 2103,
+    "map_event": 0,
+    "show_name": "4627",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4628",
+    "result_joke_desc": "4620",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 33,
+    "event": 2104,
+    "map_event": 0,
+    "show_name": "4629",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4630",
+    "result_joke_desc": "4617",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 34,
+    "event": 2104,
+    "map_event": 0,
+    "show_name": "4631",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4632",
+    "result_joke_desc": "4620",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 35,
+    "event": 2105,
+    "map_event": 0,
+    "show_name": "4633",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4634",
+    "result_joke_desc": "4617",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 36,
+    "event": 2105,
+    "map_event": 0,
+    "show_name": "4635",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4636",
+    "result_joke_desc": "4620",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 37,
+    "event": 2106,
+    "map_event": 0,
+    "show_name": "4637",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4638",
+    "result_joke_desc": "4617",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 38,
+    "event": 2106,
+    "map_event": 0,
+    "show_name": "4639",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4640",
+    "result_joke_desc": "4620",
+    "award_item": [
+      110198
+    ],
+    "award_count": [
+      3000
+    ]
+  },
+  {
+    "tid": 39,
+    "event": 2308,
+    "map_event": 0,
+    "show_name": "4641",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4642",
+    "result_joke_desc": "4643",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 40,
+    "event": 2308,
+    "map_event": 0,
+    "show_name": "4644",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4645",
+    "result_joke_desc": "4646",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 41,
+    "event": 2309,
+    "map_event": 0,
+    "show_name": "4647",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4648",
+    "result_joke_desc": "4649",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 42,
+    "event": 2309,
+    "map_event": 0,
+    "show_name": "4650",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4651",
+    "result_joke_desc": "4652",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 43,
+    "event": 2310,
+    "map_event": 0,
+    "show_name": "4653",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4654",
+    "result_joke_desc": "4655",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 44,
+    "event": 2310,
+    "map_event": 0,
+    "show_name": "4656",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4657",
+    "result_joke_desc": "4658",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 45,
+    "event": 2311,
+    "map_event": 0,
+    "show_name": "4659",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4660",
+    "result_joke_desc": "4661",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 46,
+    "event": 2311,
+    "map_event": 0,
+    "show_name": "4662",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4663",
+    "result_joke_desc": "4664",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 47,
+    "event": 2312,
+    "map_event": 0,
+    "show_name": "4665",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4666",
+    "result_joke_desc": "4667",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 48,
+    "event": 2312,
+    "map_event": 0,
+    "show_name": "4668",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4669",
+    "result_joke_desc": "4670",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 49,
+    "event": 2313,
+    "map_event": 0,
+    "show_name": "4671",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4672",
+    "result_joke_desc": "4673",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 50,
+    "event": 2313,
+    "map_event": 0,
+    "show_name": "4674",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4675",
+    "result_joke_desc": "4676",
+    "award_item": [
+      110245
+    ],
+    "award_count": [
+      5000
+    ]
+  },
+  {
+    "tid": 51,
+    "event": 2400,
+    "map_event": 0,
+    "show_name": "4677",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4678",
+    "result_joke_desc": "4679",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 52,
+    "event": 2400,
+    "map_event": 0,
+    "show_name": "4680",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4681",
+    "result_joke_desc": "4682",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 53,
+    "event": 2401,
+    "map_event": 0,
+    "show_name": "4683",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4684",
+    "result_joke_desc": "4685",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 54,
+    "event": 2401,
+    "map_event": 0,
+    "show_name": "4686",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4687",
+    "result_joke_desc": "4688",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 55,
+    "event": 2402,
+    "map_event": 0,
+    "show_name": "4689",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4690",
+    "result_joke_desc": "4691",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 56,
+    "event": 2402,
+    "map_event": 0,
+    "show_name": "4692",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4693",
+    "result_joke_desc": "4694",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 57,
+    "event": 2403,
+    "map_event": 0,
+    "show_name": "4695",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4696",
+    "result_joke_desc": "4697",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 58,
+    "event": 2403,
+    "map_event": 0,
+    "show_name": "4698",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4699",
+    "result_joke_desc": "4700",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 59,
+    "event": 2404,
+    "map_event": 0,
+    "show_name": "4701",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4702",
+    "result_joke_desc": "4703",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 60,
+    "event": 2404,
+    "map_event": 0,
+    "show_name": "4704",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4705",
+    "result_joke_desc": "4706",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 61,
+    "event": 2405,
+    "map_event": 0,
+    "show_name": "4707",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4708",
+    "result_joke_desc": "4709",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 62,
+    "event": 2405,
+    "map_event": 0,
+    "show_name": "4710",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4711",
+    "result_joke_desc": "4712",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 63,
+    "event": 2406,
+    "map_event": 0,
+    "show_name": "4713",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4714",
+    "result_joke_desc": "4715",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 64,
+    "event": 2406,
+    "map_event": 0,
+    "show_name": "4716",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4717",
+    "result_joke_desc": "4718",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 65,
+    "event": 2407,
+    "map_event": 0,
+    "show_name": "4719",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4720",
+    "result_joke_desc": "4721",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 66,
+    "event": 2407,
+    "map_event": 0,
+    "show_name": "4722",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4723",
+    "result_joke_desc": "4724",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 67,
+    "event": 2408,
+    "map_event": 0,
+    "show_name": "4725",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4726",
+    "result_joke_desc": "4727",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 68,
+    "event": 2408,
+    "map_event": 0,
+    "show_name": "4728",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4729",
+    "result_joke_desc": "4730",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 69,
+    "event": 2409,
+    "map_event": 0,
+    "show_name": "4731",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4732",
+    "result_joke_desc": "4733",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 70,
+    "event": 2409,
+    "map_event": 0,
+    "show_name": "4734",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4735",
+    "result_joke_desc": "4736",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 71,
+    "event": 2500,
+    "map_event": 0,
+    "show_name": "4737",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4738",
+    "result_joke_desc": "4739",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 72,
+    "event": 2500,
+    "map_event": 0,
+    "show_name": "4740",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4741",
+    "result_joke_desc": "4742",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 73,
+    "event": 2501,
+    "map_event": 0,
+    "show_name": "4743",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4744",
+    "result_joke_desc": "4745",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 74,
+    "event": 2501,
+    "map_event": 0,
+    "show_name": "4746",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4747",
+    "result_joke_desc": "4748",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 75,
+    "event": 2502,
+    "map_event": 0,
+    "show_name": "4749",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4750",
+    "result_joke_desc": "4751",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 76,
+    "event": 2502,
+    "map_event": 0,
+    "show_name": "4752",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4753",
+    "result_joke_desc": "4754",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 77,
+    "event": 2503,
+    "map_event": 0,
+    "show_name": "4755",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4756",
+    "result_joke_desc": "4757",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 78,
+    "event": 2503,
+    "map_event": 0,
+    "show_name": "4758",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4759",
+    "result_joke_desc": "4760",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 79,
+    "event": 2504,
+    "map_event": 0,
+    "show_name": "4761",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4762",
+    "result_joke_desc": "4763",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 80,
+    "event": 2504,
+    "map_event": 0,
+    "show_name": "4764",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 0,
+    "result_desc": "4765",
+    "result_joke_desc": "4766",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 81,
+    "event": 2505,
+    "map_event": 0,
+    "show_name": "4767",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4768",
+    "result_joke_desc": "4769",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 82,
+    "event": 2505,
+    "map_event": 0,
+    "show_name": "4770",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4771",
+    "result_joke_desc": "4772",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 83,
+    "event": 2506,
+    "map_event": 0,
+    "show_name": "4773",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4774",
+    "result_joke_desc": "4775",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 84,
+    "event": 2506,
+    "map_event": 0,
+    "show_name": "4776",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4777",
+    "result_joke_desc": "4778",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 85,
+    "event": 2507,
+    "map_event": 0,
+    "show_name": "4779",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4780",
+    "result_joke_desc": "4781",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 86,
+    "event": 2507,
+    "map_event": 0,
+    "show_name": "4782",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4783",
+    "result_joke_desc": "4784",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 87,
+    "event": 2508,
+    "map_event": 0,
+    "show_name": "4785",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4786",
+    "result_joke_desc": "4787",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 88,
+    "event": 2508,
+    "map_event": 0,
+    "show_name": "4788",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4789",
+    "result_joke_desc": "4790",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 89,
+    "event": 2509,
+    "map_event": 0,
+    "show_name": "4791",
+    "banner": "map/choose_event/xing_xiu_shui_li",
+    "result": 1,
+    "result_desc": "4792",
+    "result_joke_desc": "4793",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 90,
+    "event": 2509,
+    "map_event": 0,
+    "show_name": "4794",
+    "banner": "map/choose_event/ji_si_qing_shen",
+    "result": 1,
+    "result_desc": "4795",
+    "result_joke_desc": "4796",
+    "award_item": [
+      154001
+    ],
+    "award_count": [
+      2
+    ]
+  },
+  {
+    "tid": 91,
+    "event": 2600,
+    "map_event": 0,
+    "show_name": "4797",
+    "banner": "map/choose_event/1",
+    "result": 1,
+    "result_desc": "4798",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 92,
+    "event": 2600,
+    "map_event": 0,
+    "show_name": "4799",
+    "banner": "map/choose_event/2",
+    "result": 0,
+    "result_desc": "4800",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 93,
+    "event": 2601,
+    "map_event": 0,
+    "show_name": "4801",
+    "banner": "map/choose_event/3",
+    "result": 1,
+    "result_desc": "4802",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 94,
+    "event": 2601,
+    "map_event": 0,
+    "show_name": "4803",
+    "banner": "map/choose_event/4",
+    "result": 0,
+    "result_desc": "4804",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 95,
+    "event": 2602,
+    "map_event": 0,
+    "show_name": "4805",
+    "banner": "map/choose_event/5",
+    "result": 0,
+    "result_desc": "4806",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 96,
+    "event": 2602,
+    "map_event": 0,
+    "show_name": "4807",
+    "banner": "map/choose_event/2",
+    "result": 1,
+    "result_desc": "4808",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 97,
+    "event": 2603,
+    "map_event": 0,
+    "show_name": "4809",
+    "banner": "map/choose_event/6",
+    "result": 1,
+    "result_desc": "4810",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 98,
+    "event": 2603,
+    "map_event": 0,
+    "show_name": "4811",
+    "banner": "map/choose_event/7",
+    "result": 0,
+    "result_desc": "4812",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 99,
+    "event": 2604,
+    "map_event": 0,
+    "show_name": "4813",
+    "banner": "map/choose_event/8",
+    "result": 0,
+    "result_desc": "4814",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 100,
+    "event": 2604,
+    "map_event": 0,
+    "show_name": "4815",
+    "banner": "map/choose_event/9",
+    "result": 1,
+    "result_desc": "4816",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 101,
+    "event": 2605,
+    "map_event": 0,
+    "show_name": "4817",
+    "banner": "map/choose_event/11",
+    "result": 0,
+    "result_desc": "4818",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 102,
+    "event": 2605,
+    "map_event": 0,
+    "show_name": "4819",
+    "banner": "map/choose_event/10",
+    "result": 1,
+    "result_desc": "4820",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 103,
+    "event": 2606,
+    "map_event": 0,
+    "show_name": "4821",
+    "banner": "map/choose_event/6",
+    "result": 0,
+    "result_desc": "4822",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 104,
+    "event": 2606,
+    "map_event": 0,
+    "show_name": "4823",
+    "banner": "map/choose_event/12",
+    "result": 1,
+    "result_desc": "4824",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 105,
+    "event": 2607,
+    "map_event": 0,
+    "show_name": "4825",
+    "banner": "map/choose_event/13",
+    "result": 0,
+    "result_desc": "4826",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 106,
+    "event": 2607,
+    "map_event": 0,
+    "show_name": "4827",
+    "banner": "map/choose_event/2",
+    "result": 1,
+    "result_desc": "4828",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 107,
+    "event": 2608,
+    "map_event": 0,
+    "show_name": "4829",
+    "banner": "map/choose_event/37",
+    "result": 0,
+    "result_desc": "4830",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 108,
+    "event": 2608,
+    "map_event": 0,
+    "show_name": "4831",
+    "banner": "map/choose_event/2",
+    "result": 1,
+    "result_desc": "4832",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 109,
+    "event": 2609,
+    "map_event": 0,
+    "show_name": "4833",
+    "banner": "map/choose_event/35",
+    "result": 1,
+    "result_desc": "4834",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 110,
+    "event": 2609,
+    "map_event": 0,
+    "show_name": "4835",
+    "banner": "map/choose_event/12",
+    "result": 0,
+    "result_desc": "4836",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 111,
+    "event": 2610,
+    "map_event": 0,
+    "show_name": "4837",
+    "banner": "map/choose_event/4",
+    "result": 1,
+    "result_desc": "4838",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 112,
+    "event": 2610,
+    "map_event": 0,
+    "show_name": "4839",
+    "banner": "map/choose_event/38",
+    "result": 0,
+    "result_desc": "4840",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 113,
+    "event": 2611,
+    "map_event": 0,
+    "show_name": "4841",
+    "banner": "map/choose_event/12",
+    "result": 0,
+    "result_desc": "4842",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  },
+  {
+    "tid": 114,
+    "event": 2611,
+    "map_event": 0,
+    "show_name": "4843",
+    "banner": "map/choose_event/2",
+    "result": 1,
+    "result_desc": "4844",
+    "result_joke_desc": "0",
+    "award_item": [],
+    "award_count": []
+  }
+]

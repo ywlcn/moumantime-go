@@ -1,0 +1,257 @@
+[
+  {
+    "tid": 901,
+    "res_id": 901,
+    "show_min_lv": [
+      1,
+      96,
+      235
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32662",
+    "desc": "32663",
+    "link_art_skills": [
+      8,
+      3,
+      5
+    ],
+    "rec_mate": [
+      103014,
+      103003
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/1"
+  },
+  {
+    "tid": 902,
+    "res_id": 902,
+    "show_min_lv": [
+      1,
+      109,
+      251
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        1,
+        901
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32664",
+    "desc": "32665",
+    "link_art_skills": [
+      6,
+      4,
+      12
+    ],
+    "rec_mate": [
+      103018
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/2"
+  },
+  {
+    "tid": 903,
+    "res_id": 903,
+    "show_min_lv": [
+      1,
+      112,
+      256
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        30,
+        902
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32666",
+    "desc": "32667",
+    "link_art_skills": [
+      10,
+      4,
+      7
+    ],
+    "rec_mate": [
+      103013
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/3"
+  },
+  {
+    "tid": 904,
+    "res_id": 904,
+    "show_min_lv": [
+      1,
+      115,
+      258
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        80,
+        903
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32668",
+    "desc": "32669",
+    "link_art_skills": [
+      11,
+      1,
+      6
+    ],
+    "rec_mate": [
+      103015
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/4"
+  },
+  {
+    "tid": 905,
+    "res_id": 905,
+    "show_min_lv": [
+      1,
+      113,
+      253
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        50,
+        904
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32670",
+    "desc": "32671",
+    "link_art_skills": [
+      9,
+      2,
+      10
+    ],
+    "rec_mate": [
+      103010,
+      103020
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/5"
+  },
+  {
+    "tid": 906,
+    "res_id": 906,
+    "show_min_lv": [
+      1,
+      113,
+      246
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        50,
+        905
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32672",
+    "desc": "32673",
+    "link_art_skills": [
+      9,
+      2,
+      7
+    ],
+    "rec_mate": [
+      103007,
+      103017
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/6"
+  },
+  {
+    "tid": 907,
+    "res_id": 907,
+    "show_min_lv": [
+      1,
+      104,
+      233
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        50,
+        906
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32674",
+    "desc": "32675",
+    "link_art_skills": [
+      8,
+      1,
+      12
+    ],
+    "rec_mate": [
+      103021,
+      103002
+    ],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/7"
+  },
+  {
+    "tid": 908,
+    "res_id": 908,
+    "show_min_lv": [
+      1,
+      101,
+      219
+    ],
+    "map": 5,
+    "skills": [],
+    "unlock_con": [
+      202,
+      [
+        50,
+        907
+      ]
+    ],
+    "build_cost_item": 0,
+    "build_cost_count": 0,
+    "show_name": "32676",
+    "desc": "32677",
+    "link_art_skills": [
+      5,
+      3,
+      11
+    ],
+    "rec_mate": [],
+    "build_spine_scale": 0,
+    "audio": "audio/tangmarket/8"
+  }
+]

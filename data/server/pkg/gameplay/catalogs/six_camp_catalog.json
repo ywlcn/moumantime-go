@@ -1,0 +1,493 @@
+{
+  "Version": 1,
+  "Morale": [
+    {
+      "id": 1,
+      "name": "平稳",
+      "needMini": 0,
+      "needPowerRate": 1000,
+      "color": "#a8ec7c"
+    }
+  ],
+  "Positions": [
+    {
+      "id": 1,
+      "name": "盟主",
+      "content": "统领联盟",
+      "beWorshipReward": "101000=1"
+    },
+    {
+      "id": 2,
+      "name": "成员",
+      "content": "联盟成员",
+      "beWorshipReward": "101000=1"
+    }
+  ],
+  "MeritTiers": [
+    {
+      "Threshold": 10,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 1
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Threshold": 100,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 2
+        },
+        {
+          "Item": 110066,
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Threshold": 1000,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 5
+        },
+        {
+          "Item": 110065,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Threshold": 4500,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 10
+        },
+        {
+          "Item": 110066,
+          "Count": 4
+        }
+      ]
+    },
+    {
+      "Threshold": 10000,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 20
+        },
+        {
+          "Item": 110065,
+          "Count": 5
+        }
+      ]
+    },
+    {
+      "Threshold": 25000,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 30
+        },
+        {
+          "Item": 110066,
+          "Count": 6
+        }
+      ]
+    },
+    {
+      "Threshold": 50000,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 50
+        },
+        {
+          "Item": 110065,
+          "Count": 7
+        }
+      ]
+    },
+    {
+      "Threshold": 100000,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 80
+        },
+        {
+          "Item": 110066,
+          "Count": 8
+        }
+      ]
+    },
+    {
+      "Threshold": 250000,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 120
+        },
+        {
+          "Item": 110065,
+          "Count": 9
+        }
+      ]
+    }
+  ],
+  "Offers": [
+    {
+      "ID": 1,
+      "Name": "军需补给 1",
+      "CostItem": 101000,
+      "Cost": 10,
+      "Limit": 10,
+      "Daily": true,
+      "Gift": false,
+      "Rewards": [
+        {
+          "Item": 110065,
+          "Count": 1
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 2,
+      "Name": "征战补给 2",
+      "CostItem": 101000,
+      "Cost": 20,
+      "Limit": 10,
+      "Daily": true,
+      "Gift": false,
+      "Rewards": [
+        {
+          "Item": 110066,
+          "Count": 2
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 3,
+      "Name": "精锐补给 3",
+      "CostItem": 101000,
+      "Cost": 30,
+      "Limit": 10,
+      "Daily": true,
+      "Gift": false,
+      "Rewards": [
+        {
+          "Item": 110130,
+          "Count": 3
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 4,
+      "Name": "军需补给 4",
+      "CostItem": 101000,
+      "Cost": 40,
+      "Limit": 10,
+      "Daily": true,
+      "Gift": false,
+      "Rewards": [
+        {
+          "Item": 112001,
+          "Count": 4
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 5,
+      "Name": "征战补给 5",
+      "CostItem": 101000,
+      "Cost": 50,
+      "Limit": 10,
+      "Daily": true,
+      "Gift": false,
+      "Rewards": [
+        {
+          "Item": 112002,
+          "Count": 5
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 6,
+      "Name": "精锐补给 6",
+      "CostItem": 101000,
+      "Cost": 60,
+      "Limit": 10,
+      "Daily": true,
+      "Gift": false,
+      "Rewards": [
+        {
+          "Item": 112003,
+          "Count": 6
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 7,
+      "Name": "军需补给 7",
+      "CostItem": 101000,
+      "Cost": 70,
+      "Limit": 3,
+      "Daily": false,
+      "Gift": true,
+      "Rewards": [
+        {
+          "Item": 110065,
+          "Count": 7
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 8,
+      "Name": "征战补给 8",
+      "CostItem": 101000,
+      "Cost": 80,
+      "Limit": 3,
+      "Daily": false,
+      "Gift": true,
+      "Rewards": [
+        {
+          "Item": 110066,
+          "Count": 8
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 9,
+      "Name": "精锐补给 9",
+      "CostItem": 101000,
+      "Cost": 90,
+      "Limit": 3,
+      "Daily": false,
+      "Gift": true,
+      "Rewards": [
+        {
+          "Item": 110130,
+          "Count": 9
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 10,
+      "Name": "军需补给 10",
+      "CostItem": 101000,
+      "Cost": 100,
+      "Limit": 3,
+      "Daily": false,
+      "Gift": true,
+      "Rewards": [
+        {
+          "Item": 112001,
+          "Count": 10
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 11,
+      "Name": "征战补给 11",
+      "CostItem": 101000,
+      "Cost": 110,
+      "Limit": 3,
+      "Daily": false,
+      "Gift": true,
+      "Rewards": [
+        {
+          "Item": 112002,
+          "Count": 11
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "ID": 12,
+      "Name": "精锐补给 12",
+      "CostItem": 101000,
+      "Cost": 120,
+      "Limit": 3,
+      "Daily": false,
+      "Gift": true,
+      "Rewards": [
+        {
+          "Item": 112003,
+          "Count": 12
+        },
+        {
+          "Item": 110065,
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Profiles": {
+    "812": {
+      "ShopType": 227,
+      "GiftType": 227
+    },
+    "815": {
+      "ShopType": 278,
+      "GiftType": 278
+    },
+    "859": {
+      "ShopType": 291,
+      "GiftType": 290
+    },
+    "860": {
+      "ShopType": 316,
+      "GiftType": 317
+    },
+    "861": {
+      "ShopType": 327,
+      "GiftType": 328
+    }
+  },
+  "RankTiers": [
+    {
+      "Min": 1,
+      "Max": 1,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 100
+        },
+        {
+          "Item": 110065,
+          "Count": 6
+        }
+      ]
+    },
+    {
+      "Min": 2,
+      "Max": 3,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 60
+        },
+        {
+          "Item": 110066,
+          "Count": 5
+        }
+      ]
+    },
+    {
+      "Min": 4,
+      "Max": 10,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 40
+        },
+        {
+          "Item": 110065,
+          "Count": 4
+        }
+      ]
+    },
+    {
+      "Min": 11,
+      "Max": 20,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 30
+        },
+        {
+          "Item": 110066,
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Min": 21,
+      "Max": 50,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 20
+        },
+        {
+          "Item": 110065,
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Min": 51,
+      "Max": 100,
+      "Rewards": [
+        {
+          "Item": 101000,
+          "Count": 10
+        },
+        {
+          "Item": 110066,
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "VariantEntryRewards": [
+    {
+      "Item": 101000,
+      "Count": 5
+    },
+    {
+      "Item": 110065,
+      "Count": 1
+    }
+  ]
+}

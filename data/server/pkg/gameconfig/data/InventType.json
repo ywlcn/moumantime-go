@@ -1,0 +1,104 @@
+[
+  {
+    "tid": 1,
+    "show_name": "18015",
+    "unlock_type": 0,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "era": 0,
+    "region": 0,
+    "book_desc": "18016",
+    "effect": [
+      1104
+    ],
+    "effect_param": [
+      0
+    ],
+    "effect_value": [
+      1000
+    ],
+    "effect_desc": [
+      "18017"
+    ]
+  },
+  {
+    "tid": 2,
+    "show_name": "18018",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        7
+      ]
+    ],
+    "era": 0,
+    "region": 1,
+    "book_desc": "18019",
+    "effect": [
+      1004
+    ],
+    "effect_param": [
+      0
+    ],
+    "effect_value": [
+      100
+    ],
+    "effect_desc": [
+      "18020"
+    ]
+  },
+  {
+    "tid": 3,
+    "show_name": "17554",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        8
+      ]
+    ],
+    "era": 1,
+    "region": 0,
+    "book_desc": "18021",
+    "effect": [
+      1104
+    ],
+    "effect_param": [
+      0
+    ],
+    "effect_value": [
+      1000
+    ],
+    "effect_desc": [
+      "18017"
+    ]
+  },
+  {
+    "tid": 4,
+    "show_name": "18022",
+    "unlock_type": 18,
+    "unlock_con": [
+      18,
+      [
+        9
+      ]
+    ],
+    "era": 1,
+    "region": 1,
+    "book_desc": "18023",
+    "effect": [
+      1004
+    ],
+    "effect_param": [
+      0
+    ],
+    "effect_value": [
+      100
+    ],
+    "effect_desc": [
+      "18020"
+    ]
+  }
+]

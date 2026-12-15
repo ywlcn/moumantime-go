@@ -1,0 +1,628 @@
+[
+  {
+    "tid": 1,
+    "lv": 1,
+    "badge": 1,
+    "quality": 2,
+    "need_exp": 0,
+    "unlock_items": [
+      172101
+    ],
+    "item_count": 1,
+    "unlock_items2": [],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1
+    ],
+    "blue_pool": [
+      172321,
+      172322,
+      172331
+    ],
+    "purple_pool": [],
+    "orange_pool": []
+  },
+  {
+    "tid": 2,
+    "lv": 2,
+    "badge": 1,
+    "quality": 2,
+    "need_exp": 20,
+    "unlock_items": [
+      172106,
+      172103
+    ],
+    "item_count": 1,
+    "unlock_items2": [],
+    "item_count2": 0,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1
+    ],
+    "blue_pool": [
+      172321,
+      172322,
+      172331
+    ],
+    "purple_pool": [],
+    "orange_pool": []
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "badge": 2,
+    "quality": 3,
+    "need_exp": 1120,
+    "unlock_items": [
+      172102
+    ],
+    "item_count": 1,
+    "unlock_items2": [
+      172105,
+      172104
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1
+    ],
+    "blue_pool": [
+      172321,
+      172322,
+      172331
+    ],
+    "purple_pool": [],
+    "orange_pool": []
+  },
+  {
+    "tid": 4,
+    "lv": 4,
+    "badge": 2,
+    "quality": 3,
+    "need_exp": 10000,
+    "unlock_items": [
+      172112,
+      172110
+    ],
+    "item_count": 2,
+    "unlock_items2": [
+      172107
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [],
+    "orange_pool": []
+  },
+  {
+    "tid": 5,
+    "lv": 5,
+    "badge": 3,
+    "quality": 4,
+    "need_exp": 40000,
+    "unlock_items": [
+      172113
+    ],
+    "item_count": 1,
+    "unlock_items2": [
+      172106,
+      172103,
+      172105,
+      172104
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172304,
+      172324,
+      172314,
+      172334
+    ],
+    "orange_pool": []
+  },
+  {
+    "tid": 6,
+    "lv": 6,
+    "badge": 3,
+    "quality": 4,
+    "need_exp": 79000,
+    "unlock_items": [
+      172108
+    ],
+    "item_count": 1,
+    "unlock_items2": [
+      172106,
+      172103,
+      172105,
+      172104
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172304,
+      172306,
+      172324,
+      172326,
+      172314,
+      172316,
+      172334,
+      172336
+    ],
+    "orange_pool": []
+  },
+  {
+    "tid": 7,
+    "lv": 7,
+    "badge": 3,
+    "quality": 4,
+    "need_exp": 140000,
+    "unlock_items": [
+      172114
+    ],
+    "item_count": 1,
+    "unlock_items2": [],
+    "item_count2": 0,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172303,
+      172304,
+      172305,
+      172306,
+      172323,
+      172324,
+      172325,
+      172326,
+      172313,
+      172314,
+      172315,
+      172316,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "orange_pool": []
+  },
+  {
+    "tid": 8,
+    "lv": 8,
+    "badge": 4,
+    "quality": 5,
+    "need_exp": 210000,
+    "unlock_items": [
+      172118,
+      172117
+    ],
+    "item_count": 1,
+    "unlock_items2": [
+      172111,
+      172115
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172303,
+      172304,
+      172305,
+      172306,
+      172323,
+      172324,
+      172325,
+      172326,
+      172313,
+      172314,
+      172315,
+      172316,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "orange_pool": []
+  },
+  {
+    "tid": 9,
+    "lv": 9,
+    "badge": 4,
+    "quality": 5,
+    "need_exp": 300000,
+    "unlock_items": [
+      172118,
+      172117
+    ],
+    "item_count": 1,
+    "unlock_items2": [
+      172111,
+      172115
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172303,
+      172304,
+      172305,
+      172306,
+      172323,
+      172324,
+      172325,
+      172326,
+      172313,
+      172314,
+      172315,
+      172316,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "orange_pool": []
+  },
+  {
+    "tid": 10,
+    "lv": 10,
+    "badge": 4,
+    "quality": 5,
+    "need_exp": 410000,
+    "unlock_items": [
+      172120,
+      172121
+    ],
+    "item_count": 1,
+    "unlock_items2": [
+      172119,
+      172116
+    ],
+    "item_count2": 1,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172303,
+      172304,
+      172305,
+      172306,
+      172323,
+      172324,
+      172325,
+      172326,
+      172313,
+      172314,
+      172315,
+      172316,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "orange_pool": [
+      172307,
+      172308,
+      172327,
+      172328,
+      172317,
+      172318,
+      172337,
+      172338
+    ]
+  },
+  {
+    "tid": 11,
+    "lv": 11,
+    "badge": 5,
+    "quality": 6,
+    "need_exp": 600000,
+    "unlock_items": [
+      172119,
+      172116
+    ],
+    "item_count": 1,
+    "unlock_items2": [],
+    "item_count2": 0,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      1
+    ],
+    "order_weight": [
+      80,
+      20
+    ],
+    "pool_weight": [
+      1,
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172303,
+      172304,
+      172305,
+      172306,
+      172323,
+      172324,
+      172325,
+      172326,
+      172313,
+      172314,
+      172315,
+      172316,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "orange_pool": [
+      172307,
+      172308,
+      172327,
+      172328,
+      172317,
+      172318,
+      172337,
+      172338
+    ]
+  },
+  {
+    "tid": 12,
+    "lv": 12,
+    "badge": 5,
+    "quality": 6,
+    "need_exp": 870000,
+    "unlock_items": [
+      172120,
+      172121
+    ],
+    "item_count": 1,
+    "unlock_items2": [],
+    "item_count2": 0,
+    "assisted_count": 0,
+    "assist_count": 0,
+    "order_lv_diff": [
+      0,
+      0
+    ],
+    "order_weight": [
+      50,
+      50
+    ],
+    "pool_weight": [
+      1,
+      1,
+      1
+    ],
+    "blue_pool": [
+      172301,
+      172302,
+      172321,
+      172322,
+      172311,
+      172312,
+      172331,
+      172332
+    ],
+    "purple_pool": [
+      172303,
+      172304,
+      172305,
+      172306,
+      172323,
+      172324,
+      172325,
+      172326,
+      172313,
+      172314,
+      172315,
+      172316,
+      172333,
+      172334,
+      172335,
+      172336
+    ],
+    "orange_pool": [
+      172307,
+      172308,
+      172327,
+      172328,
+      172317,
+      172318,
+      172337,
+      172338
+    ]
+  }
+]

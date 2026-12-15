@@ -1,0 +1,66 @@
+[
+  {
+    "tid": 1,
+    "chapter": 1,
+    "show_name": "8999",
+    "rate_bg": "icons/qbg_13",
+    "giant_rate": 800,
+    "debris_rate": 4800
+  },
+  {
+    "tid": 2,
+    "chapter": 1,
+    "show_name": "9000",
+    "rate_bg": "icons/qbg_14",
+    "giant_rate": 500,
+    "debris_rate": 3000
+  },
+  {
+    "tid": 3,
+    "chapter": 1,
+    "show_name": "9001",
+    "rate_bg": "icons/qbg_15",
+    "giant_rate": 100,
+    "debris_rate": 500
+  },
+  {
+    "tid": 4,
+    "chapter": 1,
+    "show_name": "16784",
+    "rate_bg": "icons/qbg_25",
+    "giant_rate": 50,
+    "debris_rate": 250
+  },
+  {
+    "tid": 5,
+    "chapter": 2,
+    "show_name": "8999",
+    "rate_bg": "icons/qbg_13",
+    "giant_rate": 800,
+    "debris_rate": 4800
+  },
+  {
+    "tid": 6,
+    "chapter": 2,
+    "show_name": "9000",
+    "rate_bg": "icons/qbg_14",
+    "giant_rate": 500,
+    "debris_rate": 3000
+  },
+  {
+    "tid": 7,
+    "chapter": 2,
+    "show_name": "9001",
+    "rate_bg": "icons/qbg_15",
+    "giant_rate": 100,
+    "debris_rate": 500
+  },
+  {
+    "tid": 8,
+    "chapter": 2,
+    "show_name": "16784",
+    "rate_bg": "icons/qbg_25",
+    "giant_rate": 50,
+    "debris_rate": 250
+  }
+]

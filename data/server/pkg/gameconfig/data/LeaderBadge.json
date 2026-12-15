@@ -1,0 +1,50 @@
+[
+  {
+    "tid": 1,
+    "item": [
+      124001
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 1,
+    "skel": "skels/chatBadge/1",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 2,
+    "item": [
+      124002
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 2,
+    "skel": "skels/chatBadge/2",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 5,
+    "item": [
+      124005
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 5,
+    "skel": "skels/chatBadge/5",
+    "banType": 0,
+    "banValue": 0
+  },
+  {
+    "tid": 6,
+    "item": [
+      124006
+    ],
+    "need": 0,
+    "param": 0,
+    "sort": 6,
+    "skel": "skels/chatBadge/6",
+    "banType": 0,
+    "banValue": 0
+  }
+]

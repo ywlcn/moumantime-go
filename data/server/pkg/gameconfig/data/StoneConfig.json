@@ -1,0 +1,41 @@
+[
+  {
+    "tid": 1,
+    "show_name": "31684",
+    "unlock_con": [
+      98,
+      [
+        4
+      ]
+    ],
+    "max_lv": 50,
+    "count": 3501,
+    "item": 110207
+  },
+  {
+    "tid": 2,
+    "show_name": "31685",
+    "unlock_con": [
+      98,
+      [
+        15
+      ]
+    ],
+    "max_lv": 50,
+    "count": 3502,
+    "item": 110207
+  },
+  {
+    "tid": 3,
+    "show_name": "31686",
+    "unlock_con": [
+      98,
+      [
+        25
+      ]
+    ],
+    "max_lv": 50,
+    "count": 3503,
+    "item": 110207
+  }
+]

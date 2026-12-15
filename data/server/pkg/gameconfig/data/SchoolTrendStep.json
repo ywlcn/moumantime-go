@@ -1,0 +1,1702 @@
+[
+  {
+    "tid": 0,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2000,
+    "step_cost": 4000,
+    "quality": 2,
+    "appoint_value": 100,
+    "step_power": 200,
+    "lv_power": 800,
+    "step_show": 0
+  },
+  {
+    "tid": 1,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 6000,
+    "step_cost": 30000,
+    "quality": 3,
+    "appoint_value": 105,
+    "step_power": 400,
+    "lv_power": 1600,
+    "step_show": 1
+  },
+  {
+    "tid": 2,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 30000,
+    "step_cost": 190000,
+    "quality": 4,
+    "appoint_value": 110,
+    "step_power": 600,
+    "lv_power": 2400,
+    "step_show": 2
+  },
+  {
+    "tid": 3,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 150000,
+    "step_cost": 520000,
+    "quality": 5,
+    "appoint_value": 115,
+    "step_power": 800,
+    "lv_power": 3200,
+    "step_show": 3
+  },
+  {
+    "tid": 4,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 449000,
+    "step_cost": 1000000,
+    "quality": 5,
+    "appoint_value": 120,
+    "step_power": 1000,
+    "lv_power": 4000,
+    "step_show": 3
+  },
+  {
+    "tid": 5,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 761000,
+    "step_cost": 1700000,
+    "quality": 6,
+    "appoint_value": 125,
+    "step_power": 1200,
+    "lv_power": 4800,
+    "step_show": 4
+  },
+  {
+    "tid": 6,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1240000,
+    "step_cost": 2700000,
+    "quality": 6,
+    "appoint_value": 130,
+    "step_power": 1400,
+    "lv_power": 5600,
+    "step_show": 4
+  },
+  {
+    "tid": 7,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1780000,
+    "step_cost": 4000000,
+    "quality": 6,
+    "appoint_value": 135,
+    "step_power": 1600,
+    "lv_power": 6400,
+    "step_show": 4
+  },
+  {
+    "tid": 8,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2490000,
+    "step_cost": 5500000,
+    "quality": 7,
+    "appoint_value": 140,
+    "step_power": 1800,
+    "lv_power": 7200,
+    "step_show": 5
+  },
+  {
+    "tid": 9,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 3410000,
+    "step_cost": 7600000,
+    "quality": 7,
+    "appoint_value": 145,
+    "step_power": 2000,
+    "lv_power": 8000,
+    "step_show": 5
+  },
+  {
+    "tid": 10,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 4380000,
+    "step_cost": 9700000,
+    "quality": 7,
+    "appoint_value": 150,
+    "step_power": 2500,
+    "lv_power": 9920,
+    "step_show": 5
+  },
+  {
+    "tid": 11,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 5540000,
+    "step_cost": 12000000,
+    "quality": 7,
+    "appoint_value": 155,
+    "step_power": 3100,
+    "lv_power": 12440,
+    "step_show": 5
+  },
+  {
+    "tid": 12,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 7060000,
+    "step_cost": 16000000,
+    "quality": 7,
+    "appoint_value": 160,
+    "step_power": 3800,
+    "lv_power": 15360,
+    "step_show": 5
+  },
+  {
+    "tid": 13,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 8750000,
+    "step_cost": 19000000,
+    "quality": 7,
+    "appoint_value": 165,
+    "step_power": 4700,
+    "lv_power": 18720,
+    "step_show": 5
+  },
+  {
+    "tid": 14,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 10600000,
+    "step_cost": 23000000,
+    "quality": 8,
+    "appoint_value": 170,
+    "step_power": 5600,
+    "lv_power": 22520,
+    "step_show": 6
+  },
+  {
+    "tid": 15,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 13100000,
+    "step_cost": 29000000,
+    "quality": 8,
+    "appoint_value": 175,
+    "step_power": 6700,
+    "lv_power": 26820,
+    "step_show": 6
+  },
+  {
+    "tid": 16,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 15500000,
+    "step_cost": 34000000,
+    "quality": 8,
+    "appoint_value": 180,
+    "step_power": 7900,
+    "lv_power": 31640,
+    "step_show": 6
+  },
+  {
+    "tid": 17,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 18300000,
+    "step_cost": 41000000,
+    "quality": 8,
+    "appoint_value": 185,
+    "step_power": 9200,
+    "lv_power": 36980,
+    "step_show": 6
+  },
+  {
+    "tid": 18,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 21500000,
+    "step_cost": 48000000,
+    "quality": 8,
+    "appoint_value": 190,
+    "step_power": 11000,
+    "lv_power": 42880,
+    "step_show": 6
+  },
+  {
+    "tid": 19,
+    "effect_values": [
+      500,
+      5000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 25500000,
+    "step_cost": 57000000,
+    "quality": 8,
+    "appoint_value": 195,
+    "step_power": 12000,
+    "lv_power": 49380,
+    "step_show": 6
+  },
+  {
+    "tid": 20,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 29500000,
+    "step_cost": 65000000,
+    "quality": 8,
+    "appoint_value": 200,
+    "step_power": 14000,
+    "lv_power": 56480,
+    "step_show": 6
+  },
+  {
+    "tid": 21,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 33900000,
+    "step_cost": 75000000,
+    "quality": 8,
+    "appoint_value": 205,
+    "step_power": 16000,
+    "lv_power": 64220,
+    "step_show": 6
+  },
+  {
+    "tid": 22,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 38700000,
+    "step_cost": 86000000,
+    "quality": 9,
+    "appoint_value": 210,
+    "step_power": 18000,
+    "lv_power": 72600,
+    "step_show": 7
+  },
+  {
+    "tid": 23,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 44100000,
+    "step_cost": 98000000,
+    "quality": 9,
+    "appoint_value": 215,
+    "step_power": 20000,
+    "lv_power": 81680,
+    "step_show": 7
+  },
+  {
+    "tid": 24,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 51100000,
+    "step_cost": 110000000,
+    "quality": 9,
+    "appoint_value": 220,
+    "step_power": 23000,
+    "lv_power": 91460,
+    "step_show": 7
+  },
+  {
+    "tid": 25,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 57400000,
+    "step_cost": 130000000,
+    "quality": 9,
+    "appoint_value": 225,
+    "step_power": 25000,
+    "lv_power": 101980,
+    "step_show": 7
+  },
+  {
+    "tid": 26,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 65000000,
+    "step_cost": 140000000,
+    "quality": 9,
+    "appoint_value": 230,
+    "step_power": 28000,
+    "lv_power": 113240,
+    "step_show": 7
+  },
+  {
+    "tid": 27,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 72700000,
+    "step_cost": 160000000,
+    "quality": 9,
+    "appoint_value": 235,
+    "step_power": 31000,
+    "lv_power": 125280,
+    "step_show": 7
+  },
+  {
+    "tid": 28,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 81300000,
+    "step_cost": 180000000,
+    "quality": 9,
+    "appoint_value": 240,
+    "step_power": 35000,
+    "lv_power": 138100,
+    "step_show": 7
+  },
+  {
+    "tid": 29,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 92500000,
+    "step_cost": 200000000,
+    "quality": 9,
+    "appoint_value": 245,
+    "step_power": 38000,
+    "lv_power": 151760,
+    "step_show": 7
+  },
+  {
+    "tid": 30,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 102000000,
+    "step_cost": 230000000,
+    "quality": 9,
+    "appoint_value": 250,
+    "step_power": 42000,
+    "lv_power": 166260,
+    "step_show": 7
+  },
+  {
+    "tid": 31,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 114000000,
+    "step_cost": 250000000,
+    "quality": 9,
+    "appoint_value": 255,
+    "step_power": 45000,
+    "lv_power": 181620,
+    "step_show": 7
+  },
+  {
+    "tid": 32,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 126000000,
+    "step_cost": 280000000,
+    "quality": 9,
+    "appoint_value": 260,
+    "step_power": 49000,
+    "lv_power": 197860,
+    "step_show": 7
+  },
+  {
+    "tid": 33,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 139000000,
+    "step_cost": 310000000,
+    "quality": 9,
+    "appoint_value": 265,
+    "step_power": 54000,
+    "lv_power": 215020,
+    "step_show": 7
+  },
+  {
+    "tid": 34,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 154000000,
+    "step_cost": 340000000,
+    "quality": 9,
+    "appoint_value": 270,
+    "step_power": 58000,
+    "lv_power": 233120,
+    "step_show": 7
+  },
+  {
+    "tid": 35,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 169000000,
+    "step_cost": 380000000,
+    "quality": 9,
+    "appoint_value": 275,
+    "step_power": 63000,
+    "lv_power": 252160,
+    "step_show": 7
+  },
+  {
+    "tid": 36,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 186000000,
+    "step_cost": 410000000,
+    "quality": 9,
+    "appoint_value": 280,
+    "step_power": 68000,
+    "lv_power": 272180,
+    "step_show": 7
+  },
+  {
+    "tid": 37,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 204000000,
+    "step_cost": 450000000,
+    "quality": 9,
+    "appoint_value": 285,
+    "step_power": 73000,
+    "lv_power": 293180,
+    "step_show": 7
+  },
+  {
+    "tid": 38,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 223000000,
+    "step_cost": 500000000,
+    "quality": 9,
+    "appoint_value": 290,
+    "step_power": 79000,
+    "lv_power": 315200,
+    "step_show": 7
+  },
+  {
+    "tid": 39,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 244000000,
+    "step_cost": 540000000,
+    "quality": 9,
+    "appoint_value": 295,
+    "step_power": 85000,
+    "lv_power": 338280,
+    "step_show": 7
+  },
+  {
+    "tid": 40,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 266000000,
+    "step_cost": 590000000,
+    "quality": 9,
+    "appoint_value": 300,
+    "step_power": 91000,
+    "lv_power": 362400,
+    "step_show": 7
+  },
+  {
+    "tid": 41,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 290000000,
+    "step_cost": 640000000,
+    "quality": 10,
+    "appoint_value": 305,
+    "step_power": 97000,
+    "lv_power": 387620,
+    "step_show": 8
+  },
+  {
+    "tid": 42,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 315000000,
+    "step_cost": 700000000,
+    "quality": 10,
+    "appoint_value": 310,
+    "step_power": 100000,
+    "lv_power": 413920,
+    "step_show": 8
+  },
+  {
+    "tid": 43,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 343000000,
+    "step_cost": 760000000,
+    "quality": 10,
+    "appoint_value": 315,
+    "step_power": 110000,
+    "lv_power": 441340,
+    "step_show": 8
+  },
+  {
+    "tid": 44,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 372000000,
+    "step_cost": 830000000,
+    "quality": 10,
+    "appoint_value": 320,
+    "step_power": 120000,
+    "lv_power": 469920,
+    "step_show": 8
+  },
+  {
+    "tid": 45,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 404000000,
+    "step_cost": 900000000,
+    "quality": 10,
+    "appoint_value": 325,
+    "step_power": 120000,
+    "lv_power": 499660,
+    "step_show": 8
+  },
+  {
+    "tid": 46,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 437000000,
+    "step_cost": 970000000,
+    "quality": 10,
+    "appoint_value": 330,
+    "step_power": 130000,
+    "lv_power": 530580,
+    "step_show": 8
+  },
+  {
+    "tid": 47,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 471000000,
+    "step_cost": 1100000000,
+    "quality": 10,
+    "appoint_value": 335,
+    "step_power": 140000,
+    "lv_power": 562720,
+    "step_show": 8
+  },
+  {
+    "tid": 48,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 513000000,
+    "step_cost": 1100000000,
+    "quality": 10,
+    "appoint_value": 340,
+    "step_power": 150000,
+    "lv_power": 596060,
+    "step_show": 8
+  },
+  {
+    "tid": 49,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 554000000,
+    "step_cost": 1200000000,
+    "quality": 10,
+    "appoint_value": 345,
+    "step_power": 160000,
+    "lv_power": 630660,
+    "step_show": 8
+  },
+  {
+    "tid": 50,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 603000000,
+    "step_cost": 1300000000,
+    "quality": 10,
+    "appoint_value": 350,
+    "step_power": 170000,
+    "lv_power": 666520,
+    "step_show": 8
+  },
+  {
+    "tid": 51,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 652000000,
+    "step_cost": 1500000000,
+    "quality": 10,
+    "appoint_value": 355,
+    "step_power": 180000,
+    "lv_power": 703680,
+    "step_show": 8
+  },
+  {
+    "tid": 52,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 710000000,
+    "step_cost": 1600000000,
+    "quality": 10,
+    "appoint_value": 360,
+    "step_power": 190000,
+    "lv_power": 742120,
+    "step_show": 8
+  },
+  {
+    "tid": 53,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 773000000,
+    "step_cost": 1700000000,
+    "quality": 10,
+    "appoint_value": 365,
+    "step_power": 200000,
+    "lv_power": 781900,
+    "step_show": 8
+  },
+  {
+    "tid": 54,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 835000000,
+    "step_cost": 1900000000,
+    "quality": 10,
+    "appoint_value": 370,
+    "step_power": 210000,
+    "lv_power": 823040,
+    "step_show": 8
+  },
+  {
+    "tid": 55,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 908000000,
+    "step_cost": 2000000000,
+    "quality": 10,
+    "appoint_value": 375,
+    "step_power": 220000,
+    "lv_power": 865520,
+    "step_show": 8
+  },
+  {
+    "tid": 56,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 982000000,
+    "step_cost": 2200000000,
+    "quality": 10,
+    "appoint_value": 380,
+    "step_power": 230000,
+    "lv_power": 909400,
+    "step_show": 8
+  },
+  {
+    "tid": 57,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1060000000,
+    "step_cost": 2400000000,
+    "quality": 10,
+    "appoint_value": 385,
+    "step_power": 240000,
+    "lv_power": 954680,
+    "step_show": 8
+  },
+  {
+    "tid": 58,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1150000000,
+    "step_cost": 2600000000,
+    "quality": 10,
+    "appoint_value": 390,
+    "step_power": 250000,
+    "lv_power": 1001400,
+    "step_show": 8
+  },
+  {
+    "tid": 59,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1240000000,
+    "step_cost": 2800000000,
+    "quality": 10,
+    "appoint_value": 395,
+    "step_power": 260000,
+    "lv_power": 1049540,
+    "step_show": 8
+  },
+  {
+    "tid": 60,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1340000000,
+    "step_cost": 3000000000,
+    "quality": 10,
+    "appoint_value": 400,
+    "step_power": 270000,
+    "lv_power": 1099160,
+    "step_show": 8
+  },
+  {
+    "tid": 61,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1450000000,
+    "step_cost": 3200000000,
+    "quality": 10,
+    "appoint_value": 405,
+    "step_power": 290000,
+    "lv_power": 1150260,
+    "step_show": 8
+  },
+  {
+    "tid": 62,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1560000000,
+    "step_cost": 3500000000,
+    "quality": 10,
+    "appoint_value": 410,
+    "step_power": 300000,
+    "lv_power": 1202840,
+    "step_show": 8
+  },
+  {
+    "tid": 63,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1690000000,
+    "step_cost": 3700000000,
+    "quality": 10,
+    "appoint_value": 415,
+    "step_power": 310000,
+    "lv_power": 1256960,
+    "step_show": 8
+  },
+  {
+    "tid": 64,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1820000000,
+    "step_cost": 4000000000,
+    "quality": 10,
+    "appoint_value": 420,
+    "step_power": 330000,
+    "lv_power": 1312640,
+    "step_show": 8
+  },
+  {
+    "tid": 65,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 1960000000,
+    "step_cost": 4300000000,
+    "quality": 10,
+    "appoint_value": 425,
+    "step_power": 340000,
+    "lv_power": 1369860,
+    "step_show": 8
+  },
+  {
+    "tid": 66,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2100000000,
+    "step_cost": 4700000000,
+    "quality": 10,
+    "appoint_value": 430,
+    "step_power": 360000,
+    "lv_power": 1428660,
+    "step_show": 8
+  },
+  {
+    "tid": 67,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2260000000,
+    "step_cost": 5000000000,
+    "quality": 10,
+    "appoint_value": 435,
+    "step_power": 370000,
+    "lv_power": 1489040,
+    "step_show": 8
+  },
+  {
+    "tid": 68,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2430000000,
+    "step_cost": 5400000000,
+    "quality": 10,
+    "appoint_value": 440,
+    "step_power": 390000,
+    "lv_power": 1551060,
+    "step_show": 8
+  },
+  {
+    "tid": 69,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2610000000,
+    "step_cost": 5800000000,
+    "quality": 10,
+    "appoint_value": 445,
+    "step_power": 400000,
+    "lv_power": 1614720,
+    "step_show": 8
+  },
+  {
+    "tid": 70,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 2810000000,
+    "step_cost": 6200000000,
+    "quality": 10,
+    "appoint_value": 450,
+    "step_power": 420000,
+    "lv_power": 1680020,
+    "step_show": 8
+  },
+  {
+    "tid": 71,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 3010000000,
+    "step_cost": 6700000000,
+    "quality": 10,
+    "appoint_value": 455,
+    "step_power": 440000,
+    "lv_power": 1747000,
+    "step_show": 8
+  },
+  {
+    "tid": 72,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 3230000000,
+    "step_cost": 7200000000,
+    "quality": 10,
+    "appoint_value": 460,
+    "step_power": 450000,
+    "lv_power": 1815660,
+    "step_show": 8
+  },
+  {
+    "tid": 73,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 3460000000,
+    "step_cost": 7700000000,
+    "quality": 10,
+    "appoint_value": 465,
+    "step_power": 470000,
+    "lv_power": 1886040,
+    "step_show": 8
+  },
+  {
+    "tid": 74,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 3710000000,
+    "step_cost": 8200000000,
+    "quality": 10,
+    "appoint_value": 470,
+    "step_power": 490000,
+    "lv_power": 1958160,
+    "step_show": 8
+  },
+  {
+    "tid": 75,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 3970000000,
+    "step_cost": 8800000000,
+    "quality": 10,
+    "appoint_value": 475,
+    "step_power": 510000,
+    "lv_power": 2032020,
+    "step_show": 8
+  },
+  {
+    "tid": 76,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 4250000000,
+    "step_cost": 9500000000,
+    "quality": 10,
+    "appoint_value": 480,
+    "step_power": 530000,
+    "lv_power": 2107640,
+    "step_show": 8
+  },
+  {
+    "tid": 77,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 4560000000,
+    "step_cost": 10000000000,
+    "quality": 10,
+    "appoint_value": 485,
+    "step_power": 550000,
+    "lv_power": 2185040,
+    "step_show": 8
+  },
+  {
+    "tid": 78,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 4860000000,
+    "step_cost": 11000000000,
+    "quality": 10,
+    "appoint_value": 490,
+    "step_power": 570000,
+    "lv_power": 2264260,
+    "step_show": 8
+  },
+  {
+    "tid": 79,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 5180000000,
+    "step_cost": 12000000000,
+    "quality": 10,
+    "appoint_value": 495,
+    "step_power": 590000,
+    "lv_power": 2345300,
+    "step_show": 8
+  },
+  {
+    "tid": 80,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 5580000000,
+    "step_cost": 12000000000,
+    "quality": 10,
+    "appoint_value": 500,
+    "step_power": 610000,
+    "lv_power": 2428180,
+    "step_show": 8
+  },
+  {
+    "tid": 81,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 5950000000,
+    "step_cost": 13000000000,
+    "quality": 10,
+    "appoint_value": 505,
+    "step_power": 630000,
+    "lv_power": 2512900,
+    "step_show": 8
+  },
+  {
+    "tid": 82,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 6350000000,
+    "step_cost": 14000000000,
+    "quality": 10,
+    "appoint_value": 510,
+    "step_power": 650000,
+    "lv_power": 2599520,
+    "step_show": 8
+  },
+  {
+    "tid": 83,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 6780000000,
+    "step_cost": 15000000000,
+    "quality": 10,
+    "appoint_value": 515,
+    "step_power": 670000,
+    "lv_power": 2688020,
+    "step_show": 8
+  },
+  {
+    "tid": 84,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 7230000000,
+    "step_cost": 16000000000,
+    "quality": 10,
+    "appoint_value": 520,
+    "step_power": 690000,
+    "lv_power": 2778440,
+    "step_show": 8
+  },
+  {
+    "tid": 85,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 7710000000,
+    "step_cost": 17000000000,
+    "quality": 10,
+    "appoint_value": 525,
+    "step_power": 720000,
+    "lv_power": 2870800,
+    "step_show": 8
+  },
+  {
+    "tid": 86,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 8230000000,
+    "step_cost": 18000000000,
+    "quality": 10,
+    "appoint_value": 530,
+    "step_power": 740000,
+    "lv_power": 2965080,
+    "step_show": 8
+  },
+  {
+    "tid": 87,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 8780000000,
+    "step_cost": 19000000000,
+    "quality": 10,
+    "appoint_value": 535,
+    "step_power": 770000,
+    "lv_power": 3061360,
+    "step_show": 8
+  },
+  {
+    "tid": 88,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 9320000000,
+    "step_cost": 21000000000,
+    "quality": 10,
+    "appoint_value": 540,
+    "step_power": 790000,
+    "lv_power": 3159600,
+    "step_show": 8
+  },
+  {
+    "tid": 89,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 9940000000,
+    "step_cost": 22000000000,
+    "quality": 10,
+    "appoint_value": 545,
+    "step_power": 810000,
+    "lv_power": 3259860,
+    "step_show": 8
+  },
+  {
+    "tid": 90,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 10600000000,
+    "step_cost": 24000000000,
+    "quality": 10,
+    "appoint_value": 550,
+    "step_power": 840000,
+    "lv_power": 3362140,
+    "step_show": 8
+  },
+  {
+    "tid": 91,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 11300000000,
+    "step_cost": 25000000000,
+    "quality": 10,
+    "appoint_value": 555,
+    "step_power": 870000,
+    "lv_power": 3466460,
+    "step_show": 8
+  },
+  {
+    "tid": 92,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 12000000000,
+    "step_cost": 27000000000,
+    "quality": 10,
+    "appoint_value": 560,
+    "step_power": 890000,
+    "lv_power": 3572840,
+    "step_show": 8
+  },
+  {
+    "tid": 93,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 12800000000,
+    "step_cost": 28000000000,
+    "quality": 10,
+    "appoint_value": 565,
+    "step_power": 920000,
+    "lv_power": 3681280,
+    "step_show": 8
+  },
+  {
+    "tid": 94,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 13600000000,
+    "step_cost": 30000000000,
+    "quality": 10,
+    "appoint_value": 570,
+    "step_power": 950000,
+    "lv_power": 3791820,
+    "step_show": 8
+  },
+  {
+    "tid": 95,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 14400000000,
+    "step_cost": 32000000000,
+    "quality": 10,
+    "appoint_value": 575,
+    "step_power": 980000,
+    "lv_power": 3904460,
+    "step_show": 8
+  },
+  {
+    "tid": 96,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 15300000000,
+    "step_cost": 34000000000,
+    "quality": 10,
+    "appoint_value": 580,
+    "step_power": 1000000,
+    "lv_power": 4019240,
+    "step_show": 8
+  },
+  {
+    "tid": 97,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 16300000000,
+    "step_cost": 36000000000,
+    "quality": 10,
+    "appoint_value": 585,
+    "step_power": 1000000,
+    "lv_power": 4136180,
+    "step_show": 8
+  },
+  {
+    "tid": 98,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 17300000000,
+    "step_cost": 38000000000,
+    "quality": 10,
+    "appoint_value": 590,
+    "step_power": 1100000,
+    "lv_power": 4255260,
+    "step_show": 8
+  },
+  {
+    "tid": 99,
+    "effect_values": [
+      300,
+      3000,
+      2,
+      2
+    ],
+    "lv_limit": 5,
+    "lv_cost": 18300000000,
+    "step_cost": 41000000000,
+    "quality": 10,
+    "appoint_value": 595,
+    "step_power": 1100000,
+    "lv_power": 4376520,
+    "step_show": 8
+  }
+]

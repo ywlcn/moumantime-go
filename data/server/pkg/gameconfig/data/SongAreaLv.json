@@ -1,0 +1,2314 @@
+[
+  {
+    "tid": 1,
+    "area": 1,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 2,
+    "area": 1,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 3,
+    "area": 1,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 4,
+    "area": 1,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 5,
+    "area": 1,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 6,
+    "area": 1,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 7,
+    "area": 1,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 8,
+    "area": 1,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 9,
+    "area": 1,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 10,
+    "area": 1,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          1
+        ]
+      ]
+    ],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 11,
+    "area": 1,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251116,
+      251126
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 12,
+    "area": 2,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 13,
+    "area": 2,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 14,
+    "area": 2,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 15,
+    "area": 2,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 16,
+    "area": 2,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 17,
+    "area": 2,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 18,
+    "area": 2,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 19,
+    "area": 2,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 20,
+    "area": 2,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 21,
+    "area": 2,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          2
+        ]
+      ]
+    ],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 22,
+    "area": 2,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251117,
+      251127
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 23,
+    "area": 3,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 24,
+    "area": 3,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 25,
+    "area": 3,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 26,
+    "area": 3,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 27,
+    "area": 3,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 28,
+    "area": 3,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 29,
+    "area": 3,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 30,
+    "area": 3,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 31,
+    "area": 3,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 32,
+    "area": 3,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          3
+        ]
+      ]
+    ],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 33,
+    "area": 3,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251118,
+      251128
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 34,
+    "area": 4,
+    "lv": 0,
+    "invest_max_lv": 2,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          20,
+          4
+        ]
+      ]
+    ],
+    "skill": [],
+    "skill_lv": []
+  },
+  {
+    "tid": 35,
+    "area": 4,
+    "lv": 1,
+    "invest_max_lv": 5,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 36,
+    "area": 4,
+    "lv": 2,
+    "invest_max_lv": 10,
+    "goods_stock_up": 300,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 37,
+    "area": 4,
+    "lv": 3,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 38,
+    "area": 4,
+    "lv": 4,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 39,
+    "area": 4,
+    "lv": 5,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 40,
+    "area": 4,
+    "lv": 6,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 41,
+    "area": 4,
+    "lv": 7,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 42,
+    "area": 4,
+    "lv": 8,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 43,
+    "area": 4,
+    "lv": 9,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 44,
+    "area": 4,
+    "lv": 10,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          4
+        ]
+      ]
+    ],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 45,
+    "area": 4,
+    "lv": 11,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251124,
+      251134
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 46,
+    "area": 5,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 47,
+    "area": 5,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 48,
+    "area": 5,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 49,
+    "area": 5,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 50,
+    "area": 5,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 51,
+    "area": 5,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 52,
+    "area": 5,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 53,
+    "area": 5,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 54,
+    "area": 5,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 55,
+    "area": 5,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 56,
+    "area": 5,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          1000,
+          5
+        ]
+      ]
+    ],
+    "skill": [
+      251120,
+      251130
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 57,
+    "area": 6,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 58,
+    "area": 6,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 59,
+    "area": 6,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 60,
+    "area": 6,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 61,
+    "area": 6,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 62,
+    "area": 6,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 63,
+    "area": 6,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 64,
+    "area": 6,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 65,
+    "area": 6,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 66,
+    "area": 6,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          6
+        ]
+      ]
+    ],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 67,
+    "area": 6,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251121,
+      251131
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 68,
+    "area": 7,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 69,
+    "area": 7,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 70,
+    "area": 7,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 71,
+    "area": 7,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 72,
+    "area": 7,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 73,
+    "area": 7,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 74,
+    "area": 7,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 75,
+    "area": 7,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 76,
+    "area": 7,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 77,
+    "area": 7,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          7
+        ]
+      ]
+    ],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 78,
+    "area": 7,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251122,
+      251132
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 79,
+    "area": 8,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 80,
+    "area": 8,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 81,
+    "area": 8,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 82,
+    "area": 8,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 83,
+    "area": 8,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 84,
+    "area": 8,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 85,
+    "area": 8,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 86,
+    "area": 8,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 87,
+    "area": 8,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 88,
+    "area": 8,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          8
+        ]
+      ]
+    ],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 89,
+    "area": 8,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251123,
+      251133
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  },
+  {
+    "tid": 90,
+    "area": 9,
+    "lv": 0,
+    "invest_max_lv": 5,
+    "goods_stock_up": 0,
+    "upgrade_con": [
+      [
+        248,
+        [
+          50,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119
+    ],
+    "skill_lv": [
+      1
+    ]
+  },
+  {
+    "tid": 91,
+    "area": 9,
+    "lv": 1,
+    "invest_max_lv": 10,
+    "goods_stock_up": 200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          100,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      2,
+      1
+    ]
+  },
+  {
+    "tid": 92,
+    "area": 9,
+    "lv": 2,
+    "invest_max_lv": 20,
+    "goods_stock_up": 400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          200,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      3,
+      2
+    ]
+  },
+  {
+    "tid": 93,
+    "area": 9,
+    "lv": 3,
+    "invest_max_lv": 30,
+    "goods_stock_up": 600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          300,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      4,
+      3
+    ]
+  },
+  {
+    "tid": 94,
+    "area": 9,
+    "lv": 4,
+    "invest_max_lv": 40,
+    "goods_stock_up": 800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          400,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      5,
+      4
+    ]
+  },
+  {
+    "tid": 95,
+    "area": 9,
+    "lv": 5,
+    "invest_max_lv": 50,
+    "goods_stock_up": 1000,
+    "upgrade_con": [
+      [
+        248,
+        [
+          500,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      6,
+      5
+    ]
+  },
+  {
+    "tid": 96,
+    "area": 9,
+    "lv": 6,
+    "invest_max_lv": 60,
+    "goods_stock_up": 1200,
+    "upgrade_con": [
+      [
+        248,
+        [
+          600,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      7,
+      6
+    ]
+  },
+  {
+    "tid": 97,
+    "area": 9,
+    "lv": 7,
+    "invest_max_lv": 70,
+    "goods_stock_up": 1400,
+    "upgrade_con": [
+      [
+        248,
+        [
+          700,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      8,
+      7
+    ]
+  },
+  {
+    "tid": 98,
+    "area": 9,
+    "lv": 8,
+    "invest_max_lv": 80,
+    "goods_stock_up": 1600,
+    "upgrade_con": [
+      [
+        248,
+        [
+          800,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      9,
+      8
+    ]
+  },
+  {
+    "tid": 99,
+    "area": 9,
+    "lv": 9,
+    "invest_max_lv": 90,
+    "goods_stock_up": 1800,
+    "upgrade_con": [
+      [
+        248,
+        [
+          900,
+          9
+        ]
+      ]
+    ],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      10,
+      9
+    ]
+  },
+  {
+    "tid": 100,
+    "area": 9,
+    "lv": 10,
+    "invest_max_lv": 100,
+    "goods_stock_up": 2000,
+    "upgrade_con": [],
+    "skill": [
+      251119,
+      251129
+    ],
+    "skill_lv": [
+      11,
+      10
+    ]
+  }
+]

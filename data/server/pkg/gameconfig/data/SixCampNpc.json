@@ -1,0 +1,912 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "avatar": "1",
+    "soldier": 310,
+    "show_name": "29677"
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "avatar": "2",
+    "soldier": 409,
+    "show_name": "29678"
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "avatar": "3",
+    "soldier": 109,
+    "show_name": "29679"
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "avatar": "4",
+    "soldier": 209,
+    "show_name": "29680"
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "avatar": "5",
+    "soldier": 408,
+    "show_name": "29681"
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "avatar": "6",
+    "soldier": 206,
+    "show_name": "29682"
+  },
+  {
+    "tid": 7,
+    "type": 1,
+    "avatar": "7",
+    "soldier": 208,
+    "show_name": "29683"
+  },
+  {
+    "tid": 8,
+    "type": 1,
+    "avatar": "8",
+    "soldier": 407,
+    "show_name": "29684"
+  },
+  {
+    "tid": 9,
+    "type": 1,
+    "avatar": "9",
+    "soldier": 107,
+    "show_name": "29685"
+  },
+  {
+    "tid": 10,
+    "type": 1,
+    "avatar": "10",
+    "soldier": 307,
+    "show_name": "29686"
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "avatar": "11",
+    "soldier": 306,
+    "show_name": "29687"
+  },
+  {
+    "tid": 12,
+    "type": 1,
+    "avatar": "12",
+    "soldier": 106,
+    "show_name": "29688"
+  },
+  {
+    "tid": 13,
+    "type": 1,
+    "avatar": "13",
+    "soldier": 406,
+    "show_name": "29689"
+  },
+  {
+    "tid": 14,
+    "type": 1,
+    "avatar": "14",
+    "soldier": 206,
+    "show_name": "29690"
+  },
+  {
+    "tid": 15,
+    "type": 1,
+    "avatar": "15",
+    "soldier": 206,
+    "show_name": "29691"
+  },
+  {
+    "tid": 16,
+    "type": 1,
+    "avatar": "16",
+    "soldier": 406,
+    "show_name": "29692"
+  },
+  {
+    "tid": 17,
+    "type": 1,
+    "avatar": "17",
+    "soldier": 106,
+    "show_name": "29693"
+  },
+  {
+    "tid": 18,
+    "type": 1,
+    "avatar": "18",
+    "soldier": 306,
+    "show_name": "29694"
+  },
+  {
+    "tid": 19,
+    "type": 1,
+    "avatar": "19",
+    "soldier": 306,
+    "show_name": "29695"
+  },
+  {
+    "tid": 20,
+    "type": 1,
+    "avatar": "20",
+    "soldier": 106,
+    "show_name": "29696"
+  },
+  {
+    "tid": 21,
+    "type": 1,
+    "avatar": "21",
+    "soldier": 308,
+    "show_name": "29697"
+  },
+  {
+    "tid": 22,
+    "type": 1,
+    "avatar": "22",
+    "soldier": 406,
+    "show_name": "29698"
+  },
+  {
+    "tid": 23,
+    "type": 1,
+    "avatar": "25",
+    "soldier": 208,
+    "show_name": "29699"
+  },
+  {
+    "tid": 24,
+    "type": 1,
+    "avatar": "24",
+    "soldier": 108,
+    "show_name": "29699"
+  },
+  {
+    "tid": 25,
+    "type": 1,
+    "avatar": "26",
+    "soldier": 308,
+    "show_name": "29699"
+  },
+  {
+    "tid": 26,
+    "type": 1,
+    "avatar": "23",
+    "soldier": 408,
+    "show_name": "29699"
+  },
+  {
+    "tid": 27,
+    "type": 1,
+    "avatar": "25",
+    "soldier": 205,
+    "show_name": "29700"
+  },
+  {
+    "tid": 28,
+    "type": 1,
+    "avatar": "24",
+    "soldier": 105,
+    "show_name": "29700"
+  },
+  {
+    "tid": 29,
+    "type": 1,
+    "avatar": "26",
+    "soldier": 304,
+    "show_name": "29700"
+  },
+  {
+    "tid": 30,
+    "type": 1,
+    "avatar": "23",
+    "soldier": 405,
+    "show_name": "29700"
+  },
+  {
+    "tid": 31,
+    "type": 1,
+    "avatar": "25",
+    "soldier": 205,
+    "show_name": "29701"
+  },
+  {
+    "tid": 32,
+    "type": 1,
+    "avatar": "24",
+    "soldier": 105,
+    "show_name": "29701"
+  },
+  {
+    "tid": 33,
+    "type": 1,
+    "avatar": "26",
+    "soldier": 304,
+    "show_name": "29701"
+  },
+  {
+    "tid": 34,
+    "type": 1,
+    "avatar": "23",
+    "soldier": 405,
+    "show_name": "29701"
+  },
+  {
+    "tid": 35,
+    "type": 1,
+    "avatar": "25",
+    "soldier": 205,
+    "show_name": "29702"
+  },
+  {
+    "tid": 36,
+    "type": 1,
+    "avatar": "24",
+    "soldier": 105,
+    "show_name": "29702"
+  },
+  {
+    "tid": 37,
+    "type": 1,
+    "avatar": "26",
+    "soldier": 304,
+    "show_name": "29702"
+  },
+  {
+    "tid": 38,
+    "type": 1,
+    "avatar": "23",
+    "soldier": 405,
+    "show_name": "29702"
+  },
+  {
+    "tid": 39,
+    "type": 1,
+    "avatar": "25",
+    "soldier": 205,
+    "show_name": "29703"
+  },
+  {
+    "tid": 40,
+    "type": 1,
+    "avatar": "24",
+    "soldier": 105,
+    "show_name": "29703"
+  },
+  {
+    "tid": 41,
+    "type": 1,
+    "avatar": "26",
+    "soldier": 304,
+    "show_name": "29703"
+  },
+  {
+    "tid": 42,
+    "type": 1,
+    "avatar": "23",
+    "soldier": 405,
+    "show_name": "29703"
+  },
+  {
+    "tid": 101,
+    "type": 2,
+    "avatar": "",
+    "soldier": 207,
+    "show_name": "29704"
+  },
+  {
+    "tid": 102,
+    "type": 2,
+    "avatar": "",
+    "soldier": 208,
+    "show_name": "29705"
+  },
+  {
+    "tid": 103,
+    "type": 2,
+    "avatar": "",
+    "soldier": 310,
+    "show_name": "29706"
+  },
+  {
+    "tid": 104,
+    "type": 2,
+    "avatar": "",
+    "soldier": 209,
+    "show_name": "29707"
+  },
+  {
+    "tid": 105,
+    "type": 2,
+    "avatar": "",
+    "soldier": 107,
+    "show_name": "29708"
+  },
+  {
+    "tid": 106,
+    "type": 2,
+    "avatar": "",
+    "soldier": 108,
+    "show_name": "29709"
+  },
+  {
+    "tid": 107,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29710"
+  },
+  {
+    "tid": 108,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29710"
+  },
+  {
+    "tid": 109,
+    "type": 2,
+    "avatar": "",
+    "soldier": 304,
+    "show_name": "29710"
+  },
+  {
+    "tid": 110,
+    "type": 2,
+    "avatar": "",
+    "soldier": 405,
+    "show_name": "29710"
+  },
+  {
+    "tid": 111,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29701"
+  },
+  {
+    "tid": 112,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29701"
+  },
+  {
+    "tid": 113,
+    "type": 2,
+    "avatar": "",
+    "soldier": 304,
+    "show_name": "29701"
+  },
+  {
+    "tid": 114,
+    "type": 2,
+    "avatar": "",
+    "soldier": 405,
+    "show_name": "29701"
+  },
+  {
+    "tid": 115,
+    "type": 2,
+    "avatar": "",
+    "soldier": 206,
+    "show_name": "29711"
+  },
+  {
+    "tid": 116,
+    "type": 2,
+    "avatar": "",
+    "soldier": 106,
+    "show_name": "29711"
+  },
+  {
+    "tid": 117,
+    "type": 2,
+    "avatar": "",
+    "soldier": 306,
+    "show_name": "29711"
+  },
+  {
+    "tid": 118,
+    "type": 2,
+    "avatar": "",
+    "soldier": 406,
+    "show_name": "29711"
+  },
+  {
+    "tid": 119,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29702"
+  },
+  {
+    "tid": 120,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29702"
+  },
+  {
+    "tid": 121,
+    "type": 2,
+    "avatar": "",
+    "soldier": 304,
+    "show_name": "29702"
+  },
+  {
+    "tid": 122,
+    "type": 2,
+    "avatar": "",
+    "soldier": 405,
+    "show_name": "29702"
+  },
+  {
+    "tid": 123,
+    "type": 2,
+    "avatar": "",
+    "soldier": 407,
+    "show_name": "21898"
+  },
+  {
+    "tid": 124,
+    "type": 2,
+    "avatar": "",
+    "soldier": 409,
+    "show_name": "29712"
+  },
+  {
+    "tid": 125,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29713"
+  },
+  {
+    "tid": 126,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29713"
+  },
+  {
+    "tid": 127,
+    "type": 2,
+    "avatar": "",
+    "soldier": 304,
+    "show_name": "29713"
+  },
+  {
+    "tid": 128,
+    "type": 2,
+    "avatar": "",
+    "soldier": 405,
+    "show_name": "29713"
+  },
+  {
+    "tid": 129,
+    "type": 2,
+    "avatar": "",
+    "soldier": 308,
+    "show_name": "29714"
+  },
+  {
+    "tid": 130,
+    "type": 2,
+    "avatar": "",
+    "soldier": 208,
+    "show_name": "29715"
+  },
+  {
+    "tid": 131,
+    "type": 2,
+    "avatar": "",
+    "soldier": 108,
+    "show_name": "29715"
+  },
+  {
+    "tid": 132,
+    "type": 2,
+    "avatar": "",
+    "soldier": 308,
+    "show_name": "29715"
+  },
+  {
+    "tid": 133,
+    "type": 2,
+    "avatar": "",
+    "soldier": 408,
+    "show_name": "29715"
+  },
+  {
+    "tid": 134,
+    "type": 2,
+    "avatar": "",
+    "soldier": 109,
+    "show_name": "29716"
+  },
+  {
+    "tid": 135,
+    "type": 1,
+    "avatar": "101",
+    "soldier": 407,
+    "show_name": "29717"
+  },
+  {
+    "tid": 136,
+    "type": 1,
+    "avatar": "102",
+    "soldier": 208,
+    "show_name": "29718"
+  },
+  {
+    "tid": 137,
+    "type": 1,
+    "avatar": "103",
+    "soldier": 304,
+    "show_name": "29690"
+  },
+  {
+    "tid": 138,
+    "type": 1,
+    "avatar": "104",
+    "soldier": 105,
+    "show_name": "29719"
+  },
+  {
+    "tid": 139,
+    "type": 1,
+    "avatar": "4",
+    "soldier": 205,
+    "show_name": "29720"
+  },
+  {
+    "tid": 140,
+    "type": 1,
+    "avatar": "106",
+    "soldier": 205,
+    "show_name": "29721"
+  },
+  {
+    "tid": 141,
+    "type": 2,
+    "avatar": "",
+    "soldier": 412,
+    "show_name": "29722"
+  },
+  {
+    "tid": 142,
+    "type": 1,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29703"
+  },
+  {
+    "tid": 143,
+    "type": 1,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29703"
+  },
+  {
+    "tid": 144,
+    "type": 1,
+    "avatar": "",
+    "soldier": 307,
+    "show_name": "29703"
+  },
+  {
+    "tid": 145,
+    "type": 1,
+    "avatar": "",
+    "soldier": 409,
+    "show_name": "29703"
+  },
+  {
+    "tid": 146,
+    "type": 1,
+    "avatar": "105",
+    "soldier": 407,
+    "show_name": "29723"
+  },
+  {
+    "tid": 147,
+    "type": 1,
+    "avatar": "106",
+    "soldier": 407,
+    "show_name": "29724"
+  },
+  {
+    "tid": 148,
+    "type": 1,
+    "avatar": "18",
+    "soldier": 205,
+    "show_name": "29725"
+  },
+  {
+    "tid": 149,
+    "type": 1,
+    "avatar": "107",
+    "soldier": 409,
+    "show_name": "29726"
+  },
+  {
+    "tid": 150,
+    "type": 1,
+    "avatar": "108",
+    "soldier": 409,
+    "show_name": "29727"
+  },
+  {
+    "tid": 151,
+    "type": 1,
+    "avatar": "13",
+    "soldier": 208,
+    "show_name": "29728"
+  },
+  {
+    "tid": 152,
+    "type": 1,
+    "avatar": "18",
+    "soldier": 307,
+    "show_name": "29729"
+  },
+  {
+    "tid": 153,
+    "type": 1,
+    "avatar": "105",
+    "soldier": 105,
+    "show_name": "29730"
+  },
+  {
+    "tid": 154,
+    "type": 1,
+    "avatar": "17",
+    "soldier": 208,
+    "show_name": "29731"
+  },
+  {
+    "tid": 155,
+    "type": 1,
+    "avatar": "106",
+    "soldier": 307,
+    "show_name": "29732"
+  },
+  {
+    "tid": 156,
+    "type": 1,
+    "avatar": "21",
+    "soldier": 105,
+    "show_name": "29733"
+  },
+  {
+    "tid": 157,
+    "type": 2,
+    "avatar": "",
+    "soldier": 108,
+    "show_name": "29734"
+  },
+  {
+    "tid": 158,
+    "type": 2,
+    "avatar": "",
+    "soldier": 310,
+    "show_name": "29735"
+  },
+  {
+    "tid": 159,
+    "type": 2,
+    "avatar": "",
+    "soldier": 208,
+    "show_name": "29736"
+  },
+  {
+    "tid": 160,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29737"
+  },
+  {
+    "tid": 161,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29738"
+  },
+  {
+    "tid": 162,
+    "type": 2,
+    "avatar": "",
+    "soldier": 307,
+    "show_name": "29739"
+  },
+  {
+    "tid": 163,
+    "type": 2,
+    "avatar": "",
+    "soldier": 409,
+    "show_name": "29740"
+  },
+  {
+    "tid": 164,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29741"
+  },
+  {
+    "tid": 165,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29742"
+  },
+  {
+    "tid": 166,
+    "type": 2,
+    "avatar": "",
+    "soldier": 307,
+    "show_name": "29743"
+  },
+  {
+    "tid": 167,
+    "type": 2,
+    "avatar": "",
+    "soldier": 409,
+    "show_name": "29744"
+  },
+  {
+    "tid": 168,
+    "type": 2,
+    "avatar": "",
+    "soldier": 205,
+    "show_name": "29745"
+  },
+  {
+    "tid": 169,
+    "type": 2,
+    "avatar": "",
+    "soldier": 105,
+    "show_name": "29746"
+  },
+  {
+    "tid": 170,
+    "type": 2,
+    "avatar": "",
+    "soldier": 307,
+    "show_name": "29747"
+  },
+  {
+    "tid": 171,
+    "type": 2,
+    "avatar": "",
+    "soldier": 409,
+    "show_name": "29748"
+  },
+  {
+    "tid": 172,
+    "type": 1,
+    "avatar": "109",
+    "soldier": 108,
+    "show_name": "29749"
+  },
+  {
+    "tid": 173,
+    "type": 1,
+    "avatar": "110",
+    "soldier": 407,
+    "show_name": "29750"
+  },
+  {
+    "tid": 174,
+    "type": 1,
+    "avatar": "111",
+    "soldier": 205,
+    "show_name": "29751"
+  },
+  {
+    "tid": 175,
+    "type": 1,
+    "avatar": "112",
+    "soldier": 409,
+    "show_name": "29752"
+  },
+  {
+    "tid": 176,
+    "type": 1,
+    "avatar": "113",
+    "soldier": 409,
+    "show_name": "29753"
+  },
+  {
+    "tid": 177,
+    "type": 1,
+    "avatar": "114",
+    "soldier": 208,
+    "show_name": "29754"
+  },
+  {
+    "tid": 178,
+    "type": 1,
+    "avatar": "115",
+    "soldier": 307,
+    "show_name": "29755"
+  },
+  {
+    "tid": 179,
+    "type": 1,
+    "avatar": "116",
+    "soldier": 105,
+    "show_name": "29756"
+  },
+  {
+    "tid": 180,
+    "type": 1,
+    "avatar": "117",
+    "soldier": 208,
+    "show_name": "29757"
+  },
+  {
+    "tid": 181,
+    "type": 1,
+    "avatar": "118",
+    "soldier": 307,
+    "show_name": "29758"
+  },
+  {
+    "tid": 182,
+    "type": 1,
+    "avatar": "119",
+    "soldier": 105,
+    "show_name": "29759"
+  },
+  {
+    "tid": 183,
+    "type": 1,
+    "avatar": "120",
+    "soldier": 205,
+    "show_name": "29760"
+  },
+  {
+    "tid": 184,
+    "type": 1,
+    "avatar": "121",
+    "soldier": 208,
+    "show_name": "29761"
+  },
+  {
+    "tid": 185,
+    "type": 1,
+    "avatar": "122",
+    "soldier": 409,
+    "show_name": "29762"
+  },
+  {
+    "tid": 186,
+    "type": 1,
+    "avatar": "123",
+    "soldier": 105,
+    "show_name": "29763"
+  },
+  {
+    "tid": 187,
+    "type": 1,
+    "avatar": "124",
+    "soldier": 307,
+    "show_name": "29764"
+  },
+  {
+    "tid": 188,
+    "type": 1,
+    "avatar": "125",
+    "soldier": 307,
+    "show_name": "29765"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "tid": 1,
+    "show_name": "19030",
+    "show_desc": "33241",
+    "max": 20,
+    "quality": 1,
+    "skill": 100000,
+    "icon": "teamPve/buffIcon/buff_lr"
+  },
+  {
+    "tid": 2,
+    "show_name": "33242",
+    "show_desc": "33243",
+    "max": 20,
+    "quality": 1,
+    "skill": 100001,
+    "icon": "teamPve/buffIcon/buff_jd"
+  },
+  {
+    "tid": 3,
+    "show_name": "33244",
+    "show_desc": "33245",
+    "max": 20,
+    "quality": 1,
+    "skill": 100002,
+    "icon": "teamPve/buffIcon/buff_ym"
+  },
+  {
+    "tid": 4,
+    "show_name": "33246",
+    "show_desc": "33247",
+    "max": 20,
+    "quality": 1,
+    "skill": 100003,
+    "icon": "teamPve/buffIcon/buff_qj"
+  },
+  {
+    "tid": 5,
+    "show_name": "33248",
+    "show_desc": "33249",
+    "max": 20,
+    "quality": 1,
+    "skill": 100004,
+    "icon": "teamPve/buffIcon/buff_yh"
+  },
+  {
+    "tid": 6,
+    "show_name": "33250",
+    "show_desc": "33251",
+    "max": 20,
+    "quality": 1,
+    "skill": 100005,
+    "icon": "teamPve/buffIcon/buff_qs"
+  },
+  {
+    "tid": 7,
+    "show_name": "33252",
+    "show_desc": "33253",
+    "max": 20,
+    "quality": 2,
+    "skill": 100006,
+    "icon": "teamPve/buffIcon/buff_ps"
+  },
+  {
+    "tid": 8,
+    "show_name": "33254",
+    "show_desc": "33255",
+    "max": 20,
+    "quality": 2,
+    "skill": 100007,
+    "icon": "teamPve/buffIcon/buff_gs"
+  },
+  {
+    "tid": 9,
+    "show_name": "33256",
+    "show_desc": "33257",
+    "max": 20,
+    "quality": 2,
+    "skill": 100008,
+    "icon": "teamPve/buffIcon/buff_dr"
+  },
+  {
+    "tid": 10,
+    "show_name": "17762",
+    "show_desc": "33258",
+    "max": 20,
+    "quality": 2,
+    "skill": 100009,
+    "icon": "teamPve/buffIcon/buff_hc"
+  }
+]

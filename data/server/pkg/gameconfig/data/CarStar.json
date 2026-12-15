@@ -1,0 +1,3620 @@
+[
+  {
+    "tid": 1,
+    "star": 0,
+    "max_level": 10,
+    "level_up_cost_count": 1,
+    "star_up_cost_count": 1,
+    "star_effect_value": [
+      0,
+      0
+    ],
+    "level_effect_value": [
+      2,
+      20,
+      50
+    ],
+    "star_power": 10000,
+    "level_add_power": 1000
+  },
+  {
+    "tid": 2,
+    "star": 1,
+    "max_level": 10,
+    "level_up_cost_count": 2,
+    "star_up_cost_count": 2,
+    "star_effect_value": [
+      10,
+      10
+    ],
+    "level_effect_value": [
+      4,
+      40,
+      60
+    ],
+    "star_power": 30000,
+    "level_add_power": 2000
+  },
+  {
+    "tid": 3,
+    "star": 2,
+    "max_level": 10,
+    "level_up_cost_count": 3,
+    "star_up_cost_count": 3,
+    "star_effect_value": [
+      20,
+      20
+    ],
+    "level_effect_value": [
+      6,
+      60,
+      70
+    ],
+    "star_power": 60000,
+    "level_add_power": 3000
+  },
+  {
+    "tid": 4,
+    "star": 3,
+    "max_level": 10,
+    "level_up_cost_count": 4,
+    "star_up_cost_count": 4,
+    "star_effect_value": [
+      30,
+      30
+    ],
+    "level_effect_value": [
+      8,
+      80,
+      80
+    ],
+    "star_power": 100000,
+    "level_add_power": 4000
+  },
+  {
+    "tid": 5,
+    "star": 4,
+    "max_level": 10,
+    "level_up_cost_count": 5,
+    "star_up_cost_count": 5,
+    "star_effect_value": [
+      40,
+      40
+    ],
+    "level_effect_value": [
+      10,
+      100,
+      90
+    ],
+    "star_power": 150000,
+    "level_add_power": 5000
+  },
+  {
+    "tid": 6,
+    "star": 5,
+    "max_level": 10,
+    "level_up_cost_count": 8,
+    "star_up_cost_count": 8,
+    "star_effect_value": [
+      50,
+      50
+    ],
+    "level_effect_value": [
+      12,
+      120,
+      100
+    ],
+    "star_power": 230000,
+    "level_add_power": 8000
+  },
+  {
+    "tid": 7,
+    "star": 6,
+    "max_level": 10,
+    "level_up_cost_count": 10,
+    "star_up_cost_count": 10,
+    "star_effect_value": [
+      60,
+      60
+    ],
+    "level_effect_value": [
+      14,
+      140,
+      110
+    ],
+    "star_power": 330000,
+    "level_add_power": 10000
+  },
+  {
+    "tid": 8,
+    "star": 7,
+    "max_level": 10,
+    "level_up_cost_count": 10,
+    "star_up_cost_count": 10,
+    "star_effect_value": [
+      70,
+      70
+    ],
+    "level_effect_value": [
+      16,
+      160,
+      120
+    ],
+    "star_power": 430000,
+    "level_add_power": 10000
+  },
+  {
+    "tid": 9,
+    "star": 8,
+    "max_level": 10,
+    "level_up_cost_count": 10,
+    "star_up_cost_count": 10,
+    "star_effect_value": [
+      80,
+      80
+    ],
+    "level_effect_value": [
+      18,
+      180,
+      130
+    ],
+    "star_power": 530000,
+    "level_add_power": 10000
+  },
+  {
+    "tid": 10,
+    "star": 9,
+    "max_level": 10,
+    "level_up_cost_count": 20,
+    "star_up_cost_count": 20,
+    "star_effect_value": [
+      90,
+      90
+    ],
+    "level_effect_value": [
+      20,
+      200,
+      140
+    ],
+    "star_power": 730000,
+    "level_add_power": 20000
+  },
+  {
+    "tid": 11,
+    "star": 10,
+    "max_level": 10,
+    "level_up_cost_count": 20,
+    "star_up_cost_count": 20,
+    "star_effect_value": [
+      100,
+      100
+    ],
+    "level_effect_value": [
+      22,
+      220,
+      150
+    ],
+    "star_power": 930000,
+    "level_add_power": 20000
+  },
+  {
+    "tid": 12,
+    "star": 11,
+    "max_level": 10,
+    "level_up_cost_count": 30,
+    "star_up_cost_count": 30,
+    "star_effect_value": [
+      110,
+      110
+    ],
+    "level_effect_value": [
+      24,
+      240,
+      160
+    ],
+    "star_power": 1230000,
+    "level_add_power": 30000
+  },
+  {
+    "tid": 13,
+    "star": 12,
+    "max_level": 10,
+    "level_up_cost_count": 40,
+    "star_up_cost_count": 40,
+    "star_effect_value": [
+      120,
+      120
+    ],
+    "level_effect_value": [
+      26,
+      260,
+      170
+    ],
+    "star_power": 1630000,
+    "level_add_power": 40000
+  },
+  {
+    "tid": 14,
+    "star": 13,
+    "max_level": 10,
+    "level_up_cost_count": 40,
+    "star_up_cost_count": 50,
+    "star_effect_value": [
+      130,
+      130
+    ],
+    "level_effect_value": [
+      28,
+      280,
+      180
+    ],
+    "star_power": 2130000,
+    "level_add_power": 40000
+  },
+  {
+    "tid": 15,
+    "star": 14,
+    "max_level": 10,
+    "level_up_cost_count": 40,
+    "star_up_cost_count": 50,
+    "star_effect_value": [
+      140,
+      140
+    ],
+    "level_effect_value": [
+      30,
+      300,
+      190
+    ],
+    "star_power": 2630000,
+    "level_add_power": 40000
+  },
+  {
+    "tid": 16,
+    "star": 15,
+    "max_level": 10,
+    "level_up_cost_count": 40,
+    "star_up_cost_count": 60,
+    "star_effect_value": [
+      150,
+      150
+    ],
+    "level_effect_value": [
+      32,
+      320,
+      200
+    ],
+    "star_power": 3230000,
+    "level_add_power": 40000
+  },
+  {
+    "tid": 17,
+    "star": 16,
+    "max_level": 10,
+    "level_up_cost_count": 50,
+    "star_up_cost_count": 60,
+    "star_effect_value": [
+      160,
+      160
+    ],
+    "level_effect_value": [
+      34,
+      340,
+      210
+    ],
+    "star_power": 3830000,
+    "level_add_power": 50000
+  },
+  {
+    "tid": 18,
+    "star": 17,
+    "max_level": 10,
+    "level_up_cost_count": 50,
+    "star_up_cost_count": 70,
+    "star_effect_value": [
+      170,
+      170
+    ],
+    "level_effect_value": [
+      36,
+      360,
+      220
+    ],
+    "star_power": 4530000,
+    "level_add_power": 50000
+  },
+  {
+    "tid": 19,
+    "star": 18,
+    "max_level": 10,
+    "level_up_cost_count": 50,
+    "star_up_cost_count": 70,
+    "star_effect_value": [
+      180,
+      180
+    ],
+    "level_effect_value": [
+      38,
+      380,
+      230
+    ],
+    "star_power": 5230000,
+    "level_add_power": 50000
+  },
+  {
+    "tid": 20,
+    "star": 19,
+    "max_level": 10,
+    "level_up_cost_count": 50,
+    "star_up_cost_count": 80,
+    "star_effect_value": [
+      190,
+      190
+    ],
+    "level_effect_value": [
+      40,
+      400,
+      240
+    ],
+    "star_power": 6030000,
+    "level_add_power": 50000
+  },
+  {
+    "tid": 21,
+    "star": 20,
+    "max_level": 20,
+    "level_up_cost_count": 50,
+    "star_up_cost_count": 80,
+    "star_effect_value": [
+      200,
+      200
+    ],
+    "level_effect_value": [
+      42,
+      420,
+      250
+    ],
+    "star_power": 6830000,
+    "level_add_power": 50000
+  },
+  {
+    "tid": 22,
+    "star": 21,
+    "max_level": 20,
+    "level_up_cost_count": 50,
+    "star_up_cost_count": 80,
+    "star_effect_value": [
+      210,
+      210
+    ],
+    "level_effect_value": [
+      44,
+      440,
+      260
+    ],
+    "star_power": 7630000,
+    "level_add_power": 50000
+  },
+  {
+    "tid": 23,
+    "star": 22,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 90,
+    "star_effect_value": [
+      220,
+      220
+    ],
+    "level_effect_value": [
+      46,
+      460,
+      270
+    ],
+    "star_power": 8530000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 24,
+    "star": 23,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 90,
+    "star_effect_value": [
+      230,
+      230
+    ],
+    "level_effect_value": [
+      48,
+      480,
+      280
+    ],
+    "star_power": 9430000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 25,
+    "star": 24,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 90,
+    "star_effect_value": [
+      240,
+      240
+    ],
+    "level_effect_value": [
+      50,
+      500,
+      290
+    ],
+    "star_power": 10330000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 26,
+    "star": 25,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 100,
+    "star_effect_value": [
+      250,
+      250
+    ],
+    "level_effect_value": [
+      52,
+      520,
+      300
+    ],
+    "star_power": 11330000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 27,
+    "star": 26,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 110,
+    "star_effect_value": [
+      260,
+      260
+    ],
+    "level_effect_value": [
+      54,
+      540,
+      310
+    ],
+    "star_power": 12430000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 28,
+    "star": 27,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 120,
+    "star_effect_value": [
+      270,
+      270
+    ],
+    "level_effect_value": [
+      56,
+      560,
+      320
+    ],
+    "star_power": 13630000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 29,
+    "star": 28,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 120,
+    "star_effect_value": [
+      280,
+      280
+    ],
+    "level_effect_value": [
+      58,
+      580,
+      330
+    ],
+    "star_power": 14830000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 30,
+    "star": 29,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 120,
+    "star_effect_value": [
+      290,
+      290
+    ],
+    "level_effect_value": [
+      60,
+      600,
+      340
+    ],
+    "star_power": 16030000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 31,
+    "star": 30,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 120,
+    "star_effect_value": [
+      300,
+      300
+    ],
+    "level_effect_value": [
+      62,
+      620,
+      350
+    ],
+    "star_power": 17230000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 32,
+    "star": 31,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 130,
+    "star_effect_value": [
+      310,
+      310
+    ],
+    "level_effect_value": [
+      64,
+      640,
+      360
+    ],
+    "star_power": 18530000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 33,
+    "star": 32,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 130,
+    "star_effect_value": [
+      320,
+      320
+    ],
+    "level_effect_value": [
+      66,
+      660,
+      370
+    ],
+    "star_power": 19830000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 34,
+    "star": 33,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 130,
+    "star_effect_value": [
+      330,
+      330
+    ],
+    "level_effect_value": [
+      68,
+      680,
+      380
+    ],
+    "star_power": 21130000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 35,
+    "star": 34,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 130,
+    "star_effect_value": [
+      340,
+      340
+    ],
+    "level_effect_value": [
+      70,
+      700,
+      390
+    ],
+    "star_power": 22430000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 36,
+    "star": 35,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 140,
+    "star_effect_value": [
+      350,
+      350
+    ],
+    "level_effect_value": [
+      72,
+      720,
+      400
+    ],
+    "star_power": 23830000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 37,
+    "star": 36,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 140,
+    "star_effect_value": [
+      360,
+      360
+    ],
+    "level_effect_value": [
+      74,
+      740,
+      410
+    ],
+    "star_power": 25230000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 38,
+    "star": 37,
+    "max_level": 20,
+    "level_up_cost_count": 60,
+    "star_up_cost_count": 150,
+    "star_effect_value": [
+      370,
+      370
+    ],
+    "level_effect_value": [
+      76,
+      760,
+      420
+    ],
+    "star_power": 26730000,
+    "level_add_power": 60000
+  },
+  {
+    "tid": 39,
+    "star": 38,
+    "max_level": 20,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 150,
+    "star_effect_value": [
+      380,
+      380
+    ],
+    "level_effect_value": [
+      78,
+      780,
+      430
+    ],
+    "star_power": 28230000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 40,
+    "star": 39,
+    "max_level": 20,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 160,
+    "star_effect_value": [
+      390,
+      390
+    ],
+    "level_effect_value": [
+      80,
+      800,
+      440
+    ],
+    "star_power": 29830000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 41,
+    "star": 40,
+    "max_level": 20,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 160,
+    "star_effect_value": [
+      400,
+      400
+    ],
+    "level_effect_value": [
+      82,
+      820,
+      450
+    ],
+    "star_power": 31430000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 42,
+    "star": 41,
+    "max_level": 30,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 170,
+    "star_effect_value": [
+      410,
+      410
+    ],
+    "level_effect_value": [
+      84,
+      840,
+      460
+    ],
+    "star_power": 33130000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 43,
+    "star": 42,
+    "max_level": 30,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 180,
+    "star_effect_value": [
+      420,
+      420
+    ],
+    "level_effect_value": [
+      86,
+      860,
+      470
+    ],
+    "star_power": 34930000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 44,
+    "star": 43,
+    "max_level": 30,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 190,
+    "star_effect_value": [
+      430,
+      430
+    ],
+    "level_effect_value": [
+      88,
+      880,
+      480
+    ],
+    "star_power": 36830000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 45,
+    "star": 44,
+    "max_level": 30,
+    "level_up_cost_count": 70,
+    "star_up_cost_count": 190,
+    "star_effect_value": [
+      440,
+      440
+    ],
+    "level_effect_value": [
+      90,
+      900,
+      490
+    ],
+    "star_power": 38730000,
+    "level_add_power": 70000
+  },
+  {
+    "tid": 46,
+    "star": 45,
+    "max_level": 30,
+    "level_up_cost_count": 80,
+    "star_up_cost_count": 190,
+    "star_effect_value": [
+      450,
+      450
+    ],
+    "level_effect_value": [
+      92,
+      920,
+      500
+    ],
+    "star_power": 40630000,
+    "level_add_power": 80000
+  },
+  {
+    "tid": 47,
+    "star": 46,
+    "max_level": 30,
+    "level_up_cost_count": 80,
+    "star_up_cost_count": 190,
+    "star_effect_value": [
+      460,
+      460
+    ],
+    "level_effect_value": [
+      94,
+      940,
+      510
+    ],
+    "star_power": 42530000,
+    "level_add_power": 80000
+  },
+  {
+    "tid": 48,
+    "star": 47,
+    "max_level": 30,
+    "level_up_cost_count": 80,
+    "star_up_cost_count": 190,
+    "star_effect_value": [
+      470,
+      470
+    ],
+    "level_effect_value": [
+      96,
+      960,
+      520
+    ],
+    "star_power": 44430000,
+    "level_add_power": 80000
+  },
+  {
+    "tid": 49,
+    "star": 48,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 390,
+    "star_effect_value": [
+      480,
+      480
+    ],
+    "level_effect_value": [
+      98,
+      980,
+      530
+    ],
+    "star_power": 48330000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 50,
+    "star": 49,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 390,
+    "star_effect_value": [
+      490,
+      490
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      540
+    ],
+    "star_power": 52230000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 51,
+    "star": 50,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 400,
+    "star_effect_value": [
+      500,
+      500
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      550
+    ],
+    "star_power": 56230000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 52,
+    "star": 51,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 400,
+    "star_effect_value": [
+      510,
+      510
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      560
+    ],
+    "star_power": 60230000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 53,
+    "star": 52,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 410,
+    "star_effect_value": [
+      520,
+      520
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      570
+    ],
+    "star_power": 64330000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 54,
+    "star": 53,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 420,
+    "star_effect_value": [
+      530,
+      530
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      580
+    ],
+    "star_power": 68530000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 55,
+    "star": 54,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 440,
+    "star_effect_value": [
+      540,
+      540
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      590
+    ],
+    "star_power": 72930000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 56,
+    "star": 55,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 460,
+    "star_effect_value": [
+      550,
+      550
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      600
+    ],
+    "star_power": 77530000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 57,
+    "star": 56,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 470,
+    "star_effect_value": [
+      560,
+      560
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      610
+    ],
+    "star_power": 82230000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 58,
+    "star": 57,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 490,
+    "star_effect_value": [
+      570,
+      570
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      620
+    ],
+    "star_power": 87130000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 59,
+    "star": 58,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 490,
+    "star_effect_value": [
+      580,
+      580
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      630
+    ],
+    "star_power": 92030000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 60,
+    "star": 59,
+    "max_level": 30,
+    "level_up_cost_count": 130,
+    "star_up_cost_count": 500,
+    "star_effect_value": [
+      590,
+      590
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      640
+    ],
+    "star_power": 97030000,
+    "level_add_power": 130000
+  },
+  {
+    "tid": 61,
+    "star": 60,
+    "max_level": 30,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 500,
+    "star_effect_value": [
+      600,
+      600
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      650
+    ],
+    "star_power": 102030000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 62,
+    "star": 61,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 510,
+    "star_effect_value": [
+      610,
+      610
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      660
+    ],
+    "star_power": 107130000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 63,
+    "star": 62,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 520,
+    "star_effect_value": [
+      620,
+      620
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      670
+    ],
+    "star_power": 112330000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 64,
+    "star": 63,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 520,
+    "star_effect_value": [
+      630,
+      630
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      680
+    ],
+    "star_power": 117530000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 65,
+    "star": 64,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 530,
+    "star_effect_value": [
+      640,
+      640
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      690
+    ],
+    "star_power": 122830000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 66,
+    "star": 65,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 540,
+    "star_effect_value": [
+      650,
+      650
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      700
+    ],
+    "star_power": 128230000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 67,
+    "star": 66,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 540,
+    "star_effect_value": [
+      660,
+      660
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      710
+    ],
+    "star_power": 133630000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 68,
+    "star": 67,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 550,
+    "star_effect_value": [
+      670,
+      670
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      720
+    ],
+    "star_power": 139130000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 69,
+    "star": 68,
+    "max_level": 40,
+    "level_up_cost_count": 140,
+    "star_up_cost_count": 560,
+    "star_effect_value": [
+      680,
+      680
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      730
+    ],
+    "star_power": 144730000,
+    "level_add_power": 140000
+  },
+  {
+    "tid": 70,
+    "star": 69,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 570,
+    "star_effect_value": [
+      690,
+      690
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      740
+    ],
+    "star_power": 150430000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 71,
+    "star": 70,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 580,
+    "star_effect_value": [
+      700,
+      700
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      750
+    ],
+    "star_power": 156230000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 72,
+    "star": 71,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 590,
+    "star_effect_value": [
+      710,
+      710
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      760
+    ],
+    "star_power": 162130000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 73,
+    "star": 72,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 600,
+    "star_effect_value": [
+      720,
+      720
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      770
+    ],
+    "star_power": 168130000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 74,
+    "star": 73,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 610,
+    "star_effect_value": [
+      730,
+      730
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      780
+    ],
+    "star_power": 174230000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 75,
+    "star": 74,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 610,
+    "star_effect_value": [
+      740,
+      740
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      790
+    ],
+    "star_power": 180330000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 76,
+    "star": 75,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 620,
+    "star_effect_value": [
+      750,
+      750
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      800
+    ],
+    "star_power": 186530000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 77,
+    "star": 76,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 620,
+    "star_effect_value": [
+      760,
+      760
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      810
+    ],
+    "star_power": 192730000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 78,
+    "star": 77,
+    "max_level": 40,
+    "level_up_cost_count": 150,
+    "star_up_cost_count": 640,
+    "star_effect_value": [
+      770,
+      770
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      820
+    ],
+    "star_power": 199130000,
+    "level_add_power": 150000
+  },
+  {
+    "tid": 79,
+    "star": 78,
+    "max_level": 40,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 640,
+    "star_effect_value": [
+      780,
+      780
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      830
+    ],
+    "star_power": 205530000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 80,
+    "star": 79,
+    "max_level": 40,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 650,
+    "star_effect_value": [
+      790,
+      790
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      840
+    ],
+    "star_power": 212030000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 81,
+    "star": 80,
+    "max_level": 40,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 650,
+    "star_effect_value": [
+      800,
+      800
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      850
+    ],
+    "star_power": 218530000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 82,
+    "star": 81,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 660,
+    "star_effect_value": [
+      810,
+      810
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      860
+    ],
+    "star_power": 225130000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 83,
+    "star": 82,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 670,
+    "star_effect_value": [
+      820,
+      820
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      870
+    ],
+    "star_power": 231830000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 84,
+    "star": 83,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 670,
+    "star_effect_value": [
+      830,
+      830
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      880
+    ],
+    "star_power": 238530000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 85,
+    "star": 84,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 680,
+    "star_effect_value": [
+      840,
+      840
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      890
+    ],
+    "star_power": 245330000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 86,
+    "star": 85,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 700,
+    "star_effect_value": [
+      850,
+      850
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      900
+    ],
+    "star_power": 252330000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 87,
+    "star": 86,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 720,
+    "star_effect_value": [
+      860,
+      860
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      910
+    ],
+    "star_power": 259530000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 88,
+    "star": 87,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 740,
+    "star_effect_value": [
+      870,
+      870
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      920
+    ],
+    "star_power": 266930000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 89,
+    "star": 88,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 760,
+    "star_effect_value": [
+      880,
+      880
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      930
+    ],
+    "star_power": 274530000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 90,
+    "star": 89,
+    "max_level": 50,
+    "level_up_cost_count": 160,
+    "star_up_cost_count": 780,
+    "star_effect_value": [
+      890,
+      890
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      940
+    ],
+    "star_power": 282330000,
+    "level_add_power": 160000
+  },
+  {
+    "tid": 91,
+    "star": 90,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 810,
+    "star_effect_value": [
+      900,
+      900
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      950
+    ],
+    "star_power": 290430000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 92,
+    "star": 91,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 820,
+    "star_effect_value": [
+      910,
+      910
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      960
+    ],
+    "star_power": 298630000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 93,
+    "star": 92,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 830,
+    "star_effect_value": [
+      920,
+      920
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      970
+    ],
+    "star_power": 306930000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 94,
+    "star": 93,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 840,
+    "star_effect_value": [
+      930,
+      930
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      980
+    ],
+    "star_power": 315330000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 95,
+    "star": 94,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 850,
+    "star_effect_value": [
+      940,
+      940
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      990
+    ],
+    "star_power": 323830000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 96,
+    "star": 95,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 860,
+    "star_effect_value": [
+      950,
+      950
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 332430000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 97,
+    "star": 96,
+    "max_level": 50,
+    "level_up_cost_count": 170,
+    "star_up_cost_count": 870,
+    "star_effect_value": [
+      960,
+      960
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 341130000,
+    "level_add_power": 170000
+  },
+  {
+    "tid": 98,
+    "star": 97,
+    "max_level": 50,
+    "level_up_cost_count": 180,
+    "star_up_cost_count": 880,
+    "star_effect_value": [
+      970,
+      970
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 349930000,
+    "level_add_power": 180000
+  },
+  {
+    "tid": 99,
+    "star": 98,
+    "max_level": 50,
+    "level_up_cost_count": 180,
+    "star_up_cost_count": 890,
+    "star_effect_value": [
+      980,
+      980
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 358830000,
+    "level_add_power": 180000
+  },
+  {
+    "tid": 100,
+    "star": 99,
+    "max_level": 50,
+    "level_up_cost_count": 180,
+    "star_up_cost_count": 900,
+    "star_effect_value": [
+      990,
+      990
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 367830000,
+    "level_add_power": 180000
+  },
+  {
+    "tid": 101,
+    "star": 100,
+    "max_level": 50,
+    "level_up_cost_count": 180,
+    "star_up_cost_count": 910,
+    "star_effect_value": [
+      1000,
+      1000
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 376930000,
+    "level_add_power": 180000
+  },
+  {
+    "tid": 102,
+    "star": 101,
+    "max_level": 50,
+    "level_up_cost_count": 180,
+    "star_up_cost_count": 920,
+    "star_effect_value": [
+      1010,
+      1010
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 386130000,
+    "level_add_power": 180000
+  },
+  {
+    "tid": 103,
+    "star": 102,
+    "max_level": 50,
+    "level_up_cost_count": 190,
+    "star_up_cost_count": 930,
+    "star_effect_value": [
+      1020,
+      1020
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 395430000,
+    "level_add_power": 190000
+  },
+  {
+    "tid": 104,
+    "star": 103,
+    "max_level": 50,
+    "level_up_cost_count": 190,
+    "star_up_cost_count": 940,
+    "star_effect_value": [
+      1030,
+      1030
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 404830000,
+    "level_add_power": 190000
+  },
+  {
+    "tid": 105,
+    "star": 104,
+    "max_level": 50,
+    "level_up_cost_count": 190,
+    "star_up_cost_count": 950,
+    "star_effect_value": [
+      1040,
+      1040
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 414330000,
+    "level_add_power": 190000
+  },
+  {
+    "tid": 106,
+    "star": 105,
+    "max_level": 50,
+    "level_up_cost_count": 190,
+    "star_up_cost_count": 960,
+    "star_effect_value": [
+      1050,
+      1050
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 423930000,
+    "level_add_power": 190000
+  },
+  {
+    "tid": 107,
+    "star": 106,
+    "max_level": 50,
+    "level_up_cost_count": 190,
+    "star_up_cost_count": 970,
+    "star_effect_value": [
+      1060,
+      1060
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 433630000,
+    "level_add_power": 190000
+  },
+  {
+    "tid": 108,
+    "star": 107,
+    "max_level": 50,
+    "level_up_cost_count": 200,
+    "star_up_cost_count": 990,
+    "star_effect_value": [
+      1070,
+      1070
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 443530000,
+    "level_add_power": 200000
+  },
+  {
+    "tid": 109,
+    "star": 108,
+    "max_level": 50,
+    "level_up_cost_count": 200,
+    "star_up_cost_count": 1010,
+    "star_effect_value": [
+      1080,
+      1080
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 453630000,
+    "level_add_power": 200000
+  },
+  {
+    "tid": 110,
+    "star": 109,
+    "max_level": 50,
+    "level_up_cost_count": 210,
+    "star_up_cost_count": 1030,
+    "star_effect_value": [
+      1090,
+      1090
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 463930000,
+    "level_add_power": 210000
+  },
+  {
+    "tid": 111,
+    "star": 110,
+    "max_level": 50,
+    "level_up_cost_count": 210,
+    "star_up_cost_count": 1050,
+    "star_effect_value": [
+      1100,
+      1100
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 474430000,
+    "level_add_power": 210000
+  },
+  {
+    "tid": 112,
+    "star": 111,
+    "max_level": 50,
+    "level_up_cost_count": 210,
+    "star_up_cost_count": 1070,
+    "star_effect_value": [
+      1110,
+      1110
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 485130000,
+    "level_add_power": 210000
+  },
+  {
+    "tid": 113,
+    "star": 112,
+    "max_level": 50,
+    "level_up_cost_count": 220,
+    "star_up_cost_count": 1090,
+    "star_effect_value": [
+      1120,
+      1120
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 496030000,
+    "level_add_power": 220000
+  },
+  {
+    "tid": 114,
+    "star": 113,
+    "max_level": 50,
+    "level_up_cost_count": 220,
+    "star_up_cost_count": 1100,
+    "star_effect_value": [
+      1130,
+      1130
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 507030000,
+    "level_add_power": 220000
+  },
+  {
+    "tid": 115,
+    "star": 114,
+    "max_level": 50,
+    "level_up_cost_count": 220,
+    "star_up_cost_count": 1110,
+    "star_effect_value": [
+      1140,
+      1140
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 518130000,
+    "level_add_power": 220000
+  },
+  {
+    "tid": 116,
+    "star": 115,
+    "max_level": 50,
+    "level_up_cost_count": 230,
+    "star_up_cost_count": 1130,
+    "star_effect_value": [
+      1150,
+      1150
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 529430000,
+    "level_add_power": 230000
+  },
+  {
+    "tid": 117,
+    "star": 116,
+    "max_level": 50,
+    "level_up_cost_count": 230,
+    "star_up_cost_count": 1130,
+    "star_effect_value": [
+      1160,
+      1160
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 540730000,
+    "level_add_power": 230000
+  },
+  {
+    "tid": 118,
+    "star": 117,
+    "max_level": 50,
+    "level_up_cost_count": 230,
+    "star_up_cost_count": 1140,
+    "star_effect_value": [
+      1170,
+      1170
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 552130000,
+    "level_add_power": 230000
+  },
+  {
+    "tid": 119,
+    "star": 118,
+    "max_level": 50,
+    "level_up_cost_count": 230,
+    "star_up_cost_count": 1160,
+    "star_effect_value": [
+      1180,
+      1180
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 563730000,
+    "level_add_power": 230000
+  },
+  {
+    "tid": 120,
+    "star": 119,
+    "max_level": 50,
+    "level_up_cost_count": 230,
+    "star_up_cost_count": 1170,
+    "star_effect_value": [
+      1190,
+      1190
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 575430000,
+    "level_add_power": 230000
+  },
+  {
+    "tid": 121,
+    "star": 120,
+    "max_level": 50,
+    "level_up_cost_count": 230,
+    "star_up_cost_count": 1170,
+    "star_effect_value": [
+      1200,
+      1200
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 587130000,
+    "level_add_power": 230000
+  },
+  {
+    "tid": 122,
+    "star": 121,
+    "max_level": 50,
+    "level_up_cost_count": 240,
+    "star_up_cost_count": 1190,
+    "star_effect_value": [
+      1210,
+      1210
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 599030000,
+    "level_add_power": 240000
+  },
+  {
+    "tid": 123,
+    "star": 122,
+    "max_level": 50,
+    "level_up_cost_count": 240,
+    "star_up_cost_count": 1200,
+    "star_effect_value": [
+      1220,
+      1220
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 611030000,
+    "level_add_power": 240000
+  },
+  {
+    "tid": 124,
+    "star": 123,
+    "max_level": 50,
+    "level_up_cost_count": 240,
+    "star_up_cost_count": 1210,
+    "star_effect_value": [
+      1230,
+      1230
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 623130000,
+    "level_add_power": 240000
+  },
+  {
+    "tid": 125,
+    "star": 124,
+    "max_level": 50,
+    "level_up_cost_count": 240,
+    "star_up_cost_count": 1220,
+    "star_effect_value": [
+      1240,
+      1240
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 635330000,
+    "level_add_power": 240000
+  },
+  {
+    "tid": 126,
+    "star": 125,
+    "max_level": 50,
+    "level_up_cost_count": 250,
+    "star_up_cost_count": 1230,
+    "star_effect_value": [
+      1250,
+      1250
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 647630000,
+    "level_add_power": 250000
+  },
+  {
+    "tid": 127,
+    "star": 126,
+    "max_level": 50,
+    "level_up_cost_count": 250,
+    "star_up_cost_count": 1250,
+    "star_effect_value": [
+      1260,
+      1260
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 660130000,
+    "level_add_power": 250000
+  },
+  {
+    "tid": 128,
+    "star": 127,
+    "max_level": 50,
+    "level_up_cost_count": 250,
+    "star_up_cost_count": 1260,
+    "star_effect_value": [
+      1270,
+      1270
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 672730000,
+    "level_add_power": 250000
+  },
+  {
+    "tid": 129,
+    "star": 128,
+    "max_level": 50,
+    "level_up_cost_count": 250,
+    "star_up_cost_count": 1270,
+    "star_effect_value": [
+      1280,
+      1280
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 685430000,
+    "level_add_power": 250000
+  },
+  {
+    "tid": 130,
+    "star": 129,
+    "max_level": 50,
+    "level_up_cost_count": 260,
+    "star_up_cost_count": 1280,
+    "star_effect_value": [
+      1290,
+      1290
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 698230000,
+    "level_add_power": 260000
+  },
+  {
+    "tid": 131,
+    "star": 130,
+    "max_level": 50,
+    "level_up_cost_count": 260,
+    "star_up_cost_count": 1290,
+    "star_effect_value": [
+      1300,
+      1300
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 711130000,
+    "level_add_power": 260000
+  },
+  {
+    "tid": 132,
+    "star": 131,
+    "max_level": 50,
+    "level_up_cost_count": 260,
+    "star_up_cost_count": 1310,
+    "star_effect_value": [
+      1310,
+      1310
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 724230000,
+    "level_add_power": 260000
+  },
+  {
+    "tid": 133,
+    "star": 132,
+    "max_level": 50,
+    "level_up_cost_count": 260,
+    "star_up_cost_count": 1320,
+    "star_effect_value": [
+      1320,
+      1320
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 737430000,
+    "level_add_power": 260000
+  },
+  {
+    "tid": 134,
+    "star": 133,
+    "max_level": 50,
+    "level_up_cost_count": 270,
+    "star_up_cost_count": 1330,
+    "star_effect_value": [
+      1330,
+      1330
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 750730000,
+    "level_add_power": 270000
+  },
+  {
+    "tid": 135,
+    "star": 134,
+    "max_level": 50,
+    "level_up_cost_count": 270,
+    "star_up_cost_count": 1360,
+    "star_effect_value": [
+      1340,
+      1340
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 764330000,
+    "level_add_power": 270000
+  },
+  {
+    "tid": 136,
+    "star": 135,
+    "max_level": 50,
+    "level_up_cost_count": 280,
+    "star_up_cost_count": 1380,
+    "star_effect_value": [
+      1350,
+      1350
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 778130000,
+    "level_add_power": 280000
+  },
+  {
+    "tid": 137,
+    "star": 136,
+    "max_level": 50,
+    "level_up_cost_count": 280,
+    "star_up_cost_count": 1400,
+    "star_effect_value": [
+      1360,
+      1360
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 792130000,
+    "level_add_power": 280000
+  },
+  {
+    "tid": 138,
+    "star": 137,
+    "max_level": 50,
+    "level_up_cost_count": 280,
+    "star_up_cost_count": 1420,
+    "star_effect_value": [
+      1370,
+      1370
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 806330000,
+    "level_add_power": 280000
+  },
+  {
+    "tid": 139,
+    "star": 138,
+    "max_level": 50,
+    "level_up_cost_count": 290,
+    "star_up_cost_count": 1450,
+    "star_effect_value": [
+      1380,
+      1380
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 820830000,
+    "level_add_power": 290000
+  },
+  {
+    "tid": 140,
+    "star": 139,
+    "max_level": 50,
+    "level_up_cost_count": 300,
+    "star_up_cost_count": 1480,
+    "star_effect_value": [
+      1390,
+      1390
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 835630000,
+    "level_add_power": 300000
+  },
+  {
+    "tid": 141,
+    "star": 140,
+    "max_level": 50,
+    "level_up_cost_count": 300,
+    "star_up_cost_count": 1500,
+    "star_effect_value": [
+      1400,
+      1400
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 850630000,
+    "level_add_power": 300000
+  },
+  {
+    "tid": 142,
+    "star": 141,
+    "max_level": 50,
+    "level_up_cost_count": 300,
+    "star_up_cost_count": 1520,
+    "star_effect_value": [
+      1410,
+      1410
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 865830000,
+    "level_add_power": 300000
+  },
+  {
+    "tid": 143,
+    "star": 142,
+    "max_level": 50,
+    "level_up_cost_count": 310,
+    "star_up_cost_count": 1550,
+    "star_effect_value": [
+      1420,
+      1420
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 881330000,
+    "level_add_power": 310000
+  },
+  {
+    "tid": 144,
+    "star": 143,
+    "max_level": 50,
+    "level_up_cost_count": 310,
+    "star_up_cost_count": 1570,
+    "star_effect_value": [
+      1430,
+      1430
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 897030000,
+    "level_add_power": 310000
+  },
+  {
+    "tid": 145,
+    "star": 144,
+    "max_level": 50,
+    "level_up_cost_count": 320,
+    "star_up_cost_count": 1590,
+    "star_effect_value": [
+      1440,
+      1440
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 912930000,
+    "level_add_power": 320000
+  },
+  {
+    "tid": 146,
+    "star": 145,
+    "max_level": 50,
+    "level_up_cost_count": 320,
+    "star_up_cost_count": 1610,
+    "star_effect_value": [
+      1450,
+      1450
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 929030000,
+    "level_add_power": 320000
+  },
+  {
+    "tid": 147,
+    "star": 146,
+    "max_level": 50,
+    "level_up_cost_count": 320,
+    "star_up_cost_count": 1620,
+    "star_effect_value": [
+      1460,
+      1460
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 945230000,
+    "level_add_power": 320000
+  },
+  {
+    "tid": 148,
+    "star": 147,
+    "max_level": 50,
+    "level_up_cost_count": 330,
+    "star_up_cost_count": 1640,
+    "star_effect_value": [
+      1470,
+      1470
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 961630000,
+    "level_add_power": 330000
+  },
+  {
+    "tid": 149,
+    "star": 148,
+    "max_level": 50,
+    "level_up_cost_count": 330,
+    "star_up_cost_count": 1660,
+    "star_effect_value": [
+      1480,
+      1480
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 978230000,
+    "level_add_power": 330000
+  },
+  {
+    "tid": 150,
+    "star": 149,
+    "max_level": 50,
+    "level_up_cost_count": 340,
+    "star_up_cost_count": 1680,
+    "star_effect_value": [
+      1490,
+      1490
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 995030000,
+    "level_add_power": 340000
+  },
+  {
+    "tid": 151,
+    "star": 150,
+    "max_level": 50,
+    "level_up_cost_count": 340,
+    "star_up_cost_count": 1700,
+    "star_effect_value": [
+      1500,
+      1500
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1012030000,
+    "level_add_power": 340000
+  },
+  {
+    "tid": 152,
+    "star": 151,
+    "max_level": 50,
+    "level_up_cost_count": 340,
+    "star_up_cost_count": 1720,
+    "star_effect_value": [
+      1510,
+      1510
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1029230000,
+    "level_add_power": 340000
+  },
+  {
+    "tid": 153,
+    "star": 152,
+    "max_level": 50,
+    "level_up_cost_count": 350,
+    "star_up_cost_count": 1730,
+    "star_effect_value": [
+      1520,
+      1520
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1046530000,
+    "level_add_power": 350000
+  },
+  {
+    "tid": 154,
+    "star": 153,
+    "max_level": 50,
+    "level_up_cost_count": 350,
+    "star_up_cost_count": 1750,
+    "star_effect_value": [
+      1530,
+      1530
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1064030000,
+    "level_add_power": 350000
+  },
+  {
+    "tid": 155,
+    "star": 154,
+    "max_level": 50,
+    "level_up_cost_count": 350,
+    "star_up_cost_count": 1770,
+    "star_effect_value": [
+      1540,
+      1540
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1081730000,
+    "level_add_power": 350000
+  },
+  {
+    "tid": 156,
+    "star": 155,
+    "max_level": 50,
+    "level_up_cost_count": 360,
+    "star_up_cost_count": 1800,
+    "star_effect_value": [
+      1550,
+      1550
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1099730000,
+    "level_add_power": 360000
+  },
+  {
+    "tid": 157,
+    "star": 156,
+    "max_level": 50,
+    "level_up_cost_count": 360,
+    "star_up_cost_count": 1810,
+    "star_effect_value": [
+      1560,
+      1560
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1117830000,
+    "level_add_power": 360000
+  },
+  {
+    "tid": 158,
+    "star": 157,
+    "max_level": 50,
+    "level_up_cost_count": 370,
+    "star_up_cost_count": 1830,
+    "star_effect_value": [
+      1570,
+      1570
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1136130000,
+    "level_add_power": 370000
+  },
+  {
+    "tid": 159,
+    "star": 158,
+    "max_level": 50,
+    "level_up_cost_count": 370,
+    "star_up_cost_count": 1850,
+    "star_effect_value": [
+      1580,
+      1580
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1154630000,
+    "level_add_power": 370000
+  },
+  {
+    "tid": 160,
+    "star": 159,
+    "max_level": 50,
+    "level_up_cost_count": 380,
+    "star_up_cost_count": 1880,
+    "star_effect_value": [
+      1590,
+      1590
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1173430000,
+    "level_add_power": 380000
+  },
+  {
+    "tid": 161,
+    "star": 160,
+    "max_level": 50,
+    "level_up_cost_count": 380,
+    "star_up_cost_count": 1890,
+    "star_effect_value": [
+      1600,
+      1600
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1192330000,
+    "level_add_power": 380000
+  },
+  {
+    "tid": 162,
+    "star": 161,
+    "max_level": 50,
+    "level_up_cost_count": 380,
+    "star_up_cost_count": 1920,
+    "star_effect_value": [
+      1610,
+      1610
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1211530000,
+    "level_add_power": 380000
+  },
+  {
+    "tid": 163,
+    "star": 162,
+    "max_level": 50,
+    "level_up_cost_count": 390,
+    "star_up_cost_count": 1940,
+    "star_effect_value": [
+      1620,
+      1620
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1230930000,
+    "level_add_power": 390000
+  },
+  {
+    "tid": 164,
+    "star": 163,
+    "max_level": 50,
+    "level_up_cost_count": 390,
+    "star_up_cost_count": 1960,
+    "star_effect_value": [
+      1630,
+      1630
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1250530000,
+    "level_add_power": 390000
+  },
+  {
+    "tid": 165,
+    "star": 164,
+    "max_level": 50,
+    "level_up_cost_count": 400,
+    "star_up_cost_count": 1980,
+    "star_effect_value": [
+      1640,
+      1640
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1270330000,
+    "level_add_power": 400000
+  },
+  {
+    "tid": 166,
+    "star": 165,
+    "max_level": 50,
+    "level_up_cost_count": 400,
+    "star_up_cost_count": 2000,
+    "star_effect_value": [
+      1650,
+      1650
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1290330000,
+    "level_add_power": 400000
+  },
+  {
+    "tid": 167,
+    "star": 166,
+    "max_level": 50,
+    "level_up_cost_count": 410,
+    "star_up_cost_count": 2030,
+    "star_effect_value": [
+      1660,
+      1660
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1310630000,
+    "level_add_power": 410000
+  },
+  {
+    "tid": 168,
+    "star": 167,
+    "max_level": 50,
+    "level_up_cost_count": 410,
+    "star_up_cost_count": 2050,
+    "star_effect_value": [
+      1670,
+      1670
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1331130000,
+    "level_add_power": 410000
+  },
+  {
+    "tid": 169,
+    "star": 168,
+    "max_level": 50,
+    "level_up_cost_count": 420,
+    "star_up_cost_count": 2080,
+    "star_effect_value": [
+      1680,
+      1680
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1351930000,
+    "level_add_power": 420000
+  },
+  {
+    "tid": 170,
+    "star": 169,
+    "max_level": 50,
+    "level_up_cost_count": 430,
+    "star_up_cost_count": 2130,
+    "star_effect_value": [
+      1690,
+      1690
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1373230000,
+    "level_add_power": 430000
+  },
+  {
+    "tid": 171,
+    "star": 170,
+    "max_level": 50,
+    "level_up_cost_count": 430,
+    "star_up_cost_count": 2170,
+    "star_effect_value": [
+      1700,
+      1700
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1394930000,
+    "level_add_power": 430000
+  },
+  {
+    "tid": 172,
+    "star": 171,
+    "max_level": 50,
+    "level_up_cost_count": 450,
+    "star_up_cost_count": 2230,
+    "star_effect_value": [
+      1710,
+      1710
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1417230000,
+    "level_add_power": 450000
+  },
+  {
+    "tid": 173,
+    "star": 172,
+    "max_level": 50,
+    "level_up_cost_count": 450,
+    "star_up_cost_count": 2270,
+    "star_effect_value": [
+      1720,
+      1720
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1439930000,
+    "level_add_power": 450000
+  },
+  {
+    "tid": 174,
+    "star": 173,
+    "max_level": 50,
+    "level_up_cost_count": 460,
+    "star_up_cost_count": 2320,
+    "star_effect_value": [
+      1730,
+      1730
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1463130000,
+    "level_add_power": 460000
+  },
+  {
+    "tid": 175,
+    "star": 174,
+    "max_level": 50,
+    "level_up_cost_count": 470,
+    "star_up_cost_count": 2370,
+    "star_effect_value": [
+      1740,
+      1740
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1486830000,
+    "level_add_power": 470000
+  },
+  {
+    "tid": 176,
+    "star": 175,
+    "max_level": 50,
+    "level_up_cost_count": 480,
+    "star_up_cost_count": 2420,
+    "star_effect_value": [
+      1750,
+      1750
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1511030000,
+    "level_add_power": 480000
+  },
+  {
+    "tid": 177,
+    "star": 176,
+    "max_level": 50,
+    "level_up_cost_count": 500,
+    "star_up_cost_count": 2480,
+    "star_effect_value": [
+      1760,
+      1760
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1535830000,
+    "level_add_power": 500000
+  },
+  {
+    "tid": 178,
+    "star": 177,
+    "max_level": 50,
+    "level_up_cost_count": 510,
+    "star_up_cost_count": 2530,
+    "star_effect_value": [
+      1770,
+      1770
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1561130000,
+    "level_add_power": 510000
+  },
+  {
+    "tid": 179,
+    "star": 178,
+    "max_level": 50,
+    "level_up_cost_count": 520,
+    "star_up_cost_count": 2580,
+    "star_effect_value": [
+      1780,
+      1780
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1586930000,
+    "level_add_power": 520000
+  },
+  {
+    "tid": 180,
+    "star": 179,
+    "max_level": 50,
+    "level_up_cost_count": 530,
+    "star_up_cost_count": 2650,
+    "star_effect_value": [
+      1790,
+      1790
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1613430000,
+    "level_add_power": 530000
+  },
+  {
+    "tid": 181,
+    "star": 180,
+    "max_level": 50,
+    "level_up_cost_count": 540,
+    "star_up_cost_count": 2700,
+    "star_effect_value": [
+      1800,
+      1800
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1640430000,
+    "level_add_power": 540000
+  },
+  {
+    "tid": 182,
+    "star": 181,
+    "max_level": 50,
+    "level_up_cost_count": 550,
+    "star_up_cost_count": 2740,
+    "star_effect_value": [
+      1810,
+      1810
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1667830000,
+    "level_add_power": 550000
+  },
+  {
+    "tid": 183,
+    "star": 182,
+    "max_level": 50,
+    "level_up_cost_count": 560,
+    "star_up_cost_count": 2780,
+    "star_effect_value": [
+      1820,
+      1820
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1695630000,
+    "level_add_power": 560000
+  },
+  {
+    "tid": 184,
+    "star": 183,
+    "max_level": 50,
+    "level_up_cost_count": 560,
+    "star_up_cost_count": 2810,
+    "star_effect_value": [
+      1830,
+      1830
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1723730000,
+    "level_add_power": 560000
+  },
+  {
+    "tid": 185,
+    "star": 184,
+    "max_level": 50,
+    "level_up_cost_count": 570,
+    "star_up_cost_count": 2850,
+    "star_effect_value": [
+      1840,
+      1840
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1752230000,
+    "level_add_power": 570000
+  },
+  {
+    "tid": 186,
+    "star": 185,
+    "max_level": 50,
+    "level_up_cost_count": 580,
+    "star_up_cost_count": 2880,
+    "star_effect_value": [
+      1850,
+      1850
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1781030000,
+    "level_add_power": 580000
+  },
+  {
+    "tid": 187,
+    "star": 186,
+    "max_level": 50,
+    "level_up_cost_count": 590,
+    "star_up_cost_count": 2930,
+    "star_effect_value": [
+      1860,
+      1860
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1810330000,
+    "level_add_power": 590000
+  },
+  {
+    "tid": 188,
+    "star": 187,
+    "max_level": 50,
+    "level_up_cost_count": 590,
+    "star_up_cost_count": 2970,
+    "star_effect_value": [
+      1870,
+      1870
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1840030000,
+    "level_add_power": 590000
+  },
+  {
+    "tid": 189,
+    "star": 188,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1880,
+      1880
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1870030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 190,
+    "star": 189,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1890,
+      1890
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1900030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 191,
+    "star": 190,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1900,
+      1900
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1930030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 192,
+    "star": 191,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1910,
+      1910
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1960030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 193,
+    "star": 192,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1920,
+      1920
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 1990030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 194,
+    "star": 193,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1930,
+      1930
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2020030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 195,
+    "star": 194,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1940,
+      1940
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2050030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 196,
+    "star": 195,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1950,
+      1950
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2080030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 197,
+    "star": 196,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1960,
+      1960
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2110030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 198,
+    "star": 197,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1970,
+      1970
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2140030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 199,
+    "star": 198,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1980,
+      1980
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2170030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 200,
+    "star": 199,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      1980,
+      1980
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2200030000,
+    "level_add_power": 600000
+  },
+  {
+    "tid": 201,
+    "star": 200,
+    "max_level": 50,
+    "level_up_cost_count": 600,
+    "star_up_cost_count": 3000,
+    "star_effect_value": [
+      2000,
+      2000
+    ],
+    "level_effect_value": [
+      100,
+      1000,
+      1000
+    ],
+    "star_power": 2230030000,
+    "level_add_power": 600000
+  }
+]

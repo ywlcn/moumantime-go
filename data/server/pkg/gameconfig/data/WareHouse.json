@@ -1,0 +1,402 @@
+[
+  {
+    "tid": 1,
+    "total_lv": 2,
+    "slot_max": 1,
+    "piece_rate": 50,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 2,
+    "total_lv": 3,
+    "slot_max": 2,
+    "piece_rate": 100,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 3,
+    "total_lv": 6,
+    "slot_max": 3,
+    "piece_rate": 150,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 4,
+    "total_lv": 7,
+    "slot_max": 4,
+    "piece_rate": 200,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 5,
+    "total_lv": 11,
+    "slot_max": 6,
+    "piece_rate": 250,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 6,
+    "total_lv": 15,
+    "slot_max": 8,
+    "piece_rate": 300,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 7,
+    "total_lv": 19,
+    "slot_max": 10,
+    "piece_rate": 350,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 8,
+    "total_lv": 25,
+    "slot_max": 12,
+    "piece_rate": 400,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 9,
+    "total_lv": 31,
+    "slot_max": 14,
+    "piece_rate": 450,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 10,
+    "total_lv": 35,
+    "slot_max": 16,
+    "piece_rate": 500,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 11,
+    "total_lv": 111,
+    "slot_max": 18,
+    "piece_rate": 550,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 12,
+    "total_lv": 196,
+    "slot_max": 20,
+    "piece_rate": 600,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 13,
+    "total_lv": 277,
+    "slot_max": 22,
+    "piece_rate": 640,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 14,
+    "total_lv": 364,
+    "slot_max": 24,
+    "piece_rate": 680,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 15,
+    "total_lv": 458,
+    "slot_max": 25,
+    "piece_rate": 710,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 16,
+    "total_lv": 537,
+    "slot_max": 26,
+    "piece_rate": 740,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 17,
+    "total_lv": 620,
+    "slot_max": 27,
+    "piece_rate": 760,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 18,
+    "total_lv": 708,
+    "slot_max": 28,
+    "piece_rate": 780,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 19,
+    "total_lv": 786,
+    "slot_max": 29,
+    "piece_rate": 800,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 20,
+    "total_lv": 868,
+    "slot_max": 30,
+    "piece_rate": 820,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 21,
+    "total_lv": 954,
+    "slot_max": 31,
+    "piece_rate": 840,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 22,
+    "total_lv": 1036,
+    "slot_max": 32,
+    "piece_rate": 860,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 23,
+    "total_lv": 1108,
+    "slot_max": 33,
+    "piece_rate": 880,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 24,
+    "total_lv": 1190,
+    "slot_max": 34,
+    "piece_rate": 900,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 25,
+    "total_lv": 1274,
+    "slot_max": 35,
+    "piece_rate": 920,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 26,
+    "total_lv": 1357,
+    "slot_max": 36,
+    "piece_rate": 940,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 27,
+    "total_lv": 1430,
+    "slot_max": 37,
+    "piece_rate": 960,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 28,
+    "total_lv": 1508,
+    "slot_max": 38,
+    "piece_rate": 980,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 29,
+    "total_lv": 1584,
+    "slot_max": 39,
+    "piece_rate": 1000,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 30,
+    "total_lv": 1674,
+    "slot_max": 40,
+    "piece_rate": 1020,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 31,
+    "total_lv": 1746,
+    "slot_max": 41,
+    "piece_rate": 1040,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 32,
+    "total_lv": 1815,
+    "slot_max": 42,
+    "piece_rate": 1060,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 33,
+    "total_lv": 1895,
+    "slot_max": 43,
+    "piece_rate": 1080,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 34,
+    "total_lv": 1969,
+    "slot_max": 44,
+    "piece_rate": 1100,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 35,
+    "total_lv": 2055,
+    "slot_max": 45,
+    "piece_rate": 1120,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 36,
+    "total_lv": 2125,
+    "slot_max": 46,
+    "piece_rate": 1140,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 37,
+    "total_lv": 2184,
+    "slot_max": 47,
+    "piece_rate": 1160,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 38,
+    "total_lv": 2266,
+    "slot_max": 48,
+    "piece_rate": 1180,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 39,
+    "total_lv": 2331,
+    "slot_max": 49,
+    "piece_rate": 1200,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 40,
+    "total_lv": 2386,
+    "slot_max": 50,
+    "piece_rate": 1220,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 41,
+    "total_lv": 2434,
+    "slot_max": 51,
+    "piece_rate": 1240,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 42,
+    "total_lv": 2480,
+    "slot_max": 52,
+    "piece_rate": 1260,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 43,
+    "total_lv": 2529,
+    "slot_max": 53,
+    "piece_rate": 1280,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 44,
+    "total_lv": 2595,
+    "slot_max": 54,
+    "piece_rate": 1300,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 45,
+    "total_lv": 2638,
+    "slot_max": 55,
+    "piece_rate": 1320,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 46,
+    "total_lv": 2676,
+    "slot_max": 56,
+    "piece_rate": 1340,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 47,
+    "total_lv": 2711,
+    "slot_max": 57,
+    "piece_rate": 1360,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 48,
+    "total_lv": 2739,
+    "slot_max": 58,
+    "piece_rate": 1380,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 49,
+    "total_lv": 2768,
+    "slot_max": 59,
+    "piece_rate": 1400,
+    "cost": 0,
+    "cost_count": 0
+  },
+  {
+    "tid": 50,
+    "total_lv": 8100,
+    "slot_max": 60,
+    "piece_rate": 1420,
+    "cost": 0,
+    "cost_count": 0
+  }
+]

@@ -1,0 +1,1705 @@
+{
+  "SixCampBuffWindows": [[11, 12, 14], [17, 18, 20]],
+  "SixCampBuffs": [
+    {"ID": 1, "Name": "攻城策应", "Desc": "攻城增益情报。当前尚未激活，城池详情出现对应增益后方可生效。", "EffectID": 0, "Percent": 0},
+    {"ID": 2, "Name": "固守协防", "Desc": "守城增益情报。当前尚未激活，不改变现有守军或城墙的战损规则。", "EffectID": 0, "Percent": 0},
+    {"ID": 3, "Name": "军需调度", "Desc": "军需增益情报。当前尚未激活，不额外增加兵力、资源或排名积分。", "EffectID": 0, "Percent": 0}
+  ],
+  "GreatNation": [
+    {
+      "ID": 1,
+      "Threshold": 20,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ],
+        [
+          {
+            "Item": 110124,
+            "Count": 5
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 2,
+      "Threshold": 40,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ],
+        [
+          {
+            "Item": 110008,
+            "Count": 5
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 3,
+      "Threshold": 60,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ],
+        [
+          {
+            "Item": 110021,
+            "Count": 5
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 4,
+      "Threshold": 80,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ],
+        [
+          {
+            "Item": 110065,
+            "Count": 5
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 5,
+      "Threshold": 100,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 10
+          }
+        ],
+        [
+          {
+            "Item": 110066,
+            "Count": 5
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 6,
+      "Threshold": 150,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 20
+          }
+        ],
+        [
+          {
+            "Item": 110130,
+            "Count": 10
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 7,
+      "Threshold": 200,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 30
+          }
+        ],
+        [
+          {
+            "Item": 110124,
+            "Count": 10
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 8,
+      "Threshold": 300,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 40
+          }
+        ],
+        [
+          {
+            "Item": 110008,
+            "Count": 10
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 9,
+      "Threshold": 500,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 50
+          }
+        ],
+        [
+          {
+            "Item": 110021,
+            "Count": 10
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 10,
+      "Threshold": 800,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 60
+          }
+        ],
+        [
+          {
+            "Item": 110065,
+            "Count": 10
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 11,
+      "Threshold": 1200,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 70
+          }
+        ],
+        [
+          {
+            "Item": 110066,
+            "Count": 10
+          }
+        ]
+      ]
+    },
+    {
+      "ID": 12,
+      "Threshold": 2000,
+      "Rewards": [
+        [
+          {
+            "Item": 101000,
+            "Count": 80
+          }
+        ],
+        [
+          {
+            "Item": 110130,
+            "Count": 10
+          }
+        ]
+      ]
+    }
+  ],
+  "FreeAds": [
+    {
+      "ID": 300201,
+      "Name": "免费礼包",
+      "Type": 201,
+      "Unlock": 1054,
+      "DailyLimit": 3,
+      "Tiers": [
+        {
+          "ID": 1,
+          "Threshold": 1,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110124,
+                "Count": 10
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 2,
+          "Threshold": 2,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110008,
+                "Count": 10
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 3,
+          "Threshold": 3,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110065,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 300203,
+      "Name": "每日福利",
+      "Type": 203,
+      "Unlock": 5930,
+      "DailyLimit": 5,
+      "Tiers": [
+        {
+          "ID": 1,
+          "Threshold": 1,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110021,
+                "Count": 1
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 2,
+          "Threshold": 3,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110066,
+                "Count": 2
+              }
+            ]
+          ]
+        },
+        {
+          "ID": 3,
+          "Threshold": 5,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 10
+              }
+            ],
+            [
+              {
+                "Item": 110130,
+                "Count": 3
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "JoyShops": {
+    "805": [
+      {
+        "Name": "玉璧兑换",
+        "Offer": {
+          "ID": 1,
+          "CostItem": 179001,
+          "Cost": 1,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 101000,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "名士兑换",
+        "Offer": {
+          "ID": 2,
+          "CostItem": 179001,
+          "Cost": 2,
+          "Limit": 5,
+          "Rewards": [
+            [
+              {
+                "Item": 110065,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "异兽培养",
+        "Offer": {
+          "ID": 3,
+          "CostItem": 179001,
+          "Cost": 2,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110066,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "寻访礼盒",
+        "Offer": {
+          "ID": 4,
+          "CostItem": 179001,
+          "Cost": 5,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110130,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "人口补给",
+        "Offer": {
+          "ID": 5,
+          "CostItem": 179001,
+          "Cost": 2,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110124,
+                "Count": 50
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "科技补给",
+        "Offer": {
+          "ID": 6,
+          "CostItem": 179001,
+          "Cost": 2,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110008,
+                "Count": 50
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "资源补给",
+        "Offer": {
+          "ID": 7,
+          "CostItem": 179001,
+          "Cost": 5,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110178,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "疆域补给",
+        "Offer": {
+          "ID": 8,
+          "CostItem": 179001,
+          "Cost": 5,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110021,
+                "Count": 5
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "名士大礼",
+        "Offer": {
+          "ID": 9,
+          "CostItem": 179001,
+          "Cost": 10,
+          "Limit": 5,
+          "Rewards": [
+            [
+              {
+                "Item": 110065,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "异兽大礼",
+        "Offer": {
+          "ID": 10,
+          "CostItem": 179001,
+          "Cost": 10,
+          "Limit": 5,
+          "Rewards": [
+            [
+              {
+                "Item": 110066,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      }
+    ],
+    "816": [
+      {
+        "Name": "灵气补给",
+        "Offer": {
+          "ID": 1,
+          "CostItem": 101000,
+          "Cost": 1,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 173107,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "灵气礼盒",
+        "Offer": {
+          "ID": 2,
+          "CostItem": 101000,
+          "Cost": 2,
+          "Limit": 5,
+          "Rewards": [
+            [
+              {
+                "Item": 173107,
+                "Count": 3
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "灵气大礼",
+        "Offer": {
+          "ID": 3,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 173107,
+                "Count": 15
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "名士培养",
+        "Offer": {
+          "ID": 4,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110065,
+                "Count": 5
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "异兽培养",
+        "Offer": {
+          "ID": 5,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110066,
+                "Count": 5
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "寻访礼盒",
+        "Offer": {
+          "ID": 6,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110130,
+                "Count": 2
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "人口补给",
+        "Offer": {
+          "ID": 7,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110124,
+                "Count": 100
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "科技补给",
+        "Offer": {
+          "ID": 8,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110008,
+                "Count": 100
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "资源补给",
+        "Offer": {
+          "ID": 9,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110178,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "疆域补给",
+        "Offer": {
+          "ID": 10,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110021,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      }
+    ],
+    "817": [
+      {
+        "Name": "灵气补给",
+        "Offer": {
+          "ID": 1,
+          "CostItem": 101000,
+          "Cost": 1,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 177106,
+                "Count": 1
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "灵气礼盒",
+        "Offer": {
+          "ID": 2,
+          "CostItem": 101000,
+          "Cost": 2,
+          "Limit": 5,
+          "Rewards": [
+            [
+              {
+                "Item": 177106,
+                "Count": 3
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "灵气大礼",
+        "Offer": {
+          "ID": 3,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 177106,
+                "Count": 15
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "名士培养",
+        "Offer": {
+          "ID": 4,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110065,
+                "Count": 5
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "异兽培养",
+        "Offer": {
+          "ID": 5,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110066,
+                "Count": 5
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "寻访礼盒",
+        "Offer": {
+          "ID": 6,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110130,
+                "Count": 2
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "人口补给",
+        "Offer": {
+          "ID": 7,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110124,
+                "Count": 100
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "科技补给",
+        "Offer": {
+          "ID": 8,
+          "CostItem": 101000,
+          "Cost": 5,
+          "Limit": 20,
+          "Rewards": [
+            [
+              {
+                "Item": 110008,
+                "Count": 100
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "资源补给",
+        "Offer": {
+          "ID": 9,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110178,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "Name": "疆域补给",
+        "Offer": {
+          "ID": 10,
+          "CostItem": 101000,
+          "Cost": 10,
+          "Limit": 10,
+          "Rewards": [
+            [
+              {
+                "Item": 110021,
+                "Count": 10
+              }
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "SkyAchievements": [
+    {
+      "ID": 30101,
+      "Kind": 301,
+      "Threshold": 1001,
+      "Reward": 1
+    },
+    {
+      "ID": 30102,
+      "Kind": 301,
+      "Threshold": 2001,
+      "Reward": 2
+    },
+    {
+      "ID": 30103,
+      "Kind": 301,
+      "Threshold": 3001,
+      "Reward": 4
+    },
+    {
+      "ID": 30201,
+      "Kind": 302,
+      "Threshold": 310,
+      "Reward": 1
+    },
+    {
+      "ID": 30202,
+      "Kind": 302,
+      "Threshold": 700,
+      "Reward": 2
+    },
+    {
+      "ID": 30203,
+      "Kind": 302,
+      "Threshold": 1000,
+      "Reward": 4
+    },
+    {
+      "ID": 30104,
+      "Kind": 301,
+      "Threshold": 4001,
+      "Reward": 12
+    },
+    {
+      "ID": 30204,
+      "Kind": 302,
+      "Threshold": 2000,
+      "Reward": 20
+    },
+    {
+      "ID": 30105,
+      "Kind": 301,
+      "Threshold": 5001,
+      "Reward": 15
+    },
+    {
+      "ID": 30205,
+      "Kind": 302,
+      "Threshold": 5000,
+      "Reward": 25
+    },
+    {
+      "ID": 30106,
+      "Kind": 301,
+      "Threshold": 6001,
+      "Reward": 18
+    },
+    {
+      "ID": 30206,
+      "Kind": 302,
+      "Threshold": 10000,
+      "Reward": 30
+    },
+    {
+      "ID": 30107,
+      "Kind": 301,
+      "Threshold": 7001,
+      "Reward": 21
+    },
+    {
+      "ID": 30207,
+      "Kind": 302,
+      "Threshold": 20000,
+      "Reward": 35
+    },
+    {
+      "ID": 30108,
+      "Kind": 301,
+      "Threshold": 8001,
+      "Reward": 24
+    },
+    {
+      "ID": 30208,
+      "Kind": 302,
+      "Threshold": 50000,
+      "Reward": 40
+    },
+    {
+      "ID": 30109,
+      "Kind": 301,
+      "Threshold": 9001,
+      "Reward": 27
+    },
+    {
+      "ID": 30209,
+      "Kind": 302,
+      "Threshold": 100000,
+      "Reward": 45
+    }
+  ],
+  "SkyTreasure": [
+    {
+      "ID": 1,
+      "Item": 177106,
+      "Count": 1,
+      "Weight": 9,
+      "Rare": false
+    },
+    {
+      "ID": 2,
+      "Item": 177106,
+      "Count": 3,
+      "Weight": 1,
+      "Rare": true
+    },
+    {
+      "ID": 3,
+      "Item": 110065,
+      "Count": 1,
+      "Weight": 9,
+      "Rare": false
+    },
+    {
+      "ID": 4,
+      "Item": 110065,
+      "Count": 3,
+      "Weight": 1,
+      "Rare": true
+    },
+    {
+      "ID": 5,
+      "Item": 110066,
+      "Count": 1,
+      "Weight": 9,
+      "Rare": false
+    },
+    {
+      "ID": 6,
+      "Item": 110066,
+      "Count": 3,
+      "Weight": 1,
+      "Rare": true
+    },
+    {
+      "ID": 7,
+      "Item": 110130,
+      "Count": 1,
+      "Weight": 9,
+      "Rare": false
+    },
+    {
+      "ID": 8,
+      "Item": 110130,
+      "Count": 3,
+      "Weight": 1,
+      "Rare": true
+    },
+    {
+      "ID": 9,
+      "Item": 110178,
+      "Count": 1,
+      "Weight": 9,
+      "Rare": false
+    },
+    {
+      "ID": 10,
+      "Item": 110178,
+      "Count": 3,
+      "Weight": 1,
+      "Rare": true
+    }
+  ],
+  "Bowl": [
+    {
+      "ID": 1,
+      "Item": 101000,
+      "Count": 10,
+      "Weight": 28,
+      "Gear": 1
+    },
+    {
+      "ID": 2,
+      "Item": 101000,
+      "Count": 20,
+      "Weight": 10,
+      "Gear": 2
+    },
+    {
+      "ID": 3,
+      "Item": 101000,
+      "Count": 50,
+      "Weight": 2,
+      "Gear": 3
+    },
+    {
+      "ID": 4,
+      "Item": 110065,
+      "Count": 10,
+      "Weight": 14,
+      "Gear": 1
+    },
+    {
+      "ID": 5,
+      "Item": 110065,
+      "Count": 20,
+      "Weight": 5,
+      "Gear": 2
+    },
+    {
+      "ID": 6,
+      "Item": 110065,
+      "Count": 50,
+      "Weight": 1,
+      "Gear": 3
+    },
+    {
+      "ID": 7,
+      "Item": 110066,
+      "Count": 10,
+      "Weight": 14,
+      "Gear": 1
+    },
+    {
+      "ID": 8,
+      "Item": 110066,
+      "Count": 20,
+      "Weight": 5,
+      "Gear": 2
+    },
+    {
+      "ID": 9,
+      "Item": 110066,
+      "Count": 50,
+      "Weight": 1,
+      "Gear": 3
+    },
+    {
+      "ID": 10,
+      "Item": 110130,
+      "Count": 10,
+      "Weight": 14,
+      "Gear": 1
+    },
+    {
+      "ID": 11,
+      "Item": 110130,
+      "Count": 20,
+      "Weight": 5,
+      "Gear": 2
+    },
+    {
+      "ID": 12,
+      "Item": 110130,
+      "Count": 50,
+      "Weight": 1,
+      "Gear": 3
+    }
+  ],
+  "ChaosCompose": {
+    "Period": 10,
+    "Normal": [
+      {
+        "Item": 101000,
+        "Count": 1
+      },
+      {
+        "Item": 110065,
+        "Count": 1
+      },
+      {
+        "Item": 110066,
+        "Count": 1
+      },
+      {
+        "Item": 110124,
+        "Count": 10
+      },
+      {
+        "Item": 110008,
+        "Count": 10
+      }
+    ],
+    "Rare": [
+      {
+        "Item": 101000,
+        "Count": 10
+      },
+      {
+        "Item": 110065,
+        "Count": 10
+      },
+      {
+        "Item": 110066,
+        "Count": 10
+      },
+      {
+        "Item": 110130,
+        "Count": 5
+      },
+      {
+        "Item": 110178,
+        "Count": 5
+      }
+    ]
+  },
+  "ChaosCaves": {
+    "1": {
+      "Item": 101000,
+      "Count": 1
+    },
+    "2": {
+      "Item": 110065,
+      "Count": 1
+    },
+    "3": {
+      "Item": 110066,
+      "Count": 1
+    },
+    "4": {
+      "Item": 110124,
+      "Count": 10
+    },
+    "5": {
+      "Item": 110008,
+      "Count": 10
+    },
+    "6": {
+      "Item": 110021,
+      "Count": 1
+    },
+    "7": {
+      "Item": 110130,
+      "Count": 1
+    }
+  },
+  "MeritThresholds": [
+    10,
+    100,
+    1000,
+    4500,
+    10000,
+    25000,
+    50000,
+    100000,
+    250000
+  ],
+  "MeritRewards": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    30,
+    50,
+    80,
+    120
+  ],
+  "RankTiers": {
+    "SkyPoint": [
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        4,
+        7,
+        2
+      ],
+      [
+        8,
+        15,
+        3
+      ],
+      [
+        16,
+        31,
+        5
+      ],
+      [
+        32,
+        63,
+        8
+      ],
+      [
+        64,
+        9007199254740991,
+        12
+      ]
+    ],
+    "SkyFinal": [
+      [
+        1,
+        1,
+        8
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        8,
+        2
+      ]
+    ],
+    "SixPeakPlayer": [
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        4,
+        10,
+        1
+      ],
+      [
+        11,
+        25,
+        1
+      ],
+      [
+        26,
+        50,
+        1
+      ],
+      [
+        51,
+        100,
+        1
+      ]
+    ],
+    "SixPeakUnion": [
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        4,
+        6,
+        1
+      ],
+      [
+        7,
+        9,
+        1
+      ],
+      [
+        10,
+        12,
+        1
+      ]
+    ],
+    "YanPlayer": [
+      [
+        1,
+        1,
+        10
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        4,
+        10,
+        8
+      ],
+      [
+        11,
+        25,
+        5
+      ],
+      [
+        26,
+        50,
+        3
+      ],
+      [
+        51,
+        100,
+        1
+      ]
+    ],
+    "YanUnion": [
+      [
+        1,
+        1,
+        10
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        7,
+        12,
+        5
+      ]
+    ],
+    "YanCamp": [
+      [
+        1,
+        1,
+        10
+      ],
+      [
+        2,
+        2,
+        10
+      ],
+      [
+        3,
+        3,
+        10
+      ]
+    ]
+  },
+  "Parameters": {
+    "YanFire": {
+      "YAN_FIRE_OPEN_HOUR": "0|24",
+      "YAN_FIRE_GRADE_CNT_PARAM": "10|30|60",
+      "YAN_FIRE_GRADE_APPLY_CNT_PARAM": "10|30|60",
+      "YAN_FIRE_GRADE_APPLY_CNT_MAX_PARAM": "100|100|100",
+      "YAN_FIRE_GRADE_CD_TIME": "1|1|1",
+      "YAN_FIRE_CITY_SOLDIER_RECOVER_SECOND": "60",
+      "YAN_FIRE_JUNGLE1_REFRESH_TIME": "0:12|12:24",
+      "YAN_FIRE_JUNGLE2_REFRESH_TIME": "0:12|12:24",
+      "JUNGLE_BUFF_LIST": "100|100|100|100",
+      "JUNGLE_CAMP_LIST": "5|6|5|6",
+      "JUNGLE_BUFF_KEEP_HOUR": "1",
+      "YAN_FIRE_STRATEGIC_REFRESH_PARAM": "1|3",
+      "YAN_FIRE_STRATEGIC_REWARD_PARAM": "161006=1;161006=1;161006=1;161006=1;161006=1;161006=1",
+      "YAN_FIRE_INIT_STRATEGIC_CITY_LIST": "1069|1029|1104",
+      "YAN_FIRE_CAVALRY_ITEM_ID": "161002",
+      "YAN_FIRE_FAME_ID": "161003",
+      "YAN_FIRE_ENERGY_LV_NAME": "初级|中级|高级",
+      "YAN_FIRE_TROOPS_UPPER_LIMIT": "0=1|2|1|100|10",
+      "YAN_FIRE_SOLDIER_RECYCLE_RATIO": "100",
+      "YAN_FIRE_SOLDIER_PRARM3": "100",
+      "YAN_FIRE_RUN_BASE_SPEED": "1",
+      "YAN_FIRE_SOLDIER_BASE": "100",
+      "YAN_FIRE_ADD_SOLDIER_RATIO": "100",
+      "YAN_FIRE_WOUNDED_SOLDIER_RATIO": "50",
+      "YAN_FIRE_WOUNDED_SOLDIER_MAX": "10000",
+      "YAN_FIRE_WOUNDED_SOLDIER_RECOVER_SPEED": "1",
+      "YAN_FIRE_RESERVE_MIN_LIMIT": "1",
+      "YAN_FIRE_TROOPS_LOWER_LIMIT": "1",
+      "YAN_FIRE_ENERGY_NAME_COLOR": "#FFFFFF|#A8EC7C|#FFD700",
+      "YAN_FIRE_ENERGY_NAME_ICON": "icons/item/yanyun_copper|icons/item/yanyun_silver|icons/item/yanyun_gold",
+      "YAN_FIRE_ADD_RESERVE_COUNT": "100",
+      "YAN_FIRE_RESULT_TIME": "10",
+      "YAN_FIRE_CITY_DISTANCE": "1",
+      "YAN_FIRE_SOLIDER_LOWER_LIMIT": "1",
+      "YAN_FIRE_MASTER_CD": "60",
+      "JUNGLE_SETTLE_SCORE": "100",
+      "YAN_FIRE_ENERGY_PARAM": "10|10;30|20",
+      "YAN_FIRE_PERIOD_END_TIME": "16|24|34",
+      "YAN_FIRE_BATTLE_TIME": "60",
+      "YAN_FIRE_SPEED_UP_BATTLE_TIME": "10",
+      "YAN_FIRE_MORALE_PARAMS": "100|10",
+      "YAN_FIRE_MORALE_RECOVERY_NUM": "1",
+      "YAN_FIRE_MORALE_RECOVERY_TIME": "60",
+      "YAN_FIRE_ITEM_ENERGY": "161004|100;161005|50;161006|10",
+      "YAN_FIRE_BATTLE_PASS_BUFF_VALUE_PARAM": "0|0",
+      "YAN_FIRE_IS_OPEN_PLOY": "1",
+      "CENTER_OPEN_TIME": "1:0:24|2:0:24|3:0:24",
+      "JUNGLE_LAST_OPEN_TIME": "3:0:24",
+      "ROUND_RANK_SCORE": "1|100;2|50;3|25",
+      "YAN_FIRE_MAX_JOIN_UNION_NUM": "100"
+    },
+    "SixCamp": {
+      "SIX_CAMP_CAVALRY_ITEM_ID": "110193",
+      "SIX_CAMP_ITEM_ENERGY": "110193|1|1;110100|1|1;110101|1|1",
+      "SIX_CAMP_BATTLE_TIME": "30",
+      "SIX_CAMP_ADD_RESERVE_COUNT": "1",
+      "SIX_CAMP_SPEEDUP_COST": "101000=1",
+      "SIX_CAMP_SPEEDUP_LIMIT": "10",
+      "SIX_CAMP_SPEEDUP_MIN_TIME": "10",
+      "SIX_CAMP_ROUND_BATTLE_PERIOD": "30",
+      "SIX_CAMP_WAKAN_UNIFY_TIME": "60",
+      "SIX_CAMP_CHANGE_CITY_TITLE_CD": "60",
+      "SIX_CAMP_REFRESH_BUFF_RANGE": "1|3",
+      "SIX_CAMP_STRATEGY_MAX": "100",
+      "SIX_CAMP_ENERGY_LV_NAME": "平稳|振奋|高昂",
+      "SIX_CAMP_MORALE_PARAMS": "100|0",
+      "SIX_CAMP_MORALE_RECOVERY_NUM": "1",
+      "SIX_CAMP_MORALE_RECOVERY_TIME": "60",
+      "SIX_CAMP_QUICK_CLICK": "1",
+      "SIX_CAMP_ENERGY_PARAM": "100|1;200|2",
+      "SIX_CAMP_FAME_CITY": "1|0",
+      "SIX_CAMP_WALL_RECOVERY_TIME": "60",
+      "SIX_CAMP_DEFENDER_RECOVERY_TIME": "60",
+      "SIX_CAMP_CITY_EVENT_TIME": "0|3600|7200",
+      "SIX_CAMP_ENERGY_NAME_COLOR": "ffffff|a8ec7c|ffcc00",
+      "SIX_CAMP_ENERGY_NAME_ICON": "1|2|3",
+      "SIX_CAMP_PERIOD_TIME": "0=1|2|3|4|5|6|7|8",
+      "SIX_CAMP_MILITARY_EXPLOIT": "1|1|1",
+      "SIX_CAMP_TROOPS_UPPER_LIMIT": "0=1|1000",
+      "SIX_CAMP_FAME_ID": "110193",
+      "SIX_CAMP_TROOPS_LOWER_LIMIT": "1",
+      "SIX_CAMP_BACK_SCORE_RATE": "100",
+      "SIX_CAMP_BACK_SCORE_TIME": "1|0",
+      "SIX_CAMP_BACK_SCORE_LIMIT_RATE": "1000",
+      "SIX_CAMP_SPEEDUP_LIMIT_SHOW_EFFECT": "10",
+      "SIX_CAMP_SOLIDER_LOWER_LIMIT": "1",
+      "SIX_CAMP_PEAK_ISOPEN": "0",
+      "SIX_CAMP_PEAK_REWARD": "",
+      "PEAK_CAMP_QUALIFICATION": "",
+      "SIX_CAMP_PEAK_CONTENT": "",
+      "SIX_CAMP_PEAK_CONTENT2": "",
+      "SIX_CAMP_MOVE_TIME_FIX": "1",
+      "SIX_CAMP_PEAK_OPENTIME": "0",
+      "SIX_CAMP_GUESS_END_TIME": "0",
+      "SIX_CAMP_ENERGY_BUFF": "",
+      "SIX_CAMP_INIT_PROTECT_TIME": "60",
+      "SIX_CAMP_ADVANCE_EVENT_TIME": "",
+      "SIX_CAMP_ADVANCE_EVENT_ACTION": ""
+    },
+    "SixCampPeak": {
+      "SIX_CAMP_CAVALRY_ITEM_ID": "110193",
+      "SIX_CAMP_ITEM_ENERGY": "110193|1|1;110100|1|1;110101|1|1",
+      "SIX_CAMP_BATTLE_TIME": "30",
+      "SIX_CAMP_ADD_RESERVE_COUNT": "1",
+      "SIX_CAMP_SPEEDUP_COST": "101000=1",
+      "SIX_CAMP_SPEEDUP_LIMIT": "10",
+      "SIX_CAMP_SPEEDUP_MIN_TIME": "10",
+      "SIX_CAMP_ROUND_BATTLE_PERIOD": "30",
+      "SIX_CAMP_WAKAN_UNIFY_TIME": "60",
+      "SIX_CAMP_CHANGE_CITY_TITLE_CD": "60",
+      "SIX_CAMP_REFRESH_BUFF_RANGE": "1|3",
+      "SIX_CAMP_STRATEGY_MAX": "100",
+      "SIX_CAMP_ENERGY_LV_NAME": "平稳|振奋|高昂",
+      "SIX_CAMP_MORALE_PARAMS": "100|0",
+      "SIX_CAMP_MORALE_RECOVERY_NUM": "1",
+      "SIX_CAMP_MORALE_RECOVERY_TIME": "60",
+      "SIX_CAMP_QUICK_CLICK": "1",
+      "SIX_CAMP_ENERGY_PARAM": "100|1;200|2",
+      "SIX_CAMP_FAME_CITY": "1|0",
+      "SIX_CAMP_WALL_RECOVERY_TIME": "60",
+      "SIX_CAMP_DEFENDER_RECOVERY_TIME": "60",
+      "SIX_CAMP_CITY_EVENT_TIME": "0|3600|7200",
+      "SIX_CAMP_ENERGY_NAME_COLOR": "ffffff|a8ec7c|ffcc00",
+      "SIX_CAMP_ENERGY_NAME_ICON": "1|2|3",
+      "SIX_CAMP_PERIOD_TIME": "0=1|2|3|4|5|6|7|8",
+      "SIX_CAMP_MILITARY_EXPLOIT": "1|1|1",
+      "SIX_CAMP_TROOPS_UPPER_LIMIT": "0=1|1000",
+      "SIX_CAMP_FAME_ID": "110193",
+      "SIX_CAMP_TROOPS_LOWER_LIMIT": "1",
+      "SIX_CAMP_BACK_SCORE_RATE": "100",
+      "SIX_CAMP_BACK_SCORE_TIME": "1|0",
+      "SIX_CAMP_BACK_SCORE_LIMIT_RATE": "1000",
+      "SIX_CAMP_SPEEDUP_LIMIT_SHOW_EFFECT": "10",
+      "SIX_CAMP_SOLIDER_LOWER_LIMIT": "1",
+      "SIX_CAMP_PEAK_ISOPEN": "0",
+      "SIX_CAMP_PEAK_REWARD": "",
+      "PEAK_CAMP_QUALIFICATION": "",
+      "SIX_CAMP_PEAK_CONTENT": "",
+      "SIX_CAMP_PEAK_CONTENT2": "",
+      "SIX_CAMP_MOVE_TIME_FIX": "1",
+      "SIX_CAMP_PEAK_OPENTIME": "0",
+      "SIX_CAMP_GUESS_END_TIME": "0",
+      "SIX_CAMP_ENERGY_BUFF": "",
+      "SIX_CAMP_INIT_PROTECT_TIME": "60",
+      "SIX_CAMP_ADVANCE_EVENT_TIME": "",
+      "SIX_CAMP_ADVANCE_EVENT_ACTION": ""
+    },
+    "SixCampVariant": {
+      "SIX_CAMP_CAVALRY_ITEM_ID": "110193",
+      "SIX_CAMP_ITEM_ENERGY": "110193|1|1;110100|1|1;110101|1|1",
+      "SIX_CAMP_BATTLE_TIME": "30",
+      "SIX_CAMP_ADD_RESERVE_COUNT": "1",
+      "SIX_CAMP_SPEEDUP_COST": "101000=1",
+      "SIX_CAMP_SPEEDUP_LIMIT": "10",
+      "SIX_CAMP_SPEEDUP_MIN_TIME": "10",
+      "SIX_CAMP_ROUND_BATTLE_PERIOD": "30",
+      "SIX_CAMP_WAKAN_UNIFY_TIME": "60",
+      "SIX_CAMP_CHANGE_CITY_TITLE_CD": "60",
+      "SIX_CAMP_REFRESH_BUFF_RANGE": "1|3",
+      "SIX_CAMP_STRATEGY_MAX": "100",
+      "SIX_CAMP_ENERGY_LV_NAME": "平稳|振奋|高昂",
+      "SIX_CAMP_MORALE_PARAMS": "100|0",
+      "SIX_CAMP_MORALE_RECOVERY_NUM": "1",
+      "SIX_CAMP_MORALE_RECOVERY_TIME": "60",
+      "SIX_CAMP_QUICK_CLICK": "1",
+      "SIX_CAMP_ENERGY_PARAM": "100|1;200|2",
+      "SIX_CAMP_FAME_CITY": "1|0",
+      "SIX_CAMP_WALL_RECOVERY_TIME": "60",
+      "SIX_CAMP_DEFENDER_RECOVERY_TIME": "60",
+      "SIX_CAMP_CITY_EVENT_TIME": "0|3600|7200",
+      "SIX_CAMP_ENERGY_NAME_COLOR": "ffffff|a8ec7c|ffcc00",
+      "SIX_CAMP_ENERGY_NAME_ICON": "1|2|3",
+      "SIX_CAMP_PERIOD_TIME": "0=1|2|3|4|5|6|7|8",
+      "SIX_CAMP_MILITARY_EXPLOIT": "1|1|1",
+      "SIX_CAMP_TROOPS_UPPER_LIMIT": "0=1|1000",
+      "SIX_CAMP_FAME_ID": "110193",
+      "SIX_CAMP_TROOPS_LOWER_LIMIT": "1",
+      "SIX_CAMP_BACK_SCORE_RATE": "100",
+      "SIX_CAMP_BACK_SCORE_TIME": "1|0",
+      "SIX_CAMP_BACK_SCORE_LIMIT_RATE": "1000",
+      "SIX_CAMP_SPEEDUP_LIMIT_SHOW_EFFECT": "10",
+      "SIX_CAMP_SOLIDER_LOWER_LIMIT": "1",
+      "SIX_CAMP_PEAK_ISOPEN": "0",
+      "SIX_CAMP_PEAK_REWARD": "",
+      "PEAK_CAMP_QUALIFICATION": "",
+      "SIX_CAMP_PEAK_CONTENT": "",
+      "SIX_CAMP_PEAK_CONTENT2": "",
+      "SIX_CAMP_MOVE_TIME_FIX": "1",
+      "SIX_CAMP_PEAK_OPENTIME": "0",
+      "SIX_CAMP_GUESS_END_TIME": "0",
+      "SIX_CAMP_ENERGY_BUFF": "",
+      "SIX_CAMP_INIT_PROTECT_TIME": "60",
+      "SIX_CAMP_ADVANCE_EVENT_TIME": "",
+      "SIX_CAMP_ADVANCE_EVENT_ACTION": ""
+    },
+    "SkyBattle": {
+      "SKY_BATTLE_ATTEND_CRITERIA": "0",
+      "SKY_BATTLE_ARENA_TEAM": "3",
+      "SKY_BATTLE_AUTO_MOVE_TIME": "0",
+      "SKY_BATTLE_AUTO_MOVE_DISTANCE": "0",
+      "SKY_BATTLE_CHALLENGE_DISTANCE": "0",
+      "SKY_BATTLE_FIGHT_TIME": "10",
+      "SKY_BATTLE_PROTECT_TIME": "20",
+      "SKY_BATTLE_AUTO_CHALLENGE_TIME": "0",
+      "SKY_BATTLE_AUTO_CHALLENGE_INTERVAL": "0",
+      "SKY_BATTLE_FATIGUE_DEBUFF": "0",
+      "SKY_BATTLE_FIGHT_LOG_LIMIT": "200",
+      "SKY_BATTLE_SPECIAL_FIGHT_LOG": "200|0|0",
+      "SKY_BATTLE_BREAKOUT_POINTS": "",
+      "SKY_BATTLE_EVEN_POWER_GAP": "0",
+      "SKY_BATTLE_PREPARE_TIME": "0",
+      "SCORE_ID": "179001"
+    },
+    "PetFight": {
+      "room_role_max": "4",
+      "room_pet_max": "4",
+      "join_max": "2",
+      "time": "30",
+      "rank_score": "10|20|30",
+      "free_count": "1",
+      "join_cost": "1|2"
+    }
+  },
+  "PetQuality": [
+    {
+      "quality": 1,
+      "initHp": 100,
+      "hpRate": 100,
+      "roundParams": "600|1000"
+    },
+    {
+      "quality": 2,
+      "initHp": 200,
+      "hpRate": 100,
+      "roundParams": "600|1000"
+    },
+    {
+      "quality": 3,
+      "initHp": 300,
+      "hpRate": 100,
+      "roundParams": "600|1000"
+    },
+    {
+      "quality": 4,
+      "initHp": 400,
+      "hpRate": 100,
+      "roundParams": "600|1000"
+    },
+    {
+      "quality": 5,
+      "initHp": 500,
+      "hpRate": 100,
+      "roundParams": "600|1000"
+    },
+    {
+      "quality": 6,
+      "initHp": 600,
+      "hpRate": 100,
+      "roundParams": "600|1000"
+    }
+  ],
+  "HorseEventRewards": [
+    150,
+    120,
+    100,
+    80
+  ],
+  "FixedRewards": {
+    "Worship": 1,
+    "Floor": 5,
+    "YanJungle": 10,
+    "YanJob": 10,
+    "YanJobWorship": 1,
+    "SixBorrow": 10,
+    "SixFly": 10,
+    "SixCheer": 1,
+    "Guess1": 1,
+    "Guess2": 2,
+    "Guess3": 3,
+    "King": 4,
+    "KingOther": 2,
+    "KingLeaderMultiplier": 2
+  }
+}

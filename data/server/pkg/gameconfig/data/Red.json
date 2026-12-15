@@ -1,0 +1,246 @@
+[
+  {
+    "tid": 1,
+    "dump_name": "名士寻访",
+    "parents": [],
+    "arg_type": 3,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 2,
+    "dump_name": "国策召议",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 3,
+    "dump_name": "国策召议_广告",
+    "parents": [
+      2
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 4,
+    "dump_name": "国策召议_道具",
+    "parents": [
+      2
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 5,
+    "dump_name": "",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 6,
+    "dump_name": "藏品鉴定_广告",
+    "parents": [
+      5
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 7,
+    "dump_name": "藏品鉴定_道具",
+    "parents": [
+      5
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 8,
+    "dump_name": "巨作抽卡",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 9,
+    "dump_name": "巨作抽卡_广告",
+    "parents": [
+      8
+    ],
+    "arg_type": 4,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 10,
+    "dump_name": "巨作抽卡_道具",
+    "parents": [
+      8
+    ],
+    "arg_type": 4,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 11,
+    "dump_name": "私宅抽卡",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 12,
+    "dump_name": "私宅抽卡_广告",
+    "parents": [
+      11
+    ],
+    "arg_type": 5,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 13,
+    "dump_name": "私宅抽卡_道具",
+    "parents": [
+      11
+    ],
+    "arg_type": 5,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 14,
+    "dump_name": "座驾升级",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 15,
+    "dump_name": "顾问选拔次数",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 16,
+    "dump_name": "长城修筑",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 17,
+    "dump_name": "精研可研究",
+    "parents": [],
+    "arg_type": 6,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 18,
+    "dump_name": "活动根红点",
+    "parents": [],
+    "arg_type": 7,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 19,
+    "dump_name": "寻味华夏入口",
+    "parents": [
+      2620018
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 20,
+    "dump_name": "烹饪",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 21,
+    "dump_name": "百桌称号奖励",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 22,
+    "dump_name": "可种养",
+    "parents": [
+      19
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 23,
+    "dump_name": "可收获",
+    "parents": [
+      19
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 24,
+    "dump_name": "可协助",
+    "parents": [
+      19
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 25,
+    "dump_name": "有订单",
+    "parents": [
+      19
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 26,
+    "dump_name": "开席红点",
+    "parents": [
+      19
+    ],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  },
+  {
+    "tid": 27,
+    "dump_name": "吃席红点",
+    "parents": [],
+    "arg_type": 0,
+    "mod": 0,
+    "reset_type": 0
+  }
+]

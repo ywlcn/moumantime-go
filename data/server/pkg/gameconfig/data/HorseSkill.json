@@ -1,0 +1,299 @@
+[
+  {
+    "tid": 1,
+    "lv": 1,
+    "skill_effect": 1,
+    "value": 10,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 2,
+    "lv": 2,
+    "skill_effect": 1,
+    "value": 20,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "skill_effect": 1,
+    "value": 30,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 4,
+    "lv": 4,
+    "skill_effect": 1,
+    "value": 50,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 5,
+    "lv": 5,
+    "skill_effect": 1,
+    "value": 80,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 6,
+    "lv": 6,
+    "skill_effect": 1,
+    "value": 100,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 7,
+    "lv": 1,
+    "skill_effect": 2,
+    "value": 5,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 8,
+    "lv": 2,
+    "skill_effect": 2,
+    "value": 10,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 9,
+    "lv": 3,
+    "skill_effect": 2,
+    "value": 15,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 10,
+    "lv": 4,
+    "skill_effect": 2,
+    "value": 20,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 11,
+    "lv": 5,
+    "skill_effect": 2,
+    "value": 30,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 12,
+    "lv": 6,
+    "skill_effect": 2,
+    "value": 50,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 13,
+    "lv": 1,
+    "skill_effect": 3,
+    "value": 3,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 14,
+    "lv": 2,
+    "skill_effect": 3,
+    "value": 5,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 15,
+    "lv": 3,
+    "skill_effect": 3,
+    "value": 8,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 16,
+    "lv": 4,
+    "skill_effect": 3,
+    "value": 10,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 17,
+    "lv": 5,
+    "skill_effect": 3,
+    "value": 15,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 18,
+    "lv": 6,
+    "skill_effect": 3,
+    "value": 20,
+    "time": 3000,
+    "accelerate_time": 1000,
+    "record_cd": true
+  },
+  {
+    "tid": 19,
+    "lv": 1,
+    "skill_effect": 4,
+    "value": 0,
+    "time": 2000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 20,
+    "lv": 2,
+    "skill_effect": 4,
+    "value": 0,
+    "time": 3000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 21,
+    "lv": 3,
+    "skill_effect": 4,
+    "value": 0,
+    "time": 4000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 22,
+    "lv": 4,
+    "skill_effect": 4,
+    "value": 0,
+    "time": 5000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 23,
+    "lv": 5,
+    "skill_effect": 4,
+    "value": 0,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 24,
+    "lv": 6,
+    "skill_effect": 4,
+    "value": 0,
+    "time": 7000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 25,
+    "lv": 1,
+    "skill_effect": 5,
+    "value": 10,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 26,
+    "lv": 2,
+    "skill_effect": 5,
+    "value": 20,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 27,
+    "lv": 3,
+    "skill_effect": 5,
+    "value": 30,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 28,
+    "lv": 4,
+    "skill_effect": 5,
+    "value": 40,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 29,
+    "lv": 5,
+    "skill_effect": 5,
+    "value": 50,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 30,
+    "lv": 6,
+    "skill_effect": 5,
+    "value": 60,
+    "time": 6000,
+    "accelerate_time": 0,
+    "record_cd": true
+  },
+  {
+    "tid": 31,
+    "lv": 99,
+    "skill_effect": 1,
+    "value": 0,
+    "time": 1000,
+    "accelerate_time": 1000,
+    "record_cd": false
+  },
+  {
+    "tid": 32,
+    "lv": 100,
+    "skill_effect": 1,
+    "value": 0,
+    "time": 1000,
+    "accelerate_time": 1000,
+    "record_cd": false
+  },
+  {
+    "tid": 33,
+    "lv": 101,
+    "skill_effect": 1,
+    "value": 0,
+    "time": 1000,
+    "accelerate_time": 1000,
+    "record_cd": false
+  }
+]

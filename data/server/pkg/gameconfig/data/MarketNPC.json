@@ -1,0 +1,146 @@
+[
+  {
+    "tid": 0,
+    "skel": "skepkg/mapmans/cityman2",
+    "scale": 1.8,
+    "forward": 1,
+    "posX": 58,
+    "posY": 969
+  },
+  {
+    "tid": 1,
+    "skel": "skepkg/mapmans/cityman1",
+    "scale": 1.8,
+    "forward": 1,
+    "posX": 95,
+    "posY": 986
+  },
+  {
+    "tid": 5,
+    "skel": "skels/npc/girl_q1",
+    "scale": 0.4,
+    "forward": 1,
+    "posX": 1088,
+    "posY": 554
+  },
+  {
+    "tid": 6,
+    "skel": "skels/npc/laoren",
+    "scale": 0.55,
+    "forward": 1,
+    "posX": 1675,
+    "posY": 738
+  },
+  {
+    "tid": 7,
+    "skel": "skepkg/mapmans/capitalman1",
+    "scale": 1.5,
+    "forward": 1,
+    "posX": 1800,
+    "posY": 486
+  },
+  {
+    "tid": 8,
+    "skel": "skepkg/mapmans/capitalman2",
+    "scale": 1.5,
+    "forward": 1,
+    "posX": 1855,
+    "posY": 486
+  },
+  {
+    "tid": 9,
+    "skel": "skepkg/mapmans/townman",
+    "scale": 2,
+    "forward": 1,
+    "posX": 1122,
+    "posY": 1595
+  },
+  {
+    "tid": 10,
+    "skel": "skepkg/mapmans/townman",
+    "scale": 2.2,
+    "forward": 1,
+    "posX": 2271,
+    "posY": 1622
+  },
+  {
+    "tid": 11,
+    "skel": "skels/npc/chihou",
+    "scale": 0.55,
+    "forward": 1,
+    "posX": 2351,
+    "posY": 1232
+  },
+  {
+    "tid": 12,
+    "skel": "skels/npc/pingmin",
+    "scale": 0.6,
+    "forward": 1,
+    "posX": 2356,
+    "posY": 715
+  },
+  {
+    "tid": 13,
+    "skel": "skels/npc/qigai",
+    "scale": 0.4,
+    "forward": 1,
+    "posX": 820,
+    "posY": 169
+  },
+  {
+    "tid": 14,
+    "skel": "skels/npc/shusheng",
+    "scale": 0.55,
+    "forward": 1,
+    "posX": 2048,
+    "posY": 546
+  },
+  {
+    "tid": 15,
+    "skel": "build/skel/navigation/npc/crab",
+    "scale": 0.35,
+    "forward": 1,
+    "posX": 446,
+    "posY": 216
+  },
+  {
+    "tid": 16,
+    "skel": "build/skel/navigation/npc/matouworker2",
+    "scale": 0.5,
+    "forward": 1,
+    "posX": 2870,
+    "posY": 1383
+  },
+  {
+    "tid": 17,
+    "skel": "build/skel/navigation/npc/matouworker1",
+    "scale": 0.5,
+    "forward": 1,
+    "posX": 2980,
+    "posY": 1398
+  },
+  {
+    "tid": 18,
+    "skel": "skepkg/mapmans/npc2",
+    "scale": 1,
+    "forward": 1,
+    "posX": 2951,
+    "posY": 981
+  },
+  {
+    "tid": 19,
+    "skel": "skepkg/assist/2",
+    "scale": 0.2,
+    "forward": 1,
+    "posX": 2599,
+    "posY": 595
+  },
+  {
+    "tid": 20,
+    "skel": "skepkg/mapmans/horse2",
+    "scale": 1,
+    "forward": 1,
+    "posX": 2034,
+    "posY": 531
+  }
+]

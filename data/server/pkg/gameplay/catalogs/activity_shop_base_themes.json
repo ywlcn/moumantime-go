@@ -1,0 +1,1165 @@
+[
+  {
+    "ActivityID": 868,
+    "MallID": 3,
+    "Before": "101000=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110356,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 846,
+    "MallID": 1,
+    "Before": "101000=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ],
+      [
+        {
+          "Item": 110219,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 845,
+    "MallID": 1,
+    "Before": "101000=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ],
+      [
+        {
+          "Item": 112002,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 845,
+    "MallID": 2,
+    "Before": "101000=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 112002,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 844,
+    "MallID": 1,
+    "Before": "101000=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ],
+      [
+        {
+          "Item": 110130,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 112001,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 844,
+    "MallID": 2,
+    "Before": "101000=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110130,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 112001,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 844,
+    "MallID": 3,
+    "Before": "101000=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 110130,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 112001,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 844,
+    "MallID": 4,
+    "Before": "101000=20;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 20
+        }
+      ],
+      [
+        {
+          "Item": 110130,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 112001,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 844,
+    "MallID": 5,
+    "Before": "101000=50;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 50
+        }
+      ],
+      [
+        {
+          "Item": 110130,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 112001,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 854,
+    "MallID": 6,
+    "Before": "101000=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 172405,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 849,
+    "MallID": 1,
+    "Before": "101000=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ],
+      [
+        {
+          "Item": 110066,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 112002,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 832,
+    "MallID": 106,
+    "Before": "101000=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 105001,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 105003,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 810,
+    "MallID": 1,
+    "Before": "101000=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 810,
+    "MallID": 2,
+    "Before": "101000=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 810,
+    "MallID": 3,
+    "Before": "101000=2;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 810,
+    "MallID": 4,
+    "Before": "101000=3;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 802,
+    "MallID": 2,
+    "Before": "101000=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 1,
+    "Before": "101000=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110008,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110022,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848701,
+    "Before": "110065=6;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848706,
+    "Before": "110065=11;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 846,
+    "MallID": 2,
+    "Before": "110065=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 110219,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110124,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 839,
+    "MallID": 4,
+    "Before": "110065=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 129002,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 110130,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 832,
+    "MallID": 3,
+    "Before": "110065=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 105001,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 105003,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 2,
+    "Before": "110065=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 9,
+    "Before": "110065=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 4,
+    "Before": "110065=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 4,
+    "Before": "110065=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848702,
+    "Before": "110066=7;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848707,
+    "Before": "110066=12;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 832,
+    "MallID": 4,
+    "Before": "110066=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 105001,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 105003,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 3,
+    "Before": "110066=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 10,
+    "Before": "110066=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 5,
+    "Before": "110066=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 5,
+    "Before": "110066=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848703,
+    "Before": "110130=8;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848708,
+    "Before": "110130=13;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 854,
+    "MallID": 7,
+    "Before": "110130=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 172405,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 4,
+    "Before": "110130=1;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 6,
+    "Before": "110130=2;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 6,
+    "Before": "110130=2;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 848,
+    "MallID": 848705,
+    "Before": "137014=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 142102,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 802,
+    "MallID": 1,
+    "Before": "110065=1|110066=1;101000=5",
+    "Rewards": [
+      [
+        {
+          "Item": 110124,
+          "Count": 1
+        },
+        {
+          "Item": 110021,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 101000,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 870,
+    "MallID": 1,
+    "Before": "101000=10;110065=1",
+    "Rewards": [
+      [
+        {
+          "Item": 101000,
+          "Count": 10
+        }
+      ],
+      [
+        {
+          "Item": 110066,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110021,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 5,
+    "Before": "110124=50;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 7,
+    "Before": "110124=100;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 7,
+    "Before": "110124=100;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 6,
+    "Before": "110008=50;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 2
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 3
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 8,
+    "Before": "110008=100;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 8,
+    "Before": "110008=100;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 7,
+    "Before": "110178=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 3
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 4
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 9,
+    "Before": "110178=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 9,
+    "Before": "110178=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 5
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 6
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 805,
+    "MallID": 8,
+    "Before": "110021=5;",
+    "Rewards": [
+      [
+        {
+          "Item": 110008,
+          "Count": 4
+        }
+      ],
+      [
+        {
+          "Item": 110178,
+          "Count": 5
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 816,
+    "MallID": 10,
+    "Before": "110021=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 173112,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 173108,
+          "Count": 2
+        }
+      ]
+    ]
+  },
+  {
+    "ActivityID": 817,
+    "MallID": 10,
+    "Before": "110021=10;",
+    "Rewards": [
+      [
+        {
+          "Item": 177109,
+          "Count": 1
+        }
+      ],
+      [
+        {
+          "Item": 177107,
+          "Count": 2
+        }
+      ]
+    ]
+  }
+]

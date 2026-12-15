@@ -1,0 +1,706 @@
+{
+  "Parameters": {
+    "JoyLife": {
+      "XIUXIAN_PERSONAL_SCORE_ID": "155009",
+      "XIUXIAN_SECT_SCORE_ID": "155010",
+      "XIUXIAN_PVP_IS_OPEN": "1",
+      "XIUXIAN_PVP_JOIN_CONDITION": "100",
+      "XIUXIAN_PVP_PREPARE_TIME": "0|300",
+      "XIUXIAN_PVP_BATTLE_TIME_END_CONDITION": "86100|5600",
+      "XIUXIAN_PVP_PROFILE_RADIUS": "1001;30|2001;35|3001;40",
+      "XIUXIAN_PVP_MOVE_SPEED": "10",
+      "XIUXIAN_PVP_DELIVERY_CD": "60",
+      "XIUXIAN_PVP_SEIZE_COUNT_TIME": "60",
+      "XIUXIAN_PVP_DEPUTY_SUZERAIN_NUM": "2",
+      "XIUXIAN_PVP_ATTACK_DISTANCE": "30",
+      "XIUXIAN_PVP_ATTACK_SPEED_RATIO": "1000",
+      "XIUXIAN_PVP_EQUIP_ATTACK_SPEED_RATIO": "1000",
+      "XIUXIAN_PVP_APPOINTMENT_CD": "60",
+      "XIUXIAN_PVP_SIGN_CD": "60",
+      "XIUXIAN_PVP_REQUEST_POSITION_INTERVAL": "1000",
+      "XIUXIAN_PVP_NOTICE_NUM": "20",
+      "XIUXIAN_PVP_PERSONAL_SCORE_SEIZE": "1|1",
+      "XIUXIAN_ENERGY_RECOVERY_ITEM_ID": "155006",
+      "XIUXIAN_ENERGY_ITEM_ID": "155011",
+      "XIUXIAN_ENERGY_COST": "1",
+      "XIUXIAN_ENERGY_OBTAIN1": "1;1",
+      "EXCHANGE_SCORE_ITEM_ID": "155008",
+      "XIUXIAN_ENERGY_OBTAIN2": "1",
+      "XIUXIAN_EXTRACT_AUTO_CONDITION": "0",
+      "XIUXIAN_STATE_PRODUCTION_XIUWEI_CD": "60",
+      "XIUXIAN_STATE_UPGRADE_FAIL_PRM": "200|0",
+      "XIUXIAN_STATE_UPGRADE_THUNDER_NUM": "1|1|10",
+      "XIUXIAN_PEAK_ASSIGN_CD": "60",
+      "XIUXIAN_ATTRIBUTE_VERTIGO_TIME": "0",
+      "XIUXIAN_BATTLE_TIME": "150",
+      "XIUXIAN_ATTRIBUTE_VALUE_MAX": "3=1000|4=1000|5=1000|6=1000",
+      "XIUXIAN_PLAYER_SKILL_NEED_ANGER": "100",
+      "XIUXIAN_PLAYER_SKILL_MAX_ANGER": "100",
+      "XIUXIAN_MAX_SHANBI_SHANGXIAN": "1000",
+      "XIUXIAN_PLAYER_SKILL_DAMAGE_PRM": "2000",
+      "XIUXIAN_ENERGY_NOTICE_NUM": "20",
+      "XIUXIAN_HP_CAP_PARM": "10000",
+      "XIUXIAN_BUILD_UNLOCK_STATE_CON": "1001|1001|1001|1001",
+      "XIUXIAN_STATE_UPGRADE_FAIL_CONSUME": "200",
+      "XIUXIAN_XIANLI_PRM": "20|2",
+      "XIUXIAN_WEAPON_CD": "500",
+      "XIUXIAN_ENERGY_DRAW_ITEM_ID": "155007",
+      "XIUXIAN_PRACTICE_TIME": "60",
+      "XIUXIAN_ZIDONGTANLU": "0",
+      "XIUXIAN_ENERGY_TRANS_NUM": "1",
+      "SKIN_EXTRACT_SPECIAL_PARAM": "0"
+    },
+    "JoyCivil": {
+      "XIUXIAN_PERSONAL_SCORE_ID": "155009",
+      "XIUXIAN_SECT_SCORE_ID": "155010",
+      "XIUXIAN_PVP_IS_OPEN": "1",
+      "XIUXIAN_PVP_JOIN_CONDITION": "100",
+      "XIUXIAN_PVP_PREPARE_TIME": "0|300",
+      "XIUXIAN_PVP_BATTLE_TIME_END_CONDITION": "86100|5600",
+      "XIUXIAN_PVP_PROFILE_RADIUS": "1001;30|2001;35|3001;40",
+      "XIUXIAN_PVP_MOVE_SPEED": "10",
+      "XIUXIAN_PVP_DELIVERY_CD": "60",
+      "XIUXIAN_PVP_SEIZE_COUNT_TIME": "60",
+      "XIUXIAN_PVP_DEPUTY_SUZERAIN_NUM": "2",
+      "XIUXIAN_PVP_ATTACK_DISTANCE": "30",
+      "XIUXIAN_PVP_ATTACK_SPEED_RATIO": "1000",
+      "XIUXIAN_PVP_EQUIP_ATTACK_SPEED_RATIO": "1000",
+      "XIUXIAN_PVP_APPOINTMENT_CD": "60",
+      "XIUXIAN_PVP_SIGN_CD": "60",
+      "XIUXIAN_PVP_REQUEST_POSITION_INTERVAL": "1000",
+      "XIUXIAN_PVP_NOTICE_NUM": "20",
+      "XIUXIAN_PVP_PERSONAL_SCORE_SEIZE": "1|1",
+      "XIUXIAN_ENERGY_RECOVERY_ITEM_ID": "173107",
+      "XIUXIAN_ENERGY_ITEM_ID": "173112",
+      "XIUXIAN_ENERGY_COST": "1",
+      "XIUXIAN_ENERGY_OBTAIN1": "1;1",
+      "EXCHANGE_SCORE_ITEM_ID": "101000",
+      "XIUXIAN_ENERGY_OBTAIN2": "1",
+      "XIUXIAN_EXTRACT_AUTO_CONDITION": "0",
+      "XIUXIAN_STATE_PRODUCTION_XIUWEI_CD": "60",
+      "XIUXIAN_STATE_UPGRADE_FAIL_PRM": "200|0",
+      "XIUXIAN_STATE_UPGRADE_THUNDER_NUM": "1|1|10",
+      "XIUXIAN_PEAK_ASSIGN_CD": "60",
+      "XIUXIAN_ATTRIBUTE_VERTIGO_TIME": "0",
+      "XIUXIAN_BATTLE_TIME": "150",
+      "XIUXIAN_ATTRIBUTE_VALUE_MAX": "3=1000|4=1000|5=1000|6=1000",
+      "XIUXIAN_PLAYER_SKILL_NEED_ANGER": "100",
+      "XIUXIAN_PLAYER_SKILL_MAX_ANGER": "100",
+      "XIUXIAN_MAX_SHANBI_SHANGXIAN": "1000",
+      "XIUXIAN_PLAYER_SKILL_DAMAGE_PRM": "2000",
+      "XIUXIAN_ENERGY_NOTICE_NUM": "20",
+      "XIUXIAN_HP_CAP_PARM": "10000",
+      "XIUXIAN_BUILD_UNLOCK_STATE_CON": "1001|2002|3003|4003|5003|6003|7006|8006|9009",
+      "XIUXIAN_STATE_UPGRADE_FAIL_CONSUME": "200",
+      "XIUXIAN_XIANLI_PRM": "20|2",
+      "XIUXIAN_WEAPON_CD": "500",
+      "XIUXIAN_ENERGY_DRAW_ITEM_ID": "173108",
+      "XIUXIAN_PRACTICE_TIME": "60",
+      "XIUXIAN_ZIDONGTANLU": "0",
+      "XIUXIAN_ENERGY_TRANS_NUM": "1",
+      "SKIN_EXTRACT_SPECIAL_PARAM": "0"
+    },
+    "JoySky": {
+      "SKIN_EXTRACT_COST": "101000=1",
+      "SKIN_EXTRACT_ACTIVITY_ID": "817",
+      "SKIN_CAN_CHANGE_SELECT": "0",
+      "XIUXIAN_PERSONAL_SCORE_ID": "155009",
+      "XIUXIAN_SECT_SCORE_ID": "155010",
+      "XIUXIAN_PVP_IS_OPEN": "1",
+      "XIUXIAN_PVP_JOIN_CONDITION": "100",
+      "XIUXIAN_PVP_PREPARE_TIME": "0|300",
+      "XIUXIAN_PVP_BATTLE_TIME_END_CONDITION": "86100|5600",
+      "XIUXIAN_PVP_PROFILE_RADIUS": "1001;30|2001;35|3001;40",
+      "XIUXIAN_PVP_MOVE_SPEED": "10",
+      "XIUXIAN_PVP_DELIVERY_CD": "60",
+      "XIUXIAN_PVP_SEIZE_COUNT_TIME": "60",
+      "XIUXIAN_PVP_DEPUTY_SUZERAIN_NUM": "2",
+      "XIUXIAN_PVP_ATTACK_DISTANCE": "30",
+      "XIUXIAN_PVP_ATTACK_SPEED_RATIO": "1000",
+      "XIUXIAN_PVP_EQUIP_ATTACK_SPEED_RATIO": "1000",
+      "XIUXIAN_PVP_APPOINTMENT_CD": "60",
+      "XIUXIAN_PVP_SIGN_CD": "60",
+      "XIUXIAN_PVP_REQUEST_POSITION_INTERVAL": "1000",
+      "XIUXIAN_PVP_NOTICE_NUM": "20",
+      "XIUXIAN_PVP_PERSONAL_SCORE_SEIZE": "1|1",
+      "XIUXIAN_ENERGY_RECOVERY_ITEM_ID": "177106",
+      "XIUXIAN_ENERGY_ITEM_ID": "177109",
+      "XIUXIAN_ENERGY_COST": "1",
+      "XIUXIAN_ENERGY_OBTAIN1": "1;1",
+      "EXCHANGE_SCORE_ITEM_ID": "101000",
+      "XIUXIAN_ENERGY_OBTAIN2": "1",
+      "XIUXIAN_EXTRACT_AUTO_CONDITION": "0",
+      "XIUXIAN_STATE_PRODUCTION_XIUWEI_CD": "60",
+      "XIUXIAN_STATE_UPGRADE_FAIL_PRM": "200|0",
+      "XIUXIAN_STATE_UPGRADE_THUNDER_NUM": "1|1|10",
+      "XIUXIAN_PEAK_ASSIGN_CD": "60",
+      "XIUXIAN_ATTRIBUTE_VERTIGO_TIME": "0",
+      "XIUXIAN_BATTLE_TIME": "150",
+      "XIUXIAN_ATTRIBUTE_VALUE_MAX": "3=1000|4=1000|5=1000|6=1000",
+      "XIUXIAN_PLAYER_SKILL_NEED_ANGER": "100",
+      "XIUXIAN_PLAYER_SKILL_MAX_ANGER": "100",
+      "XIUXIAN_MAX_SHANBI_SHANGXIAN": "1000",
+      "XIUXIAN_PLAYER_SKILL_DAMAGE_PRM": "2000",
+      "XIUXIAN_ENERGY_NOTICE_NUM": "20",
+      "XIUXIAN_HP_CAP_PARM": "10000",
+      "XIUXIAN_BUILD_UNLOCK_STATE_CON": "1001|2002|3003|4003|5003|6003|7006|8006|9009",
+      "XIUXIAN_STATE_UPGRADE_FAIL_CONSUME": "200",
+      "XIUXIAN_XIANLI_PRM": "20|2",
+      "XIUXIAN_WEAPON_CD": "500",
+      "XIUXIAN_ENERGY_DRAW_ITEM_ID": "177107",
+      "XIUXIAN_PRACTICE_TIME": "60",
+      "XIUXIAN_ZIDONGTANLU": "0",
+      "XIUXIAN_ENERGY_TRANS_NUM": "1",
+      "SKIN_EXTRACT_SPECIAL_PARAM": "9"
+    },
+    "Chaos": {
+      "CHAOS_JOURNEY_TREASURE_MAP_COMPOSE_ITEM_IDS": "176075|176076|176077|176078|176079|176080",
+      "CHAOS_JOURNEY_ENERGY_ID": "176052",
+      "CHAOS_JOURNEY_INIT_HELP_TIMES": "1",
+      "CHAOS_JOURNEY_CONSUME_ENERGY_HELP_TIMES": "0|0",
+      "CHAOS_JOURNEY_HELP_POINT_NUM": "0",
+      "CHAOS_JOURNEY_HELP_DAMAGE_MIN": "1",
+      "CHAOS_JOURNEY_MALL_KEEP_TIME": "0",
+      "CHAOS_JOURNEY_SEIZE_RANDOMNUM": "0",
+      "CHAOS_JOURNEY_SEIZE_LIMIT": "0",
+      "CHAOS_JOURNEY_SEIZE_PRO": "0",
+      "CHAOS_JOURNEY_SEIZE_CAST": "0",
+      "CHAOS_JOURNEY_PROTECT_TIME": "60",
+      "CHAOS_JOURNEY_ATTACK_CD": "1",
+      "CHAOS_JOURNEY_EXTRA_ATTACK_COUNT": "2",
+      "CHAOS_JOURNEY_EXTRA_ATTACK_COST_ENERGY": "0|0",
+      "CHAOS_JOURNEY_LOG_LIMIT": "100",
+      "CHAOS_JOURNEY_CHAT_LIMIT": "100",
+      "CHAOS_JOURNEY_OPEN_TIME_1": "0",
+      "CHAOS_JOURNEY_OPEN_TIME_2": "0",
+      "CHAOS_JOURNEY_END_TIME_1": "24",
+      "CHAOS_JOURNEY_MULTIPLE": "1",
+      "CHAOS_JOURNEY_MULTIPLE_POINT": "1",
+      "CHAOS_JOURNEY_MULTIPLE_WONDER_COUNT": "1",
+      "CHAOS_JOURNEY_CITY_WAR_ENERGY_ID": "176050",
+      "CHAOS_JOURNEY_CITY_BUILD_REWARD_1": "",
+      "CHAOS_JOURNEY_CITY_BUILD_REWARD_2": "",
+      "CHAOS_JOURNEY_BLOOD_PARAM_A": "1000",
+      "CHAOS_JOURNEY_BLOOD_PARAM_B": "0",
+      "CHAOS_JOURNEY_INTEGRAL_PARAM": "1",
+      "CHAOS_JOURNEY_ELIMINATE_FREE_LIMIT": "0",
+      "CHAOS_JOURNEY_ELIMINATE_ENERGY_ADD": "0",
+      "CHAOS_JOURNEY_DAMAGE_PARAM_D": "1",
+      "CHAOS_JOURNEY_HP_PARAM": "1000",
+      "CHAOS_JOURNEY_KILL_NUM_LIMIT": "20",
+      "CHAOS_JOURNEY_KILL_REWARD": "101000=1,1",
+      "CHAOS_JOURNEY_ATTACK_CITY_REWARD": "",
+      "CHAOS_JOURNEY_UNION_POWER_PARAM_A": "1000",
+      "CHAOS_JOURNEY_UNION_POWER_PARAM_B": "0",
+      "CHAOS_JOURNEY_NPC_BLOOD_PARAM": "3|0",
+      "CITY_WAR_AREA_OPEN_CONDITION": "0",
+      "CHAOS_JOURNEY_SETTLE_TIME": "0",
+      "CHAOS_JOURNEY_UNION_NUM": "6|0|0",
+      "CHAOS_JOURNEY_GROUP_UNION_NUM": "6|0|0",
+      "CHAOS_JOURNEY_GROUP_PROMOTE_CONFIG": "0|0|0",
+      "COMMON_PUBLICITY_PERIOD": "0",
+      "EXPLORE_SKIP_ANIM_NEED_SCORE": "800",
+      "CHAOS_JOURNEY_BATTLE_PASS_POWER_RATE": "1000",
+      "CHAOS_JOURNEY_EXT_ATK_COUNT": "2",
+      "CHAOS_JOURNEY_WORSHIP_REWARD": "101000=1",
+      "CHAOS_JOURNEY_RECHARGE_SHOW_ITEM": "101000",
+      "CHAOS_JOURNEY_STRATEGY_COST": "176083=1",
+      "CHAOS_JOURNEY_STRATEGY_SELF_EFFECT": "1|1",
+      "CHAOS_JOURNEY_STRATEGY_GROUP_HEZONG": "1|1000",
+      "CHAOS_JOURNEY_STRATEGY_GROUP_LIANHENG": "1|1000",
+      "CHAOS_JOURNEY_STRATEGY_DAMAGE_LIMIT": "10",
+      "CHAOS_JOURNEY_STRATEGY_USE_REWARD": ""
+    }
+  },
+  "Cities": [
+    {
+      "id": 1,
+      "level": 1,
+      "show_level": 1,
+      "needProcess": 10,
+      "hpAdd": 0,
+      "moraleLevel": 1
+    },
+    {
+      "id": 2,
+      "level": 2,
+      "show_level": 2,
+      "needProcess": 10,
+      "hpAdd": 1000,
+      "moraleLevel": 2
+    },
+    {
+      "id": 3,
+      "level": 3,
+      "show_level": 3,
+      "needProcess": 10,
+      "hpAdd": 2000,
+      "moraleLevel": 3
+    },
+    {
+      "id": 4,
+      "level": 4,
+      "show_level": 4,
+      "needProcess": 10,
+      "hpAdd": 3000,
+      "moraleLevel": 4
+    },
+    {
+      "id": 5,
+      "level": 5,
+      "show_level": 5,
+      "needProcess": 10,
+      "hpAdd": 4000,
+      "moraleLevel": 5
+    },
+    {
+      "id": 6,
+      "level": 6,
+      "show_level": 6,
+      "needProcess": 10,
+      "hpAdd": 5000,
+      "moraleLevel": 6
+    },
+    {
+      "id": 7,
+      "level": 7,
+      "show_level": 7,
+      "needProcess": 10,
+      "hpAdd": 6000,
+      "moraleLevel": 7
+    },
+    {
+      "id": 8,
+      "level": 8,
+      "show_level": 8,
+      "needProcess": 10,
+      "hpAdd": 7000,
+      "moraleLevel": 8
+    },
+    {
+      "id": 9,
+      "level": 9,
+      "show_level": 9,
+      "needProcess": 10,
+      "hpAdd": 8000,
+      "moraleLevel": 9
+    },
+    {
+      "id": 10,
+      "level": 10,
+      "show_level": 10,
+      "needProcess": 10,
+      "hpAdd": 9000,
+      "moraleLevel": 10
+    }
+  ],
+  "Regions": [
+    {
+      "id": 1,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "1;2|101;1|201;1",
+      "pvpReward": "101000=1,1"
+    },
+    {
+      "id": 2,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "2;2|102;1|202;1",
+      "pvpReward": "101000=1,1"
+    },
+    {
+      "id": 3,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "3;2|103;1|203;1",
+      "pvpReward": "101000=1,1"
+    },
+    {
+      "id": 4,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "4;2|104;1|204;1",
+      "pvpReward": "101000=1,1"
+    },
+    {
+      "id": 5,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "5;2|105;1|205;1",
+      "pvpReward": "101000=1,1"
+    },
+    {
+      "id": 6,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "6;2|106;1|206;1",
+      "pvpReward": "101000=1,1"
+    },
+    {
+      "id": 7,
+      "name": "",
+      "energy": 1,
+      "consumeCondition": "101000=1",
+      "eventWeight": "7;2|107;1|207;1",
+      "pvpReward": "101000=1,1"
+    }
+  ],
+  "Events": [
+    {
+      "id": 1,
+      "sort": 1,
+      "area": 1,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 101,
+      "sort": 101,
+      "area": 1,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 201,
+      "sort": 201,
+      "area": 1,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 2,
+      "sort": 2,
+      "area": 2,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 102,
+      "sort": 102,
+      "area": 2,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 202,
+      "sort": 202,
+      "area": 2,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 3,
+      "sort": 3,
+      "area": 3,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 103,
+      "sort": 103,
+      "area": 3,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 203,
+      "sort": 203,
+      "area": 3,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 4,
+      "sort": 4,
+      "area": 4,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 104,
+      "sort": 104,
+      "area": 4,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 204,
+      "sort": 204,
+      "area": 4,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 5,
+      "sort": 5,
+      "area": 5,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 105,
+      "sort": 105,
+      "area": 5,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 205,
+      "sort": 205,
+      "area": 5,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 6,
+      "sort": 6,
+      "area": 6,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 106,
+      "sort": 106,
+      "area": 6,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 206,
+      "sort": 206,
+      "area": 6,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 7,
+      "sort": 7,
+      "area": 7,
+      "eventType": 4,
+      "targetId": 0,
+      "param": "",
+      "reward": ""
+    },
+    {
+      "id": 107,
+      "sort": 107,
+      "area": 7,
+      "eventType": 1,
+      "targetId": 1,
+      "param": "",
+      "reward": "101000=1,1"
+    },
+    {
+      "id": 207,
+      "sort": 207,
+      "area": 7,
+      "eventType": 3,
+      "targetId": 0,
+      "param": "",
+      "reward": "101000=1,1"
+    }
+  ],
+  "Groups": [
+    {
+      "id": 1,
+      "tier": 1,
+      "score": "1;0|6;0"
+    },
+    {
+      "id": 2,
+      "tier": 2,
+      "score": "1;0|6;0"
+    },
+    {
+      "id": 3,
+      "tier": 3,
+      "score": "1;0|6;0"
+    }
+  ],
+  "Buffs": [
+    {
+      "id": 176054,
+      "itemId": 176054,
+      "name": "22381",
+      "type": 1,
+      "effect": "1|20",
+      "rate": 20
+    },
+    {
+      "id": 176055,
+      "itemId": 176055,
+      "name": "22383",
+      "type": 1,
+      "effect": "1|20",
+      "rate": 20
+    },
+    {
+      "id": 176056,
+      "itemId": 176056,
+      "name": "22385",
+      "type": 1,
+      "effect": "1|20",
+      "rate": 20
+    },
+    {
+      "id": 176057,
+      "itemId": 176057,
+      "name": "22387",
+      "type": 1,
+      "effect": "1|20",
+      "rate": 20
+    },
+    {
+      "id": 176058,
+      "itemId": 176058,
+      "name": "22389",
+      "type": 1,
+      "effect": "1|30",
+      "rate": 30
+    },
+    {
+      "id": 176059,
+      "itemId": 176059,
+      "name": "22391",
+      "type": 1,
+      "effect": "1|30",
+      "rate": 30
+    },
+    {
+      "id": 176060,
+      "itemId": 176060,
+      "name": "22393",
+      "type": 1,
+      "effect": "1|30",
+      "rate": 30
+    },
+    {
+      "id": 176061,
+      "itemId": 176061,
+      "name": "22395",
+      "type": 1,
+      "effect": "1|30",
+      "rate": 30
+    },
+    {
+      "id": 176062,
+      "itemId": 176062,
+      "name": "22397",
+      "type": 1,
+      "effect": "1|40",
+      "rate": 40
+    },
+    {
+      "id": 176063,
+      "itemId": 176063,
+      "name": "22399",
+      "type": 1,
+      "effect": "1|40",
+      "rate": 40
+    },
+    {
+      "id": 176064,
+      "itemId": 176064,
+      "name": "22401",
+      "type": 1,
+      "effect": "1|40",
+      "rate": 40
+    },
+    {
+      "id": 176065,
+      "itemId": 176065,
+      "name": "22403",
+      "type": 1,
+      "effect": "1|40",
+      "rate": 40
+    },
+    {
+      "id": 176066,
+      "itemId": 176066,
+      "name": "22405",
+      "type": 1,
+      "effect": "1|50",
+      "rate": 50
+    },
+    {
+      "id": 176067,
+      "itemId": 176067,
+      "name": "22407",
+      "type": 1,
+      "effect": "1|50",
+      "rate": 50
+    },
+    {
+      "id": 176068,
+      "itemId": 176068,
+      "name": "22409",
+      "type": 1,
+      "effect": "1|60",
+      "rate": 60
+    },
+    {
+      "id": 176069,
+      "itemId": 176069,
+      "name": "22411",
+      "type": 1,
+      "effect": "1|60",
+      "rate": 60
+    }
+  ],
+  "BuffMaxCount": 10,
+  "CityBuild": [
+    {
+      "Item": 100001,
+      "Cost": 1000,
+      "Experience": 1
+    },
+    {
+      "Item": 101000,
+      "Cost": 1,
+      "Experience": 5
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "tid": 1,
+    "fight_attr": 121,
+    "show_name": "9886",
+    "sort": 1,
+    "prop": 112,
+    "prop_param": 102001,
+    "require_mod": 0
+  },
+  {
+    "tid": 2,
+    "fight_attr": 123,
+    "show_name": "16545",
+    "sort": 2,
+    "prop": 113,
+    "prop_param": 102001,
+    "require_mod": 0
+  },
+  {
+    "tid": 3,
+    "fight_attr": 166,
+    "show_name": "16546",
+    "sort": 3,
+    "prop": 115,
+    "prop_param": 102001,
+    "require_mod": 0
+  },
+  {
+    "tid": 4,
+    "fight_attr": 126,
+    "show_name": "16547",
+    "sort": 4,
+    "prop": 122,
+    "prop_param": 102001,
+    "require_mod": 5055
+  },
+  {
+    "tid": 5,
+    "fight_attr": 127,
+    "show_name": "16548",
+    "sort": 5,
+    "prop": 127,
+    "prop_param": 102001,
+    "require_mod": 5055
+  },
+  {
+    "tid": 6,
+    "fight_attr": 132,
+    "show_name": "16549",
+    "sort": 6,
+    "prop": 9932,
+    "prop_param": 0,
+    "require_mod": 0
+  },
+  {
+    "tid": 7,
+    "fight_attr": 155,
+    "show_name": "5493",
+    "sort": 7,
+    "prop": 3008,
+    "prop_param": 155,
+    "require_mod": 0
+  },
+  {
+    "tid": 8,
+    "fight_attr": 156,
+    "show_name": "10399",
+    "sort": 8,
+    "prop": 3008,
+    "prop_param": 156,
+    "require_mod": 0
+  },
+  {
+    "tid": 9,
+    "fight_attr": 103,
+    "show_name": "9870",
+    "sort": 9,
+    "prop": 3008,
+    "prop_param": 103,
+    "require_mod": 0
+  },
+  {
+    "tid": 10,
+    "fight_attr": 104,
+    "show_name": "9872",
+    "sort": 10,
+    "prop": 3008,
+    "prop_param": 104,
+    "require_mod": 0
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "tid": 1,
+    "show_name": "31109",
+    "prop_show_name": "31110",
+    "effect_show_name": "27367",
+    "effect_desc": "0",
+    "effect": 6305,
+    "value_rate": 300,
+    "recommend_pet": [
+      115022,
+      115031,
+      115015,
+      115012,
+      115035
+    ]
+  },
+  {
+    "tid": 2,
+    "show_name": "31111",
+    "prop_show_name": "31112",
+    "effect_show_name": "10718",
+    "effect_desc": "0",
+    "effect": 6308,
+    "value_rate": 1000,
+    "recommend_pet": [
+      115018,
+      115033,
+      115011,
+      115016
+    ]
+  },
+  {
+    "tid": 3,
+    "show_name": "31113",
+    "prop_show_name": "31114",
+    "effect_show_name": "27366",
+    "effect_desc": "0",
+    "effect": 6302,
+    "value_rate": 2000,
+    "recommend_pet": [
+      115021,
+      115019,
+      115017,
+      115030
+    ]
+  },
+  {
+    "tid": 4,
+    "show_name": "31115",
+    "prop_show_name": "31116",
+    "effect_show_name": "31117",
+    "effect_desc": "0",
+    "effect": 6311,
+    "value_rate": 500,
+    "recommend_pet": [
+      115020,
+      115032,
+      115013,
+      115014
+    ]
+  }
+]

@@ -1,0 +1,518 @@
+[
+  {
+    "tid": 1,
+    "show_name": "5398",
+    "belong_mod": 2,
+    "link_mod": 9,
+    "icon": "season/type_icon/grow1",
+    "progress_desc": "0",
+    "sort": 1,
+    "fn": {
+      "$function": "SeasonScoreType/row-0/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 2,
+    "show_name": "29535",
+    "belong_mod": 2,
+    "link_mod": 0,
+    "icon": "season/type_icon/grow2",
+    "progress_desc": "0",
+    "sort": 2,
+    "fn": {
+      "$function": "SeasonScoreType/row-1/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 3,
+    "show_name": "9864",
+    "belong_mod": 2,
+    "link_mod": 5900,
+    "icon": "season/type_icon/grow3",
+    "progress_desc": "0",
+    "sort": 3,
+    "fn": {
+      "$function": "SeasonScoreType/row-2/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 4,
+    "show_name": "11968",
+    "belong_mod": 2,
+    "link_mod": 6120,
+    "icon": "season/type_icon/grow4",
+    "progress_desc": "0",
+    "sort": 4,
+    "fn": {
+      "$function": "SeasonScoreType/row-3/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 5,
+    "show_name": "9861",
+    "belong_mod": 2,
+    "link_mod": 970,
+    "icon": "season/type_icon/grow5",
+    "progress_desc": "0",
+    "sort": 5,
+    "fn": {
+      "$function": "SeasonScoreType/row-4/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 6,
+    "show_name": "5396",
+    "belong_mod": 2,
+    "link_mod": 0,
+    "icon": "season/type_icon/grow6",
+    "progress_desc": "0",
+    "sort": 6,
+    "fn": {
+      "$function": "SeasonScoreType/row-5/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 7,
+    "show_name": "9863",
+    "belong_mod": 2,
+    "link_mod": 5103,
+    "icon": "season/type_icon/grow7",
+    "progress_desc": "0",
+    "sort": 7,
+    "fn": {
+      "$function": "SeasonScoreType/row-6/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 8,
+    "show_name": "9862",
+    "belong_mod": 2,
+    "link_mod": 5005,
+    "icon": "season/type_icon/grow8",
+    "progress_desc": "0",
+    "sort": 8,
+    "fn": {
+      "$function": "SeasonScoreType/row-7/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 9,
+    "show_name": "11568",
+    "belong_mod": 1,
+    "link_mod": 980,
+    "icon": "season/type_icon/play1",
+    "progress_desc": "29536",
+    "sort": 2,
+    "fn": {
+      "$function": "SeasonScoreType/row-8/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 10,
+    "show_name": "12324",
+    "belong_mod": 1,
+    "link_mod": 902,
+    "icon": "season/type_icon/play2",
+    "progress_desc": "29537",
+    "sort": 1,
+    "fn": {
+      "$function": "SeasonScoreType/row-9/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 11,
+    "show_name": "97",
+    "belong_mod": 1,
+    "link_mod": 998,
+    "icon": "season/type_icon/play3",
+    "progress_desc": "29538",
+    "sort": 3,
+    "fn": {
+      "$function": "SeasonScoreType/row-10/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 12,
+    "show_name": "901",
+    "belong_mod": 1,
+    "link_mod": 3101,
+    "icon": "season/type_icon/play4",
+    "progress_desc": "29539",
+    "sort": 6,
+    "fn": {
+      "$function": "SeasonScoreType/row-11/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 13,
+    "show_name": "25649",
+    "belong_mod": 1,
+    "link_mod": 2001,
+    "icon": "season/type_icon/play5",
+    "progress_desc": "29540",
+    "sort": 5,
+    "fn": {
+      "$function": "SeasonScoreType/row-12/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 14,
+    "show_name": "25536",
+    "belong_mod": 1,
+    "link_mod": 10,
+    "icon": "season/type_icon/play6",
+    "progress_desc": "29541",
+    "sort": 4,
+    "fn": {
+      "$function": "SeasonScoreType/row-13/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 15,
+    "show_name": "902",
+    "belong_mod": 1,
+    "link_mod": 3150,
+    "icon": "season/type_icon/play7",
+    "progress_desc": "29542",
+    "sort": 7,
+    "fn": {
+      "$function": "SeasonScoreType/row-14/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 16,
+    "show_name": "903",
+    "belong_mod": 1,
+    "link_mod": 2040,
+    "icon": "season/type_icon/play8",
+    "progress_desc": "29543",
+    "sort": 9,
+    "fn": {
+      "$function": "SeasonScoreType/row-15/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 17,
+    "show_name": "25727",
+    "belong_mod": 1,
+    "link_mod": 5030,
+    "icon": "season/type_icon/play1",
+    "progress_desc": "29544",
+    "sort": 8,
+    "fn": {
+      "$function": "SeasonScoreType/row-16/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 18,
+    "show_name": "904",
+    "belong_mod": 1,
+    "link_mod": 5901,
+    "icon": "season/type_icon/play10",
+    "progress_desc": "29545",
+    "sort": 10,
+    "fn": {
+      "$function": "SeasonScoreType/row-17/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 19,
+    "show_name": "559",
+    "belong_mod": 1,
+    "link_mod": 5038,
+    "icon": "season/type_icon/play11",
+    "progress_desc": "29537",
+    "sort": 11,
+    "fn": null,
+    "link_act": 229
+  },
+  {
+    "tid": 20,
+    "show_name": "531",
+    "belong_mod": 1,
+    "link_mod": 5037,
+    "icon": "season/type_icon/play12",
+    "progress_desc": "29537",
+    "sort": 12,
+    "fn": null,
+    "link_act": 161
+  },
+  {
+    "tid": 21,
+    "show_name": "516",
+    "belong_mod": 1,
+    "link_mod": 1034,
+    "icon": "season/type_icon/play13",
+    "progress_desc": "29537",
+    "sort": 13,
+    "fn": null,
+    "link_act": 147
+  },
+  {
+    "tid": 22,
+    "show_name": "563",
+    "belong_mod": 1,
+    "link_mod": 6126,
+    "icon": "season/type_icon/play14",
+    "progress_desc": "29537",
+    "sort": 14,
+    "fn": null,
+    "link_act": 230
+  },
+  {
+    "tid": 23,
+    "show_name": "581",
+    "belong_mod": 1,
+    "link_mod": 6200,
+    "icon": "season/type_icon/play15",
+    "progress_desc": "29537",
+    "sort": 15,
+    "fn": null,
+    "link_act": 260
+  },
+  {
+    "tid": 24,
+    "show_name": "587",
+    "belong_mod": 1,
+    "link_mod": 8016,
+    "icon": "season/type_icon/play16",
+    "progress_desc": "29537",
+    "sort": 16,
+    "fn": null,
+    "link_act": 264
+  },
+  {
+    "tid": 25,
+    "show_name": "500",
+    "belong_mod": 1,
+    "link_mod": 2066,
+    "icon": "season/type_icon/play17",
+    "progress_desc": "29537",
+    "sort": 17,
+    "fn": null,
+    "link_act": 135
+  },
+  {
+    "tid": 26,
+    "show_name": "25451",
+    "belong_mod": 1,
+    "link_mod": 6000,
+    "icon": "season/type_icon/play18",
+    "progress_desc": "29537",
+    "sort": 18,
+    "fn": null,
+    "link_act": 223
+  },
+  {
+    "tid": 27,
+    "show_name": "578",
+    "belong_mod": 1,
+    "link_mod": 6160,
+    "icon": "season/type_icon/play19",
+    "progress_desc": "29537",
+    "sort": 19,
+    "fn": null,
+    "link_act": 251
+  },
+  {
+    "tid": 28,
+    "show_name": "515",
+    "belong_mod": 1,
+    "link_mod": 5022,
+    "icon": "season/type_icon/play20",
+    "progress_desc": "29537",
+    "sort": 20,
+    "fn": null,
+    "link_act": 149
+  },
+  {
+    "tid": 29,
+    "show_name": "498",
+    "belong_mod": 1,
+    "link_mod": 1022,
+    "icon": "season/type_icon/play21",
+    "progress_desc": "29537",
+    "sort": 21,
+    "fn": null,
+    "link_act": 129
+  },
+  {
+    "tid": 30,
+    "show_name": "29546",
+    "belong_mod": 1,
+    "link_mod": 8022,
+    "icon": "season/type_icon/play22",
+    "progress_desc": "29537",
+    "sort": 22,
+    "fn": null,
+    "link_act": 270
+  },
+  {
+    "tid": 40,
+    "show_name": "550",
+    "belong_mod": 1,
+    "link_mod": 5150,
+    "icon": "season/type_icon/play23",
+    "progress_desc": "29537",
+    "sort": 23,
+    "fn": null,
+    "link_act": 220
+  },
+  {
+    "tid": 41,
+    "show_name": "566",
+    "belong_mod": 1,
+    "link_mod": 6305,
+    "icon": "season/type_icon/play24",
+    "progress_desc": "29537",
+    "sort": 24,
+    "fn": null,
+    "link_act": 265
+  },
+  {
+    "tid": 42,
+    "show_name": "582",
+    "belong_mod": 1,
+    "link_mod": 8015,
+    "icon": "season/type_icon/play25",
+    "progress_desc": "29537",
+    "sort": 25,
+    "fn": null,
+    "link_act": 263
+  },
+  {
+    "tid": 31,
+    "show_name": "5398",
+    "belong_mod": 2,
+    "link_mod": 9,
+    "icon": "season/type_icon/grow1",
+    "progress_desc": "0",
+    "sort": 1,
+    "fn": {
+      "$function": "SeasonScoreType/row-33/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 32,
+    "show_name": "9864",
+    "belong_mod": 2,
+    "link_mod": 5900,
+    "icon": "season/type_icon/grow3",
+    "progress_desc": "0",
+    "sort": 2,
+    "fn": {
+      "$function": "SeasonScoreType/row-34/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 33,
+    "show_name": "9863",
+    "belong_mod": 2,
+    "link_mod": 5103,
+    "icon": "season/type_icon/grow7",
+    "progress_desc": "0",
+    "sort": 3,
+    "fn": {
+      "$function": "SeasonScoreType/row-35/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 34,
+    "show_name": "9862",
+    "belong_mod": 2,
+    "link_mod": 5005,
+    "icon": "season/type_icon/grow8",
+    "progress_desc": "0",
+    "sort": 4,
+    "fn": {
+      "$function": "SeasonScoreType/row-36/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 35,
+    "show_name": "11968",
+    "belong_mod": 2,
+    "link_mod": 6120,
+    "icon": "season/type_icon/grow4",
+    "progress_desc": "0",
+    "sort": 5,
+    "fn": {
+      "$function": "SeasonScoreType/row-37/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 36,
+    "show_name": "9861",
+    "belong_mod": 2,
+    "link_mod": 970,
+    "icon": "season/type_icon/grow5",
+    "progress_desc": "0",
+    "sort": 6,
+    "fn": {
+      "$function": "SeasonScoreType/row-38/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 37,
+    "show_name": "5396",
+    "belong_mod": 2,
+    "link_mod": 0,
+    "icon": "season/type_icon/grow6",
+    "progress_desc": "0",
+    "sort": 7,
+    "fn": {
+      "$function": "SeasonScoreType/row-39/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 38,
+    "show_name": "27215",
+    "belong_mod": 2,
+    "link_mod": 0,
+    "icon": "season/type_icon/grow2",
+    "progress_desc": "0",
+    "sort": 8,
+    "fn": {
+      "$function": "SeasonScoreType/row-40/fn"
+    },
+    "link_act": 0
+  },
+  {
+    "tid": 39,
+    "show_name": "29547",
+    "belong_mod": 1,
+    "link_mod": 168,
+    "icon": "season/type_icon/play",
+    "progress_desc": "29548",
+    "sort": 23,
+    "fn": {
+      "$function": "SeasonScoreType/row-41/fn"
+    },
+    "link_act": 0
+  }
+]

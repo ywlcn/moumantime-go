@@ -1,0 +1,108 @@
+package gameplay
+
+import (
+	"errors"
+	"fmt"
+	"os"
+	"shiguang/pkg/gameconfig"
+	"shiguang/pkg/storage"
+	"sync"
+	"testing"
+	"time"
+)
+
+func TestChaosJourneyIntroConcurrentRollbackReopen(t *testing.T) {
+	cfg, err := gameconfig.Load("../gameconfig/data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	now := time.Date(2026, 10, 23, 12, 0, 0, 0, time.UTC)
+	e := &Engine{Config: cfg, Now: func() time.Time { return now }}
+	dir := t.TempDir()
+	open := func() *storage.Store {
+		var s *storage.Store
+		var er error
+		if p := os.Getenv("SHIGUANG_STORAGE_TEST_CONFIG"); p != "" {
+			s, er = storage.OpenConfig(p)
+		} else {
+			s, er = storage.New(dir)
+		}
+		if er != nil {
+			t.Fatal(er)
+		}
+		return s
+	}
+	a := open()
+	defer a.Close()
+	b := a
+	if os.Getenv("SHIGUANG_STORAGE_TEST_CONFIG") != "" {
+		b = open()
+		defer b.Close()
+	}
+	account := fmt.Sprintf("chaos-intro-%d", time.Now().UnixNano())
+	maker := func() *storage.Role { return &storage.Role{Account: account, ID: 2201, Attributes: map[string]any{}} }
+
+	_, err = a.Transaction(account, maker, func(r *storage.Role) error {
+		r.Set(Key(2004, 8022), true)
+		r.Set(1061, 1)
+		return nil
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	apply := func(s *storage.Store, v int64, abort bool) error {
+		_, er := s.Transaction(account, maker, func(r *storage.Role) error {
+			if er := e.ChaosJourneyIntroAck(r, Key(35063, 818), v); er != nil {
+				return er
+			}
+			if abort {
+				return errors.New("rollback guide")
+			}
+			return nil
+		})
+		return er
+	}
+	if apply(a, 1, true) == nil {
+		t.Fatal("rollback not triggered")
+	}
+	r, _ := b.LoadOrCreate(account, maker)
+	if Get(r, Key(35063, 818)) != 0 {
+		t.Fatal("rollback leaked guide")
+	}
+	var wg sync.WaitGroup
+	for i := 0; i < 12; i++ {
+		wg.Add(1)
+		go func(i int) {
+			defer wg.Done()
+			s := a
+			if i%2 == 1 {
+				s = b
+			}
+			if er := apply(s, 1, false); er != nil {
+				t.Error(er)
+			}
+		}(i)
+	}
+	wg.Wait()
+	if er := apply(a, 0, false); er != nil {
+		t.Fatal(er)
+	}
+	if er := apply(a, 2, false); !IsRefusal(er) {
+		t.Fatal("invalid ack accepted")
+	}
+	c := open()
+	defer c.Close()
+	r, _ = c.LoadOrCreate(account, maker)
+	if Get(r, Key(35063, 818)) != 1 {
+		t.Fatal("reopen lost intro")
+	}
+	for _, id := range []int64{35063, 80435063, 80635063} {
+		if !IsRefusal(e.ChaosJourneyIntroAck(r, id, 1)) {
+			t.Fatal("wrong key accepted")
+		}
+	}
+	r.Set(Key(2004, 8022), false)
+	if !IsRefusal(e.ChaosJourneyIntroAck(r, Key(35063, 818), 1)) {
+		t.Fatal("locked accepted")
+	}
+}

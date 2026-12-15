@@ -1,0 +1,266 @@
+[
+  {
+    "tid": 1001,
+    "build": 1001,
+    "show_name": "10726",
+    "lv_show_name": "10727",
+    "res_icon": "fireArmor/1",
+    "icon": "fire_white",
+    "source_icon": "fireArmorSource/1",
+    "desc": "10728",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 1,
+    "animName": [
+      "idle"
+    ],
+    "quality": 1
+  },
+  {
+    "tid": 1002,
+    "build": 1001,
+    "show_name": "10730",
+    "lv_show_name": "10731",
+    "res_icon": "fireArmor/2",
+    "icon": "fire_green",
+    "source_icon": "fireArmorSource/2",
+    "desc": "10732",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 4000,
+    "animName": [
+      "idle2"
+    ],
+    "quality": 2
+  },
+  {
+    "tid": 1003,
+    "build": 1001,
+    "show_name": "10733",
+    "lv_show_name": "10734",
+    "res_icon": "fireArmor/3",
+    "icon": "fire_blue",
+    "source_icon": "fireArmorSource/3",
+    "desc": "10735",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 10000,
+    "animName": [
+      "idle3"
+    ],
+    "quality": 3
+  },
+  {
+    "tid": 1004,
+    "build": 1001,
+    "show_name": "10736",
+    "lv_show_name": "10737",
+    "res_icon": "fireArmor/4",
+    "icon": "fire_purple",
+    "source_icon": "fireArmorSource/4",
+    "desc": "10738",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 20000,
+    "animName": [
+      "idle4"
+    ],
+    "quality": 4
+  },
+  {
+    "tid": 1005,
+    "build": 1001,
+    "show_name": "10739",
+    "lv_show_name": "10740",
+    "res_icon": "fireArmor/5",
+    "icon": "fire_orange",
+    "source_icon": "fireArmorSource/5",
+    "desc": "10741",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 34000,
+    "animName": [
+      "idle5"
+    ],
+    "quality": 5
+  },
+  {
+    "tid": 1006,
+    "build": 1001,
+    "show_name": "10742",
+    "lv_show_name": "10743",
+    "res_icon": "fireArmor/6",
+    "icon": "fire_red",
+    "source_icon": "fireArmorSource/6",
+    "desc": "10744",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 54000,
+    "animName": [
+      "idle6"
+    ],
+    "quality": 6
+  },
+  {
+    "tid": 1007,
+    "build": 1001,
+    "show_name": "10745",
+    "lv_show_name": "10746",
+    "res_icon": "fireArmor/7",
+    "icon": "fire_gyellow",
+    "source_icon": "fireArmorSource/7",
+    "desc": "10747",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 100000,
+    "animName": [
+      "idle7"
+    ],
+    "quality": 7
+  },
+  {
+    "tid": 1008,
+    "build": 1001,
+    "show_name": "10748",
+    "lv_show_name": "10749",
+    "res_icon": "fireArmor/8",
+    "icon": "fire_cblue",
+    "source_icon": "fireArmorSource/8",
+    "desc": "10750",
+    "lock_desc_fmt": "10729",
+    "lock_desc_arg": 190000,
+    "animName": [
+      "idle7"
+    ],
+    "quality": 8
+  },
+  {
+    "tid": 2001,
+    "build": 2001,
+    "show_name": "10751",
+    "lv_show_name": "10752",
+    "res_icon": "fireArmor/11",
+    "icon": "armor_white",
+    "source_icon": "fireArmorSource/11",
+    "desc": "10753",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 4,
+    "animName": [
+      "idle",
+      "idle1"
+    ],
+    "quality": 1
+  },
+  {
+    "tid": 2002,
+    "build": 2001,
+    "show_name": "10755",
+    "lv_show_name": "10756",
+    "res_icon": "fireArmor/12",
+    "icon": "armor_green",
+    "source_icon": "fireArmorSource/12",
+    "desc": "10757",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 16000,
+    "animName": [
+      "idle2",
+      "idle3"
+    ],
+    "quality": 2
+  },
+  {
+    "tid": 2003,
+    "build": 2001,
+    "show_name": "10758",
+    "lv_show_name": "10759",
+    "res_icon": "fireArmor/13",
+    "icon": "armor_blue",
+    "source_icon": "fireArmorSource/13",
+    "desc": "10760",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 40000,
+    "animName": [
+      "idle4",
+      "idle5"
+    ],
+    "quality": 3
+  },
+  {
+    "tid": 2004,
+    "build": 2001,
+    "show_name": "10761",
+    "lv_show_name": "10762",
+    "res_icon": "fireArmor/14",
+    "icon": "armor_purple",
+    "source_icon": "fireArmorSource/14",
+    "desc": "10763",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 80000,
+    "animName": [
+      "idle6",
+      "idle7"
+    ],
+    "quality": 4
+  },
+  {
+    "tid": 2005,
+    "build": 2001,
+    "show_name": "10764",
+    "lv_show_name": "10765",
+    "res_icon": "fireArmor/15",
+    "icon": "armor_orange",
+    "source_icon": "fireArmorSource/15",
+    "desc": "10766",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 136000,
+    "animName": [
+      "idle8",
+      "idle9"
+    ],
+    "quality": 5
+  },
+  {
+    "tid": 2006,
+    "build": 2001,
+    "show_name": "10767",
+    "lv_show_name": "10768",
+    "res_icon": "fireArmor/16",
+    "icon": "armor_red",
+    "source_icon": "fireArmorSource/16",
+    "desc": "10769",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 216000,
+    "animName": [
+      "idle10",
+      "idle11"
+    ],
+    "quality": 6
+  },
+  {
+    "tid": 2007,
+    "build": 2001,
+    "show_name": "10770",
+    "lv_show_name": "10771",
+    "res_icon": "fireArmor/17",
+    "icon": "armor_gyellow",
+    "source_icon": "fireArmorSource/17",
+    "desc": "10772",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 400000,
+    "animName": [
+      "idle12",
+      "idle13"
+    ],
+    "quality": 7
+  },
+  {
+    "tid": 2008,
+    "build": 2001,
+    "show_name": "10773",
+    "lv_show_name": "10774",
+    "res_icon": "fireArmor/18",
+    "icon": "armor_cblue",
+    "source_icon": "fireArmorSource/18",
+    "desc": "10775",
+    "lock_desc_fmt": "10754",
+    "lock_desc_arg": 760000,
+    "animName": [
+      "idle12",
+      "idle13"
+    ],
+    "quality": 8
+  }
+]

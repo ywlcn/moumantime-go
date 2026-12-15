@@ -1,0 +1,272 @@
+[
+  {
+    "tid": 1,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        1
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      10,
+      10
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "1"
+  },
+  {
+    "tid": 2,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        2
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      20,
+      20
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "2"
+  },
+  {
+    "tid": 3,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        4
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      30,
+      30
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "2"
+  },
+  {
+    "tid": 4,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        7
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      40,
+      40
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "3"
+  },
+  {
+    "tid": 5,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        10
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      50,
+      50
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "3"
+  },
+  {
+    "tid": 6,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        13
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      60,
+      60
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "4"
+  },
+  {
+    "tid": 7,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        16
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      70,
+      70
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "4"
+  },
+  {
+    "tid": 8,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        19
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      80,
+      80
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "5"
+  },
+  {
+    "tid": 9,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        22
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      90,
+      90
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "5"
+  },
+  {
+    "tid": 10,
+    "unlock_type": 327,
+    "unlock_con": [
+      327,
+      [
+        25
+      ]
+    ],
+    "effect": [
+      6008,
+      6008
+    ],
+    "effect_param": [
+      111,
+      112
+    ],
+    "effect_value": [
+      100,
+      100
+    ],
+    "effect_desc": [
+      "10722",
+      "10723"
+    ],
+    "show_icon": "6"
+  }
+]

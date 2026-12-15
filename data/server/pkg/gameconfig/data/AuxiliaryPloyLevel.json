@@ -1,0 +1,1102 @@
+[
+  {
+    "tid": 1,
+    "ployIndex": 0,
+    "count": 1,
+    "needMythLv": 1,
+    "fightValue": [
+      20,
+      0
+    ],
+    "powerValue": 500000
+  },
+  {
+    "tid": 2,
+    "ployIndex": 1,
+    "count": 1,
+    "needMythLv": 1,
+    "fightValue": [
+      20,
+      20
+    ],
+    "powerValue": 550000
+  },
+  {
+    "tid": 3,
+    "ployIndex": 2,
+    "count": 1,
+    "needMythLv": 2,
+    "fightValue": [
+      40,
+      20
+    ],
+    "powerValue": 600000
+  },
+  {
+    "tid": 4,
+    "ployIndex": 3,
+    "count": 1,
+    "needMythLv": 2,
+    "fightValue": [
+      40,
+      40
+    ],
+    "powerValue": 650000
+  },
+  {
+    "tid": 5,
+    "ployIndex": 0,
+    "count": 2,
+    "needMythLv": 3,
+    "fightValue": [
+      60,
+      40
+    ],
+    "powerValue": 700000
+  },
+  {
+    "tid": 6,
+    "ployIndex": 1,
+    "count": 2,
+    "needMythLv": 3,
+    "fightValue": [
+      60,
+      60
+    ],
+    "powerValue": 750000
+  },
+  {
+    "tid": 7,
+    "ployIndex": 2,
+    "count": 2,
+    "needMythLv": 4,
+    "fightValue": [
+      80,
+      60
+    ],
+    "powerValue": 800000
+  },
+  {
+    "tid": 8,
+    "ployIndex": 3,
+    "count": 2,
+    "needMythLv": 4,
+    "fightValue": [
+      80,
+      80
+    ],
+    "powerValue": 850000
+  },
+  {
+    "tid": 9,
+    "ployIndex": 0,
+    "count": 3,
+    "needMythLv": 5,
+    "fightValue": [
+      100,
+      80
+    ],
+    "powerValue": 900000
+  },
+  {
+    "tid": 10,
+    "ployIndex": 1,
+    "count": 4,
+    "needMythLv": 5,
+    "fightValue": [
+      100,
+      100
+    ],
+    "powerValue": 950000
+  },
+  {
+    "tid": 11,
+    "ployIndex": 2,
+    "count": 5,
+    "needMythLv": 6,
+    "fightValue": [
+      120,
+      100
+    ],
+    "powerValue": 1000000
+  },
+  {
+    "tid": 12,
+    "ployIndex": 3,
+    "count": 7,
+    "needMythLv": 6,
+    "fightValue": [
+      120,
+      120
+    ],
+    "powerValue": 1050000
+  },
+  {
+    "tid": 13,
+    "ployIndex": 0,
+    "count": 9,
+    "needMythLv": 7,
+    "fightValue": [
+      140,
+      120
+    ],
+    "powerValue": 1100000
+  },
+  {
+    "tid": 14,
+    "ployIndex": 1,
+    "count": 11,
+    "needMythLv": 7,
+    "fightValue": [
+      140,
+      140
+    ],
+    "powerValue": 1150000
+  },
+  {
+    "tid": 15,
+    "ployIndex": 2,
+    "count": 13,
+    "needMythLv": 8,
+    "fightValue": [
+      160,
+      140
+    ],
+    "powerValue": 1200000
+  },
+  {
+    "tid": 16,
+    "ployIndex": 3,
+    "count": 15,
+    "needMythLv": 8,
+    "fightValue": [
+      160,
+      160
+    ],
+    "powerValue": 1250000
+  },
+  {
+    "tid": 17,
+    "ployIndex": 0,
+    "count": 18,
+    "needMythLv": 9,
+    "fightValue": [
+      180,
+      160
+    ],
+    "powerValue": 1300000
+  },
+  {
+    "tid": 18,
+    "ployIndex": 1,
+    "count": 21,
+    "needMythLv": 9,
+    "fightValue": [
+      180,
+      180
+    ],
+    "powerValue": 1350000
+  },
+  {
+    "tid": 19,
+    "ployIndex": 2,
+    "count": 24,
+    "needMythLv": 10,
+    "fightValue": [
+      200,
+      180
+    ],
+    "powerValue": 1400000
+  },
+  {
+    "tid": 20,
+    "ployIndex": 3,
+    "count": 27,
+    "needMythLv": 10,
+    "fightValue": [
+      200,
+      200
+    ],
+    "powerValue": 1450000
+  },
+  {
+    "tid": 21,
+    "ployIndex": 0,
+    "count": 30,
+    "needMythLv": 11,
+    "fightValue": [
+      220,
+      200
+    ],
+    "powerValue": 1500000
+  },
+  {
+    "tid": 22,
+    "ployIndex": 1,
+    "count": 34,
+    "needMythLv": 12,
+    "fightValue": [
+      220,
+      220
+    ],
+    "powerValue": 1600000
+  },
+  {
+    "tid": 23,
+    "ployIndex": 2,
+    "count": 38,
+    "needMythLv": 12,
+    "fightValue": [
+      240,
+      220
+    ],
+    "powerValue": 1700000
+  },
+  {
+    "tid": 24,
+    "ployIndex": 3,
+    "count": 42,
+    "needMythLv": 13,
+    "fightValue": [
+      240,
+      240
+    ],
+    "powerValue": 1800000
+  },
+  {
+    "tid": 25,
+    "ployIndex": 0,
+    "count": 46,
+    "needMythLv": 13,
+    "fightValue": [
+      260,
+      240
+    ],
+    "powerValue": 1900000
+  },
+  {
+    "tid": 26,
+    "ployIndex": 1,
+    "count": 50,
+    "needMythLv": 14,
+    "fightValue": [
+      260,
+      260
+    ],
+    "powerValue": 2000000
+  },
+  {
+    "tid": 27,
+    "ployIndex": 2,
+    "count": 54,
+    "needMythLv": 14,
+    "fightValue": [
+      280,
+      260
+    ],
+    "powerValue": 2100000
+  },
+  {
+    "tid": 28,
+    "ployIndex": 3,
+    "count": 58,
+    "needMythLv": 15,
+    "fightValue": [
+      280,
+      280
+    ],
+    "powerValue": 2200000
+  },
+  {
+    "tid": 29,
+    "ployIndex": 0,
+    "count": 62,
+    "needMythLv": 15,
+    "fightValue": [
+      300,
+      280
+    ],
+    "powerValue": 2300000
+  },
+  {
+    "tid": 30,
+    "ployIndex": 1,
+    "count": 66,
+    "needMythLv": 16,
+    "fightValue": [
+      300,
+      300
+    ],
+    "powerValue": 2400000
+  },
+  {
+    "tid": 31,
+    "ployIndex": 2,
+    "count": 70,
+    "needMythLv": 16,
+    "fightValue": [
+      320,
+      300
+    ],
+    "powerValue": 2500000
+  },
+  {
+    "tid": 32,
+    "ployIndex": 3,
+    "count": 75,
+    "needMythLv": 17,
+    "fightValue": [
+      320,
+      320
+    ],
+    "powerValue": 2600000
+  },
+  {
+    "tid": 33,
+    "ployIndex": 0,
+    "count": 80,
+    "needMythLv": 17,
+    "fightValue": [
+      340,
+      320
+    ],
+    "powerValue": 2700000
+  },
+  {
+    "tid": 34,
+    "ployIndex": 1,
+    "count": 85,
+    "needMythLv": 18,
+    "fightValue": [
+      340,
+      340
+    ],
+    "powerValue": 2800000
+  },
+  {
+    "tid": 35,
+    "ployIndex": 2,
+    "count": 90,
+    "needMythLv": 18,
+    "fightValue": [
+      360,
+      340
+    ],
+    "powerValue": 2900000
+  },
+  {
+    "tid": 36,
+    "ployIndex": 3,
+    "count": 95,
+    "needMythLv": 19,
+    "fightValue": [
+      360,
+      360
+    ],
+    "powerValue": 3000000
+  },
+  {
+    "tid": 37,
+    "ployIndex": 0,
+    "count": 100,
+    "needMythLv": 19,
+    "fightValue": [
+      380,
+      360
+    ],
+    "powerValue": 3100000
+  },
+  {
+    "tid": 38,
+    "ployIndex": 1,
+    "count": 105,
+    "needMythLv": 20,
+    "fightValue": [
+      380,
+      380
+    ],
+    "powerValue": 3200000
+  },
+  {
+    "tid": 39,
+    "ployIndex": 2,
+    "count": 110,
+    "needMythLv": 20,
+    "fightValue": [
+      400,
+      380
+    ],
+    "powerValue": 3300000
+  },
+  {
+    "tid": 40,
+    "ployIndex": 3,
+    "count": 115,
+    "needMythLv": 21,
+    "fightValue": [
+      400,
+      400
+    ],
+    "powerValue": 3400000
+  },
+  {
+    "tid": 41,
+    "ployIndex": 0,
+    "count": 120,
+    "needMythLv": 21,
+    "fightValue": [
+      420,
+      400
+    ],
+    "powerValue": 3500000
+  },
+  {
+    "tid": 42,
+    "ployIndex": 1,
+    "count": 125,
+    "needMythLv": 22,
+    "fightValue": [
+      420,
+      420
+    ],
+    "powerValue": 3650000
+  },
+  {
+    "tid": 43,
+    "ployIndex": 2,
+    "count": 130,
+    "needMythLv": 23,
+    "fightValue": [
+      440,
+      420
+    ],
+    "powerValue": 3800000
+  },
+  {
+    "tid": 44,
+    "ployIndex": 3,
+    "count": 135,
+    "needMythLv": 23,
+    "fightValue": [
+      440,
+      440
+    ],
+    "powerValue": 3950000
+  },
+  {
+    "tid": 45,
+    "ployIndex": 0,
+    "count": 140,
+    "needMythLv": 24,
+    "fightValue": [
+      460,
+      440
+    ],
+    "powerValue": 4100000
+  },
+  {
+    "tid": 46,
+    "ployIndex": 1,
+    "count": 145,
+    "needMythLv": 24,
+    "fightValue": [
+      460,
+      460
+    ],
+    "powerValue": 4250000
+  },
+  {
+    "tid": 47,
+    "ployIndex": 2,
+    "count": 150,
+    "needMythLv": 25,
+    "fightValue": [
+      480,
+      460
+    ],
+    "powerValue": 4400000
+  },
+  {
+    "tid": 48,
+    "ployIndex": 3,
+    "count": 155,
+    "needMythLv": 25,
+    "fightValue": [
+      480,
+      480
+    ],
+    "powerValue": 4550000
+  },
+  {
+    "tid": 49,
+    "ployIndex": 0,
+    "count": 160,
+    "needMythLv": 26,
+    "fightValue": [
+      500,
+      480
+    ],
+    "powerValue": 4700000
+  },
+  {
+    "tid": 50,
+    "ployIndex": 1,
+    "count": 165,
+    "needMythLv": 26,
+    "fightValue": [
+      500,
+      500
+    ],
+    "powerValue": 4850000
+  },
+  {
+    "tid": 51,
+    "ployIndex": 2,
+    "count": 170,
+    "needMythLv": 27,
+    "fightValue": [
+      520,
+      500
+    ],
+    "powerValue": 5000000
+  },
+  {
+    "tid": 52,
+    "ployIndex": 3,
+    "count": 175,
+    "needMythLv": 27,
+    "fightValue": [
+      520,
+      520
+    ],
+    "powerValue": 5150000
+  },
+  {
+    "tid": 53,
+    "ployIndex": 0,
+    "count": 180,
+    "needMythLv": 28,
+    "fightValue": [
+      540,
+      520
+    ],
+    "powerValue": 5300000
+  },
+  {
+    "tid": 54,
+    "ployIndex": 1,
+    "count": 185,
+    "needMythLv": 28,
+    "fightValue": [
+      540,
+      540
+    ],
+    "powerValue": 5450000
+  },
+  {
+    "tid": 55,
+    "ployIndex": 2,
+    "count": 190,
+    "needMythLv": 29,
+    "fightValue": [
+      560,
+      540
+    ],
+    "powerValue": 5600000
+  },
+  {
+    "tid": 56,
+    "ployIndex": 3,
+    "count": 195,
+    "needMythLv": 29,
+    "fightValue": [
+      560,
+      560
+    ],
+    "powerValue": 5750000
+  },
+  {
+    "tid": 57,
+    "ployIndex": 0,
+    "count": 200,
+    "needMythLv": 30,
+    "fightValue": [
+      580,
+      560
+    ],
+    "powerValue": 5900000
+  },
+  {
+    "tid": 58,
+    "ployIndex": 1,
+    "count": 205,
+    "needMythLv": 30,
+    "fightValue": [
+      580,
+      580
+    ],
+    "powerValue": 6050000
+  },
+  {
+    "tid": 59,
+    "ployIndex": 2,
+    "count": 210,
+    "needMythLv": 31,
+    "fightValue": [
+      600,
+      580
+    ],
+    "powerValue": 6200000
+  },
+  {
+    "tid": 60,
+    "ployIndex": 3,
+    "count": 215,
+    "needMythLv": 31,
+    "fightValue": [
+      600,
+      600
+    ],
+    "powerValue": 6350000
+  },
+  {
+    "tid": 61,
+    "ployIndex": 0,
+    "count": 220,
+    "needMythLv": 32,
+    "fightValue": [
+      620,
+      600
+    ],
+    "powerValue": 6500000
+  },
+  {
+    "tid": 62,
+    "ployIndex": 1,
+    "count": 225,
+    "needMythLv": 33,
+    "fightValue": [
+      620,
+      620
+    ],
+    "powerValue": 6700000
+  },
+  {
+    "tid": 63,
+    "ployIndex": 2,
+    "count": 230,
+    "needMythLv": 33,
+    "fightValue": [
+      640,
+      620
+    ],
+    "powerValue": 6900000
+  },
+  {
+    "tid": 64,
+    "ployIndex": 3,
+    "count": 235,
+    "needMythLv": 34,
+    "fightValue": [
+      640,
+      640
+    ],
+    "powerValue": 7100000
+  },
+  {
+    "tid": 65,
+    "ployIndex": 0,
+    "count": 240,
+    "needMythLv": 35,
+    "fightValue": [
+      660,
+      640
+    ],
+    "powerValue": 7300000
+  },
+  {
+    "tid": 66,
+    "ployIndex": 1,
+    "count": 245,
+    "needMythLv": 35,
+    "fightValue": [
+      660,
+      660
+    ],
+    "powerValue": 7500000
+  },
+  {
+    "tid": 67,
+    "ployIndex": 2,
+    "count": 250,
+    "needMythLv": 36,
+    "fightValue": [
+      680,
+      660
+    ],
+    "powerValue": 7700000
+  },
+  {
+    "tid": 68,
+    "ployIndex": 3,
+    "count": 255,
+    "needMythLv": 36,
+    "fightValue": [
+      680,
+      680
+    ],
+    "powerValue": 7900000
+  },
+  {
+    "tid": 69,
+    "ployIndex": 0,
+    "count": 260,
+    "needMythLv": 37,
+    "fightValue": [
+      700,
+      680
+    ],
+    "powerValue": 8100000
+  },
+  {
+    "tid": 70,
+    "ployIndex": 1,
+    "count": 265,
+    "needMythLv": 37,
+    "fightValue": [
+      700,
+      700
+    ],
+    "powerValue": 8300000
+  },
+  {
+    "tid": 71,
+    "ployIndex": 2,
+    "count": 270,
+    "needMythLv": 38,
+    "fightValue": [
+      720,
+      700
+    ],
+    "powerValue": 8500000
+  },
+  {
+    "tid": 72,
+    "ployIndex": 3,
+    "count": 275,
+    "needMythLv": 38,
+    "fightValue": [
+      720,
+      720
+    ],
+    "powerValue": 8700000
+  },
+  {
+    "tid": 73,
+    "ployIndex": 0,
+    "count": 280,
+    "needMythLv": 39,
+    "fightValue": [
+      740,
+      720
+    ],
+    "powerValue": 8900000
+  },
+  {
+    "tid": 74,
+    "ployIndex": 1,
+    "count": 285,
+    "needMythLv": 39,
+    "fightValue": [
+      740,
+      740
+    ],
+    "powerValue": 9100000
+  },
+  {
+    "tid": 75,
+    "ployIndex": 2,
+    "count": 290,
+    "needMythLv": 40,
+    "fightValue": [
+      760,
+      740
+    ],
+    "powerValue": 9300000
+  },
+  {
+    "tid": 76,
+    "ployIndex": 3,
+    "count": 295,
+    "needMythLv": 40,
+    "fightValue": [
+      760,
+      760
+    ],
+    "powerValue": 9500000
+  },
+  {
+    "tid": 77,
+    "ployIndex": 0,
+    "count": 300,
+    "needMythLv": 41,
+    "fightValue": [
+      780,
+      760
+    ],
+    "powerValue": 9700000
+  },
+  {
+    "tid": 78,
+    "ployIndex": 1,
+    "count": 305,
+    "needMythLv": 41,
+    "fightValue": [
+      780,
+      780
+    ],
+    "powerValue": 9900000
+  },
+  {
+    "tid": 79,
+    "ployIndex": 2,
+    "count": 310,
+    "needMythLv": 42,
+    "fightValue": [
+      800,
+      780
+    ],
+    "powerValue": 10100000
+  },
+  {
+    "tid": 80,
+    "ployIndex": 3,
+    "count": 315,
+    "needMythLv": 42,
+    "fightValue": [
+      800,
+      800
+    ],
+    "powerValue": 10300000
+  },
+  {
+    "tid": 81,
+    "ployIndex": 0,
+    "count": 320,
+    "needMythLv": 43,
+    "fightValue": [
+      820,
+      800
+    ],
+    "powerValue": 10500000
+  },
+  {
+    "tid": 82,
+    "ployIndex": 1,
+    "count": 325,
+    "needMythLv": 43,
+    "fightValue": [
+      820,
+      820
+    ],
+    "powerValue": 10750000
+  },
+  {
+    "tid": 83,
+    "ployIndex": 2,
+    "count": 330,
+    "needMythLv": 44,
+    "fightValue": [
+      840,
+      820
+    ],
+    "powerValue": 11000000
+  },
+  {
+    "tid": 84,
+    "ployIndex": 3,
+    "count": 335,
+    "needMythLv": 45,
+    "fightValue": [
+      840,
+      840
+    ],
+    "powerValue": 11250000
+  },
+  {
+    "tid": 85,
+    "ployIndex": 0,
+    "count": 340,
+    "needMythLv": 45,
+    "fightValue": [
+      860,
+      840
+    ],
+    "powerValue": 11500000
+  },
+  {
+    "tid": 86,
+    "ployIndex": 1,
+    "count": 345,
+    "needMythLv": 46,
+    "fightValue": [
+      860,
+      860
+    ],
+    "powerValue": 11750000
+  },
+  {
+    "tid": 87,
+    "ployIndex": 2,
+    "count": 350,
+    "needMythLv": 47,
+    "fightValue": [
+      880,
+      860
+    ],
+    "powerValue": 12000000
+  },
+  {
+    "tid": 88,
+    "ployIndex": 3,
+    "count": 355,
+    "needMythLv": 47,
+    "fightValue": [
+      880,
+      880
+    ],
+    "powerValue": 12250000
+  },
+  {
+    "tid": 89,
+    "ployIndex": 0,
+    "count": 360,
+    "needMythLv": 48,
+    "fightValue": [
+      900,
+      880
+    ],
+    "powerValue": 12500000
+  },
+  {
+    "tid": 90,
+    "ployIndex": 1,
+    "count": 365,
+    "needMythLv": 48,
+    "fightValue": [
+      900,
+      900
+    ],
+    "powerValue": 12750000
+  },
+  {
+    "tid": 91,
+    "ployIndex": 2,
+    "count": 370,
+    "needMythLv": 49,
+    "fightValue": [
+      920,
+      900
+    ],
+    "powerValue": 13000000
+  },
+  {
+    "tid": 92,
+    "ployIndex": 3,
+    "count": 375,
+    "needMythLv": 49,
+    "fightValue": [
+      920,
+      920
+    ],
+    "powerValue": 13250000
+  },
+  {
+    "tid": 93,
+    "ployIndex": 0,
+    "count": 380,
+    "needMythLv": 50,
+    "fightValue": [
+      940,
+      920
+    ],
+    "powerValue": 13500000
+  },
+  {
+    "tid": 94,
+    "ployIndex": 1,
+    "count": 385,
+    "needMythLv": 50,
+    "fightValue": [
+      940,
+      940
+    ],
+    "powerValue": 13750000
+  },
+  {
+    "tid": 95,
+    "ployIndex": 2,
+    "count": 390,
+    "needMythLv": 51,
+    "fightValue": [
+      960,
+      940
+    ],
+    "powerValue": 14000000
+  },
+  {
+    "tid": 96,
+    "ployIndex": 3,
+    "count": 395,
+    "needMythLv": 51,
+    "fightValue": [
+      960,
+      960
+    ],
+    "powerValue": 14250000
+  },
+  {
+    "tid": 97,
+    "ployIndex": 0,
+    "count": 400,
+    "needMythLv": 52,
+    "fightValue": [
+      980,
+      960
+    ],
+    "powerValue": 14500000
+  },
+  {
+    "tid": 98,
+    "ployIndex": 1,
+    "count": 405,
+    "needMythLv": 52,
+    "fightValue": [
+      980,
+      980
+    ],
+    "powerValue": 14750000
+  },
+  {
+    "tid": 99,
+    "ployIndex": 2,
+    "count": 410,
+    "needMythLv": 53,
+    "fightValue": [
+      1000,
+      980
+    ],
+    "powerValue": 15000000
+  },
+  {
+    "tid": 100,
+    "ployIndex": 3,
+    "count": 415,
+    "needMythLv": 53,
+    "fightValue": [
+      1000,
+      1000
+    ],
+    "powerValue": 15250000
+  }
+]

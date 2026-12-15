@@ -1,0 +1,72 @@
+[
+  {
+    "tid": 1,
+    "region": 1,
+    "res": "audio/transport/dialect/liaod1",
+    "duration": 3,
+    "volume": 40
+  },
+  {
+    "tid": 2,
+    "region": 1,
+    "res": "audio/transport/dialect/liaod2",
+    "duration": 4,
+    "volume": 40
+  },
+  {
+    "tid": 3,
+    "region": 2,
+    "res": "audio/transport/dialect/xib1",
+    "duration": 6,
+    "volume": 40
+  },
+  {
+    "tid": 4,
+    "region": 3,
+    "res": "audio/transport/dialect/bas1",
+    "duration": 5,
+    "volume": 40
+  },
+  {
+    "tid": 5,
+    "region": 3,
+    "res": "audio/transport/dialect/bas2",
+    "duration": 2,
+    "volume": 40
+  },
+  {
+    "tid": 6,
+    "region": 4,
+    "res": "audio/transport/dialect/lingn1",
+    "duration": 4,
+    "volume": 40
+  },
+  {
+    "tid": 7,
+    "region": 5,
+    "res": "audio/transport/dialect/jiangn1",
+    "duration": 3,
+    "volume": 40
+  },
+  {
+    "tid": 8,
+    "region": 5,
+    "res": "audio/transport/dialect/jiangn2",
+    "duration": 4,
+    "volume": 40
+  },
+  {
+    "tid": 9,
+    "region": 6,
+    "res": "audio/transport/dialect/guann1",
+    "duration": 4,
+    "volume": 40
+  },
+  {
+    "tid": 10,
+    "region": 6,
+    "res": "audio/transport/dialect/guann2",
+    "duration": 9,
+    "volume": 40
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "tid": 1,
+    "show_name": "23318",
+    "text_color1": "50769b",
+    "icon": "joyLife/league/power_icon_nan",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 1,
+    "pvp_circle": 1
+  },
+  {
+    "tid": 2,
+    "show_name": "23319",
+    "text_color1": "dd4f4f",
+    "icon": "joyLife/league/power_icon_bei",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 1,
+    "pvp_circle": 2
+  },
+  {
+    "tid": 3,
+    "show_name": "9336",
+    "text_color1": "2d902f",
+    "icon": "joyLife/league/power_icon_dong",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 1,
+    "pvp_circle": 3
+  },
+  {
+    "tid": 4,
+    "show_name": "23320",
+    "text_color1": "b86616",
+    "icon": "joyLife/league/power_icon_xi",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 1,
+    "pvp_circle": 4
+  },
+  {
+    "tid": 101,
+    "show_name": "23321",
+    "text_color1": "50769b",
+    "icon": "joyLife/league/power_icon_nan",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 2,
+    "pvp_circle": 1
+  },
+  {
+    "tid": 102,
+    "show_name": "23322",
+    "text_color1": "dd4f4f",
+    "icon": "joyLife/league/power_icon_bei",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 2,
+    "pvp_circle": 2
+  },
+  {
+    "tid": 103,
+    "show_name": "23323",
+    "text_color1": "2d902f",
+    "icon": "joyLife/league/power_icon_dong",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 2,
+    "pvp_circle": 3
+  },
+  {
+    "tid": 104,
+    "show_name": "23324",
+    "text_color1": "b86616",
+    "icon": "joyLife/league/power_icon_xi",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 2,
+    "pvp_circle": 4
+  },
+  {
+    "tid": 201,
+    "show_name": "23325",
+    "text_color1": "50769b",
+    "icon": "joyLife/league/power_icon_nan",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 3,
+    "pvp_circle": 1
+  },
+  {
+    "tid": 202,
+    "show_name": "23326",
+    "text_color1": "dd4f4f",
+    "icon": "joyLife/league/power_icon_bei",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 3,
+    "pvp_circle": 2
+  },
+  {
+    "tid": 203,
+    "show_name": "23327",
+    "text_color1": "2d902f",
+    "icon": "joyLife/league/power_icon_dong",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 3,
+    "pvp_circle": 3
+  },
+  {
+    "tid": 204,
+    "show_name": "23328",
+    "text_color1": "b86616",
+    "icon": "joyLife/league/power_icon_xi",
+    "banner": "joyLife/leagueBanner/banner2",
+    "game_type": 3,
+    "pvp_circle": 4
+  },
+  {
+    "tid": 301,
+    "show_name": "23321",
+    "text_color1": "50769b",
+    "icon": "joyLife/league/power_icon_nan",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 4,
+    "pvp_circle": 1
+  },
+  {
+    "tid": 302,
+    "show_name": "23322",
+    "text_color1": "dd4f4f",
+    "icon": "joyLife/league/power_icon_bei",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 4,
+    "pvp_circle": 2
+  },
+  {
+    "tid": 303,
+    "show_name": "23323",
+    "text_color1": "2d902f",
+    "icon": "joyLife/league/power_icon_dong",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 4,
+    "pvp_circle": 3
+  },
+  {
+    "tid": 304,
+    "show_name": "23324",
+    "text_color1": "b86616",
+    "icon": "joyLife/league/power_icon_xi",
+    "banner": "joyLife/leagueBanner/banner1",
+    "game_type": 4,
+    "pvp_circle": 4
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "tid": 4,
+    "price_min": 250,
+    "price_max": 7500,
+    "show_period_hour": 0
+  },
+  {
+    "tid": 5,
+    "price_min": 800,
+    "price_max": 24000,
+    "show_period_hour": 2
+  },
+  {
+    "tid": 6,
+    "price_min": 3000,
+    "price_max": 90000,
+    "show_period_hour": 2
+  }
+]

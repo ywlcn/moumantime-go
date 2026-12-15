@@ -1,0 +1,87 @@
+[
+  {
+    "tid": 2,
+    "quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "invent_quality_weight": [
+      0,
+      100,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "tid": 3,
+    "quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "invent_quality_weight": [
+      0,
+      85,
+      14,
+      1,
+      0
+    ]
+  },
+  {
+    "tid": 4,
+    "quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "invent_quality_weight": [
+      0,
+      70,
+      28,
+      2,
+      0
+    ]
+  },
+  {
+    "tid": 5,
+    "quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "invent_quality_weight": [
+      0,
+      45,
+      50,
+      4,
+      1
+    ]
+  },
+  {
+    "tid": 6,
+    "quality": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "invent_quality_weight": [
+      0,
+      25,
+      50,
+      20,
+      5
+    ]
+  }
+]

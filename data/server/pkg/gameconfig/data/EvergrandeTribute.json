@@ -1,0 +1,110 @@
+[
+  {
+    "tid": 156104,
+    "use_power": 40,
+    "rev_power": 20,
+    "random_text": [
+      "8860",
+      "8861",
+      "8862",
+      "8863",
+      "8864"
+    ],
+    "use_award": [
+      116001,
+      110131
+    ],
+    "use_award_count": [
+      2,
+      2
+    ],
+    "use_award_weight": [
+      10,
+      10
+    ],
+    "rev_award": [
+      116001,
+      110131
+    ],
+    "rev_award_count": [
+      1,
+      1
+    ],
+    "rev_award_weight": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 156105,
+    "use_power": 20,
+    "rev_power": 10,
+    "random_text": [
+      "8865",
+      "8866",
+      "8867",
+      "8868",
+      "8869"
+    ],
+    "use_award": [
+      110193,
+      110022
+    ],
+    "use_award_count": [
+      2,
+      20
+    ],
+    "use_award_weight": [
+      10,
+      10
+    ],
+    "rev_award": [
+      110193,
+      110022
+    ],
+    "rev_award_count": [
+      1,
+      10
+    ],
+    "rev_award_weight": [
+      10,
+      10
+    ]
+  },
+  {
+    "tid": 156106,
+    "use_power": 10,
+    "rev_power": 5,
+    "random_text": [
+      "8870",
+      "8871",
+      "8872",
+      "8873",
+      "8874"
+    ],
+    "use_award": [
+      110237,
+      110121
+    ],
+    "use_award_count": [
+      4,
+      2
+    ],
+    "use_award_weight": [
+      10,
+      10
+    ],
+    "rev_award": [
+      110237,
+      110121
+    ],
+    "rev_award_count": [
+      2,
+      1
+    ],
+    "rev_award_weight": [
+      10,
+      10
+    ]
+  }
+]

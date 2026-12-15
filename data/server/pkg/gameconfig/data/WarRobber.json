@@ -1,0 +1,252 @@
+[
+  {
+    "tid": 1,
+    "lv": 1,
+    "figure": "war/figure/robber/1",
+    "spine": "seasonWar/skel/robber/1",
+    "city_lv": 1,
+    "icon": "war/head/robber1",
+    "npc_tid": 81,
+    "mess_npc_tid": 196,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      1000000,
+      5
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      1000000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 2,
+    "lv": 2,
+    "figure": "war/figure/robber/1",
+    "spine": "seasonWar/skel/robber/1",
+    "city_lv": 2,
+    "icon": "war/head/robber1",
+    "npc_tid": 82,
+    "mess_npc_tid": 197,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      1600000,
+      10
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      1600000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "figure": "war/figure/robber/2",
+    "spine": "seasonWar/skel/robber/2",
+    "city_lv": 3,
+    "icon": "war/head/robber2",
+    "npc_tid": 83,
+    "mess_npc_tid": 198,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      2200000,
+      15
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      2200000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 4,
+    "lv": 4,
+    "figure": "war/figure/robber/2",
+    "spine": "seasonWar/skel/robber/2",
+    "city_lv": 4,
+    "icon": "war/head/robber2",
+    "npc_tid": 84,
+    "mess_npc_tid": 199,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      2600000,
+      20
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      2600000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 5,
+    "lv": 5,
+    "figure": "war/figure/robber/3",
+    "spine": "seasonWar/skel/robber/3",
+    "city_lv": 5,
+    "icon": "war/head/robber3",
+    "npc_tid": 85,
+    "mess_npc_tid": 200,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      3100000,
+      25
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      3100000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 6,
+    "lv": 6,
+    "figure": "war/figure/robber/3",
+    "spine": "seasonWar/skel/robber/3",
+    "city_lv": 6,
+    "icon": "war/head/robber3",
+    "npc_tid": 86,
+    "mess_npc_tid": 201,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      3500000,
+      30
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      3500000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 7,
+    "lv": 7,
+    "figure": "war/figure/robber/4",
+    "spine": "seasonWar/skel/robber/4",
+    "city_lv": 7,
+    "icon": "war/head/robber4",
+    "npc_tid": 87,
+    "mess_npc_tid": 202,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      3900000,
+      35
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      3900000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 8,
+    "lv": 8,
+    "figure": "war/figure/robber/4",
+    "spine": "seasonWar/skel/robber/4",
+    "city_lv": 8,
+    "icon": "war/head/robber4",
+    "npc_tid": 0,
+    "mess_npc_tid": 203,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      4300000,
+      40
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      4300000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 9,
+    "lv": 9,
+    "figure": "war/figure/robber/5",
+    "spine": "seasonWar/skel/robber/5",
+    "city_lv": 9,
+    "icon": "war/head/robber5",
+    "npc_tid": 0,
+    "mess_npc_tid": 204,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      4700000,
+      45
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      4700000
+    ],
+    "show_name": "38591"
+  },
+  {
+    "tid": 10,
+    "lv": 10,
+    "figure": "war/figure/robber/5",
+    "spine": "seasonWar/skel/robber/5",
+    "city_lv": 10,
+    "icon": "war/head/robber5",
+    "npc_tid": 0,
+    "mess_npc_tid": 205,
+    "reward_item": [
+      110365,
+      110389
+    ],
+    "reward_count": [
+      5000000,
+      50
+    ],
+    "sweep_reward_item": [
+      110365
+    ],
+    "sweep_reward_count": [
+      5000000
+    ],
+    "show_name": "38591"
+  }
+]

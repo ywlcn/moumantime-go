@@ -1,0 +1,127 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "arg": 3,
+    "show_string": "28854",
+    "speed": 50
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "arg": 4,
+    "show_string": "28855",
+    "speed": 50
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "arg": 5,
+    "show_string": "28856",
+    "speed": 50
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "arg": 6,
+    "show_string": "28857",
+    "speed": 50
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "arg": 7,
+    "show_string": "28858",
+    "speed": 50
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "arg": 8,
+    "show_string": "28859",
+    "speed": 50
+  },
+  {
+    "tid": 7,
+    "type": 2,
+    "arg": 0,
+    "show_string": "28860",
+    "speed": 50
+  },
+  {
+    "tid": 8,
+    "type": 3,
+    "arg": 6,
+    "show_string": "28861",
+    "speed": 50
+  },
+  {
+    "tid": 9,
+    "type": 4,
+    "arg": 0,
+    "show_string": "28862",
+    "speed": 50
+  },
+  {
+    "tid": 10,
+    "type": 1,
+    "arg": 9,
+    "show_string": "28863",
+    "speed": 50
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "arg": 10,
+    "show_string": "28864",
+    "speed": 50
+  },
+  {
+    "tid": 12,
+    "type": 1,
+    "arg": 11,
+    "show_string": "28865",
+    "speed": 50
+  },
+  {
+    "tid": 13,
+    "type": 1,
+    "arg": 12,
+    "show_string": "28866",
+    "speed": 50
+  },
+  {
+    "tid": 14,
+    "type": 5,
+    "arg": [
+      127011,
+      127014
+    ],
+    "show_string": "28867",
+    "speed": 50
+  },
+  {
+    "tid": 15,
+    "type": 5,
+    "arg": [
+      127012,
+      127015
+    ],
+    "show_string": "28868",
+    "speed": 50
+  },
+  {
+    "tid": 16,
+    "type": 1,
+    "arg": 13,
+    "show_string": "28869",
+    "speed": 50
+  },
+  {
+    "tid": 17,
+    "type": 6,
+    "arg": 0,
+    "show_string": "28870",
+    "speed": 50
+  }
+]

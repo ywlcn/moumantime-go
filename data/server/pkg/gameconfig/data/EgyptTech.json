@@ -1,0 +1,1974 @@
+[
+  {
+    "tid": 1,
+    "step": 201,
+    "pre": 0,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6791",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      180
+    ],
+    "power": 1350,
+    "show_dec": "6792",
+    "show_title": "6683",
+    "next": [
+      2
+    ]
+  },
+  {
+    "tid": 2,
+    "step": 201,
+    "pre": 1,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6793",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      940
+    ],
+    "power": 1350,
+    "show_dec": "6794",
+    "show_title": "6695",
+    "next": [
+      3
+    ]
+  },
+  {
+    "tid": 3,
+    "step": 202,
+    "pre": 2,
+    "skills": [
+      203002
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      3000,
+      5000
+    ],
+    "power": 20700,
+    "show_dec": "6795",
+    "show_title": "6731",
+    "next": [
+      4
+    ]
+  },
+  {
+    "tid": 4,
+    "step": 202,
+    "pre": 3,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6796",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      4000,
+      10000
+    ],
+    "power": 20700,
+    "show_dec": "6797",
+    "show_title": "6798",
+    "next": [
+      5
+    ]
+  },
+  {
+    "tid": 5,
+    "step": 202,
+    "pre": 4,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6799",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003
+    ],
+    "cost_count": [
+      5000
+    ],
+    "power": 20700,
+    "show_dec": "6800",
+    "show_title": "6801",
+    "next": [
+      6
+    ]
+  },
+  {
+    "tid": 6,
+    "step": 202,
+    "pre": 5,
+    "skills": [
+      200004
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      7000,
+      20000
+    ],
+    "power": 20700,
+    "show_dec": "6802",
+    "show_title": "3934",
+    "next": [
+      7
+    ]
+  },
+  {
+    "tid": 7,
+    "step": 203,
+    "pre": 6,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6803",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      20000,
+      10000
+    ],
+    "power": 198000,
+    "show_dec": "6804",
+    "show_title": "6805",
+    "next": [
+      8
+    ]
+  },
+  {
+    "tid": 8,
+    "step": 203,
+    "pre": 7,
+    "skills": [
+      200004
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      30000,
+      15000
+    ],
+    "power": 198000,
+    "show_dec": "6806",
+    "show_title": "6807",
+    "next": [
+      9
+    ]
+  },
+  {
+    "tid": 9,
+    "step": 203,
+    "pre": 8,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6808",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      50000,
+      50000
+    ],
+    "power": 198000,
+    "show_dec": "6809",
+    "show_title": "6810",
+    "next": [
+      10
+    ]
+  },
+  {
+    "tid": 10,
+    "step": 203,
+    "pre": 9,
+    "skills": [
+      200010
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      1000000,
+      2000000
+    ],
+    "power": 198000,
+    "show_dec": "6811",
+    "show_title": "6812",
+    "next": [
+      11
+    ]
+  },
+  {
+    "tid": 11,
+    "step": 203,
+    "pre": 10,
+    "skills": [
+      202002,
+      202005
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      4400000,
+      2500000
+    ],
+    "power": 198000,
+    "show_dec": "6813",
+    "show_title": "6814",
+    "next": [
+      12
+    ]
+  },
+  {
+    "tid": 12,
+    "step": 203,
+    "pre": 11,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6815",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122002
+    ],
+    "cost_count": [
+      3700000
+    ],
+    "power": 198000,
+    "show_dec": "6816",
+    "show_title": "6817",
+    "next": [
+      13
+    ]
+  },
+  {
+    "tid": 13,
+    "step": 204,
+    "pre": 12,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6818",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122002
+    ],
+    "cost_count": [
+      25000000,
+      5300000
+    ],
+    "power": 518400,
+    "show_dec": "6819",
+    "show_title": "6820",
+    "next": [
+      14
+    ]
+  },
+  {
+    "tid": 14,
+    "step": 204,
+    "pre": 13,
+    "skills": [
+      205002
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      14000000,
+      7300000
+    ],
+    "power": 518400,
+    "show_dec": "6821",
+    "show_title": "6822",
+    "next": [
+      15
+    ]
+  },
+  {
+    "tid": 15,
+    "step": 204,
+    "pre": 14,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6823",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      17000000
+    ],
+    "power": 518400,
+    "show_dec": "6824",
+    "show_title": "6825",
+    "next": [
+      16
+    ]
+  },
+  {
+    "tid": 16,
+    "step": 204,
+    "pre": 15,
+    "skills": [
+      200010
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122005
+    ],
+    "cost_count": [
+      21000000,
+      1000000
+    ],
+    "power": 518400,
+    "show_dec": "6826",
+    "show_title": "6827",
+    "next": [
+      17
+    ]
+  },
+  {
+    "tid": 17,
+    "step": 204,
+    "pre": 16,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6828",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122002
+    ],
+    "cost_count": [
+      44000000,
+      21000000
+    ],
+    "power": 518400,
+    "show_dec": "6829",
+    "show_title": "6830",
+    "next": [
+      18
+    ]
+  },
+  {
+    "tid": 18,
+    "step": 204,
+    "pre": 17,
+    "skills": [
+      200004
+    ],
+    "skill_lvs": [
+      3
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      25000000
+    ],
+    "power": 518400,
+    "show_dec": "6831",
+    "show_title": "6832",
+    "next": [
+      19
+    ]
+  },
+  {
+    "tid": 19,
+    "step": 204,
+    "pre": 18,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6833",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122005
+    ],
+    "cost_count": [
+      13000000,
+      2800000
+    ],
+    "power": 518400,
+    "show_dec": "6834",
+    "show_title": "6835",
+    "next": [
+      20
+    ]
+  },
+  {
+    "tid": 20,
+    "step": 204,
+    "pre": 19,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6836",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      29000000
+    ],
+    "power": 518400,
+    "show_dec": "6837",
+    "show_title": "6838",
+    "next": [
+      21
+    ]
+  },
+  {
+    "tid": 21,
+    "step": 205,
+    "pre": 20,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6839",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001,
+      122007
+    ],
+    "cost_count": [
+      55000000,
+      1300000
+    ],
+    "power": 874800,
+    "show_dec": "6840",
+    "show_title": "6841",
+    "next": [
+      22
+    ]
+  },
+  {
+    "tid": 22,
+    "step": 205,
+    "pre": 21,
+    "skills": [
+      200006
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122005
+    ],
+    "cost_count": [
+      65000000,
+      7700000
+    ],
+    "power": 874800,
+    "show_dec": "6842",
+    "show_title": "6843",
+    "next": [
+      23
+    ]
+  },
+  {
+    "tid": 23,
+    "step": 205,
+    "pre": 22,
+    "skills": [
+      200007
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122007
+    ],
+    "cost_count": [
+      60000000,
+      1600000
+    ],
+    "power": 874800,
+    "show_dec": "6844",
+    "show_title": "6845",
+    "next": [
+      24
+    ]
+  },
+  {
+    "tid": 24,
+    "step": 205,
+    "pre": 23,
+    "skills": [
+      202003,
+      202006
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122005
+    ],
+    "cost_count": [
+      210000000,
+      5300000
+    ],
+    "power": 874800,
+    "show_dec": "6846",
+    "show_title": "6847",
+    "next": [
+      25
+    ]
+  },
+  {
+    "tid": 25,
+    "step": 205,
+    "pre": 24,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6848",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122006
+    ],
+    "cost_count": [
+      88000000,
+      3300000
+    ],
+    "power": 874800,
+    "show_dec": "6849",
+    "show_title": "6850",
+    "next": [
+      26
+    ]
+  },
+  {
+    "tid": 26,
+    "step": 205,
+    "pre": 25,
+    "skills": [
+      205003
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      170000000,
+      91000000
+    ],
+    "power": 874800,
+    "show_dec": "6851",
+    "show_title": "6852",
+    "next": [
+      27
+    ]
+  },
+  {
+    "tid": 27,
+    "step": 205,
+    "pre": 26,
+    "skills": [
+      202008
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122007
+    ],
+    "cost_count": [
+      110000000,
+      11000000
+    ],
+    "power": 874800,
+    "show_dec": "6853",
+    "show_title": "6854",
+    "next": [
+      28
+    ]
+  },
+  {
+    "tid": 28,
+    "step": 205,
+    "pre": 27,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6855",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122005,
+      122006
+    ],
+    "cost_count": [
+      20000000,
+      2900000
+    ],
+    "power": 874800,
+    "show_dec": "6856",
+    "show_title": "6857",
+    "next": [
+      29
+    ]
+  },
+  {
+    "tid": 29,
+    "step": 206,
+    "pre": 28,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6858",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122006
+    ],
+    "cost_count": [
+      170000000,
+      5600000
+    ],
+    "power": 1425600,
+    "show_dec": "6859",
+    "show_title": "6860",
+    "next": [
+      30
+    ]
+  },
+  {
+    "tid": 30,
+    "step": 206,
+    "pre": 29,
+    "skills": [
+      201003
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122002,
+      122005
+    ],
+    "cost_count": [
+      270000000,
+      38000000
+    ],
+    "power": 1425600,
+    "show_dec": "6861",
+    "show_title": "6862",
+    "next": [
+      31
+    ]
+  },
+  {
+    "tid": 31,
+    "step": 206,
+    "pre": 30,
+    "skills": [
+      200004
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122004,
+      122006
+    ],
+    "cost_count": [
+      1500000,
+      7100000
+    ],
+    "power": 1425600,
+    "show_dec": "6863",
+    "show_title": "6864",
+    "next": [
+      32
+    ]
+  },
+  {
+    "tid": 32,
+    "step": 206,
+    "pre": 31,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6865",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122006
+    ],
+    "cost_count": [
+      410000000,
+      8600000
+    ],
+    "power": 1425600,
+    "show_dec": "6866",
+    "show_title": "6867",
+    "next": [
+      33
+    ]
+  },
+  {
+    "tid": 33,
+    "step": 206,
+    "pre": 32,
+    "skills": [
+      201001
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122006,
+      122007
+    ],
+    "cost_count": [
+      13000000,
+      53000000
+    ],
+    "power": 1425600,
+    "show_dec": "6868",
+    "show_title": "6869",
+    "next": [
+      34
+    ]
+  },
+  {
+    "tid": 34,
+    "step": 206,
+    "pre": 33,
+    "skills": [
+      200005
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122002
+    ],
+    "cost_count": [
+      300000000
+    ],
+    "power": 1425600,
+    "show_dec": "6870",
+    "show_title": "929",
+    "next": [
+      35
+    ]
+  },
+  {
+    "tid": 35,
+    "step": 206,
+    "pre": 34,
+    "skills": [
+      203003
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      1200000000,
+      180000000
+    ],
+    "power": 1425600,
+    "show_dec": "6871",
+    "show_title": "6872",
+    "next": [
+      36
+    ]
+  },
+  {
+    "tid": 36,
+    "step": 206,
+    "pre": 35,
+    "skills": [
+      202001,
+      202004
+    ],
+    "skill_lvs": [
+      1,
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003
+    ],
+    "cost_count": [
+      530000000
+    ],
+    "power": 1425600,
+    "show_dec": "6873",
+    "show_title": "6874",
+    "next": [
+      37
+    ]
+  },
+  {
+    "tid": 37,
+    "step": 207,
+    "pre": 36,
+    "skills": [
+      201002
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122004
+    ],
+    "cost_count": [
+      480000000,
+      21000000
+    ],
+    "power": 2138400,
+    "show_dec": "6875",
+    "show_title": "6876",
+    "next": [
+      38
+    ]
+  },
+  {
+    "tid": 38,
+    "step": 207,
+    "pre": 37,
+    "skills": [
+      205005
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122004
+    ],
+    "cost_count": [
+      530000000,
+      14000000
+    ],
+    "power": 2138400,
+    "show_dec": "6877",
+    "show_title": "6878",
+    "next": [
+      39
+    ]
+  },
+  {
+    "tid": 39,
+    "step": 207,
+    "pre": 38,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6879",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122005,
+      122006
+    ],
+    "cost_count": [
+      290000000,
+      94000000
+    ],
+    "power": 2138400,
+    "show_dec": "6880",
+    "show_title": "6881",
+    "next": [
+      40
+    ]
+  },
+  {
+    "tid": 40,
+    "step": 207,
+    "pre": 39,
+    "skills": [
+      201004
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122006
+    ],
+    "cost_count": [
+      590000000,
+      45000000
+    ],
+    "power": 2138400,
+    "show_dec": "6882",
+    "show_title": "6883",
+    "next": [
+      41
+    ]
+  },
+  {
+    "tid": 41,
+    "step": 207,
+    "pre": 40,
+    "skills": [
+      201005
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001,
+      122007
+    ],
+    "cost_count": [
+      2200000000,
+      290000000
+    ],
+    "power": 2138400,
+    "show_dec": "6884",
+    "show_title": "6885",
+    "next": [
+      42
+    ]
+  },
+  {
+    "tid": 42,
+    "step": 207,
+    "pre": 41,
+    "skills": [
+      202002,
+      202005
+    ],
+    "skill_lvs": [
+      2,
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122005,
+      122006
+    ],
+    "cost_count": [
+      260000000,
+      60000000
+    ],
+    "power": 2138400,
+    "show_dec": "6886",
+    "show_title": "6887",
+    "next": [
+      43
+    ]
+  },
+  {
+    "tid": 43,
+    "step": 207,
+    "pre": 42,
+    "skills": [
+      200010
+    ],
+    "skill_lvs": [
+      3
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122005
+    ],
+    "cost_count": [
+      1400000000,
+      180000000
+    ],
+    "power": 2138400,
+    "show_dec": "6888",
+    "show_title": "6889",
+    "next": [
+      44
+    ]
+  },
+  {
+    "tid": 44,
+    "step": 207,
+    "pre": 43,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6890",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122004,
+      122002
+    ],
+    "cost_count": [
+      78000000,
+      2100000000
+    ],
+    "power": 2138400,
+    "show_dec": "6891",
+    "show_title": "6892",
+    "next": [
+      45
+    ]
+  },
+  {
+    "tid": 45,
+    "step": 208,
+    "pre": 44,
+    "skills": [
+      200005
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122005,
+      122006
+    ],
+    "cost_count": [
+      460000000,
+      280000000
+    ],
+    "power": 4276800,
+    "show_dec": "6893",
+    "show_title": "6894",
+    "next": [
+      46
+    ]
+  },
+  {
+    "tid": 46,
+    "step": 208,
+    "pre": 45,
+    "skills": [
+      202003,
+      202006
+    ],
+    "skill_lvs": [
+      2,
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122004
+    ],
+    "cost_count": [
+      4200000000,
+      210000000
+    ],
+    "power": 4276800,
+    "show_dec": "6895",
+    "show_title": "6896",
+    "next": [
+      47
+    ]
+  },
+  {
+    "tid": 47,
+    "step": 208,
+    "pre": 46,
+    "skills": [
+      205006
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122005
+    ],
+    "cost_count": [
+      2400000000,
+      540000000
+    ],
+    "power": 4276800,
+    "show_dec": "6897",
+    "show_title": "6898",
+    "next": [
+      48
+    ]
+  },
+  {
+    "tid": 48,
+    "step": 208,
+    "pre": 47,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6899",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      2000000000,
+      1400000000
+    ],
+    "power": 4276800,
+    "show_dec": "6900",
+    "show_title": "6901",
+    "next": [
+      49
+    ]
+  },
+  {
+    "tid": 49,
+    "step": 208,
+    "pre": 48,
+    "skills": [
+      200006
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122005
+    ],
+    "cost_count": [
+      7700000000,
+      1300000000
+    ],
+    "power": 4276800,
+    "show_dec": "6902",
+    "show_title": "6903",
+    "next": [
+      50
+    ]
+  },
+  {
+    "tid": 50,
+    "step": 208,
+    "pre": 49,
+    "skills": [
+      202001,
+      202004
+    ],
+    "skill_lvs": [
+      2,
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122007
+    ],
+    "cost_count": [
+      2100000000,
+      1500000000
+    ],
+    "power": 4276800,
+    "show_dec": "6904",
+    "show_title": "6905",
+    "next": [
+      51
+    ]
+  },
+  {
+    "tid": 51,
+    "step": 208,
+    "pre": 50,
+    "skills": [
+      200008
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122006
+    ],
+    "cost_count": [
+      3400000000,
+      1300000000
+    ],
+    "power": 4276800,
+    "show_dec": "6906",
+    "show_title": "6907",
+    "next": [
+      52
+    ]
+  },
+  {
+    "tid": 52,
+    "step": 208,
+    "pre": 51,
+    "skills": [
+      200006
+    ],
+    "skill_lvs": [
+      3
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122001
+    ],
+    "cost_count": [
+      2400000000,
+      2300000000
+    ],
+    "power": 4276800,
+    "show_dec": "6908",
+    "show_title": "6909",
+    "next": [
+      53
+    ]
+  },
+  {
+    "tid": 53,
+    "step": 209,
+    "pre": 52,
+    "skills": [],
+    "skill_lvs": [],
+    "skill_desc": "6910",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122004
+    ],
+    "cost_count": [
+      5000000000,
+      1100000000
+    ],
+    "power": 6272640,
+    "show_dec": "6911",
+    "show_title": "6912",
+    "next": [
+      54
+    ]
+  },
+  {
+    "tid": 54,
+    "step": 209,
+    "pre": 53,
+    "skills": [
+      200005
+    ],
+    "skill_lvs": [
+      3
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      5000000000
+    ],
+    "power": 6272640,
+    "show_dec": "6913",
+    "show_title": "6914",
+    "next": [
+      55
+    ]
+  },
+  {
+    "tid": 55,
+    "step": 209,
+    "pre": 54,
+    "skills": [
+      201006
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122001,
+      122002
+    ],
+    "cost_count": [
+      5600000000,
+      8100000000
+    ],
+    "power": 6272640,
+    "show_dec": "6915",
+    "show_title": "6916",
+    "next": [
+      56
+    ]
+  },
+  {
+    "tid": 56,
+    "step": 209,
+    "pre": 55,
+    "skills": [
+      201007
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122004
+    ],
+    "cost_count": [
+      5400000000,
+      590000000
+    ],
+    "power": 6272640,
+    "show_dec": "6917",
+    "show_title": "6918",
+    "next": [
+      57
+    ]
+  },
+  {
+    "tid": 57,
+    "step": 209,
+    "pre": 56,
+    "skills": [
+      205007
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122004,
+      122002
+    ],
+    "cost_count": [
+      720000000,
+      4700000000
+    ],
+    "power": 6272640,
+    "show_dec": "6919",
+    "show_title": "6920",
+    "next": [
+      58
+    ]
+  },
+  {
+    "tid": 58,
+    "step": 209,
+    "pre": 57,
+    "skills": [
+      200007
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122007
+    ],
+    "cost_count": [
+      6100000000,
+      4800000000
+    ],
+    "power": 6272640,
+    "show_dec": "6921",
+    "show_title": "6922",
+    "next": [
+      59
+    ]
+  },
+  {
+    "tid": 59,
+    "step": 209,
+    "pre": 58,
+    "skills": [
+      202008
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122005
+    ],
+    "cost_count": [
+      5300000000,
+      9600000000
+    ],
+    "power": 6272640,
+    "show_dec": "6923",
+    "show_title": "6924",
+    "next": [
+      60
+    ]
+  },
+  {
+    "tid": 60,
+    "step": 209,
+    "pre": 59,
+    "skills": [
+      200005
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001
+    ],
+    "cost_count": [
+      14000000000
+    ],
+    "power": 6272640,
+    "show_dec": "6925",
+    "show_title": "6926",
+    "next": [
+      61
+    ]
+  },
+  {
+    "tid": 61,
+    "step": 209,
+    "pre": 60,
+    "skills": [
+      200007
+    ],
+    "skill_lvs": [
+      3
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122005
+    ],
+    "cost_count": [
+      15000000000,
+      2900000000
+    ],
+    "power": 6272640,
+    "show_dec": "6927",
+    "show_title": "6928",
+    "next": [
+      62
+    ]
+  },
+  {
+    "tid": 62,
+    "step": 209,
+    "pre": 61,
+    "skills": [
+      201008
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122006
+    ],
+    "cost_count": [
+      6300000000
+    ],
+    "power": 6272640,
+    "show_dec": "6929",
+    "show_title": "6930",
+    "next": [
+      63
+    ]
+  },
+  {
+    "tid": 63,
+    "step": 210,
+    "pre": 62,
+    "skills": [
+      201009
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122005,
+      122007
+    ],
+    "cost_count": [
+      4600000000,
+      7100000000
+    ],
+    "power": 10663488,
+    "show_dec": "6931",
+    "show_title": "6932",
+    "next": [
+      64
+    ]
+  },
+  {
+    "tid": 64,
+    "step": 210,
+    "pre": 63,
+    "skills": [
+      200010
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122006
+    ],
+    "cost_count": [
+      28000000000,
+      5700000000
+    ],
+    "power": 10663488,
+    "show_dec": "6933",
+    "show_title": "6934",
+    "next": [
+      65
+    ]
+  },
+  {
+    "tid": 65,
+    "step": 210,
+    "pre": 64,
+    "skills": [
+      200008
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122005
+    ],
+    "cost_count": [
+      27000000000,
+      5000000000
+    ],
+    "power": 10663488,
+    "show_dec": "6935",
+    "show_title": "6936",
+    "next": [
+      66
+    ]
+  },
+  {
+    "tid": 66,
+    "step": 210,
+    "pre": 65,
+    "skills": [
+      205008
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122007
+    ],
+    "cost_count": [
+      52000000000,
+      8200000000
+    ],
+    "power": 10663488,
+    "show_dec": "6937",
+    "show_title": "6938",
+    "next": [
+      67
+    ]
+  },
+  {
+    "tid": 67,
+    "step": 210,
+    "pre": 66,
+    "skills": [
+      200004
+    ],
+    "skill_lvs": [
+      5
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122005,
+      122006
+    ],
+    "cost_count": [
+      11000000000,
+      7200000000
+    ],
+    "power": 10663488,
+    "show_dec": "6939",
+    "show_title": "6940",
+    "next": [
+      68
+    ]
+  },
+  {
+    "tid": 68,
+    "step": 210,
+    "pre": 67,
+    "skills": [
+      200006
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122001,
+      122007
+    ],
+    "cost_count": [
+      18000000000,
+      4700000000
+    ],
+    "power": 10663488,
+    "show_dec": "6941",
+    "show_title": "6942",
+    "next": [
+      69
+    ]
+  },
+  {
+    "tid": 69,
+    "step": 210,
+    "pre": 68,
+    "skills": [
+      202008
+    ],
+    "skill_lvs": [
+      3
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122004,
+      122005
+    ],
+    "cost_count": [
+      16000000000,
+      6900000000
+    ],
+    "power": 10663488,
+    "show_dec": "6943",
+    "show_title": "6944",
+    "next": [
+      70
+    ]
+  },
+  {
+    "tid": 70,
+    "step": 210,
+    "pre": 69,
+    "skills": [
+      200008
+    ],
+    "skill_lvs": [
+      2
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122006
+    ],
+    "cost_count": [
+      4500000000
+    ],
+    "power": 10663488,
+    "show_dec": "6945",
+    "show_title": "6946",
+    "next": [
+      71
+    ]
+  },
+  {
+    "tid": 71,
+    "step": 210,
+    "pre": 70,
+    "skills": [
+      200007
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122003,
+      122002
+    ],
+    "cost_count": [
+      81000000000,
+      62000000000
+    ],
+    "power": 10663488,
+    "show_dec": "6947",
+    "show_title": "6948",
+    "next": [
+      72
+    ]
+  },
+  {
+    "tid": 72,
+    "step": 210,
+    "pre": 71,
+    "skills": [
+      205009
+    ],
+    "skill_lvs": [
+      1
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122003,
+      122006
+    ],
+    "cost_count": [
+      26000000000,
+      10000000000
+    ],
+    "power": 10663488,
+    "show_dec": "6949",
+    "show_title": "6950",
+    "next": [
+      73
+    ]
+  },
+  {
+    "tid": 73,
+    "step": 210,
+    "pre": 72,
+    "skills": [
+      200010
+    ],
+    "skill_lvs": [
+      5
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 0,
+    "cost_item": [
+      122002,
+      122006
+    ],
+    "cost_count": [
+      42000000000,
+      6100000000
+    ],
+    "power": 18127930,
+    "show_dec": "6951",
+    "show_title": "6952",
+    "next": [
+      74
+    ]
+  },
+  {
+    "tid": 74,
+    "step": 210,
+    "pre": 73,
+    "skills": [
+      202008
+    ],
+    "skill_lvs": [
+      4
+    ],
+    "skill_desc": "0",
+    "event": 0,
+    "type": 1,
+    "cost_item": [
+      122004,
+      122007
+    ],
+    "cost_count": [
+      20000000000,
+      33000000000
+    ],
+    "power": 18127930,
+    "show_dec": "6953",
+    "show_title": "6954",
+    "next": []
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "tid": 1,
+    "show_name": "17374",
+    "img": "figure/animal/tuzi",
+    "skel": "hunt/animal/rabbit",
+    "desc": "17375",
+    "start_shout": "14952",
+    "die_shout": "17376",
+    "run_shout": "17377",
+    "speed": 12,
+    "hp_count": [
+      1,
+      10,
+      100
+    ],
+    "hp": [
+      1500,
+      2500,
+      4000
+    ]
+  },
+  {
+    "tid": 2,
+    "show_name": "17378",
+    "img": "figure/animal/lu",
+    "skel": "hunt/animal/deer",
+    "desc": "17379",
+    "start_shout": "17380",
+    "die_shout": "17376",
+    "run_shout": "17381",
+    "speed": 10,
+    "hp_count": [
+      1,
+      10,
+      100
+    ],
+    "hp": [
+      2000,
+      3000,
+      5000
+    ]
+  },
+  {
+    "tid": 3,
+    "show_name": "17382",
+    "img": "figure/animal/pig",
+    "skel": "hunt/animal/pig",
+    "desc": "17383",
+    "start_shout": "17384",
+    "die_shout": "17376",
+    "run_shout": "17385",
+    "speed": 15,
+    "hp_count": [
+      1,
+      10,
+      100
+    ],
+    "hp": [
+      2500,
+      4000,
+      6000
+    ]
+  }
+]

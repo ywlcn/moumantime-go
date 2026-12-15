@@ -1,0 +1,90 @@
+[
+  {
+    "tid": 1,
+    "show_name": "31089",
+    "show_title": "31090",
+    "show_desc1": "31091",
+    "show_desc2": "31092",
+    "show_desc3": "31093",
+    "skill": 251110,
+    "item_type_list": [
+      1
+    ],
+    "first_cd": 3888000,
+    "duration": 324000,
+    "cd": 2592000,
+    "fguiIndex": 1,
+    "icon": "song/event/fruit_show"
+  },
+  {
+    "tid": 2,
+    "show_name": "31094",
+    "show_title": "31095",
+    "show_desc1": "31096",
+    "show_desc2": "31097",
+    "show_desc3": "31098",
+    "skill": 251111,
+    "item_type_list": [
+      2
+    ],
+    "first_cd": 4536000,
+    "duration": 324000,
+    "cd": 2592000,
+    "fguiIndex": 2,
+    "icon": "song/event/food_show"
+  },
+  {
+    "tid": 3,
+    "show_name": "31099",
+    "show_title": "31100",
+    "show_desc1": "31101",
+    "show_desc2": "31102",
+    "show_desc3": "31103",
+    "skill": 251112,
+    "item_type_list": [
+      3
+    ],
+    "first_cd": 5184000,
+    "duration": 324000,
+    "cd": 2592000,
+    "fguiIndex": 3,
+    "icon": "song/event/worker_show"
+  },
+  {
+    "tid": 4,
+    "show_name": "31104",
+    "show_title": "31105",
+    "show_desc1": "31106",
+    "show_desc2": "31107",
+    "show_desc3": "31108",
+    "skill": 251113,
+    "item_type_list": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "first_cd": 5832000,
+    "duration": 324000,
+    "cd": 2592000,
+    "fguiIndex": 4,
+    "icon": "song/event/car_show"
+  },
+  {
+    "tid": 5,
+    "show_name": "31099",
+    "show_title": "31100",
+    "show_desc1": "31101",
+    "show_desc2": "31102",
+    "show_desc3": "31103",
+    "skill": 251112,
+    "item_type_list": [
+      3
+    ],
+    "first_cd": 324000,
+    "duration": 324000,
+    "cd": 8639913600,
+    "fguiIndex": 3,
+    "icon": "song/event/worker_show"
+  }
+]

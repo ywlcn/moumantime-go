@@ -1,0 +1,1827 @@
+[
+  {
+    "tid": 1,
+    "path": "audio/build/nongchang",
+    "volume": 100
+  },
+  {
+    "tid": 2,
+    "path": "audio/build/famuchang",
+    "volume": 100
+  },
+  {
+    "tid": 3,
+    "path": "audio/build/caishichang",
+    "volume": 100
+  },
+  {
+    "tid": 4,
+    "path": "audio/build/tongkuangchang",
+    "volume": 100
+  },
+  {
+    "tid": 5,
+    "path": "audio/build/yetiechang",
+    "volume": 100
+  },
+  {
+    "tid": 6,
+    "path": "audio/build/niangjiufang",
+    "volume": 100
+  },
+  {
+    "tid": 7,
+    "path": "audio/build/muchang",
+    "volume": 100
+  },
+  {
+    "tid": 8,
+    "path": "audio/build/zaozhichang",
+    "volume": 100
+  },
+  {
+    "tid": 9,
+    "path": "audio/build/sichoufang",
+    "volume": 100
+  },
+  {
+    "tid": 10,
+    "path": "audio/build/ciqifang",
+    "volume": 100
+  },
+  {
+    "tid": 11,
+    "path": "audio/build/caishachang",
+    "volume": 100
+  },
+  {
+    "tid": 12,
+    "path": "audio/build/chazhuang",
+    "volume": 100
+  },
+  {
+    "tid": 13,
+    "path": "audio/build/maobing",
+    "volume": 100
+  },
+  {
+    "tid": 14,
+    "path": "audio/build/dunbing",
+    "volume": 100
+  },
+  {
+    "tid": 15,
+    "path": "audio/build/qibing",
+    "volume": 100
+  },
+  {
+    "tid": 16,
+    "path": "audio/build/gongbing",
+    "volume": 100
+  },
+  {
+    "tid": 17,
+    "path": "audio/build/fangzi",
+    "volume": 100
+  },
+  {
+    "tid": 18,
+    "path": "audio/build/wood",
+    "volume": 100
+  },
+  {
+    "tid": 19,
+    "path": "audio/build/food",
+    "volume": 100
+  },
+  {
+    "tid": 20,
+    "path": "audio/build/stone",
+    "volume": 100
+  },
+  {
+    "tid": 21,
+    "path": "audio/build/iron",
+    "volume": 100
+  },
+  {
+    "tid": 22,
+    "path": "audio/build/iron",
+    "volume": 100
+  },
+  {
+    "tid": 23,
+    "path": "audio/people/nongmin",
+    "volume": 70
+  },
+  {
+    "tid": 24,
+    "path": "audio/people/famugong",
+    "volume": 70
+  },
+  {
+    "tid": 25,
+    "path": "audio/people/caishigong",
+    "volume": 70
+  },
+  {
+    "tid": 26,
+    "path": "audio/people/tongkuanggong",
+    "volume": 70
+  },
+  {
+    "tid": 27,
+    "path": "audio/people/yetiegong",
+    "volume": 70
+  },
+  {
+    "tid": 28,
+    "path": "audio/people/niangjiugong",
+    "volume": 70
+  },
+  {
+    "tid": 29,
+    "path": "audio/people/mafu",
+    "volume": 70
+  },
+  {
+    "tid": 30,
+    "path": "audio/people/zaozhigong",
+    "volume": 70
+  },
+  {
+    "tid": 31,
+    "path": "audio/people/fangzhigong",
+    "volume": 70
+  },
+  {
+    "tid": 32,
+    "path": "audio/people/ciqigong",
+    "volume": 70
+  },
+  {
+    "tid": 33,
+    "path": "audio/people/caishagong",
+    "volume": 70
+  },
+  {
+    "tid": 34,
+    "path": "audio/people/chanong",
+    "volume": 70
+  },
+  {
+    "tid": 35,
+    "path": "audio/people/lianganggong",
+    "volume": 70
+  },
+  {
+    "tid": 36,
+    "path": "audio/people/laogong",
+    "volume": 70
+  },
+  {
+    "tid": 37,
+    "path": "audio/people/meikuanggong",
+    "volume": 70
+  },
+  {
+    "tid": 38,
+    "path": "audio/people/tielugong",
+    "volume": 70
+  },
+  {
+    "tid": 39,
+    "path": "audio/people/gongren",
+    "volume": 70
+  },
+  {
+    "tid": 40,
+    "path": "audio/people/jigong",
+    "volume": 70
+  },
+  {
+    "tid": 41,
+    "path": "audio/people/jianzhugong",
+    "volume": 70
+  },
+  {
+    "tid": 42,
+    "path": "audio/people/bailing",
+    "volume": 70
+  },
+  {
+    "tid": 43,
+    "path": "audio/people/gongchengshi",
+    "volume": 70
+  },
+  {
+    "tid": 44,
+    "path": "audio/people/yanjiuyuan",
+    "volume": 70
+  },
+  {
+    "tid": 45,
+    "path": "audio/mission/shout",
+    "volume": 70
+  },
+  {
+    "tid": 46,
+    "path": "audio/mission/move",
+    "volume": 70
+  },
+  {
+    "tid": 47,
+    "path": "audio/mission/hit",
+    "volume": 70
+  },
+  {
+    "tid": 48,
+    "path": "audio/giantTeam/op",
+    "volume": 100
+  },
+  {
+    "tid": 49,
+    "path": "audio/box/click",
+    "volume": 100
+  },
+  {
+    "tid": 50,
+    "path": "audio/box/fallOpen",
+    "volume": 100
+  },
+  {
+    "tid": 51,
+    "path": "audio/box/goodOpen",
+    "volume": 100
+  },
+  {
+    "tid": 52,
+    "path": "audio/box/normalOpen",
+    "volume": 100
+  },
+  {
+    "tid": 53,
+    "path": "audio/box/fall",
+    "volume": 100
+  },
+  {
+    "tid": 54,
+    "path": "audio/box/flyOpen",
+    "volume": 100
+  },
+  {
+    "tid": 55,
+    "path": "audio/build/hummer",
+    "volume": 100
+  },
+  {
+    "tid": 56,
+    "path": "audio/achieve/active",
+    "volume": 100
+  },
+  {
+    "tid": 57,
+    "path": "audio/climb/kick",
+    "volume": 100
+  },
+  {
+    "tid": 58,
+    "path": "audio/mapEvent/bubble",
+    "volume": 100
+  },
+  {
+    "tid": 59,
+    "path": "audio/build/valueUp",
+    "volume": 100
+  },
+  {
+    "tid": 60,
+    "path": "audio/tech/show",
+    "volume": 100
+  },
+  {
+    "tid": 61,
+    "path": "audio/mate/giveGift",
+    "volume": 100
+  },
+  {
+    "tid": 62,
+    "path": "audio/upvote/upvote",
+    "volume": 100
+  },
+  {
+    "tid": 63,
+    "path": "audio/fight/jiqi",
+    "volume": 60
+  },
+  {
+    "tid": 64,
+    "path": "audio/fight/black",
+    "volume": 100
+  },
+  {
+    "tid": 65,
+    "path": "audio/fight/black",
+    "volume": 100
+  },
+  {
+    "tid": 66,
+    "path": "audio/fight/health",
+    "volume": 100
+  },
+  {
+    "tid": 67,
+    "path": "audio/fight/shield",
+    "volume": 70
+  },
+  {
+    "tid": 68,
+    "path": "audio/fight/jiqi",
+    "volume": 60
+  },
+  {
+    "tid": 69,
+    "path": "audio/fight/skill_pugong",
+    "volume": 100
+  },
+  {
+    "tid": 70,
+    "path": "audio/fight/skill_chongdao",
+    "volume": 100
+  },
+  {
+    "tid": 71,
+    "path": "audio/fight/skill_chongdun",
+    "volume": 100
+  },
+  {
+    "tid": 72,
+    "path": "audio/fight/skill_chongjian",
+    "volume": 100
+  },
+  {
+    "tid": 73,
+    "path": "audio/fight/skill_diu",
+    "volume": 100
+  },
+  {
+    "tid": 74,
+    "path": "audio/fight/skill_diuxuduo",
+    "volume": 100
+  },
+  {
+    "tid": 75,
+    "path": "audio/fight/skill_she",
+    "volume": 100
+  },
+  {
+    "tid": 76,
+    "path": "audio/fight/skill_zadun",
+    "volume": 100
+  },
+  {
+    "tid": 77,
+    "path": "audio/fight/gaint_skill_xiangy",
+    "volume": 100
+  },
+  {
+    "tid": 78,
+    "path": "audio/fight/gaint_skill_niud",
+    "volume": 100
+  },
+  {
+    "tid": 79,
+    "path": "audio/fight/gaint_skill_guany",
+    "volume": 100
+  },
+  {
+    "tid": 80,
+    "path": "audio/fight/gaint_skill_jiangzy",
+    "volume": 100
+  },
+  {
+    "tid": 81,
+    "path": "audio/fight/gaint_skill_napl",
+    "volume": 100
+  },
+  {
+    "tid": 82,
+    "path": "audio/fight/gaint_skill_qinsh",
+    "volume": 100
+  },
+  {
+    "tid": 83,
+    "path": "audio/fight/gaint_skill_kongz",
+    "volume": 100
+  },
+  {
+    "tid": 84,
+    "path": "audio/fight/gaint_skill_zhugl",
+    "volume": 100
+  },
+  {
+    "tid": 85,
+    "path": "audio/fight/gaint_skill_baiq",
+    "volume": 100
+  },
+  {
+    "tid": 86,
+    "path": "audio/fight/gaint_skill_chiy",
+    "volume": 100
+  },
+  {
+    "tid": 87,
+    "path": "audio/fight/gaint_skill_sunw",
+    "volume": 100
+  },
+  {
+    "tid": 88,
+    "path": "audio/fight/giant_skill_tangtz",
+    "volume": 100
+  },
+  {
+    "tid": 89,
+    "path": "audio/fight/giant_skill_liub",
+    "volume": 100
+  },
+  {
+    "tid": 90,
+    "path": "audio/fight/giant_skill_caoc",
+    "volume": 100
+  },
+  {
+    "tid": 91,
+    "path": "audio/fight/giant_skill_sunq",
+    "volume": 100
+  },
+  {
+    "tid": 92,
+    "path": "audio/fight/giant_skill_tangtz1",
+    "volume": 100
+  },
+  {
+    "tid": 93,
+    "path": "audio/fight/giant_skill_hanwd",
+    "volume": 100
+  },
+  {
+    "tid": 94,
+    "path": "audio/fight/giant_skill_link",
+    "volume": 100
+  },
+  {
+    "tid": 95,
+    "path": "audio/fight/giant_skill_songtz",
+    "volume": 100
+  },
+  {
+    "tid": 96,
+    "path": "audio/fight/giant_skill_aiyst",
+    "volume": 100
+  },
+  {
+    "tid": 97,
+    "path": "audio/fight/giant_skill_laoz",
+    "volume": 100
+  },
+  {
+    "tid": 98,
+    "path": "audio/fight/giant_skill_nuobe",
+    "volume": 100
+  },
+  {
+    "tid": 99,
+    "path": "audio/fight/giant_skill_zhuangz",
+    "volume": 100
+  },
+  {
+    "tid": 100,
+    "path": "audio/fight/giant_skill_fanxcheng",
+    "volume": 100
+  },
+  {
+    "tid": 101,
+    "path": "audio/fight/giant_skill_fanxhong",
+    "volume": 100
+  },
+  {
+    "tid": 102,
+    "path": "audio/fight/giant_skill_wuz",
+    "volume": 100
+  },
+  {
+    "tid": 103,
+    "path": "audio/fight/giant_skill_fanxhongshj",
+    "volume": 100
+  },
+  {
+    "tid": 104,
+    "path": "audio/fight/giant_skill_chengjsh",
+    "volume": 100
+  },
+  {
+    "tid": 105,
+    "path": "audio/fight/giant_skill_mengz",
+    "volume": 100
+  },
+  {
+    "tid": 106,
+    "path": "audio/fight/giant_skill_sidsx",
+    "volume": 100
+  },
+  {
+    "tid": 107,
+    "path": "audio/fight/giant_skill_mugy",
+    "volume": 100
+  },
+  {
+    "tid": 108,
+    "path": "audio/fight/giant_skill_zhouy",
+    "volume": 100
+  },
+  {
+    "tid": 109,
+    "path": "audio/fight/giant_skill_shizxy",
+    "volume": 100
+  },
+  {
+    "tid": 110,
+    "path": "audio/fight/giant_skill_fanxzq",
+    "volume": 100
+  },
+  {
+    "tid": 111,
+    "path": "audio/fight/giant_skill_qinglong",
+    "volume": 100
+  },
+  {
+    "tid": 112,
+    "path": "audio/fight/giant_skill_renhfxxyc",
+    "volume": 100
+  },
+  {
+    "tid": 113,
+    "path": "audio/fight/giant_skill_renhfxh",
+    "volume": 100
+  },
+  {
+    "tid": 114,
+    "path": "audio/fight/giant_skill_lvb",
+    "volume": 100
+  },
+  {
+    "tid": 115,
+    "path": "audio/fight/giant_skill_guoj",
+    "volume": 100
+  },
+  {
+    "tid": 116,
+    "path": "audio/fight/giant_skill_zhuque",
+    "volume": 100
+  },
+  {
+    "tid": 117,
+    "path": "audio/fight/giant_skill_zhuque_burn",
+    "volume": 100
+  },
+  {
+    "tid": 118,
+    "path": "audio/fight/giant_skill_shengznwc",
+    "volume": 100
+  },
+  {
+    "tid": 119,
+    "path": "audio/fight/giant_skill_shengznwh",
+    "volume": 100
+  },
+  {
+    "tid": 120,
+    "path": "audio/fight/giant_skill_kuafz",
+    "volume": 100
+  },
+  {
+    "tid": 121,
+    "path": "audio/fight/giant_skill_kuafc",
+    "volume": 100
+  },
+  {
+    "tid": 122,
+    "path": "audio/fight/giant_skill_kuafh",
+    "volume": 100
+  },
+  {
+    "tid": 123,
+    "path": "audio/fight/giant_skill_zhangq",
+    "volume": 100
+  },
+  {
+    "tid": 124,
+    "path": "audio/miniGame/fire",
+    "volume": 100
+  },
+  {
+    "tid": 125,
+    "path": "audio/miniGame/rubFast",
+    "volume": 100
+  },
+  {
+    "tid": 126,
+    "path": "audio/miniGame/rubSlow",
+    "volume": 100
+  },
+  {
+    "tid": 127,
+    "path": "audio/pet/call/1",
+    "volume": 100
+  },
+  {
+    "tid": 128,
+    "path": "audio/pet/call/2",
+    "volume": 100
+  },
+  {
+    "tid": 129,
+    "path": "audio/pet/call/3",
+    "volume": 100
+  },
+  {
+    "tid": 130,
+    "path": "audio/pet/call/4",
+    "volume": 100
+  },
+  {
+    "tid": 131,
+    "path": "audio/pet/call/5",
+    "volume": 100
+  },
+  {
+    "tid": 132,
+    "path": "audio/pet/call/6",
+    "volume": 100
+  },
+  {
+    "tid": 133,
+    "path": "audio/pet/call/7",
+    "volume": 100
+  },
+  {
+    "tid": 134,
+    "path": "audio/pet/call/8",
+    "volume": 100
+  },
+  {
+    "tid": 135,
+    "path": "audio/pet/call/9",
+    "volume": 100
+  },
+  {
+    "tid": 136,
+    "path": "audio/pet/call/10",
+    "volume": 100
+  },
+  {
+    "tid": 137,
+    "path": "audio/pet/call/11",
+    "volume": 100
+  },
+  {
+    "tid": 138,
+    "path": "audio/pet/call/12",
+    "volume": 100
+  },
+  {
+    "tid": 139,
+    "path": "audio/pet/call/13",
+    "volume": 100
+  },
+  {
+    "tid": 140,
+    "path": "audio/pet/call/14",
+    "volume": 100
+  },
+  {
+    "tid": 141,
+    "path": "audio/pet/call/15",
+    "volume": 100
+  },
+  {
+    "tid": 142,
+    "path": "audio/pet/call/16",
+    "volume": 100
+  },
+  {
+    "tid": 143,
+    "path": "audio/pet/call/17",
+    "volume": 100
+  },
+  {
+    "tid": 144,
+    "path": "audio/pet/call/18",
+    "volume": 100
+  },
+  {
+    "tid": 145,
+    "path": "audio/pet/call/19",
+    "volume": 100
+  },
+  {
+    "tid": 146,
+    "path": "audio/pet/call/20",
+    "volume": 100
+  },
+  {
+    "tid": 147,
+    "path": "audio/pet/call/21",
+    "volume": 100
+  },
+  {
+    "tid": 148,
+    "path": "audio/pet/call/22",
+    "volume": 100
+  },
+  {
+    "tid": 149,
+    "path": "audio/pet/call/23",
+    "volume": 100
+  },
+  {
+    "tid": 150,
+    "path": "audio/pet/call/24",
+    "volume": 100
+  },
+  {
+    "tid": 151,
+    "path": "audio/pet/call/25",
+    "volume": 100
+  },
+  {
+    "tid": 152,
+    "path": "audio/pet/call/26",
+    "volume": 100
+  },
+  {
+    "tid": 153,
+    "path": "audio/pet/call/27",
+    "volume": 100
+  },
+  {
+    "tid": 154,
+    "path": "audio/pet/call/28",
+    "volume": 100
+  },
+  {
+    "tid": 155,
+    "path": "audio/pet/call/29",
+    "volume": 100
+  },
+  {
+    "tid": 156,
+    "path": "audio/pet/call/30",
+    "volume": 100
+  },
+  {
+    "tid": 157,
+    "path": "audio/pet/call/31",
+    "volume": 100
+  },
+  {
+    "tid": 158,
+    "path": "audio/pet/call/32",
+    "volume": 100
+  },
+  {
+    "tid": 159,
+    "path": "audio/pet/call/33",
+    "volume": 100
+  },
+  {
+    "tid": 160,
+    "path": "audio/pet/call/34",
+    "volume": 100
+  },
+  {
+    "tid": 161,
+    "path": "audio/pet/call/101",
+    "volume": 100
+  },
+  {
+    "tid": 162,
+    "path": "audio/pet/call/101",
+    "volume": 100
+  },
+  {
+    "tid": 163,
+    "path": "audio/story/buhaole",
+    "volume": 100
+  },
+  {
+    "tid": 164,
+    "path": "audio/story/zzdr1",
+    "volume": 100
+  },
+  {
+    "tid": 165,
+    "path": "audio/story/zzdr2",
+    "volume": 100
+  },
+  {
+    "tid": 166,
+    "path": "audio/story/taihaole",
+    "volume": 100
+  },
+  {
+    "tid": 167,
+    "path": "audio/story/enen",
+    "volume": 100
+  },
+  {
+    "tid": 168,
+    "path": "audio/story/wa",
+    "volume": 100
+  },
+  {
+    "tid": 169,
+    "path": "audio/story/start/1",
+    "volume": 100
+  },
+  {
+    "tid": 170,
+    "path": "audio/story/start/2",
+    "volume": 100
+  },
+  {
+    "tid": 171,
+    "path": "audio/story/start/3",
+    "volume": 100
+  },
+  {
+    "tid": 172,
+    "path": "audio/story/start/3_1",
+    "volume": 100
+  },
+  {
+    "tid": 173,
+    "path": "audio/story/start/4",
+    "volume": 100
+  },
+  {
+    "tid": 174,
+    "path": "audio/story/start/5",
+    "volume": 100
+  },
+  {
+    "tid": 175,
+    "path": "audio/story/start/6",
+    "volume": 100
+  },
+  {
+    "tid": 176,
+    "path": "audio/story/start/7",
+    "volume": 100
+  },
+  {
+    "tid": 177,
+    "path": "audio/story/start/8",
+    "volume": 100
+  },
+  {
+    "tid": 178,
+    "path": "audio/story/start/9",
+    "volume": 100
+  },
+  {
+    "tid": 179,
+    "path": "audio/story/start/10",
+    "volume": 100
+  },
+  {
+    "tid": 180,
+    "path": "audio/story/start/11",
+    "volume": 100
+  },
+  {
+    "tid": 181,
+    "path": "audio/story/start/12",
+    "volume": 100
+  },
+  {
+    "tid": 182,
+    "path": "audio/story/start/13",
+    "volume": 100
+  },
+  {
+    "tid": 183,
+    "path": "audio/story/start/14",
+    "volume": 100
+  },
+  {
+    "tid": 184,
+    "path": "audio/story/start/15",
+    "volume": 100
+  },
+  {
+    "tid": 185,
+    "path": "audio/story/start/16",
+    "volume": 100
+  },
+  {
+    "tid": 186,
+    "path": "audio/story/start/17",
+    "volume": 100
+  },
+  {
+    "tid": 187,
+    "path": "audio/story/start/18",
+    "volume": 100
+  },
+  {
+    "tid": 188,
+    "path": "audio/story/start/19",
+    "volume": 100
+  },
+  {
+    "tid": 189,
+    "path": "audio/story/start/20",
+    "volume": 100
+  },
+  {
+    "tid": 190,
+    "path": "audio/story/start/21suir",
+    "volume": 100
+  },
+  {
+    "tid": 191,
+    "path": "audio/story/start/22suir",
+    "volume": 100
+  },
+  {
+    "tid": 192,
+    "path": "audio/story/start/23suir",
+    "volume": 100
+  },
+  {
+    "tid": 193,
+    "path": "audio/story/start/24",
+    "volume": 100
+  },
+  {
+    "tid": 194,
+    "path": "audio/story/start/25",
+    "volume": 100
+  },
+  {
+    "tid": 195,
+    "path": "audio/story/start/26",
+    "volume": 100
+  },
+  {
+    "tid": 196,
+    "path": "audio/story/start/27suir",
+    "volume": 100
+  },
+  {
+    "tid": 197,
+    "path": "audio/story/start/28",
+    "volume": 100
+  },
+  {
+    "tid": 198,
+    "path": "audio/story/start/29",
+    "volume": 100
+  },
+  {
+    "tid": 199,
+    "path": "audio/story/start/30",
+    "volume": 100
+  },
+  {
+    "tid": 200,
+    "path": "audio/story/start/31",
+    "volume": 100
+  },
+  {
+    "tid": 201,
+    "path": "audio/story/start/32",
+    "volume": 100
+  },
+  {
+    "tid": 202,
+    "path": "audio/story/start/33",
+    "volume": 100
+  },
+  {
+    "tid": 203,
+    "path": "audio/story/start/34",
+    "volume": 100
+  },
+  {
+    "tid": 204,
+    "path": "audio/story/start/35",
+    "volume": 100
+  },
+  {
+    "tid": 205,
+    "path": "audio/story/start/36",
+    "volume": 100
+  },
+  {
+    "tid": 206,
+    "path": "audio/story/start/37",
+    "volume": 100
+  },
+  {
+    "tid": 207,
+    "path": "audio/story/start/38",
+    "volume": 100
+  },
+  {
+    "tid": 208,
+    "path": "audio/story/start/39",
+    "volume": 100
+  },
+  {
+    "tid": 209,
+    "path": "audio/story/start/40",
+    "volume": 100
+  },
+  {
+    "tid": 210,
+    "path": "audio/story/start/41",
+    "volume": 100
+  },
+  {
+    "tid": 211,
+    "path": "audio/story/start/42",
+    "volume": 100
+  },
+  {
+    "tid": 212,
+    "path": "audio/story/start/43",
+    "volume": 100
+  },
+  {
+    "tid": 213,
+    "path": "audio/story/start/44",
+    "volume": 100
+  },
+  {
+    "tid": 214,
+    "path": "audio/story/start/45",
+    "volume": 100
+  },
+  {
+    "tid": 215,
+    "path": "audio/story/start/46",
+    "volume": 100
+  },
+  {
+    "tid": 216,
+    "path": "audio/story/start/47",
+    "volume": 100
+  },
+  {
+    "tid": 217,
+    "path": "audio/story/start/48",
+    "volume": 100
+  },
+  {
+    "tid": 218,
+    "path": "audio/story/start/49",
+    "volume": 100
+  },
+  {
+    "tid": 219,
+    "path": "audio/story/start/50shenn",
+    "volume": 100
+  },
+  {
+    "tid": 220,
+    "path": "audio/story/start/51shenn",
+    "volume": 100
+  },
+  {
+    "tid": 221,
+    "path": "audio/story/start/52",
+    "volume": 100
+  },
+  {
+    "tid": 222,
+    "path": "audio/story/start/53shenn",
+    "volume": 100
+  },
+  {
+    "tid": 223,
+    "path": "audio/story/start/54",
+    "volume": 100
+  },
+  {
+    "tid": 224,
+    "path": "audio/story/start/55shenn",
+    "volume": 100
+  },
+  {
+    "tid": 225,
+    "path": "audio/story/start/56shenn",
+    "volume": 100
+  },
+  {
+    "tid": 226,
+    "path": "audio/story/start/57",
+    "volume": 100
+  },
+  {
+    "tid": 227,
+    "path": "audio/story/start/58",
+    "volume": 100
+  },
+  {
+    "tid": 228,
+    "path": "audio/story/start/59",
+    "volume": 100
+  },
+  {
+    "tid": 229,
+    "path": "audio/story/start/60",
+    "volume": 100
+  },
+  {
+    "tid": 230,
+    "path": "audio/story/start/61",
+    "volume": 100
+  },
+  {
+    "tid": 231,
+    "path": "audio/story/start/62",
+    "volume": 100
+  },
+  {
+    "tid": 232,
+    "path": "audio/story/start/63",
+    "volume": 100
+  },
+  {
+    "tid": 233,
+    "path": "audio/story/start/64",
+    "volume": 100
+  },
+  {
+    "tid": 234,
+    "path": "audio/story/start/65",
+    "volume": 100
+  },
+  {
+    "tid": 235,
+    "path": "audio/story/start/66",
+    "volume": 100
+  },
+  {
+    "tid": 236,
+    "path": "audio/story/start/67",
+    "volume": 100
+  },
+  {
+    "tid": 237,
+    "path": "audio/story/start/68",
+    "volume": 100
+  },
+  {
+    "tid": 238,
+    "path": "audio/story/start/69",
+    "volume": 100
+  },
+  {
+    "tid": 239,
+    "path": "audio/story/start/70day",
+    "volume": 100
+  },
+  {
+    "tid": 240,
+    "path": "audio/story/start/71day",
+    "volume": 100
+  },
+  {
+    "tid": 241,
+    "path": "audio/story/start/72",
+    "volume": 100
+  },
+  {
+    "tid": 242,
+    "path": "audio/story/start/73day",
+    "volume": 100
+  },
+  {
+    "tid": 243,
+    "path": "audio/story/start/74day",
+    "volume": 100
+  },
+  {
+    "tid": 244,
+    "path": "audio/story/start/75day",
+    "volume": 100
+  },
+  {
+    "tid": 245,
+    "path": "audio/story/start/76day",
+    "volume": 100
+  },
+  {
+    "tid": 246,
+    "path": "audio/story/start/77day",
+    "volume": 100
+  },
+  {
+    "tid": 247,
+    "path": "audio/story/start/78",
+    "volume": 100
+  },
+  {
+    "tid": 248,
+    "path": "audio/story/start/79day",
+    "volume": 100
+  },
+  {
+    "tid": 249,
+    "path": "audio/story/start/80",
+    "volume": 100
+  },
+  {
+    "tid": 250,
+    "path": "audio/story/start/81day",
+    "volume": 100
+  },
+  {
+    "tid": 251,
+    "path": "audio/story/start/82",
+    "volume": 100
+  },
+  {
+    "tid": 252,
+    "path": "audio/story/start/83",
+    "volume": 100
+  },
+  {
+    "tid": 253,
+    "path": "audio/story/start/84suir",
+    "volume": 100
+  },
+  {
+    "tid": 254,
+    "path": "audio/story/start/85",
+    "volume": 100
+  },
+  {
+    "tid": 255,
+    "path": "audio/story/start/86",
+    "volume": 100
+  },
+  {
+    "tid": 256,
+    "path": "audio/story/start/87",
+    "volume": 100
+  },
+  {
+    "tid": 257,
+    "path": "audio/story/start/88",
+    "volume": 100
+  },
+  {
+    "tid": 258,
+    "path": "audio/story/start/89",
+    "volume": 100
+  },
+  {
+    "tid": 259,
+    "path": "audio/story/start/90",
+    "volume": 100
+  },
+  {
+    "tid": 260,
+    "path": "audio/story/start/91",
+    "volume": 100
+  },
+  {
+    "tid": 261,
+    "path": "audio/story/start/92",
+    "volume": 100
+  },
+  {
+    "tid": 262,
+    "path": "audio/story/start/93",
+    "volume": 100
+  },
+  {
+    "tid": 263,
+    "path": "audio/story/mate/1",
+    "volume": 100
+  },
+  {
+    "tid": 264,
+    "path": "audio/story/mate/2",
+    "volume": 100
+  },
+  {
+    "tid": 265,
+    "path": "audio/story/mate/3",
+    "volume": 100
+  },
+  {
+    "tid": 266,
+    "path": "audio/story/mate/4",
+    "volume": 100
+  },
+  {
+    "tid": 267,
+    "path": "audio/story/mate/5",
+    "volume": 100
+  },
+  {
+    "tid": 268,
+    "path": "audio/story/mate/6",
+    "volume": 100
+  },
+  {
+    "tid": 269,
+    "path": "audio/story/mate/7",
+    "volume": 100
+  },
+  {
+    "tid": 270,
+    "path": "audio/story/mate/8",
+    "volume": 100
+  },
+  {
+    "tid": 271,
+    "path": "audio/story/mate/9",
+    "volume": 100
+  },
+  {
+    "tid": 272,
+    "path": "audio/story/mate/10",
+    "volume": 100
+  },
+  {
+    "tid": 273,
+    "path": "audio/story/mate/11",
+    "volume": 100
+  },
+  {
+    "tid": 274,
+    "path": "audio/story/mate/12",
+    "volume": 100
+  },
+  {
+    "tid": 275,
+    "path": "audio/story/mate/13",
+    "volume": 100
+  },
+  {
+    "tid": 276,
+    "path": "audio/story/mate/14",
+    "volume": 100
+  },
+  {
+    "tid": 277,
+    "path": "audio/ploy/skill/20001",
+    "volume": 100
+  },
+  {
+    "tid": 278,
+    "path": "audio/ploy/skill/20011",
+    "volume": 100
+  },
+  {
+    "tid": 279,
+    "path": "audio/ploy/skill/20021",
+    "volume": 100
+  },
+  {
+    "tid": 280,
+    "path": "audio/ploy/skill/20031",
+    "volume": 100
+  },
+  {
+    "tid": 281,
+    "path": "audio/ploy/skill/20041",
+    "volume": 100
+  },
+  {
+    "tid": 282,
+    "path": "audio/ploy/skill/20051",
+    "volume": 100
+  },
+  {
+    "tid": 283,
+    "path": "audio/ploy/skill/20061",
+    "volume": 100
+  },
+  {
+    "tid": 284,
+    "path": "audio/ploy/skill/20071",
+    "volume": 100
+  },
+  {
+    "tid": 285,
+    "path": "audio/ploy/skill/20081",
+    "volume": 100
+  },
+  {
+    "tid": 286,
+    "path": "audio/ploy/skill/20091",
+    "volume": 100
+  },
+  {
+    "tid": 287,
+    "path": "audio/ploy/skill/20101",
+    "volume": 100
+  },
+  {
+    "tid": 288,
+    "path": "audio/ploy/skill/20111",
+    "volume": 100
+  },
+  {
+    "tid": 289,
+    "path": "audio/ploy/skill/20121",
+    "volume": 100
+  },
+  {
+    "tid": 290,
+    "path": "audio/ploy/skill/20131",
+    "volume": 100
+  },
+  {
+    "tid": 291,
+    "path": "audio/ploy/skill/20141",
+    "volume": 100
+  },
+  {
+    "tid": 292,
+    "path": "audio/ploy/skill/20151",
+    "volume": 100
+  },
+  {
+    "tid": 293,
+    "path": "audio/ploy/skill/20161",
+    "volume": 100
+  },
+  {
+    "tid": 294,
+    "path": "audio/ploy/skill/20171",
+    "volume": 100
+  },
+  {
+    "tid": 295,
+    "path": "audio/ploy/skill/20181",
+    "volume": 100
+  },
+  {
+    "tid": 296,
+    "path": "audio/ploy/skill/20191",
+    "volume": 100
+  },
+  {
+    "tid": 297,
+    "path": "audio/ploy/skill/20201",
+    "volume": 100
+  },
+  {
+    "tid": 298,
+    "path": "audio/ploy/skill/20211",
+    "volume": 100
+  },
+  {
+    "tid": 299,
+    "path": "audio/ploy/skill/20151_01",
+    "volume": 100
+  },
+  {
+    "tid": 300,
+    "path": "audio/chess/move",
+    "volume": 100
+  },
+  {
+    "tid": 301,
+    "path": "audio/chess/eat",
+    "volume": 100
+  },
+  {
+    "tid": 302,
+    "path": "audio/chess/fall",
+    "volume": 100
+  },
+  {
+    "tid": 303,
+    "path": "audio/chess/fight",
+    "volume": 100
+  },
+  {
+    "tid": 304,
+    "path": "audio/chess/skill_move",
+    "volume": 100
+  },
+  {
+    "tid": 305,
+    "path": "audio/chess/skill",
+    "volume": 100
+  },
+  {
+    "tid": 306,
+    "path": "audio/yan_fire/drum",
+    "volume": 100
+  },
+  {
+    "tid": 307,
+    "path": "audio/fight/giant_skill_timeboss1",
+    "volume": 100
+  },
+  {
+    "tid": 308,
+    "path": "audio/fight/giant_skill_timeboss2",
+    "volume": 100
+  },
+  {
+    "tid": 309,
+    "path": "audio/fight/giant_skill_timeboss3",
+    "volume": 100
+  },
+  {
+    "tid": 310,
+    "path": "audio/wonderland/explore",
+    "volume": 100
+  },
+  {
+    "tid": 311,
+    "path": "audio/wonderland/attack",
+    "volume": 100
+  },
+  {
+    "tid": 312,
+    "path": "audio/wonderland/show",
+    "volume": 100
+  },
+  {
+    "tid": 313,
+    "path": "audio/wonderland/turn",
+    "volume": 100
+  },
+  {
+    "tid": 314,
+    "path": "audio/wonderland/pet",
+    "volume": 100
+  },
+  {
+    "tid": 315,
+    "path": "audio/wonderland/pet2",
+    "volume": 100
+  },
+  {
+    "tid": 316,
+    "path": "audio/wonderland/reward",
+    "volume": 100
+  },
+  {
+    "tid": 317,
+    "path": "audio/wonderland/open",
+    "volume": 100
+  },
+  {
+    "tid": 318,
+    "path": "audio/wonderland/pet_attack",
+    "volume": 100
+  },
+  {
+    "tid": 319,
+    "path": "audio/wonderland/skill",
+    "volume": 100
+  },
+  {
+    "tid": 320,
+    "path": "audio/wonderland/pet_hit",
+    "volume": 100
+  },
+  {
+    "tid": 321,
+    "path": "audio/xunwei/bozhong",
+    "volume": 100
+  },
+  {
+    "tid": 322,
+    "path": "audio/xunwei/shouhuo",
+    "volume": 100
+  },
+  {
+    "tid": 323,
+    "path": "audio/xunwei/water",
+    "volume": 100
+  },
+  {
+    "tid": 324,
+    "path": "audio/xunwei/fish",
+    "volume": 100
+  },
+  {
+    "tid": 325,
+    "path": "audio/xunwei/a1",
+    "volume": 100
+  },
+  {
+    "tid": 326,
+    "path": "audio/xunwei/a2",
+    "volume": 100
+  },
+  {
+    "tid": 327,
+    "path": "audio/xunwei/a3",
+    "volume": 100
+  },
+  {
+    "tid": 328,
+    "path": "audio/xunwei/a4",
+    "volume": 100
+  },
+  {
+    "tid": 329,
+    "path": "audio/xunwei/a5",
+    "volume": 100
+  },
+  {
+    "tid": 330,
+    "path": "audio/xunwei/cook",
+    "volume": 100
+  },
+  {
+    "tid": 331,
+    "path": "audio/xunwei/cook2",
+    "volume": 100
+  },
+  {
+    "tid": 332,
+    "path": "audio/xunwei/cook3",
+    "volume": 100
+  },
+  {
+    "tid": 333,
+    "path": "audio/general/hammer",
+    "volume": 100
+  },
+  {
+    "tid": 334,
+    "path": "audio/general/bigReward",
+    "volume": 100
+  },
+  {
+    "tid": 335,
+    "path": "audio/car/carbattle",
+    "volume": 100
+  },
+  {
+    "tid": 336,
+    "path": "audio/TileMerge/no",
+    "volume": 100
+  },
+  {
+    "tid": 337,
+    "path": "audio/TileMerge/he1",
+    "volume": 100
+  },
+  {
+    "tid": 338,
+    "path": "audio/TileMerge/he2",
+    "volume": 100
+  },
+  {
+    "tid": 339,
+    "path": "audio/TileMerge/levelUp",
+    "volume": 100
+  },
+  {
+    "tid": 340,
+    "path": "audio/TileMerge/mateGiveGift",
+    "volume": 100
+  },
+  {
+    "tid": 341,
+    "path": "audio/TileMerge/hammer",
+    "volume": 100
+  },
+  {
+    "tid": 342,
+    "path": "audio/TileMerge/turn",
+    "volume": 100
+  },
+  {
+    "tid": 343,
+    "path": "audio/TileMerge/move",
+    "volume": 100
+  },
+  {
+    "tid": 344,
+    "path": "audio/TileMerge/reward",
+    "volume": 100
+  },
+  {
+    "tid": 345,
+    "path": "audio/TileMerge/light",
+    "volume": 100
+  },
+  {
+    "tid": 346,
+    "path": "audio/TileMerge/rewardBig",
+    "volume": 100
+  },
+  {
+    "tid": 347,
+    "path": "audio/TileMerge/qiandao",
+    "volume": 100
+  },
+  {
+    "tid": 348,
+    "path": "audio/TeamWestLand/move",
+    "volume": 100
+  },
+  {
+    "tid": 349,
+    "path": "audio/TeamWestLand/light",
+    "volume": 100
+  },
+  {
+    "tid": 350,
+    "path": "audio/TeamWestLand/nvwu",
+    "volume": 100
+  },
+  {
+    "tid": 351,
+    "path": "audio/TeamWestLand/show",
+    "volume": 100
+  },
+  {
+    "tid": 352,
+    "path": "audio/TeamWestLand/hit",
+    "volume": 100
+  },
+  {
+    "tid": 353,
+    "path": "audio/TeamWestLand/enemy",
+    "volume": 100
+  },
+  {
+    "tid": 354,
+    "path": "audio/TeamWestLand/quickMove",
+    "volume": 100
+  },
+  {
+    "tid": 355,
+    "path": "audio/rocketMake/make",
+    "volume": 100
+  },
+  {
+    "tid": 356,
+    "path": "audio/rocketMake/time",
+    "volume": 100
+  },
+  {
+    "tid": 357,
+    "path": "audio/rocketMake/fly",
+    "volume": 100
+  },
+  {
+    "tid": 358,
+    "path": "audio/rocketExplore/sao",
+    "volume": 100
+  },
+  {
+    "tid": 359,
+    "path": "audio/rocketExplore/kai",
+    "volume": 100
+  },
+  {
+    "tid": 360,
+    "path": "audio/rocketExplore/citiao",
+    "volume": 100
+  },
+  {
+    "tid": 361,
+    "path": "audio/rocketExplore/gai",
+    "volume": 100
+  },
+  {
+    "tid": 362,
+    "path": "audio/rocketExplore/rocket",
+    "volume": 100
+  },
+  {
+    "tid": 363,
+    "path": "audio/fairyRabbit/move",
+    "volume": 100
+  },
+  {
+    "tid": 364,
+    "path": "audio/fairyRabbit/cut",
+    "volume": 100
+  },
+  {
+    "tid": 365,
+    "path": "audio/fairyRabbit/reward",
+    "volume": 100
+  }
+]

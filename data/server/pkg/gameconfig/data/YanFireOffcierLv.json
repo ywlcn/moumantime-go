@@ -1,0 +1,67 @@
+[
+  {
+    "tid": 1,
+    "need_score": 0,
+    "need_rank": 0,
+    "recruit_add": 0,
+    "move_add": 0,
+    "song_show_iconBg": "yanFire/song1",
+    "jin_show_iconBg": "yanFire/jin1",
+    "xixia_show_iconBg": "yanFire/xixia1",
+    "song_show_name": "38614",
+    "jin_show_name": "39397",
+    "xixia_show_name": "39398"
+  },
+  {
+    "tid": 2,
+    "need_score": 10000000,
+    "need_rank": 0,
+    "recruit_add": 200,
+    "move_add": 150,
+    "song_show_iconBg": "yanFire/song2",
+    "jin_show_iconBg": "yanFire/jin2",
+    "xixia_show_iconBg": "yanFire/xixia2",
+    "song_show_name": "39399",
+    "jin_show_name": "39400",
+    "xixia_show_name": "39401"
+  },
+  {
+    "tid": 3,
+    "need_score": 30000000,
+    "need_rank": 0,
+    "recruit_add": 400,
+    "move_add": 300,
+    "song_show_iconBg": "yanFire/song3",
+    "jin_show_iconBg": "yanFire/jin3",
+    "xixia_show_iconBg": "yanFire/xixia3",
+    "song_show_name": "39402",
+    "jin_show_name": "39403",
+    "xixia_show_name": "39404"
+  },
+  {
+    "tid": 4,
+    "need_score": 60000000,
+    "need_rank": 0,
+    "recruit_add": 500,
+    "move_add": 400,
+    "song_show_iconBg": "yanFire/song4",
+    "jin_show_iconBg": "yanFire/jin4",
+    "xixia_show_iconBg": "yanFire/xixia4",
+    "song_show_name": "39405",
+    "jin_show_name": "39406",
+    "xixia_show_name": "39407"
+  },
+  {
+    "tid": 5,
+    "need_score": 90000000,
+    "need_rank": 30,
+    "recruit_add": 600,
+    "move_add": 500,
+    "song_show_iconBg": "yanFire/song5",
+    "jin_show_iconBg": "yanFire/jin5",
+    "xixia_show_iconBg": "yanFire/xixia5",
+    "song_show_name": "39408",
+    "jin_show_name": "39409",
+    "xixia_show_name": "39410"
+  }
+]

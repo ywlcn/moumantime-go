@@ -1,0 +1,697 @@
+{
+  "typeWeights": [
+    80,
+    15,
+    5
+  ],
+  "weapons": [
+    {
+      "id": 167100,
+      "type": 1,
+      "dropLevel": [
+        1,
+        50
+      ],
+      "baseAttack": 1000,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 10
+    },
+    {
+      "id": 167101,
+      "type": 1,
+      "dropLevel": [
+        2,
+        50
+      ],
+      "baseAttack": 1000,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 10
+    },
+    {
+      "id": 167102,
+      "type": 1,
+      "dropLevel": [
+        2,
+        50
+      ],
+      "baseAttack": 1000,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 10
+    },
+    {
+      "id": 167103,
+      "type": 1,
+      "dropLevel": [
+        2,
+        50
+      ],
+      "baseAttack": 1000,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 10
+    },
+    {
+      "id": 167104,
+      "type": 1,
+      "dropLevel": [
+        4,
+        50
+      ],
+      "baseAttack": 1100,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 9
+    },
+    {
+      "id": 167105,
+      "type": 1,
+      "dropLevel": [
+        4,
+        50
+      ],
+      "baseAttack": 1100,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 9
+    },
+    {
+      "id": 167106,
+      "type": 1,
+      "dropLevel": [
+        4,
+        50
+      ],
+      "baseAttack": 1100,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 9
+    },
+    {
+      "id": 167107,
+      "type": 1,
+      "dropLevel": [
+        4,
+        50
+      ],
+      "baseAttack": 1100,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 9
+    },
+    {
+      "id": 167108,
+      "type": 1,
+      "dropLevel": [
+        6,
+        50
+      ],
+      "baseAttack": 1200,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 9
+    },
+    {
+      "id": 167109,
+      "type": 1,
+      "dropLevel": [
+        6,
+        50
+      ],
+      "baseAttack": 1200,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167110,
+      "type": 1,
+      "dropLevel": [
+        6,
+        50
+      ],
+      "baseAttack": 1200,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167111,
+      "type": 1,
+      "dropLevel": [
+        6,
+        50
+      ],
+      "baseAttack": 1200,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167112,
+      "type": 1,
+      "dropLevel": [
+        8,
+        50
+      ],
+      "baseAttack": 1300,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167113,
+      "type": 1,
+      "dropLevel": [
+        8,
+        50
+      ],
+      "baseAttack": 1300,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167114,
+      "type": 1,
+      "dropLevel": [
+        8,
+        50
+      ],
+      "baseAttack": 1300,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167115,
+      "type": 1,
+      "dropLevel": [
+        8,
+        50
+      ],
+      "baseAttack": 1300,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 8
+    },
+    {
+      "id": 167116,
+      "type": 1,
+      "dropLevel": [
+        10,
+        50
+      ],
+      "baseAttack": 1400,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 7
+    },
+    {
+      "id": 167117,
+      "type": 1,
+      "dropLevel": [
+        10,
+        50
+      ],
+      "baseAttack": 1400,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 7
+    },
+    {
+      "id": 167118,
+      "type": 1,
+      "dropLevel": [
+        10,
+        50
+      ],
+      "baseAttack": 1400,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 7
+    },
+    {
+      "id": 167119,
+      "type": 1,
+      "dropLevel": [
+        10,
+        50
+      ],
+      "baseAttack": 1400,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 7
+    },
+    {
+      "id": 167120,
+      "type": 1,
+      "dropLevel": [
+        12,
+        50
+      ],
+      "baseAttack": 1500,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 7
+    },
+    {
+      "id": 167121,
+      "type": 1,
+      "dropLevel": [
+        12,
+        50
+      ],
+      "baseAttack": 1500,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167122,
+      "type": 1,
+      "dropLevel": [
+        12,
+        50
+      ],
+      "baseAttack": 1500,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167123,
+      "type": 1,
+      "dropLevel": [
+        12,
+        50
+      ],
+      "baseAttack": 1500,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167124,
+      "type": 1,
+      "dropLevel": [
+        14,
+        50
+      ],
+      "baseAttack": 1600,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167125,
+      "type": 1,
+      "dropLevel": [
+        14,
+        50
+      ],
+      "baseAttack": 1600,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167126,
+      "type": 1,
+      "dropLevel": [
+        14,
+        50
+      ],
+      "baseAttack": 1600,
+      "effectAttack": 150,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167127,
+      "type": 1,
+      "dropLevel": [
+        14,
+        50
+      ],
+      "baseAttack": 1600,
+      "effectAttack": 175,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167128,
+      "type": 1,
+      "dropLevel": [
+        16,
+        50
+      ],
+      "baseAttack": 1700,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167129,
+      "type": 1,
+      "dropLevel": [
+        16,
+        50
+      ],
+      "baseAttack": 1700,
+      "effectAttack": 125,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 5,
+      "weight": 6
+    },
+    {
+      "id": 167130,
+      "type": 2,
+      "dropLevel": [
+        3,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 100,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167131,
+      "type": 2,
+      "dropLevel": [
+        5,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 120,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167132,
+      "type": 2,
+      "dropLevel": [
+        7,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 140,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167133,
+      "type": 2,
+      "dropLevel": [
+        9,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 160,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167134,
+      "type": 2,
+      "dropLevel": [
+        11,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 180,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167135,
+      "type": 2,
+      "dropLevel": [
+        13,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 200,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167136,
+      "type": 2,
+      "dropLevel": [
+        15,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 220,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167137,
+      "type": 2,
+      "dropLevel": [
+        17,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 240,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "",
+      "recycle": 10,
+      "weight": 5
+    },
+    {
+      "id": 167138,
+      "type": 3,
+      "dropLevel": [
+        5,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 500,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "0;100;1;1|0;200;1;2",
+      "recycle": 20,
+      "weight": 5
+    },
+    {
+      "id": 167139,
+      "type": 3,
+      "dropLevel": [
+        8,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 550,
+      "effectType": 1,
+      "effectDirection": 2,
+      "effectMode": "1;2",
+      "param": "0;100;1;1|0;200;1;2",
+      "recycle": 15,
+      "weight": 5
+    },
+    {
+      "id": 167140,
+      "type": 3,
+      "dropLevel": [
+        11,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 600,
+      "effectType": 1,
+      "effectDirection": 3,
+      "effectMode": "1;3",
+      "param": "0;100;1;1|0;200;1;2",
+      "recycle": 15,
+      "weight": 5
+    },
+    {
+      "id": 167141,
+      "type": 3,
+      "dropLevel": [
+        14,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 650,
+      "effectType": 1,
+      "effectDirection": 4,
+      "effectMode": "1;4",
+      "param": "0;100;1;1|0;200;1;2",
+      "recycle": 15,
+      "weight": 5
+    },
+    {
+      "id": 167142,
+      "type": 3,
+      "dropLevel": [
+        17,
+        50
+      ],
+      "baseAttack": 0,
+      "effectAttack": 700,
+      "effectType": 1,
+      "effectDirection": 1,
+      "effectMode": "1;1",
+      "param": "0;100;1;1|0;200;1;2",
+      "recycle": 15,
+      "weight": 5
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+[
+  {
+    "tid": 1,
+    "city_a": 19,
+    "city_b": 20,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 2,
+    "city_a": 19,
+    "city_b": 21,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 3,
+    "city_a": 19,
+    "city_b": 22,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 4,
+    "city_a": 21,
+    "city_b": 22,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 5,
+    "city_a": 22,
+    "city_b": 23,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 6,
+    "city_a": 23,
+    "city_b": 25,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 7,
+    "city_a": 25,
+    "city_b": 26,
+    "distance": 200,
+    "cost_durability": 100
+  },
+  {
+    "tid": 8,
+    "city_a": 25,
+    "city_b": 24,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 9,
+    "city_a": 24,
+    "city_b": 20,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 10,
+    "city_a": 24,
+    "city_b": 28,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 11,
+    "city_a": 28,
+    "city_b": 27,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 12,
+    "city_a": 28,
+    "city_b": 29,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 13,
+    "city_a": 27,
+    "city_b": 29,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 14,
+    "city_a": 27,
+    "city_b": 30,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 15,
+    "city_a": 30,
+    "city_b": 31,
+    "distance": 200,
+    "cost_durability": 100
+  },
+  {
+    "tid": 16,
+    "city_a": 31,
+    "city_b": 32,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 17,
+    "city_a": 29,
+    "city_b": 33,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 18,
+    "city_a": 33,
+    "city_b": 34,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 19,
+    "city_a": 32,
+    "city_b": 34,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 20,
+    "city_a": 34,
+    "city_b": 26,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 21,
+    "city_a": 18,
+    "city_b": 12,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 22,
+    "city_a": 12,
+    "city_b": 14,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 23,
+    "city_a": 14,
+    "city_b": 13,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 24,
+    "city_a": 13,
+    "city_b": 16,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 25,
+    "city_a": 16,
+    "city_b": 17,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 26,
+    "city_a": 17,
+    "city_b": 12,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 27,
+    "city_a": 13,
+    "city_b": 15,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 28,
+    "city_a": 17,
+    "city_b": 11,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 29,
+    "city_a": 15,
+    "city_b": 11,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 30,
+    "city_a": 11,
+    "city_b": 19,
+    "distance": 700,
+    "cost_durability": 350
+  },
+  {
+    "tid": 31,
+    "city_a": 11,
+    "city_b": 20,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 32,
+    "city_a": 15,
+    "city_b": 28,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 33,
+    "city_a": 38,
+    "city_b": 36,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 34,
+    "city_a": 36,
+    "city_b": 37,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 35,
+    "city_a": 37,
+    "city_b": 39,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 36,
+    "city_a": 39,
+    "city_b": 35,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 37,
+    "city_a": 35,
+    "city_b": 40,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 38,
+    "city_a": 35,
+    "city_b": 42,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 39,
+    "city_a": 42,
+    "city_b": 41,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 40,
+    "city_a": 41,
+    "city_b": 40,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 41,
+    "city_a": 36,
+    "city_b": 21,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 42,
+    "city_a": 38,
+    "city_b": 23,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 43,
+    "city_a": 35,
+    "city_b": 26,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 44,
+    "city_a": 42,
+    "city_b": 32,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 45,
+    "city_a": 46,
+    "city_b": 45,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 46,
+    "city_a": 45,
+    "city_b": 43,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 47,
+    "city_a": 45,
+    "city_b": 44,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 48,
+    "city_a": 44,
+    "city_b": 47,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 49,
+    "city_a": 43,
+    "city_b": 48,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 50,
+    "city_a": 43,
+    "city_b": 44,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 51,
+    "city_a": 48,
+    "city_b": 49,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 52,
+    "city_a": 48,
+    "city_b": 50,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 53,
+    "city_a": 49,
+    "city_b": 50,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 54,
+    "city_a": 46,
+    "city_b": 41,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 55,
+    "city_a": 46,
+    "city_b": 31,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 56,
+    "city_a": 47,
+    "city_b": 27,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 57,
+    "city_a": 47,
+    "city_b": 30,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 58,
+    "city_a": 55,
+    "city_b": 53,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 59,
+    "city_a": 53,
+    "city_b": 52,
+    "distance": 700,
+    "cost_durability": 350
+  },
+  {
+    "tid": 60,
+    "city_a": 52,
+    "city_b": 54,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 61,
+    "city_a": 54,
+    "city_b": 55,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 62,
+    "city_a": 52,
+    "city_b": 51,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 63,
+    "city_a": 54,
+    "city_b": 50,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 64,
+    "city_a": 51,
+    "city_b": 50,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 65,
+    "city_a": 6,
+    "city_b": 8,
+    "distance": 700,
+    "cost_durability": 350
+  },
+  {
+    "tid": 66,
+    "city_a": 8,
+    "city_b": 7,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 67,
+    "city_a": 7,
+    "city_b": 9,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 68,
+    "city_a": 9,
+    "city_b": 10,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 69,
+    "city_a": 10,
+    "city_b": 6,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 70,
+    "city_a": 7,
+    "city_b": 53,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 71,
+    "city_a": 6,
+    "city_b": 14,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 72,
+    "city_a": 1,
+    "city_b": 3,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 73,
+    "city_a": 3,
+    "city_b": 4,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 74,
+    "city_a": 4,
+    "city_b": 5,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 75,
+    "city_a": 4,
+    "city_b": 2,
+    "distance": 400,
+    "cost_durability": 200
+  },
+  {
+    "tid": 76,
+    "city_a": 2,
+    "city_b": 8,
+    "distance": 600,
+    "cost_durability": 300
+  },
+  {
+    "tid": 77,
+    "city_a": 1,
+    "city_b": 6,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 78,
+    "city_a": 1,
+    "city_b": 13,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 79,
+    "city_a": 5,
+    "city_b": 51,
+    "distance": 500,
+    "cost_durability": 250
+  },
+  {
+    "tid": 80,
+    "city_a": 5,
+    "city_b": 47,
+    "distance": 300,
+    "cost_durability": 150
+  },
+  {
+    "tid": 81,
+    "city_a": 2,
+    "city_b": 1,
+    "distance": 300,
+    "cost_durability": 150
+  }
+]

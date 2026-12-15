@@ -1,0 +1,722 @@
+[
+  {
+    "tid": 177012,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177013,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177014,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177015,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177016,
+    "type": 2,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177017,
+    "type": 2,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177018,
+    "type": 3,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177019,
+    "type": 3,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177020,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177021,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177022,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177023,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177024,
+    "type": 1,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177025,
+    "type": 1,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177026,
+    "type": 1,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177027,
+    "type": 2,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177028,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177029,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177030,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177031,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177032,
+    "type": 3,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177033,
+    "type": 4,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177034,
+    "type": 4,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177035,
+    "type": 4,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177036,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177037,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177038,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177039,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177040,
+    "type": 2,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177041,
+    "type": 2,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177042,
+    "type": 3,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177043,
+    "type": 3,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177044,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177045,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177046,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177047,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177048,
+    "type": 1,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177049,
+    "type": 1,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177050,
+    "type": 1,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177051,
+    "type": 2,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177052,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177053,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177054,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177055,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177056,
+    "type": 3,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177057,
+    "type": 4,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177058,
+    "type": 4,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177059,
+    "type": 4,
+    "research_cost_item": [
+      100003,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177060,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177061,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177062,
+    "type": 1,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177063,
+    "type": 2,
+    "research_cost_item": [
+      100001,
+      100003
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177064,
+    "type": 2,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177065,
+    "type": 2,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177066,
+    "type": 3,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177067,
+    "type": 3,
+    "research_cost_item": [
+      100004,
+      100005
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  },
+  {
+    "tid": 177068,
+    "type": 3,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      200000,
+      200000
+    ]
+  },
+  {
+    "tid": 177069,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      500000,
+      500000
+    ]
+  },
+  {
+    "tid": 177070,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      1000000,
+      1000000
+    ]
+  },
+  {
+    "tid": 177071,
+    "type": 4,
+    "research_cost_item": [
+      100001,
+      100004
+    ],
+    "research_cost_count": [
+      2000000,
+      2000000
+    ]
+  }
+]

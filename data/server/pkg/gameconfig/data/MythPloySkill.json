@@ -1,0 +1,1464 @@
+[
+  {
+    "tid": 1,
+    "level": 1,
+    "levelUpCost": 20,
+    "effectLv": [
+      1,
+      1,
+      1
+    ],
+    "fightLv": [
+      1,
+      1,
+      1
+    ],
+    "reset_cost": 0,
+    "type": 1
+  },
+  {
+    "tid": 2,
+    "level": 2,
+    "levelUpCost": 20,
+    "effectLv": [
+      1,
+      1,
+      1
+    ],
+    "fightLv": [
+      2,
+      1,
+      1
+    ],
+    "reset_cost": 100,
+    "type": 1
+  },
+  {
+    "tid": 3,
+    "level": 3,
+    "levelUpCost": 20,
+    "effectLv": [
+      2,
+      1,
+      1
+    ],
+    "fightLv": [
+      2,
+      1,
+      1
+    ],
+    "reset_cost": 150,
+    "type": 1
+  },
+  {
+    "tid": 4,
+    "level": 4,
+    "levelUpCost": 20,
+    "effectLv": [
+      2,
+      1,
+      1
+    ],
+    "fightLv": [
+      2,
+      2,
+      1
+    ],
+    "reset_cost": 200,
+    "type": 1
+  },
+  {
+    "tid": 5,
+    "level": 5,
+    "levelUpCost": 20,
+    "effectLv": [
+      2,
+      2,
+      1
+    ],
+    "fightLv": [
+      2,
+      2,
+      1
+    ],
+    "reset_cost": 250,
+    "type": 1
+  },
+  {
+    "tid": 6,
+    "level": 6,
+    "levelUpCost": 20,
+    "effectLv": [
+      2,
+      2,
+      1
+    ],
+    "fightLv": [
+      2,
+      2,
+      2
+    ],
+    "reset_cost": 300,
+    "type": 1
+  },
+  {
+    "tid": 7,
+    "level": 7,
+    "levelUpCost": 20,
+    "effectLv": [
+      2,
+      2,
+      2
+    ],
+    "fightLv": [
+      2,
+      2,
+      2
+    ],
+    "reset_cost": 350,
+    "type": 1
+  },
+  {
+    "tid": 8,
+    "level": 8,
+    "levelUpCost": 20,
+    "effectLv": [
+      2,
+      2,
+      2
+    ],
+    "fightLv": [
+      3,
+      2,
+      2
+    ],
+    "reset_cost": 400,
+    "type": 1
+  },
+  {
+    "tid": 9,
+    "level": 9,
+    "levelUpCost": 20,
+    "effectLv": [
+      3,
+      2,
+      2
+    ],
+    "fightLv": [
+      3,
+      2,
+      2
+    ],
+    "reset_cost": 450,
+    "type": 1
+  },
+  {
+    "tid": 10,
+    "level": 10,
+    "levelUpCost": 20,
+    "effectLv": [
+      3,
+      2,
+      2
+    ],
+    "fightLv": [
+      3,
+      3,
+      2
+    ],
+    "reset_cost": 500,
+    "type": 1
+  },
+  {
+    "tid": 11,
+    "level": 11,
+    "levelUpCost": 40,
+    "effectLv": [
+      3,
+      3,
+      2
+    ],
+    "fightLv": [
+      3,
+      3,
+      2
+    ],
+    "reset_cost": 550,
+    "type": 1
+  },
+  {
+    "tid": 12,
+    "level": 12,
+    "levelUpCost": 40,
+    "effectLv": [
+      3,
+      3,
+      2
+    ],
+    "fightLv": [
+      3,
+      3,
+      3
+    ],
+    "reset_cost": 600,
+    "type": 1
+  },
+  {
+    "tid": 13,
+    "level": 13,
+    "levelUpCost": 40,
+    "effectLv": [
+      3,
+      3,
+      3
+    ],
+    "fightLv": [
+      3,
+      3,
+      3
+    ],
+    "reset_cost": 650,
+    "type": 1
+  },
+  {
+    "tid": 14,
+    "level": 14,
+    "levelUpCost": 40,
+    "effectLv": [
+      3,
+      3,
+      3
+    ],
+    "fightLv": [
+      4,
+      3,
+      3
+    ],
+    "reset_cost": 700,
+    "type": 1
+  },
+  {
+    "tid": 15,
+    "level": 15,
+    "levelUpCost": 40,
+    "effectLv": [
+      4,
+      3,
+      3
+    ],
+    "fightLv": [
+      4,
+      3,
+      3
+    ],
+    "reset_cost": 750,
+    "type": 1
+  },
+  {
+    "tid": 16,
+    "level": 16,
+    "levelUpCost": 40,
+    "effectLv": [
+      4,
+      3,
+      3
+    ],
+    "fightLv": [
+      4,
+      4,
+      3
+    ],
+    "reset_cost": 800,
+    "type": 1
+  },
+  {
+    "tid": 17,
+    "level": 17,
+    "levelUpCost": 60,
+    "effectLv": [
+      4,
+      4,
+      3
+    ],
+    "fightLv": [
+      4,
+      4,
+      3
+    ],
+    "reset_cost": 850,
+    "type": 1
+  },
+  {
+    "tid": 18,
+    "level": 18,
+    "levelUpCost": 60,
+    "effectLv": [
+      4,
+      4,
+      3
+    ],
+    "fightLv": [
+      4,
+      4,
+      4
+    ],
+    "reset_cost": 900,
+    "type": 1
+  },
+  {
+    "tid": 19,
+    "level": 19,
+    "levelUpCost": 60,
+    "effectLv": [
+      4,
+      4,
+      4
+    ],
+    "fightLv": [
+      4,
+      4,
+      4
+    ],
+    "reset_cost": 950,
+    "type": 1
+  },
+  {
+    "tid": 20,
+    "level": 20,
+    "levelUpCost": 60,
+    "effectLv": [
+      4,
+      4,
+      4
+    ],
+    "fightLv": [
+      5,
+      4,
+      4
+    ],
+    "reset_cost": 1000,
+    "type": 1
+  },
+  {
+    "tid": 21,
+    "level": 21,
+    "levelUpCost": 60,
+    "effectLv": [
+      5,
+      4,
+      4
+    ],
+    "fightLv": [
+      5,
+      4,
+      4
+    ],
+    "reset_cost": 1050,
+    "type": 1
+  },
+  {
+    "tid": 22,
+    "level": 22,
+    "levelUpCost": 60,
+    "effectLv": [
+      5,
+      4,
+      4
+    ],
+    "fightLv": [
+      5,
+      5,
+      4
+    ],
+    "reset_cost": 1100,
+    "type": 1
+  },
+  {
+    "tid": 23,
+    "level": 23,
+    "levelUpCost": 80,
+    "effectLv": [
+      5,
+      5,
+      4
+    ],
+    "fightLv": [
+      5,
+      5,
+      4
+    ],
+    "reset_cost": 1150,
+    "type": 1
+  },
+  {
+    "tid": 24,
+    "level": 24,
+    "levelUpCost": 80,
+    "effectLv": [
+      5,
+      5,
+      4
+    ],
+    "fightLv": [
+      5,
+      5,
+      5
+    ],
+    "reset_cost": 1200,
+    "type": 1
+  },
+  {
+    "tid": 25,
+    "level": 25,
+    "levelUpCost": 80,
+    "effectLv": [
+      5,
+      5,
+      5
+    ],
+    "fightLv": [
+      5,
+      5,
+      5
+    ],
+    "reset_cost": 1250,
+    "type": 1
+  },
+  {
+    "tid": 26,
+    "level": 26,
+    "levelUpCost": 80,
+    "effectLv": [
+      5,
+      5,
+      5
+    ],
+    "fightLv": [
+      6,
+      5,
+      5
+    ],
+    "reset_cost": 1300,
+    "type": 1
+  },
+  {
+    "tid": 27,
+    "level": 27,
+    "levelUpCost": 80,
+    "effectLv": [
+      6,
+      5,
+      5
+    ],
+    "fightLv": [
+      6,
+      5,
+      5
+    ],
+    "reset_cost": 1350,
+    "type": 1
+  },
+  {
+    "tid": 28,
+    "level": 28,
+    "levelUpCost": 80,
+    "effectLv": [
+      6,
+      5,
+      5
+    ],
+    "fightLv": [
+      6,
+      6,
+      5
+    ],
+    "reset_cost": 1400,
+    "type": 1
+  },
+  {
+    "tid": 29,
+    "level": 29,
+    "levelUpCost": 100,
+    "effectLv": [
+      6,
+      6,
+      5
+    ],
+    "fightLv": [
+      6,
+      6,
+      5
+    ],
+    "reset_cost": 1450,
+    "type": 1
+  },
+  {
+    "tid": 30,
+    "level": 30,
+    "levelUpCost": 100,
+    "effectLv": [
+      6,
+      6,
+      5
+    ],
+    "fightLv": [
+      6,
+      6,
+      6
+    ],
+    "reset_cost": 1500,
+    "type": 1
+  },
+  {
+    "tid": 31,
+    "level": 31,
+    "levelUpCost": 100,
+    "effectLv": [
+      6,
+      6,
+      6
+    ],
+    "fightLv": [
+      6,
+      6,
+      6
+    ],
+    "reset_cost": 1550,
+    "type": 1
+  },
+  {
+    "tid": 101,
+    "level": 1,
+    "levelUpCost": 20,
+    "effectLv": [
+      1,
+      1,
+      1
+    ],
+    "fightLv": [
+      1,
+      1,
+      1
+    ],
+    "reset_cost": 0,
+    "type": 2
+  },
+  {
+    "tid": 102,
+    "level": 2,
+    "levelUpCost": 20,
+    "effectLv": [
+      1,
+      1,
+      1
+    ],
+    "fightLv": [
+      2,
+      1,
+      1
+    ],
+    "reset_cost": 100,
+    "type": 2
+  },
+  {
+    "tid": 103,
+    "level": 3,
+    "levelUpCost": 25,
+    "effectLv": [
+      2,
+      1,
+      1
+    ],
+    "fightLv": [
+      2,
+      1,
+      1
+    ],
+    "reset_cost": 150,
+    "type": 2
+  },
+  {
+    "tid": 104,
+    "level": 4,
+    "levelUpCost": 25,
+    "effectLv": [
+      2,
+      1,
+      1
+    ],
+    "fightLv": [
+      2,
+      2,
+      1
+    ],
+    "reset_cost": 200,
+    "type": 2
+  },
+  {
+    "tid": 105,
+    "level": 5,
+    "levelUpCost": 25,
+    "effectLv": [
+      2,
+      2,
+      1
+    ],
+    "fightLv": [
+      2,
+      2,
+      1
+    ],
+    "reset_cost": 250,
+    "type": 2
+  },
+  {
+    "tid": 106,
+    "level": 6,
+    "levelUpCost": 25,
+    "effectLv": [
+      2,
+      2,
+      1
+    ],
+    "fightLv": [
+      2,
+      2,
+      2
+    ],
+    "reset_cost": 300,
+    "type": 2
+  },
+  {
+    "tid": 107,
+    "level": 7,
+    "levelUpCost": 30,
+    "effectLv": [
+      2,
+      2,
+      2
+    ],
+    "fightLv": [
+      2,
+      2,
+      2
+    ],
+    "reset_cost": 350,
+    "type": 2
+  },
+  {
+    "tid": 108,
+    "level": 8,
+    "levelUpCost": 30,
+    "effectLv": [
+      2,
+      2,
+      2
+    ],
+    "fightLv": [
+      3,
+      2,
+      2
+    ],
+    "reset_cost": 400,
+    "type": 2
+  },
+  {
+    "tid": 109,
+    "level": 9,
+    "levelUpCost": 30,
+    "effectLv": [
+      3,
+      2,
+      2
+    ],
+    "fightLv": [
+      3,
+      2,
+      2
+    ],
+    "reset_cost": 450,
+    "type": 2
+  },
+  {
+    "tid": 110,
+    "level": 10,
+    "levelUpCost": 30,
+    "effectLv": [
+      3,
+      2,
+      2
+    ],
+    "fightLv": [
+      3,
+      3,
+      2
+    ],
+    "reset_cost": 500,
+    "type": 2
+  },
+  {
+    "tid": 111,
+    "level": 11,
+    "levelUpCost": 35,
+    "effectLv": [
+      3,
+      3,
+      2
+    ],
+    "fightLv": [
+      3,
+      3,
+      2
+    ],
+    "reset_cost": 550,
+    "type": 2
+  },
+  {
+    "tid": 112,
+    "level": 12,
+    "levelUpCost": 35,
+    "effectLv": [
+      3,
+      3,
+      2
+    ],
+    "fightLv": [
+      3,
+      3,
+      3
+    ],
+    "reset_cost": 600,
+    "type": 2
+  },
+  {
+    "tid": 113,
+    "level": 13,
+    "levelUpCost": 35,
+    "effectLv": [
+      3,
+      3,
+      3
+    ],
+    "fightLv": [
+      3,
+      3,
+      3
+    ],
+    "reset_cost": 650,
+    "type": 2
+  },
+  {
+    "tid": 114,
+    "level": 14,
+    "levelUpCost": 35,
+    "effectLv": [
+      3,
+      3,
+      3
+    ],
+    "fightLv": [
+      4,
+      3,
+      3
+    ],
+    "reset_cost": 700,
+    "type": 2
+  },
+  {
+    "tid": 115,
+    "level": 15,
+    "levelUpCost": 40,
+    "effectLv": [
+      4,
+      3,
+      3
+    ],
+    "fightLv": [
+      4,
+      3,
+      3
+    ],
+    "reset_cost": 750,
+    "type": 2
+  },
+  {
+    "tid": 116,
+    "level": 16,
+    "levelUpCost": 40,
+    "effectLv": [
+      4,
+      3,
+      3
+    ],
+    "fightLv": [
+      4,
+      4,
+      3
+    ],
+    "reset_cost": 800,
+    "type": 2
+  },
+  {
+    "tid": 117,
+    "level": 17,
+    "levelUpCost": 40,
+    "effectLv": [
+      4,
+      4,
+      3
+    ],
+    "fightLv": [
+      4,
+      4,
+      3
+    ],
+    "reset_cost": 850,
+    "type": 2
+  },
+  {
+    "tid": 118,
+    "level": 18,
+    "levelUpCost": 40,
+    "effectLv": [
+      4,
+      4,
+      3
+    ],
+    "fightLv": [
+      4,
+      4,
+      4
+    ],
+    "reset_cost": 900,
+    "type": 2
+  },
+  {
+    "tid": 119,
+    "level": 19,
+    "levelUpCost": 45,
+    "effectLv": [
+      4,
+      4,
+      4
+    ],
+    "fightLv": [
+      4,
+      4,
+      4
+    ],
+    "reset_cost": 950,
+    "type": 2
+  },
+  {
+    "tid": 120,
+    "level": 20,
+    "levelUpCost": 45,
+    "effectLv": [
+      4,
+      4,
+      4
+    ],
+    "fightLv": [
+      5,
+      4,
+      4
+    ],
+    "reset_cost": 1000,
+    "type": 2
+  },
+  {
+    "tid": 121,
+    "level": 21,
+    "levelUpCost": 45,
+    "effectLv": [
+      5,
+      4,
+      4
+    ],
+    "fightLv": [
+      5,
+      4,
+      4
+    ],
+    "reset_cost": 1050,
+    "type": 2
+  },
+  {
+    "tid": 122,
+    "level": 22,
+    "levelUpCost": 45,
+    "effectLv": [
+      5,
+      4,
+      4
+    ],
+    "fightLv": [
+      5,
+      5,
+      4
+    ],
+    "reset_cost": 1100,
+    "type": 2
+  },
+  {
+    "tid": 123,
+    "level": 23,
+    "levelUpCost": 50,
+    "effectLv": [
+      5,
+      5,
+      4
+    ],
+    "fightLv": [
+      5,
+      5,
+      4
+    ],
+    "reset_cost": 1150,
+    "type": 2
+  },
+  {
+    "tid": 124,
+    "level": 24,
+    "levelUpCost": 50,
+    "effectLv": [
+      5,
+      5,
+      4
+    ],
+    "fightLv": [
+      5,
+      5,
+      5
+    ],
+    "reset_cost": 1200,
+    "type": 2
+  },
+  {
+    "tid": 125,
+    "level": 25,
+    "levelUpCost": 50,
+    "effectLv": [
+      5,
+      5,
+      5
+    ],
+    "fightLv": [
+      5,
+      5,
+      5
+    ],
+    "reset_cost": 1250,
+    "type": 2
+  },
+  {
+    "tid": 126,
+    "level": 26,
+    "levelUpCost": 50,
+    "effectLv": [
+      5,
+      5,
+      5
+    ],
+    "fightLv": [
+      6,
+      5,
+      5
+    ],
+    "reset_cost": 1300,
+    "type": 2
+  },
+  {
+    "tid": 127,
+    "level": 27,
+    "levelUpCost": 60,
+    "effectLv": [
+      6,
+      5,
+      5
+    ],
+    "fightLv": [
+      6,
+      5,
+      5
+    ],
+    "reset_cost": 1350,
+    "type": 2
+  },
+  {
+    "tid": 128,
+    "level": 28,
+    "levelUpCost": 60,
+    "effectLv": [
+      6,
+      5,
+      5
+    ],
+    "fightLv": [
+      6,
+      6,
+      5
+    ],
+    "reset_cost": 1400,
+    "type": 2
+  },
+  {
+    "tid": 129,
+    "level": 29,
+    "levelUpCost": 60,
+    "effectLv": [
+      6,
+      6,
+      5
+    ],
+    "fightLv": [
+      6,
+      6,
+      5
+    ],
+    "reset_cost": 1450,
+    "type": 2
+  },
+  {
+    "tid": 130,
+    "level": 30,
+    "levelUpCost": 60,
+    "effectLv": [
+      6,
+      6,
+      5
+    ],
+    "fightLv": [
+      6,
+      6,
+      6
+    ],
+    "reset_cost": 1500,
+    "type": 2
+  },
+  {
+    "tid": 131,
+    "level": 31,
+    "levelUpCost": 60,
+    "effectLv": [
+      6,
+      6,
+      6
+    ],
+    "fightLv": [
+      6,
+      6,
+      6
+    ],
+    "reset_cost": 1550,
+    "type": 2
+  },
+  {
+    "tid": 132,
+    "level": 32,
+    "levelUpCost": 60,
+    "effectLv": [
+      6,
+      6,
+      6
+    ],
+    "fightLv": [
+      7,
+      6,
+      6
+    ],
+    "reset_cost": 1600,
+    "type": 2
+  },
+  {
+    "tid": 133,
+    "level": 33,
+    "levelUpCost": 60,
+    "effectLv": [
+      7,
+      6,
+      6
+    ],
+    "fightLv": [
+      7,
+      6,
+      6
+    ],
+    "reset_cost": 1650,
+    "type": 2
+  },
+  {
+    "tid": 134,
+    "level": 34,
+    "levelUpCost": 60,
+    "effectLv": [
+      7,
+      6,
+      6
+    ],
+    "fightLv": [
+      7,
+      7,
+      6
+    ],
+    "reset_cost": 1700,
+    "type": 2
+  },
+  {
+    "tid": 135,
+    "level": 35,
+    "levelUpCost": 60,
+    "effectLv": [
+      7,
+      7,
+      6
+    ],
+    "fightLv": [
+      7,
+      7,
+      6
+    ],
+    "reset_cost": 1750,
+    "type": 2
+  },
+  {
+    "tid": 136,
+    "level": 36,
+    "levelUpCost": 60,
+    "effectLv": [
+      7,
+      7,
+      6
+    ],
+    "fightLv": [
+      7,
+      7,
+      7
+    ],
+    "reset_cost": 1800,
+    "type": 2
+  },
+  {
+    "tid": 137,
+    "level": 37,
+    "levelUpCost": 60,
+    "effectLv": [
+      7,
+      7,
+      7
+    ],
+    "fightLv": [
+      7,
+      7,
+      7
+    ],
+    "reset_cost": 1850,
+    "type": 2
+  },
+  {
+    "tid": 138,
+    "level": 38,
+    "levelUpCost": 60,
+    "effectLv": [
+      7,
+      7,
+      7
+    ],
+    "fightLv": [
+      8,
+      7,
+      7
+    ],
+    "reset_cost": 1900,
+    "type": 2
+  },
+  {
+    "tid": 139,
+    "level": 39,
+    "levelUpCost": 80,
+    "effectLv": [
+      8,
+      7,
+      7
+    ],
+    "fightLv": [
+      8,
+      7,
+      7
+    ],
+    "reset_cost": 1950,
+    "type": 2
+  },
+  {
+    "tid": 140,
+    "level": 40,
+    "levelUpCost": 80,
+    "effectLv": [
+      8,
+      7,
+      7
+    ],
+    "fightLv": [
+      8,
+      8,
+      7
+    ],
+    "reset_cost": 2000,
+    "type": 2
+  },
+  {
+    "tid": 141,
+    "level": 41,
+    "levelUpCost": 80,
+    "effectLv": [
+      8,
+      8,
+      7
+    ],
+    "fightLv": [
+      8,
+      8,
+      7
+    ],
+    "reset_cost": 2050,
+    "type": 2
+  },
+  {
+    "tid": 142,
+    "level": 42,
+    "levelUpCost": 80,
+    "effectLv": [
+      8,
+      8,
+      7
+    ],
+    "fightLv": [
+      8,
+      8,
+      8
+    ],
+    "reset_cost": 2100,
+    "type": 2
+  },
+  {
+    "tid": 143,
+    "level": 43,
+    "levelUpCost": 100,
+    "effectLv": [
+      8,
+      8,
+      8
+    ],
+    "fightLv": [
+      8,
+      8,
+      8
+    ],
+    "reset_cost": 2150,
+    "type": 2
+  },
+  {
+    "tid": 144,
+    "level": 44,
+    "levelUpCost": 100,
+    "effectLv": [
+      8,
+      8,
+      8
+    ],
+    "fightLv": [
+      9,
+      8,
+      8
+    ],
+    "reset_cost": 2200,
+    "type": 2
+  },
+  {
+    "tid": 145,
+    "level": 45,
+    "levelUpCost": 100,
+    "effectLv": [
+      9,
+      8,
+      8
+    ],
+    "fightLv": [
+      9,
+      8,
+      8
+    ],
+    "reset_cost": 2250,
+    "type": 2
+  },
+  {
+    "tid": 146,
+    "level": 46,
+    "levelUpCost": 100,
+    "effectLv": [
+      9,
+      8,
+      8
+    ],
+    "fightLv": [
+      9,
+      9,
+      8
+    ],
+    "reset_cost": 2300,
+    "type": 2
+  },
+  {
+    "tid": 147,
+    "level": 47,
+    "levelUpCost": 100,
+    "effectLv": [
+      9,
+      9,
+      8
+    ],
+    "fightLv": [
+      9,
+      9,
+      8
+    ],
+    "reset_cost": 2350,
+    "type": 2
+  },
+  {
+    "tid": 148,
+    "level": 48,
+    "levelUpCost": 100,
+    "effectLv": [
+      9,
+      9,
+      8
+    ],
+    "fightLv": [
+      9,
+      9,
+      9
+    ],
+    "reset_cost": 2400,
+    "type": 2
+  },
+  {
+    "tid": 149,
+    "level": 49,
+    "levelUpCost": 100,
+    "effectLv": [
+      9,
+      9,
+      9
+    ],
+    "fightLv": [
+      9,
+      9,
+      9
+    ],
+    "reset_cost": 2450,
+    "type": 2
+  },
+  {
+    "tid": 150,
+    "level": 50,
+    "levelUpCost": 100,
+    "effectLv": [
+      9,
+      9,
+      9
+    ],
+    "fightLv": [
+      10,
+      9,
+      9
+    ],
+    "reset_cost": 2500,
+    "type": 2
+  },
+  {
+    "tid": 151,
+    "level": 51,
+    "levelUpCost": 100,
+    "effectLv": [
+      10,
+      9,
+      9
+    ],
+    "fightLv": [
+      10,
+      9,
+      9
+    ],
+    "reset_cost": 2550,
+    "type": 2
+  },
+  {
+    "tid": 152,
+    "level": 52,
+    "levelUpCost": 100,
+    "effectLv": [
+      10,
+      9,
+      9
+    ],
+    "fightLv": [
+      10,
+      10,
+      9
+    ],
+    "reset_cost": 2600,
+    "type": 2
+  },
+  {
+    "tid": 153,
+    "level": 53,
+    "levelUpCost": 100,
+    "effectLv": [
+      10,
+      10,
+      9
+    ],
+    "fightLv": [
+      10,
+      10,
+      9
+    ],
+    "reset_cost": 2650,
+    "type": 2
+  },
+  {
+    "tid": 154,
+    "level": 54,
+    "levelUpCost": 100,
+    "effectLv": [
+      10,
+      10,
+      9
+    ],
+    "fightLv": [
+      10,
+      10,
+      10
+    ],
+    "reset_cost": 2700,
+    "type": 2
+  },
+  {
+    "tid": 155,
+    "level": 55,
+    "levelUpCost": 100,
+    "effectLv": [
+      10,
+      10,
+      10
+    ],
+    "fightLv": [
+      10,
+      10,
+      10
+    ],
+    "reset_cost": 2750,
+    "type": 2
+  }
+]

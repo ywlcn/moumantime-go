@@ -1,0 +1,251 @@
+[
+  {
+    "tid": 1,
+    "option_desc": [
+      "8627",
+      "8628",
+      "8629"
+    ],
+    "color": [
+      2,
+      2,
+      2
+    ],
+    "option_title": [
+      "8630"
+    ],
+    "is_need_over": true,
+    "option_suc": [
+      "8631"
+    ],
+    "option_suc_title": [
+      "8632"
+    ],
+    "option_fail": [
+      "8633"
+    ],
+    "option_fail_title": [
+      "8634"
+    ],
+    "begin_talk": 11,
+    "trade_talk": 16,
+    "suc_talk": 1,
+    "mid_talk": 2,
+    "fail_talk": 4
+  },
+  {
+    "tid": 2,
+    "option_desc": [
+      "8635",
+      "8636"
+    ],
+    "color": [
+      2,
+      1
+    ],
+    "option_title": [
+      "8637",
+      "8638"
+    ],
+    "is_need_over": false,
+    "option_suc": [
+      "8639"
+    ],
+    "option_suc_title": [
+      "8632"
+    ],
+    "option_fail": [
+      "8636"
+    ],
+    "option_fail_title": [
+      "8640"
+    ],
+    "begin_talk": 11,
+    "trade_talk": 16,
+    "suc_talk": 5,
+    "mid_talk": 5,
+    "fail_talk": 4
+  },
+  {
+    "tid": 3,
+    "option_desc": [
+      "8641",
+      "8642",
+      "8643"
+    ],
+    "color": [
+      4,
+      4,
+      4
+    ],
+    "option_title": [
+      "8644"
+    ],
+    "is_need_over": true,
+    "option_suc": [
+      "8645"
+    ],
+    "option_suc_title": [
+      "8632"
+    ],
+    "option_fail": [
+      "8646"
+    ],
+    "option_fail_title": [
+      "8634"
+    ],
+    "begin_talk": 11,
+    "trade_talk": 15,
+    "suc_talk": 7,
+    "mid_talk": 6,
+    "fail_talk": 3
+  },
+  {
+    "tid": 4,
+    "option_desc": [
+      "8647",
+      "8648"
+    ],
+    "color": [
+      2,
+      4
+    ],
+    "option_title": [
+      "8649",
+      "8650"
+    ],
+    "is_need_over": false,
+    "option_suc": [
+      "8651"
+    ],
+    "option_suc_title": [
+      "8632"
+    ],
+    "option_fail": [
+      "8652"
+    ],
+    "option_fail_title": [
+      "8653"
+    ],
+    "begin_talk": 11,
+    "trade_talk": 15,
+    "suc_talk": 5,
+    "mid_talk": 5,
+    "fail_talk": 3
+  },
+  {
+    "tid": 6,
+    "option_desc": [
+      "8654"
+    ],
+    "color": [
+      1
+    ],
+    "option_title": [
+      "8655"
+    ],
+    "is_need_over": false,
+    "option_suc": [
+      "8656"
+    ],
+    "option_suc_title": [
+      "8657"
+    ],
+    "option_fail": [],
+    "option_fail_title": [],
+    "begin_talk": 11,
+    "trade_talk": 9,
+    "suc_talk": 0,
+    "mid_talk": 9,
+    "fail_talk": 0
+  },
+  {
+    "tid": 5,
+    "option_desc": [
+      "8635",
+      "8658"
+    ],
+    "color": [
+      2,
+      1
+    ],
+    "option_title": [
+      "8659",
+      "8660"
+    ],
+    "is_need_over": false,
+    "option_suc": [
+      "8661"
+    ],
+    "option_suc_title": [
+      "8632"
+    ],
+    "option_fail": [
+      "8662"
+    ],
+    "option_fail_title": [
+      "8640"
+    ],
+    "begin_talk": 11,
+    "trade_talk": 8,
+    "suc_talk": 0,
+    "mid_talk": 8,
+    "fail_talk": 12
+  },
+  {
+    "tid": 7,
+    "option_desc": [
+      "8663",
+      "8664",
+      "8665"
+    ],
+    "color": [
+      2,
+      2,
+      1
+    ],
+    "option_title": [
+      "8666",
+      "8667",
+      "8665"
+    ],
+    "is_need_over": false,
+    "option_suc": [],
+    "option_suc_title": [],
+    "option_fail": [],
+    "option_fail_title": [],
+    "begin_talk": 11,
+    "trade_talk": 10,
+    "suc_talk": 10,
+    "mid_talk": 10,
+    "fail_talk": 13
+  },
+  {
+    "tid": 8,
+    "option_desc": [
+      "8663",
+      "8664",
+      "8665"
+    ],
+    "color": [
+      2,
+      2,
+      1
+    ],
+    "option_title": [
+      "8666",
+      "8667",
+      "8665"
+    ],
+    "is_need_over": false,
+    "option_suc": [],
+    "option_suc_title": [],
+    "option_fail": [],
+    "option_fail_title": [],
+    "begin_talk": 11,
+    "trade_talk": 10,
+    "suc_talk": 10,
+    "mid_talk": 10,
+    "fail_talk": 13
+  }
+]

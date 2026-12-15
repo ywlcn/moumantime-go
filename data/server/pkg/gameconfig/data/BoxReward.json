@@ -1,0 +1,42 @@
+[
+  {
+    "tid": 110114,
+    "box_score": 1,
+    "guide": 1004,
+    "draw_count": 1,
+    "skel": "skels/openBox/box1",
+    "better": false
+  },
+  {
+    "tid": 110115,
+    "box_score": 10,
+    "guide": 1005,
+    "draw_count": 1,
+    "skel": "skels/openBox/box2",
+    "better": false
+  },
+  {
+    "tid": 110116,
+    "box_score": 20,
+    "guide": 1006,
+    "draw_count": 1,
+    "skel": "skels/openBox/box3",
+    "better": false
+  },
+  {
+    "tid": 110117,
+    "box_score": 50,
+    "guide": 1007,
+    "draw_count": 1,
+    "skel": "skels/openBox/box4",
+    "better": true
+  },
+  {
+    "tid": 110118,
+    "box_score": 0,
+    "guide": 1007,
+    "draw_count": 1,
+    "skel": "skels/openBox/box5",
+    "better": true
+  }
+]

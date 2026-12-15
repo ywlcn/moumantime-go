@@ -1,0 +1,37 @@
+[
+  {
+    "tid": 1,
+    "show_name": "8998",
+    "text_color1": "2d902f",
+    "text_color2": "a8ec7c",
+    "draw_effect": "joyLife/skels/draw_1"
+  },
+  {
+    "tid": 2,
+    "show_name": "22857",
+    "text_color1": "50769b",
+    "text_color2": "6ed2e9",
+    "draw_effect": "joyLife/skels/draw_2"
+  },
+  {
+    "tid": 3,
+    "show_name": "22858",
+    "text_color1": "8a63a8",
+    "text_color2": "c5a6ec",
+    "draw_effect": "joyLife/skels/draw_3"
+  },
+  {
+    "tid": 4,
+    "show_name": "22859",
+    "text_color1": "b86616",
+    "text_color2": "ffdb85",
+    "draw_effect": "joyLife/skels/draw_4"
+  },
+  {
+    "tid": 5,
+    "show_name": "22860",
+    "text_color1": "dd4f4f",
+    "text_color2": "ff5b5b",
+    "draw_effect": "joyLife/skels/draw_5"
+  }
+]

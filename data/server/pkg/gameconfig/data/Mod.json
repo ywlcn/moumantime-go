@@ -1,0 +1,9598 @@
+[
+  {
+    "tid": 3,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "",
+    "text": "25524",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4945",
+    "long_need_tip": "4945",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5,
+    "unlock_con": [
+      400,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25525",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25529",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8,
+    "unlock_con": [
+      32,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/tech",
+    "text": "6668",
+    "lock_tip": "25530",
+    "count_down_tip": "0",
+    "short_need_tip": "25531",
+    "long_need_tip": "25532",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25533",
+    "long_desc": "25533"
+  },
+  {
+    "tid": 9,
+    "unlock_con": [
+      11,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/giant",
+    "text": "5398",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25535",
+    "long_desc": "25535"
+  },
+  {
+    "tid": 10,
+    "unlock_con": [
+      31,
+      [
+        203
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/mission",
+    "text": "25536",
+    "lock_tip": "25537",
+    "count_down_tip": "0",
+    "short_need_tip": "25538",
+    "long_need_tip": "25539",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25540",
+    "long_desc": "25540"
+  },
+  {
+    "tid": 11,
+    "unlock_con": [
+      12,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/box",
+    "text": "25541",
+    "lock_tip": "25542",
+    "count_down_tip": "0",
+    "short_need_tip": "4879",
+    "long_need_tip": "4879",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25543",
+    "long_desc": "25543"
+  },
+  {
+    "tid": 12,
+    "unlock_con": [
+      401,
+      [
+        10103
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25544",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 20,
+    "unlock_con": [
+      11,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "11184",
+    "lock_tip": "25545",
+    "count_down_tip": "0",
+    "short_need_tip": "25546",
+    "long_need_tip": "25546",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 21,
+    "unlock_con": [
+      31,
+      [
+        208
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "4077",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 22,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 50,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 51,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 100,
+    "unlock_con": [
+      31,
+      [
+        102
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 101,
+    "unlock_con": [
+      31,
+      [
+        101
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 102,
+    "unlock_con": [
+      401,
+      [
+        10611
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 104,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 106,
+    "unlock_con": [
+      401,
+      [
+        10204
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/achieve",
+    "text": "25547",
+    "lock_tip": "25548",
+    "count_down_tip": "0",
+    "short_need_tip": "25547",
+    "long_need_tip": "25548",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25549",
+    "long_desc": "25549"
+  },
+  {
+    "tid": 110,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/diamond",
+    "text": "4095",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 111,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25550",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 112,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25551",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 113,
+    "unlock_con": [
+      11,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [
+      [
+        11,
+        [
+          3
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "16889",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 410,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 114,
+    "unlock_con": [
+      400,
+      [
+        6
+      ]
+    ],
+    "open_day": 1,
+    "show_con": [
+      [
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        19,
+        [
+          302
+        ]
+      ]
+    ],
+    "mod_type": 1,
+    "show_icon": "mod/preview/climb",
+    "text": "25552",
+    "lock_tip": "25553",
+    "count_down_tip": "0",
+    "short_need_tip": "25552",
+    "long_need_tip": "25552",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25554",
+    "long_desc": "25555"
+  },
+  {
+    "tid": 115,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 118,
+    "unlock_con": [
+      40,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/mate",
+    "text": "5400",
+    "lock_tip": "25557",
+    "count_down_tip": "0",
+    "short_need_tip": "25558",
+    "long_need_tip": "25559",
+    "award_item": 110065,
+    "award_count": 5,
+    "short_desc": "25560",
+    "long_desc": "25560"
+  },
+  {
+    "tid": 125,
+    "unlock_con": [
+      11,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25561",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 126,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25562",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 127,
+    "unlock_con": [
+      31,
+      [
+        306
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 128,
+    "unlock_con": [
+      19,
+      [
+        302
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25563",
+    "count_down_tip": "0",
+    "short_need_tip": "25564",
+    "long_need_tip": "25564",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 129,
+    "unlock_con": [
+      11,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "4095",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 134,
+    "unlock_con": [
+      31,
+      [
+        101
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25565",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 135,
+    "unlock_con": [
+      31,
+      [
+        208
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25566",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 136,
+    "unlock_con": [
+      31,
+      [
+        558
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25567",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 138,
+    "unlock_con": [
+      53,
+      [
+        106
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25568",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 140,
+    "unlock_con": [
+      11,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "11222",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 142,
+    "unlock_con": [
+      31,
+      [
+        206
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25569",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 145,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 146,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 147,
+    "unlock_con": [
+      11,
+      [
+        99999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 148,
+    "unlock_con": [
+      31,
+      [
+        208
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 150,
+    "unlock_con": [
+      54,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25570",
+    "lock_tip": "25571",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 156,
+    "unlock_con": [
+      16,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25572",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 157,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [
+      [
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          11
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "4010",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 160,
+    "unlock_con": [
+      31,
+      [
+        208
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 161,
+    "unlock_con": [
+      31,
+      [
+        208
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 162,
+    "unlock_con": [
+      35,
+      [
+        800
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25573",
+    "lock_tip": "25574",
+    "count_down_tip": "0",
+    "short_need_tip": "25575",
+    "long_need_tip": "25576",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 163,
+    "unlock_con": [
+      11,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 166,
+    "unlock_con": [
+      31,
+      [
+        208
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 167,
+    "unlock_con": [
+      11,
+      [
+        13
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25577",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 168,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 7,
+    "show_con": [
+      [
+        1,
+        [
+          6
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/fengshan",
+    "text": "822",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "822",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25579",
+    "long_desc": "25579"
+  },
+  {
+    "tid": 169,
+    "unlock_con": [
+      29,
+      [
+        1,
+        110133
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 170,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 401,
+    "unlock_con": [
+      40,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25580",
+    "lock_tip": "25581",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 402,
+    "unlock_con": [
+      40,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [
+      [
+        40,
+        [
+          5
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25582",
+    "lock_tip": "25581",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 403,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 22,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/mateSkill",
+    "text": "25583",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25583",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25584",
+    "long_desc": "25584"
+  },
+  {
+    "tid": 404,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 11,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25585",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "25585",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 405,
+    "unlock_con": [
+      318,
+      [
+        13
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25586",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "25586",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 406,
+    "unlock_con": [
+      11,
+      [
+        9999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25587",
+    "lock_tip": "25588",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 407,
+    "unlock_con": [
+      31,
+      [
+        101
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25589",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 408,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25590",
+    "lock_tip": "25588",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 411,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 412,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 501,
+    "unlock_con": [
+      31,
+      [
+        314
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25591",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 502,
+    "unlock_con": [
+      31,
+      [
+        533
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25592",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 503,
+    "unlock_con": [
+      323,
+      [
+        306
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25593",
+    "lock_tip": "25594",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 601,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 602,
+    "unlock_con": [
+      11,
+      [
+        161
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 701,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25595",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 911,
+    "unlock_con": [
+      11,
+      [
+        18
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25596",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 920,
+    "unlock_con": [
+      31,
+      [
+        203
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25597",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 931,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 5,
+    "show_con": [
+      [
+        1,
+        [
+          4
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/temple",
+    "text": "25598",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25599",
+    "long_need_tip": "25600",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25601",
+    "long_desc": "25601"
+  },
+  {
+    "tid": 941,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25602",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 942,
+    "unlock_con": [
+      30,
+      [
+        10000,
+        110220
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25603",
+    "lock_tip": "25604",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 110220,
+    "award_count": 20,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 943,
+    "unlock_con": [
+      30,
+      [
+        5000,
+        110220
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25603",
+    "lock_tip": "25605",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 951,
+    "unlock_con": [
+      31,
+      [
+        213
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25606",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25607",
+    "long_desc": "0"
+  },
+  {
+    "tid": 952,
+    "unlock_con": [
+      17,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25608",
+    "lock_tip": "25609",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 961,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "823",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 970,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 2,
+    "show_con": [
+      [
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/animals",
+    "text": "9861",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "9861",
+    "long_need_tip": "25578",
+    "award_item": 110240,
+    "award_count": 3,
+    "short_desc": "25610",
+    "long_desc": "25610"
+  },
+  {
+    "tid": 971,
+    "unlock_con": [
+      11,
+      [
+        40
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25611",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 972,
+    "unlock_con": [
+      11,
+      [
+        50
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25612",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 973,
+    "unlock_con": [
+      29,
+      [
+        1,
+        110239
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25613",
+    "lock_tip": "25614",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 974,
+    "unlock_con": [
+      29,
+      [
+        1,
+        110192
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25615",
+    "lock_tip": "25616",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 975,
+    "unlock_con": [
+      53,
+      [
+        970
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "495",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 976,
+    "unlock_con": [
+      11,
+      [
+        30
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25617",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 977,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 2,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25618",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 978,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "open_day": 30,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25619",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 979,
+    "unlock_con": [
+      295,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25620",
+    "lock_tip": "5254",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 981,
+    "unlock_con": [
+      25,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25621",
+    "lock_tip": "25622",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 982,
+    "unlock_con": [
+      25,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25623",
+    "lock_tip": "25622",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 983,
+    "unlock_con": [
+      25,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25624",
+    "lock_tip": "25622",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 984,
+    "unlock_con": [
+      25,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25625",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 991,
+    "unlock_con": [
+      11,
+      [
+        16
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25626",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 994,
+    "unlock_con": [
+      27,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25627",
+    "lock_tip": "25628",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 996,
+    "unlock_con": [
+      1,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25629",
+    "lock_tip": "25630",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 997,
+    "unlock_con": [
+      27,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25631",
+    "lock_tip": "25628",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 998,
+    "unlock_con": [
+      19,
+      [
+        403
+      ]
+    ],
+    "open_day": 5,
+    "show_con": [
+      [
+        1,
+        [
+          4
+        ]
+      ],
+      [
+        11,
+        [
+          38
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/shichouzl",
+    "text": "97",
+    "lock_tip": "25632",
+    "count_down_tip": "0",
+    "short_need_tip": "97",
+    "long_need_tip": "25633",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25634",
+    "long_desc": "0"
+  },
+  {
+    "tid": 999,
+    "unlock_con": [
+      171,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25635",
+    "lock_tip": "25636",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1000,
+    "unlock_con": [
+      170,
+      [
+        2
+      ]
+    ],
+    "open_day": 4,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1050,
+    "unlock_con": [
+      336,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25637",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1059,
+    "unlock_con": [
+      171,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25638",
+    "lock_tip": "25636",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1001,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 13,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "285",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1002,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "288",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1003,
+    "unlock_con": [
+      11,
+      [
+        17
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "664",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1004,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "286",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1005,
+    "unlock_con": [
+      12,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "479",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1006,
+    "unlock_con": [
+      11,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "292",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1007,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25639",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1008,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25640",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1009,
+    "unlock_con": [
+      11,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25641",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1010,
+    "unlock_con": [
+      11,
+      [
+        17
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "480",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1011,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "485",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1012,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "484",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1013,
+    "unlock_con": [
+      31,
+      [
+        301
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "666",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1014,
+    "unlock_con": [
+      11,
+      [
+        17
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "668",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1015,
+    "unlock_con": [
+      25,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25642",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1016,
+    "unlock_con": [
+      53,
+      [
+        970
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "674",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1017,
+    "unlock_con": [
+      54,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25643",
+    "lock_tip": "25644",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1018,
+    "unlock_con": [
+      54,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25645",
+    "lock_tip": "25644",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1019,
+    "unlock_con": [
+      11,
+      [
+        9999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [
+      [
+        11,
+        [
+          9999
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25646",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1020,
+    "unlock_con": [
+      11,
+      [
+        30
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "488",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1021,
+    "unlock_con": [
+      31,
+      [
+        427
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25647",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1022,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "498",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1023,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 30,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25648",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1024,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 30,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1025,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 35,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1026,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 30,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1027,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 35,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1028,
+    "unlock_con": [
+      11,
+      [
+        56
+      ]
+    ],
+    "open_day": 51,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1029,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 48,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1030,
+    "unlock_con": [
+      53,
+      [
+        2040
+      ]
+    ],
+    "open_day": 107,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1031,
+    "unlock_con": [
+      53,
+      [
+        3150
+      ]
+    ],
+    "open_day": 77,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1032,
+    "unlock_con": [
+      53,
+      [
+        3150
+      ]
+    ],
+    "open_day": 47,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1034,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "516",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1035,
+    "unlock_con": [
+      53,
+      [
+        5103
+      ]
+    ],
+    "open_day": 57,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1036,
+    "unlock_con": [
+      53,
+      [
+        5103
+      ]
+    ],
+    "open_day": 87,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1037,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1038,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1039,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 95,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1040,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1041,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 65,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1042,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 78,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1043,
+    "unlock_con": [
+      11,
+      [
+        56
+      ]
+    ],
+    "open_day": 81,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1044,
+    "unlock_con": [
+      53,
+      [
+        2040
+      ]
+    ],
+    "open_day": 137,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1045,
+    "unlock_con": [
+      53,
+      [
+        3150
+      ]
+    ],
+    "open_day": 107,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1046,
+    "unlock_con": [
+      53,
+      [
+        5103
+      ]
+    ],
+    "open_day": 117,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1047,
+    "unlock_con": [
+      53,
+      [
+        5900
+      ]
+    ],
+    "open_day": 34,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1048,
+    "unlock_con": [
+      53,
+      [
+        5900
+      ]
+    ],
+    "open_day": 64,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1049,
+    "unlock_con": [
+      53,
+      [
+        5900
+      ]
+    ],
+    "open_day": 94,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1051,
+    "unlock_con": [
+      53,
+      [
+        5901
+      ]
+    ],
+    "open_day": 107,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1052,
+    "unlock_con": [
+      53,
+      [
+        5901
+      ]
+    ],
+    "open_day": 137,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1053,
+    "unlock_con": [
+      53,
+      [
+        5901
+      ]
+    ],
+    "open_day": 167,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1054,
+    "unlock_con": [
+      11,
+      [
+        99999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "541",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1055,
+    "unlock_con": [
+      146,
+      [
+        1,
+        102088
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1056,
+    "unlock_con": [
+      53,
+      [
+        2040
+      ]
+    ],
+    "open_day": 77,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1057,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 18,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1058,
+    "unlock_con": [
+      53,
+      [
+        5005
+      ]
+    ],
+    "open_day": 21,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 1060,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "284",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2001,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 2,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/barbarism",
+    "text": "25649",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25649",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25650",
+    "long_desc": "25650"
+  },
+  {
+    "tid": 2020,
+    "unlock_con": [
+      35,
+      [
+        1400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25651",
+    "lock_tip": "25652",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2021,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "483",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2022,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25653",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2023,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25654",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2024,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 11,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/shikongzm",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2025,
+    "unlock_con": [
+      32,
+      [
+        32
+      ]
+    ],
+    "open_day": 11,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/shikongzm",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2031,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 2,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/xiongn",
+    "text": "5103",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "5103",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25655",
+    "long_desc": "25655"
+  },
+  {
+    "tid": 2032,
+    "unlock_con": [
+      90,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25656",
+    "lock_tip": "5041",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2033,
+    "unlock_con": [
+      88,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25657",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2034,
+    "unlock_con": [
+      88,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25657",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2040,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/shiqaj",
+    "text": "903",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "903",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25658",
+    "long_desc": "25658"
+  },
+  {
+    "tid": 2041,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "5623",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "5623",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2042,
+    "unlock_con": [
+      98,
+      [
+        4
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25659",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25659",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2043,
+    "unlock_con": [
+      96,
+      [
+        814
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "5627",
+    "lock_tip": "25660",
+    "count_down_tip": "0",
+    "short_need_tip": "25661",
+    "long_need_tip": "25661",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2044,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25662",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2045,
+    "unlock_con": [
+      105,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25547",
+    "lock_tip": "25663",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2046,
+    "unlock_con": [
+      98,
+      [
+        7
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25664",
+    "lock_tip": "25665",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2047,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/fus",
+    "text": "25666",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25667",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25668",
+    "long_desc": "25668"
+  },
+  {
+    "tid": 2048,
+    "unlock_con": [
+      105,
+      [
+        66
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25536",
+    "lock_tip": "25663",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2049,
+    "unlock_con": [
+      105,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25669",
+    "lock_tip": "25663",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2050,
+    "unlock_con": [
+      105,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25670",
+    "lock_tip": "25663",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2051,
+    "unlock_con": [
+      98,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25664",
+    "lock_tip": "25671",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2052,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 70,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2053,
+    "unlock_con": [
+      105,
+      [
+        26
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2054,
+    "unlock_con": [
+      105,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2055,
+    "unlock_con": [
+      111,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2063,
+    "unlock_con": [
+      54,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25672",
+    "lock_tip": "25644",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2066,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2101,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 100,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 164,
+    "unlock_con": [
+      29,
+      [
+        50,
+        116001
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/vehicle",
+    "text": "9866",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 116001,
+    "award_count": 5,
+    "short_desc": "25673",
+    "long_desc": "25673"
+  },
+  {
+    "tid": 901,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/pvp",
+    "text": "25674",
+    "lock_tip": "25675",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 116002,
+    "award_count": 3,
+    "short_desc": "25676",
+    "long_desc": "25676"
+  },
+  {
+    "tid": 902,
+    "unlock_con": [
+      11,
+      [
+        15
+      ]
+    ],
+    "open_day": 8,
+    "show_con": [
+      [
+        1,
+        [
+          8
+        ]
+      ],
+      [
+        11,
+        [
+          15
+        ]
+      ]
+    ],
+    "mod_type": 1,
+    "show_icon": "mod/preview/pvp",
+    "text": "12324",
+    "lock_tip": "4945",
+    "count_down_tip": "0",
+    "short_need_tip": "25677",
+    "long_need_tip": "4945",
+    "award_item": 116002,
+    "award_count": 3,
+    "short_desc": "25678",
+    "long_desc": "25678"
+  },
+  {
+    "tid": 990,
+    "unlock_con": [
+      400,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/market",
+    "text": "25679",
+    "lock_tip": "25680",
+    "count_down_tip": "0",
+    "short_need_tip": "4098",
+    "long_need_tip": "4098",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25681",
+    "long_desc": "25681"
+  },
+  {
+    "tid": 116,
+    "unlock_con": [
+      19,
+      [
+        303
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/union",
+    "text": "4336",
+    "lock_tip": "25563",
+    "count_down_tip": "0",
+    "short_need_tip": "4336",
+    "long_need_tip": "4336",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25682",
+    "long_desc": "25682"
+  },
+  {
+    "tid": 117,
+    "unlock_con": [
+      19,
+      [
+        303
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/union",
+    "text": "4336",
+    "lock_tip": "25563",
+    "count_down_tip": "0",
+    "short_need_tip": "4881",
+    "long_need_tip": "4881",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25682",
+    "long_desc": "25682"
+  },
+  {
+    "tid": 149,
+    "unlock_con": [
+      19,
+      [
+        402
+      ]
+    ],
+    "open_day": 2,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/adviser",
+    "text": "25683",
+    "lock_tip": "25632",
+    "count_down_tip": "0",
+    "short_need_tip": "25683",
+    "long_need_tip": "25633",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25684",
+    "long_desc": "25685"
+  },
+  {
+    "tid": 980,
+    "unlock_con": [
+      400,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/fracture",
+    "text": "11568",
+    "lock_tip": "25686",
+    "count_down_tip": "0",
+    "short_need_tip": "11568",
+    "long_need_tip": "11568",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25687",
+    "long_desc": "25687"
+  },
+  {
+    "tid": 139,
+    "unlock_con": [
+      12,
+      [
+        11
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/giant",
+    "text": "819",
+    "lock_tip": "25688",
+    "count_down_tip": "0",
+    "short_need_tip": "819",
+    "long_need_tip": "819",
+    "award_item": 110130,
+    "award_count": 2,
+    "short_desc": "25689",
+    "long_desc": "25689"
+  },
+  {
+    "tid": 3001,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25690",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3002,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25691",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3003,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25692",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3004,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "487",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3005,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "491",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3006,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3007,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "618",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3008,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "617",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3009,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25693",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3010,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25694",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3011,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25695",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3012,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3013,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "526",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3101,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 11,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/zhuzbj",
+    "text": "901",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "901",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25696",
+    "long_desc": "25696"
+  },
+  {
+    "tid": 3103,
+    "unlock_con": [
+      32,
+      [
+        1405
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3104,
+    "unlock_con": [
+      135,
+      [
+        19
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25697",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3105,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 11,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25698",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25699",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3106,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 11,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25700",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3107,
+    "unlock_con": [
+      135,
+      [
+        29
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3108,
+    "unlock_con": [
+      135,
+      [
+        29
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3109,
+    "unlock_con": [
+      135,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3110,
+    "unlock_con": [
+      89,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3111,
+    "unlock_con": [
+      89,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3112,
+    "unlock_con": [
+      89,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3113,
+    "unlock_con": [
+      89,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3114,
+    "unlock_con": [
+      89,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3150,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 40,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/shengtys",
+    "text": "902",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "902",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25701",
+    "long_desc": "25701"
+  },
+  {
+    "tid": 3151,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3152,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3153,
+    "unlock_con": [
+      202,
+      [
+        2,
+        902
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 3154,
+    "unlock_con": [
+      53,
+      [
+        3150
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 4001,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "4337",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5001,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/tech2",
+    "text": "25702",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25702",
+    "long_need_tip": "25578",
+    "award_item": 110193,
+    "award_count": 10,
+    "short_desc": "25703",
+    "long_desc": "25703"
+  },
+  {
+    "tid": 5002,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5003,
+    "unlock_con": [
+      31,
+      [
+        702
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 110133,
+    "award_count": 1,
+    "short_desc": "25704",
+    "long_desc": "25704"
+  },
+  {
+    "tid": 5004,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25705",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5005,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 13,
+    "show_con": [
+      [
+        1,
+        [
+          11
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/guoc",
+    "text": "9862",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "9862",
+    "long_need_tip": "25578",
+    "award_item": 110134,
+    "award_count": 2,
+    "short_desc": "25706",
+    "long_desc": "25706"
+  },
+  {
+    "tid": 5006,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/central",
+    "text": "4100",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "4100",
+    "long_need_tip": "25556",
+    "award_item": 110389,
+    "award_count": 1,
+    "short_desc": "25707",
+    "long_desc": "25708"
+  },
+  {
+    "tid": 2012,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25709",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25709",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2013,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25710",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25710",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25707",
+    "long_desc": "25708"
+  },
+  {
+    "tid": 7002,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 2,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25711",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5008,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25712",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 7001,
+    "unlock_con": [
+      11,
+      [
+        999999
+      ]
+    ],
+    "open_day": 999999,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/central",
+    "text": "661",
+    "lock_tip": "25713",
+    "count_down_tip": "0",
+    "short_need_tip": "661",
+    "long_need_tip": "25713",
+    "award_item": 152003,
+    "award_count": 10,
+    "short_desc": "25707",
+    "long_desc": "25714"
+  },
+  {
+    "tid": 2011,
+    "unlock_con": [
+      9998,
+      []
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25715",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5080,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "652",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 2010,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/central",
+    "text": "4100",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4100",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25707",
+    "long_desc": "25708"
+  },
+  {
+    "tid": 5077,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/central",
+    "text": "0",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "4100",
+    "long_need_tip": "25556",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5007,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5009,
+    "unlock_con": [
+      401,
+      [
+        10805
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25716",
+    "lock_tip": "4945",
+    "count_down_tip": "0",
+    "short_need_tip": "25677",
+    "long_need_tip": "25717",
+    "award_item": 100001,
+    "award_count": 100,
+    "short_desc": "25718",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5010,
+    "unlock_con": [
+      401,
+      [
+        10805
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5011,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "503",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5012,
+    "unlock_con": [
+      11,
+      [
+        16
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [
+      [
+        11,
+        [
+          16
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5013,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "503",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5014,
+    "unlock_con": [
+      11,
+      [
+        13
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5015,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25719",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5016,
+    "unlock_con": [
+      11,
+      [
+        15
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "824",
+    "lock_tip": "25705",
+    "count_down_tip": "0",
+    "short_need_tip": "25705",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5103,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [
+      [
+        1,
+        [
+          57
+        ]
+      ],
+      [
+        11,
+        [
+          101
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/cangping",
+    "text": "9863",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "9863",
+    "long_need_tip": "25578",
+    "award_item": 110221,
+    "award_count": 1,
+    "short_desc": "25720",
+    "long_desc": "25720"
+  },
+  {
+    "tid": 5104,
+    "unlock_con": [
+      209,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25721",
+    "lock_tip": "25722",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5105,
+    "unlock_con": [
+      209,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25723",
+    "lock_tip": "25722",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5106,
+    "unlock_con": [
+      1,
+      [
+        30
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25724",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5107,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [
+      [
+        1,
+        [
+          57
+        ]
+      ],
+      [
+        11,
+        [
+          101
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25725",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5108,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [
+      [
+        1,
+        [
+          57
+        ]
+      ],
+      [
+        11,
+        [
+          101
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25726",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25726",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5150,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "550",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5151,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5152,
+    "unlock_con": [
+      11,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5201,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5202,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "508",
+    "lock_tip": "25705",
+    "count_down_tip": "0",
+    "short_need_tip": "25705",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5203,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5204,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5017,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5018,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5019,
+    "unlock_con": [
+      11,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5020,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "647",
+    "lock_tip": "25705",
+    "count_down_tip": "0",
+    "short_need_tip": "25705",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5021,
+    "unlock_con": [
+      9999,
+      []
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5023,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "485",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5024,
+    "unlock_con": [
+      53,
+      [
+        3150
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5022,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5025,
+    "unlock_con": [
+      135,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5026,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "517",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5027,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5030,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/sxlx",
+    "text": "25727",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25727",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25728",
+    "long_desc": "25728"
+  },
+  {
+    "tid": 5031,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5032,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 3,
+    "show_con": [
+      [
+        1,
+        [
+          2
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "11584",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "11584",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5033,
+    "unlock_con": [
+      31,
+      [
+        679
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "25527",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5034,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "524",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5035,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 13,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/sxlx",
+    "text": "536",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "25556",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5036,
+    "unlock_con": [
+      54,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "25644",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5037,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5038,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5049,
+    "unlock_con": [
+      11,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5050,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5051,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5052,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "533",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 142102,
+    "award_count": 1,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5053,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "538",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 137016,
+    "award_count": 1,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5054,
+    "unlock_con": [
+      11,
+      [
+        30
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "532",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5055,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 27,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25729",
+    "lock_tip": "25730",
+    "count_down_tip": "0",
+    "short_need_tip": "25729",
+    "long_need_tip": "25730",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5056,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 9,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25731",
+    "lock_tip": "25730",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "25730",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5057,
+    "unlock_con": [
+      96,
+      [
+        814
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5058,
+    "unlock_con": [
+      29,
+      [
+        1,
+        123090
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25732",
+    "lock_tip": "25733",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5059,
+    "unlock_con": [
+      31,
+      [
+        1001
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25734",
+    "lock_tip": "25526",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "25528",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5060,
+    "unlock_con": [
+      39,
+      [
+        40
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25735",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5061,
+    "unlock_con": [
+      118,
+      [
+        33
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25736",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5062,
+    "unlock_con": [
+      195,
+      [
+        2000
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25737",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5063,
+    "unlock_con": [
+      19,
+      [
+        303
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25738",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5065,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25739",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5064,
+    "unlock_con": [
+      11,
+      [
+        9999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5066,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25740",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5070,
+    "unlock_con": [
+      11,
+      [
+        101
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "537",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5666,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5777,
+    "unlock_con": [
+      11,
+      [
+        19
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25741",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5888,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 30,
+    "show_con": [
+      [
+        1,
+        [
+          27
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 1,
+    "show_icon": "mod/preview/shida",
+    "text": "11667",
+    "lock_tip": "25730",
+    "count_down_tip": "0",
+    "short_need_tip": "25742",
+    "long_need_tip": "25730",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25743",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5900,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 27,
+    "show_con": [
+      [
+        1,
+        [
+          24
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 1,
+    "show_icon": "mod/preview/juzuo",
+    "text": "9864",
+    "lock_tip": "25730",
+    "count_down_tip": "0",
+    "short_need_tip": "25742",
+    "long_need_tip": "25730",
+    "award_item": 110319,
+    "award_count": 1,
+    "short_desc": "25744",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5901,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 100,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/song",
+    "text": "904",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25742",
+    "long_need_tip": "25730",
+    "award_item": 154002,
+    "award_count": 20000,
+    "short_desc": "25745",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5902,
+    "unlock_con": [
+      11,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5903,
+    "unlock_con": [
+      53,
+      [
+        5901
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5904,
+    "unlock_con": [
+      53,
+      [
+        5901
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5905,
+    "unlock_con": [
+      245,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5906,
+    "unlock_con": [
+      245,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5907,
+    "unlock_con": [
+      245,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5908,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5909,
+    "unlock_con": [
+      264,
+      [
+        900
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5910,
+    "unlock_con": [
+      245,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5911,
+    "unlock_con": [
+      264,
+      [
+        900
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "546",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5912,
+    "unlock_con": [
+      245,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5913,
+    "unlock_con": [
+      270,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5914,
+    "unlock_con": [
+      270,
+      [
+        6
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25746",
+    "lock_tip": "25747",
+    "count_down_tip": "0",
+    "short_need_tip": "25747",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5915,
+    "unlock_con": [
+      245,
+      [
+        2
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25748",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5916,
+    "unlock_con": [
+      270,
+      [
+        9
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25749",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5920,
+    "unlock_con": [
+      245,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5930,
+    "unlock_con": [
+      11,
+      [
+        999999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "542",
+    "lock_tip": "25705",
+    "count_down_tip": "0",
+    "short_need_tip": "25705",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5921,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "547",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5931,
+    "unlock_con": [
+      11,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "659",
+    "lock_tip": "25705",
+    "count_down_tip": "0",
+    "short_need_tip": "25705",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5932,
+    "unlock_con": [
+      19,
+      [
+        403
+      ]
+    ],
+    "open_day": 20,
+    "show_con": [
+      [
+        1,
+        [
+          17
+        ]
+      ],
+      [
+        11,
+        [
+          29
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/astrolog",
+    "text": "25750",
+    "lock_tip": "25632",
+    "count_down_tip": "0",
+    "short_need_tip": "25750",
+    "long_need_tip": "25633",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25751",
+    "long_desc": "25751"
+  },
+  {
+    "tid": 5933,
+    "unlock_con": [
+      53,
+      [
+        5932
+      ]
+    ],
+    "open_day": 20,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5934,
+    "unlock_con": [
+      53,
+      [
+        5932
+      ]
+    ],
+    "open_day": 20,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5935,
+    "unlock_con": [
+      53,
+      [
+        5932
+      ]
+    ],
+    "open_day": 50,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5936,
+    "unlock_con": [
+      53,
+      [
+        5932
+      ]
+    ],
+    "open_day": 50,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5998,
+    "unlock_con": [
+      11,
+      [
+        99999999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 5999,
+    "unlock_con": [
+      11,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6000,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "551",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6010,
+    "unlock_con": [
+      11,
+      [
+        99999999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/tianxiazf",
+    "text": "25752",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25742",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25753",
+    "long_desc": "25753"
+  },
+  {
+    "tid": 6011,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "557",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6015,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 27,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/teampve",
+    "text": "4344",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25742",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25754",
+    "long_desc": "25754"
+  },
+  {
+    "tid": 6111,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6112,
+    "unlock_con": [
+      53,
+      [
+        116
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25755",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6118,
+    "unlock_con": [
+      53,
+      [
+        116
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25756",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6115,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "485",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6120,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/house",
+    "text": "11968",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6121,
+    "unlock_con": [
+      11,
+      [
+        99999999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6122,
+    "unlock_con": [
+      11,
+      [
+        99999999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6123,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6124,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 5,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/house",
+    "text": "25757",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 163001,
+    "award_count": 1,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6125,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 5,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25758",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6163,
+    "unlock_con": [
+      334,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6126,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "563",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6127,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "566",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6128,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6129,
+    "unlock_con": [
+      53,
+      [
+        6124
+      ]
+    ],
+    "open_day": 5,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6130,
+    "unlock_con": [
+      53,
+      [
+        6124
+      ]
+    ],
+    "open_day": 35,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6131,
+    "unlock_con": [
+      53,
+      [
+        6124
+      ]
+    ],
+    "open_day": 65,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6140,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 13,
+    "show_con": [],
+    "mod_type": 1,
+    "show_icon": "mod/preview/lychee",
+    "text": "571",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "25742",
+    "long_need_tip": "25578",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25759",
+    "long_desc": "25759"
+  },
+  {
+    "tid": 6141,
+    "unlock_con": [
+      19,
+      [
+        403
+      ]
+    ],
+    "open_day": 6,
+    "show_con": [
+      [
+        1,
+        [
+          5
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/boat",
+    "text": "12011",
+    "lock_tip": "25632",
+    "count_down_tip": "0",
+    "short_need_tip": "25760",
+    "long_need_tip": "25633",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25761",
+    "long_desc": "25761"
+  },
+  {
+    "tid": 6142,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [
+      [
+        1,
+        [
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          11
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6143,
+    "unlock_con": [
+      1,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25762",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6144,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 90,
+    "show_con": [
+      [
+        1,
+        [
+          90
+        ]
+      ],
+      [
+        11,
+        [
+          101
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6145,
+    "unlock_con": [
+      11,
+      [
+        9999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6150,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "573",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6151,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "574",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6160,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "578",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6161,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "575",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6162,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "588",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6200,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "581",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6300,
+    "unlock_con": [
+      19,
+      [
+        203
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25763",
+    "lock_tip": "25563",
+    "count_down_tip": "0",
+    "short_need_tip": "25563",
+    "long_need_tip": "25563",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6301,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25764",
+    "lock_tip": "4862",
+    "count_down_tip": "0",
+    "short_need_tip": "4862",
+    "long_need_tip": "4862",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6305,
+    "unlock_con": [
+      18,
+      [
+        3
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "566",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6306,
+    "unlock_con": [
+      295,
+      [
+        10
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25620",
+    "lock_tip": "5254",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6307,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "608",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6308,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "609",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6001,
+    "unlock_con": [
+      11,
+      [
+        8
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "616",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6002,
+    "unlock_con": [
+      11,
+      [
+        20
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8001,
+    "unlock_con": [
+      11,
+      [
+        101
+      ]
+    ],
+    "open_day": 26,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/guoc",
+    "text": "25765",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "25765",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8002,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "552",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8003,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25766",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8004,
+    "unlock_con": [
+      11,
+      [
+        29
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "562",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8005,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 120,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/guoc",
+    "text": "9862",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 110134,
+    "award_count": 2,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8006,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "564",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8007,
+    "unlock_con": [
+      31,
+      [
+        704
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25767",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8008,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "564",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8009,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "570",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8010,
+    "unlock_con": [
+      11,
+      [
+        999999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25768",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8011,
+    "unlock_con": [
+      11,
+      [
+        1
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "615",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8012,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25769",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8013,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "583",
+    "lock_tip": "25713",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8014,
+    "unlock_con": [
+      1,
+      [
+        30
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25770",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8015,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "582",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8016,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "587",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8017,
+    "unlock_con": [
+      8,
+      [
+        15,
+        402
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8018,
+    "unlock_con": [
+      8,
+      [
+        15,
+        401
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8019,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "590",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8020,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8021,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "0",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8022,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "607",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8023,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "610",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8024,
+    "unlock_con": [
+      11,
+      [
+        99999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "291",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8025,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "611",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8026,
+    "unlock_con": [
+      11,
+      [
+        99999
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25772",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8027,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25773",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8028,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "603",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8029,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "595",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8030,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "507",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8031,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "601",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8032,
+    "unlock_con": [
+      11,
+      [
+        12
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "602",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8033,
+    "unlock_con": [
+      18,
+      [
+        5
+      ]
+    ],
+    "open_day": 100,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/guoc",
+    "text": "9862",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8034,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "598",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 8035,
+    "unlock_con": [
+      18,
+      [
+        4
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "597",
+    "lock_tip": "25771",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6400,
+    "unlock_con": [
+      18,
+      [
+        6
+      ]
+    ],
+    "open_day": 60,
+    "show_con": [
+      [
+        1,
+        [
+          57
+        ]
+      ],
+      [
+        11,
+        [
+          101
+        ]
+      ]
+    ],
+    "mod_type": 0,
+    "show_icon": "mod/preview/skywork",
+    "text": "12415",
+    "lock_tip": "25556",
+    "count_down_tip": "0",
+    "short_need_tip": "12415",
+    "long_need_tip": "25578",
+    "award_item": 110193,
+    "award_count": 1,
+    "short_desc": "25774",
+    "long_desc": "25774"
+  },
+  {
+    "tid": 6401,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25775",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6402,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25776",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6403,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25777",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6404,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25778",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6405,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25779",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6406,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25780",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6407,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25781",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6408,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25782",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6409,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25783",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6410,
+    "unlock_con": [
+      53,
+      [
+        6400
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "",
+    "text": "25784",
+    "lock_tip": "0",
+    "count_down_tip": "0",
+    "short_need_tip": "0",
+    "long_need_tip": "0",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "0",
+    "long_desc": "0"
+  },
+  {
+    "tid": 6420,
+    "unlock_con": [
+      11,
+      [
+        14
+      ]
+    ],
+    "open_day": 0,
+    "show_con": [],
+    "mod_type": 0,
+    "show_icon": "mod/preview/giant",
+    "text": "25785",
+    "lock_tip": "2785",
+    "count_down_tip": "0",
+    "short_need_tip": "25534",
+    "long_need_tip": "25534",
+    "award_item": 0,
+    "award_count": 0,
+    "short_desc": "25786",
+    "long_desc": "25787"
+  }
+]

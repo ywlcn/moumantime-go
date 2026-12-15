@@ -1,0 +1,26 @@
+[
+  {
+    "tid": 1,
+    "show_name": "31118",
+    "bg_icon": "song/goods_type_bg/blue",
+    "bg_icon2": "song/goods_type_bg/blue2"
+  },
+  {
+    "tid": 2,
+    "show_name": "31119",
+    "bg_icon": "song/goods_type_bg/red",
+    "bg_icon2": "song/goods_type_bg/red2"
+  },
+  {
+    "tid": 3,
+    "show_name": "31120",
+    "bg_icon": "song/goods_type_bg/purple",
+    "bg_icon2": "song/goods_type_bg/purple2"
+  },
+  {
+    "tid": 4,
+    "show_name": "31121",
+    "bg_icon": "song/goods_type_bg/orange",
+    "bg_icon2": "song/goods_type_bg/orange2"
+  }
+]

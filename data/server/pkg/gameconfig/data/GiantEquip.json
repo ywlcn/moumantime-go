@@ -1,0 +1,132 @@
+[
+  {
+    "tid": 102037,
+    "quality": 5,
+    "base_skills": [
+      93003,
+      93004
+    ],
+    "skills": [
+      93001,
+      93002
+    ],
+    "lv_cost": 110233,
+    "lv_cost_com": 1107,
+    "unlock_type": 147,
+    "unlock_con": [
+      147,
+      [
+        1,
+        102037
+      ]
+    ],
+    "show_name": "12578",
+    "res_id": 1,
+    "lv_max": 130,
+    "power_config": 1157
+  },
+  {
+    "tid": 102079,
+    "quality": 5,
+    "base_skills": [
+      93007,
+      93008
+    ],
+    "skills": [
+      93005,
+      93006
+    ],
+    "lv_cost": 110233,
+    "lv_cost_com": 1107,
+    "unlock_type": 147,
+    "unlock_con": [
+      147,
+      [
+        1,
+        102079
+      ]
+    ],
+    "show_name": "12579",
+    "res_id": 2,
+    "lv_max": 130,
+    "power_config": 1157
+  },
+  {
+    "tid": 102083,
+    "quality": 5,
+    "base_skills": [
+      93011,
+      93012
+    ],
+    "skills": [
+      93009,
+      93010
+    ],
+    "lv_cost": 110233,
+    "lv_cost_com": 1107,
+    "unlock_type": 147,
+    "unlock_con": [
+      147,
+      [
+        1,
+        102083
+      ]
+    ],
+    "show_name": "12580",
+    "res_id": 3,
+    "lv_max": 130,
+    "power_config": 1157
+  },
+  {
+    "tid": 102086,
+    "quality": 5,
+    "base_skills": [
+      93015,
+      93016
+    ],
+    "skills": [
+      93013,
+      93014
+    ],
+    "lv_cost": 110233,
+    "lv_cost_com": 1107,
+    "unlock_type": 147,
+    "unlock_con": [
+      147,
+      [
+        1,
+        102086
+      ]
+    ],
+    "show_name": "12581",
+    "res_id": 4,
+    "lv_max": 130,
+    "power_config": 1157
+  },
+  {
+    "tid": 102094,
+    "quality": 5,
+    "base_skills": [
+      93019,
+      93020
+    ],
+    "skills": [
+      93017,
+      93018
+    ],
+    "lv_cost": 110233,
+    "lv_cost_com": 1107,
+    "unlock_type": 147,
+    "unlock_con": [
+      147,
+      [
+        1,
+        102094
+      ]
+    ],
+    "show_name": "12582",
+    "res_id": 5,
+    "lv_max": 130,
+    "power_config": 1157
+  }
+]

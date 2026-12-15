@@ -1,0 +1,322 @@
+[
+  {
+    "tid": 1,
+    "force_limit": 641,
+    "coin_range": [
+      256,
+      641
+    ]
+  },
+  {
+    "tid": 2,
+    "force_limit": 1032,
+    "coin_range": [
+      372,
+      929
+    ]
+  },
+  {
+    "tid": 3,
+    "force_limit": 1660,
+    "coin_range": [
+      531,
+      1328
+    ]
+  },
+  {
+    "tid": 4,
+    "force_limit": 2607,
+    "coin_range": [
+      730,
+      1825
+    ]
+  },
+  {
+    "tid": 5,
+    "force_limit": 4188,
+    "coin_range": [
+      1005,
+      2513
+    ]
+  },
+  {
+    "tid": 6,
+    "force_limit": 6819,
+    "coin_range": [
+      1364,
+      3410
+    ]
+  },
+  {
+    "tid": 7,
+    "force_limit": 11311,
+    "coin_range": [
+      2262,
+      5656
+    ]
+  },
+  {
+    "tid": 8,
+    "force_limit": 18197,
+    "coin_range": [
+      3639,
+      9099
+    ]
+  },
+  {
+    "tid": 9,
+    "force_limit": 29337,
+    "coin_range": [
+      5867,
+      14669
+    ]
+  },
+  {
+    "tid": 10,
+    "force_limit": 47719,
+    "coin_range": [
+      9544,
+      23860
+    ]
+  },
+  {
+    "tid": 11,
+    "force_limit": 77436,
+    "coin_range": [
+      15487,
+      38718
+    ]
+  },
+  {
+    "tid": 12,
+    "force_limit": 124270,
+    "coin_range": [
+      24854,
+      62135
+    ]
+  },
+  {
+    "tid": 13,
+    "force_limit": 211168,
+    "coin_range": [
+      42234,
+      105584
+    ]
+  },
+  {
+    "tid": 14,
+    "force_limit": 338602,
+    "coin_range": [
+      67720,
+      169301
+    ]
+  },
+  {
+    "tid": 15,
+    "force_limit": 541310,
+    "coin_range": [
+      108262,
+      270655
+    ]
+  },
+  {
+    "tid": 16,
+    "force_limit": 898464,
+    "coin_range": [
+      179693,
+      449232
+    ]
+  },
+  {
+    "tid": 17,
+    "force_limit": 1455570,
+    "coin_range": [
+      291114,
+      727785
+    ]
+  },
+  {
+    "tid": 18,
+    "force_limit": 2344752,
+    "coin_range": [
+      468950,
+      1172376
+    ]
+  },
+  {
+    "tid": 19,
+    "force_limit": 4060650,
+    "coin_range": [
+      812130,
+      2030325
+    ]
+  },
+  {
+    "tid": 20,
+    "force_limit": 6218450,
+    "coin_range": [
+      1243690,
+      3109225
+    ]
+  },
+  {
+    "tid": 21,
+    "force_limit": 9468450,
+    "coin_range": [
+      1893690,
+      4734225
+    ]
+  },
+  {
+    "tid": 22,
+    "force_limit": 14361600,
+    "coin_range": [
+      2872320,
+      7180800
+    ]
+  },
+  {
+    "tid": 23,
+    "force_limit": 21636000,
+    "coin_range": [
+      4327200,
+      10818000
+    ]
+  },
+  {
+    "tid": 24,
+    "force_limit": 32580000,
+    "coin_range": [
+      6516000,
+      16290000
+    ]
+  },
+  {
+    "tid": 25,
+    "force_limit": 51624000,
+    "coin_range": [
+      10324800,
+      25812000
+    ]
+  },
+  {
+    "tid": 26,
+    "force_limit": 78461700,
+    "coin_range": [
+      15692340,
+      39230850
+    ]
+  },
+  {
+    "tid": 27,
+    "force_limit": 119548400,
+    "coin_range": [
+      23909680,
+      59774200
+    ]
+  },
+  {
+    "tid": 28,
+    "force_limit": 180708300,
+    "coin_range": [
+      36141660,
+      90354150
+    ]
+  },
+  {
+    "tid": 29,
+    "force_limit": 274176000,
+    "coin_range": [
+      54835200,
+      137088000
+    ]
+  },
+  {
+    "tid": 30,
+    "force_limit": 394860000,
+    "coin_range": [
+      78972000,
+      197430000
+    ]
+  },
+  {
+    "tid": 31,
+    "force_limit": 557368000,
+    "coin_range": [
+      111473600,
+      278684000
+    ]
+  },
+  {
+    "tid": 32,
+    "force_limit": 782886000,
+    "coin_range": [
+      156577200,
+      391443000
+    ]
+  },
+  {
+    "tid": 33,
+    "force_limit": 1113640000,
+    "coin_range": [
+      222728000,
+      556820000
+    ]
+  },
+  {
+    "tid": 34,
+    "force_limit": 1572879000,
+    "coin_range": [
+      314575800,
+      786439500
+    ]
+  },
+  {
+    "tid": 35,
+    "force_limit": 2226096000,
+    "coin_range": [
+      445219200,
+      1113048000
+    ]
+  },
+  {
+    "tid": 36,
+    "force_limit": 3120450000,
+    "coin_range": [
+      624090000,
+      1560225000
+    ]
+  },
+  {
+    "tid": 37,
+    "force_limit": 4410210000,
+    "coin_range": [
+      882042000,
+      2205105000
+    ]
+  },
+  {
+    "tid": 38,
+    "force_limit": 6149740000,
+    "coin_range": [
+      1229948000,
+      3074870000
+    ]
+  },
+  {
+    "tid": 39,
+    "force_limit": 8780970000,
+    "coin_range": [
+      1756194000,
+      4390485000
+    ]
+  },
+  {
+    "tid": 40,
+    "force_limit": 12333090000,
+    "coin_range": [
+      2466618000,
+      6166545000
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "tid": 1,
+    "show_name": "4098",
+    "mod": 5908,
+    "ui": "market"
+  },
+  {
+    "tid": 2,
+    "show_name": "117",
+    "mod": 5909,
+    "ui": "station"
+  },
+  {
+    "tid": 3,
+    "show_name": "31079",
+    "mod": 5910,
+    "ui": "chamberOfCommerce"
+  },
+  {
+    "tid": 4,
+    "show_name": "31080",
+    "mod": 0,
+    "ui": "officialResidence"
+  },
+  {
+    "tid": 5,
+    "show_name": "31081",
+    "mod": 0,
+    "ui": "royalPalace"
+  }
+]

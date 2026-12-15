@@ -1,0 +1,32 @@
+[
+  {
+    "tid": 101,
+    "combination_tid": 1,
+    "skill_name": "12473",
+    "show_icon": "giantCombination/fourSage/skill_1",
+    "show_desc": "12474",
+    "level_up_tip": "12475",
+    "lock_desc": "12476",
+    "member_count": 0
+  },
+  {
+    "tid": 102,
+    "combination_tid": 1,
+    "skill_name": "12477",
+    "show_icon": "giantCombination/fourSage/skill_2",
+    "show_desc": "12478",
+    "level_up_tip": "12475",
+    "lock_desc": "12479",
+    "member_count": 0
+  },
+  {
+    "tid": 103,
+    "combination_tid": 1,
+    "skill_name": "12480",
+    "show_icon": "giantCombination/fourSage/skill_3",
+    "show_desc": "0",
+    "level_up_tip": "12475",
+    "lock_desc": "12481",
+    "member_count": 4
+  }
+]

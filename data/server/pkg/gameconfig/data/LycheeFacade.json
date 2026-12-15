@@ -1,0 +1,32 @@
+[
+  {
+    "tid": 1,
+    "show_name": "23698",
+    "lv_area": [
+      1,
+      9
+    ],
+    "facade": "lychee/carriage/low",
+    "facadeSkew": "lychee/carriage/low_big"
+  },
+  {
+    "tid": 2,
+    "show_name": "23699",
+    "lv_area": [
+      10,
+      19
+    ],
+    "facade": "lychee/carriage/mid",
+    "facadeSkew": "lychee/carriage/mid_big"
+  },
+  {
+    "tid": 3,
+    "show_name": "23700",
+    "lv_area": [
+      20,
+      30
+    ],
+    "facade": "lychee/carriage/high",
+    "facadeSkew": "lychee/carriage/high_big"
+  }
+]

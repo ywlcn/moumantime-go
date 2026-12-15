@@ -1,0 +1,36 @@
+[
+  {
+    "tid": 1,
+    "chapter": 1,
+    "open_day": 1,
+    "close_day": 30,
+    "award": 241063,
+    "show_giant": [
+      102031,
+      102042
+    ],
+    "show_rate": 500,
+    "award_base": [
+      241064,
+      241064,
+      241065
+    ]
+  },
+  {
+    "tid": 2,
+    "chapter": 2,
+    "open_day": 31,
+    "close_day": 60,
+    "award": 241066,
+    "show_giant": [
+      102038,
+      102044
+    ],
+    "show_rate": 500,
+    "award_base": [
+      241067,
+      241067,
+      241068
+    ]
+  }
+]

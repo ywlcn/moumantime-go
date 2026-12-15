@@ -1,0 +1,2412 @@
+{
+  "Version": 1,
+  "Boards": [
+    {
+      "ID": 1,
+      "Tiles": [
+        {
+          "ID": 1000,
+          "Event": 1000,
+          "Kind": 1,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1001,
+          "Event": 1001,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1002,
+          "Event": 1002,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1003,
+          "Event": 1003,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1004,
+          "Event": 1004,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1005,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1006,
+          "Event": 1006,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1007,
+          "Event": 1007,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1008,
+          "Event": 1008,
+          "Kind": 16,
+          "Target": 3000,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1009,
+          "Event": 1009,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1010,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1011,
+          "Event": 1011,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1012,
+          "Event": 1012,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1013,
+          "Event": 1013,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1014,
+          "Event": 1014,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1015,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1016,
+          "Event": 1016,
+          "Kind": 17,
+          "Target": 4000,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1017,
+          "Event": 1017,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1018,
+          "Event": 1018,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1019,
+          "Event": 1019,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1020,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1021,
+          "Event": 1021,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1022,
+          "Event": 1022,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1023,
+          "Event": 1023,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1024,
+          "Event": 1024,
+          "Kind": 18,
+          "Target": 5000,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1025,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1026,
+          "Event": 1026,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1027,
+          "Event": 1027,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1028,
+          "Event": 1028,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1029,
+          "Event": 1029,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1030,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1031,
+          "Event": 1031,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1032,
+          "Event": 1032,
+          "Kind": 19,
+          "Target": 6000,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1033,
+          "Event": 1033,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1034,
+          "Event": 1034,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1035,
+          "Event": 1035,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1036,
+          "Event": 1036,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1037,
+          "Event": 1037,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1038,
+          "Event": 1038,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1039,
+          "Event": 1039,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1040,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1041,
+          "Event": 1041,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1042,
+          "Event": 1042,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1043,
+          "Event": 1043,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1044,
+          "Event": 1044,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1045,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1046,
+          "Event": 1046,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 1047,
+          "Event": 1047,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 2,
+      "Tiles": [
+        {
+          "ID": 2000,
+          "Event": 2000,
+          "Kind": 15,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2001,
+          "Event": 2001,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2002,
+          "Event": 2002,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2003,
+          "Event": 2003,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2004,
+          "Event": 2004,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2005,
+          "Event": 2005,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2006,
+          "Event": 2006,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2007,
+          "Event": 2007,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2008,
+          "Event": 2008,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2009,
+          "Event": 2009,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2010,
+          "Event": 2010,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2011,
+          "Event": 2011,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2012,
+          "Event": 2012,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2013,
+          "Event": 2013,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2014,
+          "Event": 2014,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2015,
+          "Event": 2015,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2016,
+          "Event": 2016,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2017,
+          "Event": 2017,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2018,
+          "Event": 2018,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2019,
+          "Event": 2019,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2020,
+          "Event": 2020,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2021,
+          "Event": 2021,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2022,
+          "Event": 2022,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 2023,
+          "Event": 2023,
+          "Kind": 14,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 3,
+      "Tiles": [
+        {
+          "ID": 3000,
+          "Event": 3000,
+          "Kind": 1,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3001,
+          "Event": 3001,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3002,
+          "Event": 3002,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3003,
+          "Event": 3003,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3004,
+          "Event": 3004,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3005,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3006,
+          "Event": 3006,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3007,
+          "Event": 3007,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3008,
+          "Event": 3008,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3009,
+          "Event": 3009,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3010,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3011,
+          "Event": 3011,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 3012,
+          "Event": 3012,
+          "Kind": 13,
+          "Target": 1000,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 150
+            },
+            {
+              "Item": 145002,
+              "Count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 4,
+      "Tiles": [
+        {
+          "ID": 4000,
+          "Event": 4000,
+          "Kind": 1,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4001,
+          "Event": 4001,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4002,
+          "Event": 4002,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4003,
+          "Event": 4003,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4004,
+          "Event": 4004,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4005,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4006,
+          "Event": 4006,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4007,
+          "Event": 4007,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4008,
+          "Event": 4008,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4009,
+          "Event": 4009,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4010,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4011,
+          "Event": 4011,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 4012,
+          "Event": 4012,
+          "Kind": 13,
+          "Target": 1000,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 200
+            },
+            {
+              "Item": 145003,
+              "Count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 5,
+      "Tiles": [
+        {
+          "ID": 5000,
+          "Event": 5000,
+          "Kind": 1,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5001,
+          "Event": 5001,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5002,
+          "Event": 5002,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5003,
+          "Event": 5003,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5004,
+          "Event": 5004,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5005,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5006,
+          "Event": 5006,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5007,
+          "Event": 5007,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5008,
+          "Event": 5008,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5009,
+          "Event": 5009,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5010,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5011,
+          "Event": 5011,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 5012,
+          "Event": 5012,
+          "Kind": 13,
+          "Target": 1000,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 250
+            },
+            {
+              "Item": 145004,
+              "Count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 6,
+      "Tiles": [
+        {
+          "ID": 6000,
+          "Event": 6000,
+          "Kind": 1,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6001,
+          "Event": 6001,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6002,
+          "Event": 6002,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6003,
+          "Event": 6003,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6004,
+          "Event": 6004,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6005,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6006,
+          "Event": 6006,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6007,
+          "Event": 6007,
+          "Kind": 2,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6008,
+          "Event": 6008,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110065,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6009,
+          "Event": 6009,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6010,
+          "Event": 1111,
+          "Kind": 11,
+          "Target": 0,
+          "Score": 10,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 100
+            },
+            {
+              "Item": 145001,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6011,
+          "Event": 6011,
+          "Kind": 10,
+          "Target": 0,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            },
+            {
+              "Item": 110066,
+              "Count": 1
+            }
+          ]
+        },
+        {
+          "ID": 6012,
+          "Event": 6012,
+          "Kind": 13,
+          "Target": 1000,
+          "Score": 20,
+          "Rewards": [
+            {
+              "Item": 100000,
+              "Count": 300
+            },
+            {
+              "Item": 145006,
+              "Count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "SkinBindings": [
+    {
+      "boards": [
+        1,
+        2
+      ],
+      "piece": 145001,
+      "skin": 144001,
+      "mall": 863001
+    },
+    {
+      "boards": [
+        3
+      ],
+      "piece": 145002,
+      "skin": 144002,
+      "mall": 111
+    },
+    {
+      "boards": [
+        4
+      ],
+      "piece": 145003,
+      "skin": 144003,
+      "mall": 112
+    },
+    {
+      "boards": [
+        5
+      ],
+      "piece": 145004,
+      "skin": 144004,
+      "mall": 113
+    },
+    {
+      "boards": [
+        6
+      ],
+      "piece": 145006,
+      "skin": 144006,
+      "mall": 114
+    }
+  ],
+  "Parameters": [
+    {
+      "key": "FIVE_HILL_PERSON_DICE_ITEM",
+      "value": "137012"
+    },
+    {
+      "key": "FIVE_HILL_SELECT_DICE_ITEM",
+      "value": "137014"
+    },
+    {
+      "key": "FIVE_HILL_PVP_DICE_ITEM",
+      "value": "137015"
+    },
+    {
+      "key": "FIVE_HILL_PVP_DICE_ITEM_ORG_COUNT",
+      "value": "10"
+    },
+    {
+      "key": "FIVE_HILL_UNION_ENERGY_GET_COUNT",
+      "value": "1"
+    },
+    {
+      "key": "FIVE_HILL_DAILY_START_HOUR",
+      "value": "0"
+    },
+    {
+      "key": "FIVE_HILL_DAILY_END_HOUR",
+      "value": "24"
+    },
+    {
+      "key": "FIVE_HILL_ASSIST_CD",
+      "value": "60"
+    },
+    {
+      "key": "FIVE_HILL_PASS_PVE_COST_ENERGY_CNT",
+      "value": "2"
+    },
+    {
+      "key": "FIVE_HILL_INIT_VIGOUR",
+      "value": "100"
+    },
+    {
+      "key": "FIVE_HILL_ASSIST_INIT_CNT",
+      "value": "3"
+    },
+    {
+      "key": "CONSUME_ENERGY_HELP_TIMES",
+      "value": "10|1"
+    },
+    {
+      "key": "FIVE_HILL_SONG_ENERGY_BUY_CFG",
+      "value": "1:10=1"
+    },
+    {
+      "key": "FIVE_HILL_DAILY_SONG_START_HOUR",
+      "value": "0"
+    },
+    {
+      "key": "FIVE_HILL_DAILY_SONG_END_HOUR",
+      "value": "24"
+    },
+    {
+      "key": "FIVE_HILL_PASS_SONG_RELIVE_TIME",
+      "value": "60"
+    },
+    {
+      "key": "FIVE_HILL_PASS_SONG_CONDITION",
+      "value": "0"
+    },
+    {
+      "key": "MUSTER_GAME_REBATE",
+      "value": "0"
+    },
+    {
+      "key": "MUSTER_GAME_REBATE_PERCENT",
+      "value": "0"
+    },
+    {
+      "key": "MATE_SKIN_SHOW_BANNER",
+      "value": ""
+    },
+    {
+      "key": "MATE_SKIN_SHOW_BANNER_TEXT",
+      "value": ""
+    },
+    {
+      "key": "FIVE_HILL_MOVE_TIME",
+      "value": "200"
+    },
+    {
+      "key": "FUND_ADD_SCORE_RATE",
+      "value": "0"
+    },
+    {
+      "key": "FIVE_HILL_HIGH_UNLOCK_SCORE",
+      "value": "100"
+    }
+  ]
+}

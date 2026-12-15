@@ -1,0 +1,161 @@
+[
+  {
+    "tid": 4,
+    "show_name": "903",
+    "short_name": "903",
+    "show_icon": "icons/age/icon_huoqi",
+    "unlock_con": [
+      [
+        53,
+        [
+          2040
+        ]
+      ]
+    ],
+    "show_wonder_card": "wonder/card/empty1",
+    "show_card_name": "0",
+    "wonder_skin_unlock": false,
+    "mode": 1,
+    "summonBuild": 0,
+    "map_type": 1,
+    "giant_visit_chapter": 0,
+    "npc_type": 0
+  },
+  {
+    "tid": 1,
+    "show_name": "17007",
+    "short_name": "12560",
+    "show_icon": "icons/age/icon_shengshi",
+    "unlock_con": [],
+    "show_wonder_card": "wonder/card/empty1",
+    "show_card_name": "19186",
+    "wonder_skin_unlock": true,
+    "mode": 2,
+    "summonBuild": 301,
+    "map_type": 0,
+    "giant_visit_chapter": 1,
+    "npc_type": 0
+  },
+  {
+    "tid": 2,
+    "show_name": "3080",
+    "short_name": "12571",
+    "show_icon": "icons/age/icon_huoqi",
+    "unlock_con": [
+      [
+        31,
+        [
+          679
+        ]
+      ],
+      [
+        73,
+        [
+          2
+        ]
+      ]
+    ],
+    "show_wonder_card": "wonder/card/empty2",
+    "show_card_name": "19186",
+    "wonder_skin_unlock": false,
+    "mode": 4,
+    "summonBuild": 306,
+    "map_type": 0,
+    "giant_visit_chapter": 2,
+    "npc_type": 0
+  },
+  {
+    "tid": 6,
+    "show_name": "24947",
+    "short_name": "24947",
+    "show_icon": "icons/age/icon_dianqi",
+    "unlock_con": [
+      [
+        31,
+        [
+          1001
+        ]
+      ],
+      [
+        226,
+        [
+          3
+        ]
+      ]
+    ],
+    "show_wonder_card": "wonder/card/empty3",
+    "show_card_name": "19186",
+    "wonder_skin_unlock": false,
+    "mode": 5,
+    "summonBuild": 309,
+    "map_type": 0,
+    "giant_visit_chapter": 2,
+    "npc_type": 0
+  },
+  {
+    "tid": 7,
+    "show_name": "24948",
+    "short_name": "24948",
+    "show_icon": "icons/age/icon_huoqi",
+    "unlock_con": [
+      [
+        53,
+        [
+          5901
+        ]
+      ]
+    ],
+    "show_wonder_card": "wonder/card/empty1",
+    "show_card_name": "0",
+    "wonder_skin_unlock": false,
+    "mode": 0,
+    "summonBuild": 0,
+    "map_type": 1,
+    "giant_visit_chapter": 0,
+    "npc_type": 3
+  },
+  {
+    "tid": 5,
+    "show_name": "902",
+    "short_name": "902",
+    "show_icon": "icons/age/icon_huoqi",
+    "unlock_con": [
+      [
+        53,
+        [
+          3150
+        ]
+      ]
+    ],
+    "show_wonder_card": "wonder/card/empty1",
+    "show_card_name": "0",
+    "wonder_skin_unlock": false,
+    "mode": 6,
+    "summonBuild": 0,
+    "map_type": 1,
+    "giant_visit_chapter": 0,
+    "npc_type": 1
+  },
+  {
+    "tid": 3,
+    "show_name": "3081",
+    "short_name": "3081",
+    "show_icon": "icons/age/icon_huoqi",
+    "unlock_con": [
+      [
+        53,
+        [
+          3101
+        ]
+      ]
+    ],
+    "show_wonder_card": "wonder/card/empty1",
+    "show_card_name": "0",
+    "wonder_skin_unlock": false,
+    "mode": 7,
+    "summonBuild": 0,
+    "map_type": 1,
+    "giant_visit_chapter": 0,
+    "npc_type": 0
+  }
+]

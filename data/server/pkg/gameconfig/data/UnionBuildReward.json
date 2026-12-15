@@ -1,0 +1,64 @@
+[
+  {
+    "tid": 1,
+    "award_item": [
+      110022
+    ],
+    "award_count": [
+      20
+    ],
+    "need_value": 20
+  },
+  {
+    "tid": 2,
+    "award_item": [
+      110097,
+      110022
+    ],
+    "award_count": [
+      1,
+      50
+    ],
+    "need_value": 30
+  },
+  {
+    "tid": 3,
+    "award_item": [
+      110097,
+      110022
+    ],
+    "award_count": [
+      1,
+      80
+    ],
+    "need_value": 50
+  },
+  {
+    "tid": 4,
+    "award_item": [
+      110097,
+      110022,
+      171001
+    ],
+    "award_count": [
+      1,
+      100,
+      1
+    ],
+    "need_value": 60
+  },
+  {
+    "tid": 5,
+    "award_item": [
+      110097,
+      110022,
+      171001
+    ],
+    "award_count": [
+      1,
+      200,
+      2
+    ],
+    "need_value": 80
+  }
+]

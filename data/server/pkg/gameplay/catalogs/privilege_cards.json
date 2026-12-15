@@ -1,0 +1,13 @@
+[
+  {"mallId":120000000,"kind":1,"shopType":903,"cardItem":127001,"unlock":[1006],"durationDays":30,"maxDaysConstant":"MOON_CARD_MAX_LEFT_DAY_COUNT","expiryAttributes":[1025],"calendarDays":false,"permanent":false},
+  {"mallId":120000001,"kind":2,"shopType":904,"cardItem":127002,"unlock":[1006],"expiryAttributes":[4025],"permanent":true},
+  {"mallId":120000004,"kind":3,"shopType":907,"cardItem":127005,"unlock":[],"grantUnlock":[990],"expiryAttributes":[13074],"permanent":true,"permanentValue":-1},
+  {"mallId":120000009,"kind":6,"shopType":917,"cardItem":127031,"unlock":[1006,8024],"durationDays":7,"maxDaysConstant":"WEEK_CARD_DAY_MAX","expiryAttributes":[709025,809025,909025,1009025],"calendarDays":true,"permanent":false},
+  {"mallId":120000010,"kind":7,"shopType":918,"cardItem":127032,"unlock":[1006,8024],"durationDays":7,"maxDaysConstant":"WEEK_CARD_DAY_MAX","expiryAttributes":[709025],"calendarDays":true,"permanent":false},
+  {"mallId":120000011,"kind":8,"shopType":919,"cardItem":127033,"unlock":[1006,8024],"durationDays":7,"maxDaysConstant":"WEEK_CARD_DAY_MAX","expiryAttributes":[809025],"calendarDays":true,"permanent":false},
+  {"mallId":120000012,"kind":9,"shopType":920,"cardItem":127034,"unlock":[1006,8024],"durationDays":7,"maxDaysConstant":"WEEK_CARD_DAY_MAX","expiryAttributes":[909025],"calendarDays":true,"permanent":false},
+  {"mallId":120000013,"kind":10,"shopType":921,"cardItem":127035,"unlock":[1006,8024],"durationDays":7,"maxDaysConstant":"WEEK_CARD_DAY_MAX","expiryAttributes":[1009025],"calendarDays":true,"permanent":false},
+  {"mallId":120000006,"kind":13,"shopType":910,"cardItem":127007,"unlock":[3101],"expiryAttributes":[302096],"permanent":true},
+  {"mallId":120000007,"kind":14,"shopType":911,"cardItem":127008,"unlock":[2040],"expiryAttributes":[402096],"permanent":true},
+  {"mallId":120000008,"kind":15,"shopType":912,"cardItem":127009,"unlock":[5901,5911],"expiryAttributes":[502096],"permanent":true}
+]

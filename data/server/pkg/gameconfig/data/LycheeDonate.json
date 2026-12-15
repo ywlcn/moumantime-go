@@ -1,0 +1,272 @@
+[
+  {
+    "tid": 1,
+    "lv": 1,
+    "exp": 0,
+    "scale": 10000000,
+    "preparation": 100,
+    "speed": 800,
+    "facade": 1
+  },
+  {
+    "tid": 2,
+    "lv": 2,
+    "exp": 5000,
+    "scale": 10060000,
+    "preparation": 100,
+    "speed": 820,
+    "facade": 1
+  },
+  {
+    "tid": 3,
+    "lv": 3,
+    "exp": 10000,
+    "scale": 10120000,
+    "preparation": 110,
+    "speed": 840,
+    "facade": 1
+  },
+  {
+    "tid": 4,
+    "lv": 4,
+    "exp": 15000,
+    "scale": 10180000,
+    "preparation": 110,
+    "speed": 860,
+    "facade": 1
+  },
+  {
+    "tid": 5,
+    "lv": 5,
+    "exp": 20000,
+    "scale": 10240000,
+    "preparation": 120,
+    "speed": 880,
+    "facade": 1
+  },
+  {
+    "tid": 6,
+    "lv": 6,
+    "exp": 25000,
+    "scale": 10300000,
+    "preparation": 120,
+    "speed": 900,
+    "facade": 1
+  },
+  {
+    "tid": 7,
+    "lv": 7,
+    "exp": 30000,
+    "scale": 10360000,
+    "preparation": 130,
+    "speed": 920,
+    "facade": 1
+  },
+  {
+    "tid": 8,
+    "lv": 8,
+    "exp": 35000,
+    "scale": 10420000,
+    "preparation": 130,
+    "speed": 940,
+    "facade": 1
+  },
+  {
+    "tid": 9,
+    "lv": 9,
+    "exp": 45000,
+    "scale": 10480000,
+    "preparation": 140,
+    "speed": 960,
+    "facade": 1
+  },
+  {
+    "tid": 10,
+    "lv": 10,
+    "exp": 55000,
+    "scale": 10540000,
+    "preparation": 140,
+    "speed": 980,
+    "facade": 2
+  },
+  {
+    "tid": 11,
+    "lv": 11,
+    "exp": 65000,
+    "scale": 10600000,
+    "preparation": 150,
+    "speed": 1000,
+    "facade": 2
+  },
+  {
+    "tid": 12,
+    "lv": 12,
+    "exp": 75000,
+    "scale": 10660000,
+    "preparation": 150,
+    "speed": 1020,
+    "facade": 2
+  },
+  {
+    "tid": 13,
+    "lv": 13,
+    "exp": 90000,
+    "scale": 10720000,
+    "preparation": 160,
+    "speed": 1040,
+    "facade": 2
+  },
+  {
+    "tid": 14,
+    "lv": 14,
+    "exp": 110000,
+    "scale": 10780000,
+    "preparation": 160,
+    "speed": 1060,
+    "facade": 2
+  },
+  {
+    "tid": 15,
+    "lv": 15,
+    "exp": 135000,
+    "scale": 10840000,
+    "preparation": 170,
+    "speed": 1080,
+    "facade": 2
+  },
+  {
+    "tid": 16,
+    "lv": 16,
+    "exp": 165000,
+    "scale": 10900000,
+    "preparation": 170,
+    "speed": 1100,
+    "facade": 2
+  },
+  {
+    "tid": 17,
+    "lv": 17,
+    "exp": 205000,
+    "scale": 10960000,
+    "preparation": 180,
+    "speed": 1120,
+    "facade": 2
+  },
+  {
+    "tid": 18,
+    "lv": 18,
+    "exp": 255000,
+    "scale": 11020000,
+    "preparation": 180,
+    "speed": 1140,
+    "facade": 2
+  },
+  {
+    "tid": 19,
+    "lv": 19,
+    "exp": 320000,
+    "scale": 11080000,
+    "preparation": 190,
+    "speed": 1160,
+    "facade": 2
+  },
+  {
+    "tid": 20,
+    "lv": 20,
+    "exp": 400000,
+    "scale": 11140000,
+    "preparation": 190,
+    "speed": 1180,
+    "facade": 3
+  },
+  {
+    "tid": 21,
+    "lv": 21,
+    "exp": 500000,
+    "scale": 11200000,
+    "preparation": 200,
+    "speed": 1200,
+    "facade": 3
+  },
+  {
+    "tid": 22,
+    "lv": 22,
+    "exp": 600000,
+    "scale": 11260000,
+    "preparation": 200,
+    "speed": 1220,
+    "facade": 3
+  },
+  {
+    "tid": 23,
+    "lv": 23,
+    "exp": 700000,
+    "scale": 11320000,
+    "preparation": 210,
+    "speed": 1240,
+    "facade": 3
+  },
+  {
+    "tid": 24,
+    "lv": 24,
+    "exp": 800000,
+    "scale": 11380000,
+    "preparation": 210,
+    "speed": 1260,
+    "facade": 3
+  },
+  {
+    "tid": 25,
+    "lv": 25,
+    "exp": 900000,
+    "scale": 11440000,
+    "preparation": 220,
+    "speed": 1280,
+    "facade": 3
+  },
+  {
+    "tid": 26,
+    "lv": 26,
+    "exp": 1000000,
+    "scale": 11500000,
+    "preparation": 220,
+    "speed": 1300,
+    "facade": 3
+  },
+  {
+    "tid": 27,
+    "lv": 27,
+    "exp": 1100000,
+    "scale": 11560000,
+    "preparation": 230,
+    "speed": 1320,
+    "facade": 3
+  },
+  {
+    "tid": 28,
+    "lv": 28,
+    "exp": 1250000,
+    "scale": 11620000,
+    "preparation": 230,
+    "speed": 1340,
+    "facade": 3
+  },
+  {
+    "tid": 29,
+    "lv": 29,
+    "exp": 1400000,
+    "scale": 11680000,
+    "preparation": 240,
+    "speed": 1360,
+    "facade": 3
+  },
+  {
+    "tid": 30,
+    "lv": 30,
+    "exp": 1550000,
+    "scale": 11740000,
+    "preparation": 240,
+    "speed": 1380,
+    "facade": 3
+  }
+]

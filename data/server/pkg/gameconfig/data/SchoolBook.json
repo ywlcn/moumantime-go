@@ -1,0 +1,1838 @@
+[
+  {
+    "tid": 1,
+    "unlock_con": [
+      82,
+      [
+        3,
+        702
+      ]
+    ],
+    "school": 702,
+    "show_name": "29007",
+    "short_desc": "29008",
+    "desc": "29009",
+    "rate": 100,
+    "school_trends": [
+      17
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-0/fn"
+    }
+  },
+  {
+    "tid": 2,
+    "unlock_con": [
+      82,
+      [
+        5,
+        702
+      ]
+    ],
+    "school": 702,
+    "show_name": "29010",
+    "short_desc": "29011",
+    "desc": "29012",
+    "rate": 90,
+    "school_trends": [
+      16,
+      24
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-1/fn"
+    }
+  },
+  {
+    "tid": 3,
+    "unlock_con": [
+      82,
+      [
+        10,
+        702
+      ]
+    ],
+    "school": 702,
+    "show_name": "29013",
+    "short_desc": "29014",
+    "desc": "29015",
+    "rate": 80,
+    "school_trends": [
+      3,
+      19
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-2/fn"
+    }
+  },
+  {
+    "tid": 4,
+    "unlock_con": [
+      82,
+      [
+        20,
+        702
+      ]
+    ],
+    "school": 702,
+    "show_name": "29016",
+    "short_desc": "29017",
+    "desc": "29018",
+    "rate": 70,
+    "school_trends": [
+      3,
+      16,
+      19
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-3/fn"
+    }
+  },
+  {
+    "tid": 5,
+    "unlock_con": [
+      82,
+      [
+        25,
+        702
+      ]
+    ],
+    "school": 702,
+    "show_name": "29019",
+    "short_desc": "29020",
+    "desc": "29021",
+    "rate": 60,
+    "school_trends": [
+      17,
+      19,
+      24
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-4/fn"
+    }
+  },
+  {
+    "tid": 6,
+    "unlock_con": [
+      82,
+      [
+        30,
+        702
+      ]
+    ],
+    "school": 702,
+    "show_name": "29022",
+    "short_desc": "29023",
+    "desc": "29024",
+    "rate": 50,
+    "school_trends": [
+      3,
+      17,
+      16,
+      24
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-5/fn"
+    }
+  },
+  {
+    "tid": 11,
+    "unlock_con": [
+      82,
+      [
+        3,
+        703
+      ]
+    ],
+    "school": 703,
+    "show_name": "29025",
+    "short_desc": "29026",
+    "desc": "29027",
+    "rate": 100,
+    "school_trends": [
+      22
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-6/fn"
+    }
+  },
+  {
+    "tid": 12,
+    "unlock_con": [
+      82,
+      [
+        5,
+        703
+      ]
+    ],
+    "school": 703,
+    "show_name": "29028",
+    "short_desc": "29029",
+    "desc": "29030",
+    "rate": 90,
+    "school_trends": [
+      10,
+      17
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-7/fn"
+    }
+  },
+  {
+    "tid": 13,
+    "unlock_con": [
+      82,
+      [
+        10,
+        703
+      ]
+    ],
+    "school": 703,
+    "show_name": "29031",
+    "short_desc": "29032",
+    "desc": "29033",
+    "rate": 80,
+    "school_trends": [
+      22,
+      19
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-8/fn"
+    }
+  },
+  {
+    "tid": 14,
+    "unlock_con": [
+      82,
+      [
+        20,
+        703
+      ]
+    ],
+    "school": 703,
+    "show_name": "29034",
+    "short_desc": "29035",
+    "desc": "29036",
+    "rate": 70,
+    "school_trends": [
+      10,
+      17,
+      19
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-9/fn"
+    }
+  },
+  {
+    "tid": 15,
+    "unlock_con": [
+      82,
+      [
+        25,
+        703
+      ]
+    ],
+    "school": 703,
+    "show_name": "29037",
+    "short_desc": "29038",
+    "desc": "29039",
+    "rate": 60,
+    "school_trends": [
+      22,
+      17,
+      21
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-10/fn"
+    }
+  },
+  {
+    "tid": 16,
+    "unlock_con": [
+      82,
+      [
+        30,
+        703
+      ]
+    ],
+    "school": 703,
+    "show_name": "29040",
+    "short_desc": "29041",
+    "desc": "29042",
+    "rate": 50,
+    "school_trends": [
+      10,
+      22,
+      17,
+      19
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-11/fn"
+    }
+  },
+  {
+    "tid": 21,
+    "unlock_con": [
+      82,
+      [
+        3,
+        704
+      ]
+    ],
+    "school": 704,
+    "show_name": "29043",
+    "short_desc": "29044",
+    "desc": "29045",
+    "rate": 100,
+    "school_trends": [
+      20
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-12/fn"
+    }
+  },
+  {
+    "tid": 22,
+    "unlock_con": [
+      82,
+      [
+        5,
+        704
+      ]
+    ],
+    "school": 704,
+    "show_name": "29046",
+    "short_desc": "29047",
+    "desc": "29048",
+    "rate": 90,
+    "school_trends": [
+      2,
+      16
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-13/fn"
+    }
+  },
+  {
+    "tid": 23,
+    "unlock_con": [
+      82,
+      [
+        10,
+        704
+      ]
+    ],
+    "school": 704,
+    "show_name": "29049",
+    "short_desc": "29050",
+    "desc": "29051",
+    "rate": 80,
+    "school_trends": [
+      20,
+      21
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-14/fn"
+    }
+  },
+  {
+    "tid": 24,
+    "unlock_con": [
+      82,
+      [
+        20,
+        704
+      ]
+    ],
+    "school": 704,
+    "show_name": "29052",
+    "short_desc": "29053",
+    "desc": "29054",
+    "rate": 70,
+    "school_trends": [
+      2,
+      13,
+      16
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-15/fn"
+    }
+  },
+  {
+    "tid": 25,
+    "unlock_con": [
+      82,
+      [
+        25,
+        704
+      ]
+    ],
+    "school": 704,
+    "show_name": "29055",
+    "short_desc": "29056",
+    "desc": "29057",
+    "rate": 60,
+    "school_trends": [
+      20,
+      16,
+      21
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-16/fn"
+    }
+  },
+  {
+    "tid": 26,
+    "unlock_con": [
+      82,
+      [
+        30,
+        704
+      ]
+    ],
+    "school": 704,
+    "show_name": "29058",
+    "short_desc": "29059",
+    "desc": "29060",
+    "rate": 50,
+    "school_trends": [
+      2,
+      20,
+      16,
+      21
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-17/fn"
+    }
+  },
+  {
+    "tid": 31,
+    "unlock_con": [
+      82,
+      [
+        3,
+        705
+      ]
+    ],
+    "school": 705,
+    "show_name": "29061",
+    "short_desc": "29062",
+    "desc": "29063",
+    "rate": 100,
+    "school_trends": [
+      14
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-18/fn"
+    }
+  },
+  {
+    "tid": 32,
+    "unlock_con": [
+      82,
+      [
+        5,
+        705
+      ]
+    ],
+    "school": 705,
+    "show_name": "29064",
+    "short_desc": "29065",
+    "desc": "29066",
+    "rate": 90,
+    "school_trends": [
+      5,
+      14
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-19/fn"
+    }
+  },
+  {
+    "tid": 33,
+    "unlock_con": [
+      82,
+      [
+        10,
+        705
+      ]
+    ],
+    "school": 705,
+    "show_name": "29067",
+    "short_desc": "29068",
+    "desc": "29069",
+    "rate": 80,
+    "school_trends": [
+      23,
+      21
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-20/fn"
+    }
+  },
+  {
+    "tid": 34,
+    "unlock_con": [
+      82,
+      [
+        20,
+        705
+      ]
+    ],
+    "school": 705,
+    "show_name": "29070",
+    "short_desc": "29071",
+    "desc": "29072",
+    "rate": 70,
+    "school_trends": [
+      5,
+      23,
+      22
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-21/fn"
+    }
+  },
+  {
+    "tid": 35,
+    "unlock_con": [
+      82,
+      [
+        25,
+        705
+      ]
+    ],
+    "school": 705,
+    "show_name": "29073",
+    "short_desc": "29074",
+    "desc": "29075",
+    "rate": 60,
+    "school_trends": [
+      5,
+      14,
+      21
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-22/fn"
+    }
+  },
+  {
+    "tid": 36,
+    "unlock_con": [
+      82,
+      [
+        30,
+        705
+      ]
+    ],
+    "school": 705,
+    "show_name": "29076",
+    "short_desc": "29077",
+    "desc": "29078",
+    "rate": 50,
+    "school_trends": [
+      5,
+      14,
+      23,
+      22
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-23/fn"
+    }
+  },
+  {
+    "tid": 41,
+    "unlock_con": [
+      82,
+      [
+        3,
+        706
+      ]
+    ],
+    "school": 706,
+    "show_name": "29079",
+    "short_desc": "29080",
+    "desc": "29081",
+    "rate": 100,
+    "school_trends": [
+      18
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-24/fn"
+    }
+  },
+  {
+    "tid": 42,
+    "unlock_con": [
+      82,
+      [
+        5,
+        706
+      ]
+    ],
+    "school": 706,
+    "show_name": "29082",
+    "short_desc": "29083",
+    "desc": "29084",
+    "rate": 90,
+    "school_trends": [
+      4,
+      19
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-25/fn"
+    }
+  },
+  {
+    "tid": 43,
+    "unlock_con": [
+      82,
+      [
+        10,
+        706
+      ]
+    ],
+    "school": 706,
+    "show_name": "29085",
+    "short_desc": "29086",
+    "desc": "29087",
+    "rate": 80,
+    "school_trends": [
+      18,
+      25
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-26/fn"
+    }
+  },
+  {
+    "tid": 44,
+    "unlock_con": [
+      82,
+      [
+        20,
+        706
+      ]
+    ],
+    "school": 706,
+    "show_name": "29088",
+    "short_desc": "29089",
+    "desc": "29090",
+    "rate": 70,
+    "school_trends": [
+      4,
+      18,
+      16
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-27/fn"
+    }
+  },
+  {
+    "tid": 45,
+    "unlock_con": [
+      82,
+      [
+        25,
+        706
+      ]
+    ],
+    "school": 706,
+    "show_name": "29091",
+    "short_desc": "29092",
+    "desc": "29093",
+    "rate": 60,
+    "school_trends": [
+      19,
+      25,
+      16
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-28/fn"
+    }
+  },
+  {
+    "tid": 46,
+    "unlock_con": [
+      82,
+      [
+        30,
+        706
+      ]
+    ],
+    "school": 706,
+    "show_name": "29094",
+    "short_desc": "29095",
+    "desc": "29096",
+    "rate": 50,
+    "school_trends": [
+      4,
+      19,
+      18,
+      25
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-29/fn"
+    }
+  },
+  {
+    "tid": 51,
+    "unlock_con": [
+      82,
+      [
+        3,
+        707
+      ]
+    ],
+    "school": 707,
+    "show_name": "29097",
+    "short_desc": "29098",
+    "desc": "29099",
+    "rate": 100,
+    "school_trends": [
+      15
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-30/fn"
+    }
+  },
+  {
+    "tid": 52,
+    "unlock_con": [
+      82,
+      [
+        5,
+        707
+      ]
+    ],
+    "school": 707,
+    "show_name": "29100",
+    "short_desc": "29101",
+    "desc": "29102",
+    "rate": 90,
+    "school_trends": [
+      6,
+      20
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-31/fn"
+    }
+  },
+  {
+    "tid": 53,
+    "unlock_con": [
+      82,
+      [
+        10,
+        707
+      ]
+    ],
+    "school": 707,
+    "show_name": "29103",
+    "short_desc": "29104",
+    "desc": "29105",
+    "rate": 80,
+    "school_trends": [
+      15,
+      21
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-32/fn"
+    }
+  },
+  {
+    "tid": 54,
+    "unlock_con": [
+      82,
+      [
+        20,
+        707
+      ]
+    ],
+    "school": 707,
+    "show_name": "29106",
+    "short_desc": "29107",
+    "desc": "29108",
+    "rate": 70,
+    "school_trends": [
+      6,
+      20,
+      21
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-33/fn"
+    }
+  },
+  {
+    "tid": 55,
+    "unlock_con": [
+      82,
+      [
+        25,
+        707
+      ]
+    ],
+    "school": 707,
+    "show_name": "29109",
+    "short_desc": "29110",
+    "desc": "29111",
+    "rate": 60,
+    "school_trends": [
+      15,
+      13,
+      20
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-34/fn"
+    }
+  },
+  {
+    "tid": 56,
+    "unlock_con": [
+      82,
+      [
+        30,
+        707
+      ]
+    ],
+    "school": 707,
+    "show_name": "29112",
+    "short_desc": "29113",
+    "desc": "29114",
+    "rate": 50,
+    "school_trends": [
+      6,
+      15,
+      13,
+      20
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-35/fn"
+    }
+  },
+  {
+    "tid": 61,
+    "unlock_con": [
+      82,
+      [
+        3,
+        708
+      ]
+    ],
+    "school": 708,
+    "show_name": "29115",
+    "short_desc": "29116",
+    "desc": "29117",
+    "rate": 100,
+    "school_trends": [
+      14
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-36/fn"
+    }
+  },
+  {
+    "tid": 62,
+    "unlock_con": [
+      82,
+      [
+        5,
+        708
+      ]
+    ],
+    "school": 708,
+    "show_name": "29118",
+    "short_desc": "29119",
+    "desc": "29120",
+    "rate": 90,
+    "school_trends": [
+      9,
+      24
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-37/fn"
+    }
+  },
+  {
+    "tid": 63,
+    "unlock_con": [
+      82,
+      [
+        10,
+        708
+      ]
+    ],
+    "school": 708,
+    "show_name": "29121",
+    "short_desc": "29122",
+    "desc": "29123",
+    "rate": 80,
+    "school_trends": [
+      14,
+      15
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-38/fn"
+    }
+  },
+  {
+    "tid": 64,
+    "unlock_con": [
+      82,
+      [
+        20,
+        708
+      ]
+    ],
+    "school": 708,
+    "show_name": "29124",
+    "short_desc": "29125",
+    "desc": "29126",
+    "rate": 70,
+    "school_trends": [
+      9,
+      14,
+      15
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-39/fn"
+    }
+  },
+  {
+    "tid": 65,
+    "unlock_con": [
+      82,
+      [
+        25,
+        708
+      ]
+    ],
+    "school": 708,
+    "show_name": "29127",
+    "short_desc": "29128",
+    "desc": "29129",
+    "rate": 60,
+    "school_trends": [
+      14,
+      13,
+      24
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-40/fn"
+    }
+  },
+  {
+    "tid": 66,
+    "unlock_con": [
+      82,
+      [
+        30,
+        708
+      ]
+    ],
+    "school": 708,
+    "show_name": "29130",
+    "short_desc": "29131",
+    "desc": "29132",
+    "rate": 50,
+    "school_trends": [
+      9,
+      14,
+      15,
+      24
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-41/fn"
+    }
+  },
+  {
+    "tid": 71,
+    "unlock_con": [
+      82,
+      [
+        3,
+        709
+      ]
+    ],
+    "school": 709,
+    "show_name": "29133",
+    "short_desc": "29134",
+    "desc": "29135",
+    "rate": 100,
+    "school_trends": [
+      22
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-42/fn"
+    }
+  },
+  {
+    "tid": 72,
+    "unlock_con": [
+      82,
+      [
+        5,
+        709
+      ]
+    ],
+    "school": 709,
+    "show_name": "29136",
+    "short_desc": "29137",
+    "desc": "29138",
+    "rate": 90,
+    "school_trends": [
+      1,
+      14
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-43/fn"
+    }
+  },
+  {
+    "tid": 73,
+    "unlock_con": [
+      82,
+      [
+        10,
+        709
+      ]
+    ],
+    "school": 709,
+    "show_name": "29139",
+    "short_desc": "29140",
+    "desc": "29141",
+    "rate": 80,
+    "school_trends": [
+      25,
+      21
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-44/fn"
+    }
+  },
+  {
+    "tid": 74,
+    "unlock_con": [
+      82,
+      [
+        20,
+        709
+      ]
+    ],
+    "school": 709,
+    "show_name": "29142",
+    "short_desc": "29143",
+    "desc": "29144",
+    "rate": 70,
+    "school_trends": [
+      1,
+      22,
+      21
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-45/fn"
+    }
+  },
+  {
+    "tid": 75,
+    "unlock_con": [
+      82,
+      [
+        25,
+        709
+      ]
+    ],
+    "school": 709,
+    "show_name": "29145",
+    "short_desc": "29146",
+    "desc": "29147",
+    "rate": 60,
+    "school_trends": [
+      25,
+      22,
+      14
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-46/fn"
+    }
+  },
+  {
+    "tid": 76,
+    "unlock_con": [
+      82,
+      [
+        30,
+        709
+      ]
+    ],
+    "school": 709,
+    "show_name": "29148",
+    "short_desc": "29149",
+    "desc": "29150",
+    "rate": 50,
+    "school_trends": [
+      1,
+      25,
+      22,
+      21
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-47/fn"
+    }
+  },
+  {
+    "tid": 81,
+    "unlock_con": [
+      82,
+      [
+        3,
+        710
+      ]
+    ],
+    "school": 710,
+    "show_name": "29151",
+    "short_desc": "29152",
+    "desc": "29153",
+    "rate": 100,
+    "school_trends": [
+      16
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-48/fn"
+    }
+  },
+  {
+    "tid": 82,
+    "unlock_con": [
+      82,
+      [
+        5,
+        710
+      ]
+    ],
+    "school": 710,
+    "show_name": "29154",
+    "short_desc": "29155",
+    "desc": "29156",
+    "rate": 90,
+    "school_trends": [
+      11,
+      25
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-49/fn"
+    }
+  },
+  {
+    "tid": 83,
+    "unlock_con": [
+      82,
+      [
+        10,
+        710
+      ]
+    ],
+    "school": 710,
+    "show_name": "29157",
+    "short_desc": "29158",
+    "desc": "29159",
+    "rate": 80,
+    "school_trends": [
+      18,
+      23
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-50/fn"
+    }
+  },
+  {
+    "tid": 84,
+    "unlock_con": [
+      82,
+      [
+        20,
+        710
+      ]
+    ],
+    "school": 710,
+    "show_name": "29160",
+    "short_desc": "29161",
+    "desc": "29162",
+    "rate": 70,
+    "school_trends": [
+      11,
+      23,
+      16
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-51/fn"
+    }
+  },
+  {
+    "tid": 85,
+    "unlock_con": [
+      82,
+      [
+        25,
+        710
+      ]
+    ],
+    "school": 710,
+    "show_name": "29163",
+    "short_desc": "29164",
+    "desc": "29165",
+    "rate": 60,
+    "school_trends": [
+      18,
+      25,
+      23
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-52/fn"
+    }
+  },
+  {
+    "tid": 86,
+    "unlock_con": [
+      82,
+      [
+        30,
+        710
+      ]
+    ],
+    "school": 710,
+    "show_name": "29166",
+    "short_desc": "29167",
+    "desc": "29168",
+    "rate": 50,
+    "school_trends": [
+      11,
+      18,
+      25,
+      16
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-53/fn"
+    }
+  },
+  {
+    "tid": 91,
+    "unlock_con": [
+      82,
+      [
+        3,
+        711
+      ]
+    ],
+    "school": 711,
+    "show_name": "29169",
+    "short_desc": "29170",
+    "desc": "29171",
+    "rate": 100,
+    "school_trends": [
+      24
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-54/fn"
+    }
+  },
+  {
+    "tid": 92,
+    "unlock_con": [
+      82,
+      [
+        5,
+        711
+      ]
+    ],
+    "school": 711,
+    "show_name": "29172",
+    "short_desc": "29173",
+    "desc": "29174",
+    "rate": 90,
+    "school_trends": [
+      8,
+      16
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-55/fn"
+    }
+  },
+  {
+    "tid": 93,
+    "unlock_con": [
+      82,
+      [
+        10,
+        711
+      ]
+    ],
+    "school": 711,
+    "show_name": "29175",
+    "short_desc": "29176",
+    "desc": "29177",
+    "rate": 80,
+    "school_trends": [
+      19,
+      24
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-56/fn"
+    }
+  },
+  {
+    "tid": 94,
+    "unlock_con": [
+      82,
+      [
+        20,
+        711
+      ]
+    ],
+    "school": 711,
+    "show_name": "29178",
+    "short_desc": "29179",
+    "desc": "29180",
+    "rate": 70,
+    "school_trends": [
+      8,
+      18,
+      24
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-57/fn"
+    }
+  },
+  {
+    "tid": 95,
+    "unlock_con": [
+      82,
+      [
+        25,
+        711
+      ]
+    ],
+    "school": 711,
+    "show_name": "29181",
+    "short_desc": "29182",
+    "desc": "29183",
+    "rate": 60,
+    "school_trends": [
+      18,
+      19,
+      16
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-58/fn"
+    }
+  },
+  {
+    "tid": 96,
+    "unlock_con": [
+      82,
+      [
+        30,
+        711
+      ]
+    ],
+    "school": 711,
+    "show_name": "29184",
+    "short_desc": "29185",
+    "desc": "29186",
+    "rate": 50,
+    "school_trends": [
+      8,
+      19,
+      16,
+      24
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-59/fn"
+    }
+  },
+  {
+    "tid": 101,
+    "unlock_con": [
+      82,
+      [
+        3,
+        712
+      ]
+    ],
+    "school": 712,
+    "show_name": "29187",
+    "short_desc": "29188",
+    "desc": "29189",
+    "rate": 100,
+    "school_trends": [
+      13
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-60/fn"
+    }
+  },
+  {
+    "tid": 102,
+    "unlock_con": [
+      82,
+      [
+        5,
+        712
+      ]
+    ],
+    "school": 712,
+    "show_name": "29190",
+    "short_desc": "29191",
+    "desc": "29192",
+    "rate": 90,
+    "school_trends": [
+      12,
+      20
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-61/fn"
+    }
+  },
+  {
+    "tid": 103,
+    "unlock_con": [
+      82,
+      [
+        10,
+        712
+      ]
+    ],
+    "school": 712,
+    "show_name": "29193",
+    "short_desc": "29194",
+    "desc": "29195",
+    "rate": 80,
+    "school_trends": [
+      17,
+      15
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-62/fn"
+    }
+  },
+  {
+    "tid": 104,
+    "unlock_con": [
+      82,
+      [
+        20,
+        712
+      ]
+    ],
+    "school": 712,
+    "show_name": "29196",
+    "short_desc": "29197",
+    "desc": "29198",
+    "rate": 70,
+    "school_trends": [
+      12,
+      13,
+      17
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-63/fn"
+    }
+  },
+  {
+    "tid": 105,
+    "unlock_con": [
+      82,
+      [
+        25,
+        712
+      ]
+    ],
+    "school": 712,
+    "show_name": "29199",
+    "short_desc": "29200",
+    "desc": "29201",
+    "rate": 60,
+    "school_trends": [
+      17,
+      20,
+      15
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-64/fn"
+    }
+  },
+  {
+    "tid": 106,
+    "unlock_con": [
+      82,
+      [
+        30,
+        712
+      ]
+    ],
+    "school": 712,
+    "show_name": "29202",
+    "short_desc": "29203",
+    "desc": "29204",
+    "rate": 50,
+    "school_trends": [
+      12,
+      17,
+      20,
+      15
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-65/fn"
+    }
+  },
+  {
+    "tid": 111,
+    "unlock_con": [
+      82,
+      [
+        3,
+        713
+      ]
+    ],
+    "school": 713,
+    "show_name": "29205",
+    "short_desc": "29206",
+    "desc": "29207",
+    "rate": 100,
+    "school_trends": [
+      15
+    ],
+    "prestige": 1000,
+    "power": 50000,
+    "quality": 3,
+    "fn": {
+      "$function": "SchoolBook/row-66/fn"
+    }
+  },
+  {
+    "tid": 112,
+    "unlock_con": [
+      82,
+      [
+        5,
+        713
+      ]
+    ],
+    "school": 713,
+    "show_name": "29208",
+    "short_desc": "29209",
+    "desc": "29210",
+    "rate": 90,
+    "school_trends": [
+      7,
+      13
+    ],
+    "prestige": 2000,
+    "power": 100000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-67/fn"
+    }
+  },
+  {
+    "tid": 113,
+    "unlock_con": [
+      82,
+      [
+        10,
+        713
+      ]
+    ],
+    "school": 713,
+    "show_name": "29211",
+    "short_desc": "29212",
+    "desc": "29213",
+    "rate": 80,
+    "school_trends": [
+      15,
+      23
+    ],
+    "prestige": 3000,
+    "power": 250000,
+    "quality": 4,
+    "fn": {
+      "$function": "SchoolBook/row-68/fn"
+    }
+  },
+  {
+    "tid": 114,
+    "unlock_con": [
+      82,
+      [
+        20,
+        713
+      ]
+    ],
+    "school": 713,
+    "show_name": "29214",
+    "short_desc": "29215",
+    "desc": "29216",
+    "rate": 70,
+    "school_trends": [
+      7,
+      15,
+      24
+    ],
+    "prestige": 4000,
+    "power": 500000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-69/fn"
+    }
+  },
+  {
+    "tid": 115,
+    "unlock_con": [
+      82,
+      [
+        25,
+        713
+      ]
+    ],
+    "school": 713,
+    "show_name": "29217",
+    "short_desc": "29218",
+    "desc": "29219",
+    "rate": 60,
+    "school_trends": [
+      15,
+      23,
+      24
+    ],
+    "prestige": 5000,
+    "power": 1000000,
+    "quality": 5,
+    "fn": {
+      "$function": "SchoolBook/row-70/fn"
+    }
+  },
+  {
+    "tid": 116,
+    "unlock_con": [
+      82,
+      [
+        30,
+        713
+      ]
+    ],
+    "school": 713,
+    "show_name": "29220",
+    "short_desc": "29221",
+    "desc": "29222",
+    "rate": 50,
+    "school_trends": [
+      7,
+      15,
+      23,
+      24
+    ],
+    "prestige": 6000,
+    "power": 3000000,
+    "quality": 6,
+    "fn": {
+      "$function": "SchoolBook/row-71/fn"
+    }
+  }
+]

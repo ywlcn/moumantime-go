@@ -1,0 +1,422 @@
+[
+  {
+    "tid": 1,
+    "map": 1,
+    "process": 1,
+    "end_day": [
+      1,
+      1
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 3,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/1"
+  },
+  {
+    "tid": 2,
+    "map": 1,
+    "process": 2,
+    "end_day": [
+      3,
+      3
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 3,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/2"
+  },
+  {
+    "tid": 3,
+    "map": 1,
+    "process": 3,
+    "end_day": [
+      5,
+      5
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 4,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/3"
+  },
+  {
+    "tid": 4,
+    "map": 1,
+    "process": 4,
+    "end_day": [
+      7,
+      7
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 4,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/4"
+  },
+  {
+    "tid": 5,
+    "map": 1,
+    "process": 5,
+    "end_day": [
+      9,
+      9
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 5,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/5"
+  },
+  {
+    "tid": 6,
+    "map": 1,
+    "process": 6,
+    "end_day": [
+      11,
+      11
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 5,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/6"
+  },
+  {
+    "tid": 7,
+    "map": 1,
+    "process": 7,
+    "end_day": [
+      13,
+      13
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 6,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/7"
+  },
+  {
+    "tid": 8,
+    "map": 1,
+    "process": 8,
+    "end_day": [
+      15,
+      15
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 6,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/8"
+  },
+  {
+    "tid": 9,
+    "map": 1,
+    "process": 9,
+    "end_day": [
+      17,
+      17
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 7,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/9"
+  },
+  {
+    "tid": 10,
+    "map": 1,
+    "process": 10,
+    "end_day": [
+      19,
+      19
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 8,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/10"
+  },
+  {
+    "tid": 11,
+    "map": 2,
+    "process": 1,
+    "end_day": [
+      1,
+      1
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 3,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/1"
+  },
+  {
+    "tid": 12,
+    "map": 2,
+    "process": 2,
+    "end_day": [
+      3,
+      3
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 3,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/2"
+  },
+  {
+    "tid": 13,
+    "map": 2,
+    "process": 3,
+    "end_day": [
+      5,
+      5
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 4,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/3"
+  },
+  {
+    "tid": 14,
+    "map": 2,
+    "process": 4,
+    "end_day": [
+      7,
+      7
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 4,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/4"
+  },
+  {
+    "tid": 15,
+    "map": 2,
+    "process": 5,
+    "end_day": [
+      9,
+      9
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 5,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/5"
+  },
+  {
+    "tid": 16,
+    "map": 2,
+    "process": 6,
+    "end_day": [
+      11,
+      11
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 5,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/6"
+  },
+  {
+    "tid": 17,
+    "map": 2,
+    "process": 7,
+    "end_day": [
+      13,
+      13
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 6,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/7"
+  },
+  {
+    "tid": 18,
+    "map": 2,
+    "process": 8,
+    "end_day": [
+      15,
+      15
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 6,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/8"
+  },
+  {
+    "tid": 19,
+    "map": 2,
+    "process": 9,
+    "end_day": [
+      17,
+      17
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 7,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/9"
+  },
+  {
+    "tid": 20,
+    "map": 2,
+    "process": 10,
+    "end_day": [
+      19,
+      19
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 8,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/10"
+  },
+  {
+    "tid": 21,
+    "map": 3,
+    "process": 1,
+    "end_day": [
+      1,
+      1
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 3,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/1"
+  },
+  {
+    "tid": 22,
+    "map": 3,
+    "process": 2,
+    "end_day": [
+      3,
+      3
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 3,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/2"
+  },
+  {
+    "tid": 23,
+    "map": 3,
+    "process": 3,
+    "end_day": [
+      5,
+      5
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 4,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/3"
+  },
+  {
+    "tid": 24,
+    "map": 3,
+    "process": 4,
+    "end_day": [
+      7,
+      7
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 4,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/4"
+  },
+  {
+    "tid": 25,
+    "map": 3,
+    "process": 5,
+    "end_day": [
+      9,
+      9
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 5,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/5"
+  },
+  {
+    "tid": 26,
+    "map": 3,
+    "process": 6,
+    "end_day": [
+      11,
+      11
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 5,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/6"
+  },
+  {
+    "tid": 27,
+    "map": 3,
+    "process": 7,
+    "end_day": [
+      13,
+      13
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 6,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/7"
+  },
+  {
+    "tid": 28,
+    "map": 3,
+    "process": 8,
+    "end_day": [
+      15,
+      15
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 6,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/8"
+  },
+  {
+    "tid": 29,
+    "map": 3,
+    "process": 9,
+    "end_day": [
+      17,
+      17
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 7,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/9"
+  },
+  {
+    "tid": 30,
+    "map": 3,
+    "process": 10,
+    "end_day": [
+      19,
+      19
+    ],
+    "declare_limit": 2,
+    "fight_limit": 2,
+    "city_limit": 8,
+    "leader_count": 3,
+    "title_res": "war/process/processTitle/10"
+  }
+]

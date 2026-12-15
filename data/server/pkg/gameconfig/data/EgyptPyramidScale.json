@@ -1,0 +1,62 @@
+[
+  {
+    "tid": 1,
+    "buildCount": 30,
+    "scale": 2000,
+    "scaleExtra": 2000
+  },
+  {
+    "tid": 2,
+    "buildCount": 55,
+    "scale": 1800,
+    "scaleExtra": 1800
+  },
+  {
+    "tid": 3,
+    "buildCount": 91,
+    "scale": 1700,
+    "scaleExtra": 1700
+  },
+  {
+    "tid": 4,
+    "buildCount": 140,
+    "scale": 1600,
+    "scaleExtra": 1600
+  },
+  {
+    "tid": 5,
+    "buildCount": 204,
+    "scale": 1500,
+    "scaleExtra": 1500
+  },
+  {
+    "tid": 6,
+    "buildCount": 285,
+    "scale": 1400,
+    "scaleExtra": 1400
+  },
+  {
+    "tid": 7,
+    "buildCount": 385,
+    "scale": 1300,
+    "scaleExtra": 1300
+  },
+  {
+    "tid": 8,
+    "buildCount": 650,
+    "scale": 1200,
+    "scaleExtra": 1200
+  },
+  {
+    "tid": 9,
+    "buildCount": 1015,
+    "scale": 1100,
+    "scaleExtra": 1100
+  },
+  {
+    "tid": 10,
+    "buildCount": 1496,
+    "scale": 1000,
+    "scaleExtra": 1000
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "tid": 100001,
+    "time": 60,
+    "type": 1,
+    "price": 100,
+    "build": 402,
+    "build_lv": 9,
+    "skills": [
+      130002
+    ],
+    "desc_out": "24949",
+    "desc_rumor_rise": "24950",
+    "desc_rumor_down": "24951",
+    "desc_buy": [
+      "24952",
+      "24953"
+    ],
+    "market_img": "market/market1"
+  },
+  {
+    "tid": 100004,
+    "time": 60,
+    "type": 2,
+    "price": 200,
+    "build": 404,
+    "build_lv": 9,
+    "skills": [
+      130004
+    ],
+    "desc_out": "24954",
+    "desc_rumor_rise": "24955",
+    "desc_rumor_down": "24956",
+    "desc_buy": [
+      "24957",
+      "24958"
+    ],
+    "market_img": "market/market2"
+  },
+  {
+    "tid": 100002,
+    "time": 60,
+    "type": 1,
+    "price": 100,
+    "build": 401,
+    "build_lv": 1,
+    "skills": [
+      130001
+    ],
+    "desc_out": "24959",
+    "desc_rumor_rise": "24960",
+    "desc_rumor_down": "24961",
+    "desc_buy": [
+      "24962",
+      "24963"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100005,
+    "time": 60,
+    "type": 2,
+    "price": 500,
+    "build": 405,
+    "build_lv": 4,
+    "skills": [
+      130005
+    ],
+    "desc_out": "24964",
+    "desc_rumor_rise": "24965",
+    "desc_rumor_down": "24966",
+    "desc_buy": [
+      "24967",
+      "24968"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100003,
+    "time": 60,
+    "type": 1,
+    "price": 100,
+    "build": 403,
+    "build_lv": 10,
+    "skills": [
+      130003
+    ],
+    "desc_out": "24969",
+    "desc_rumor_rise": "24970",
+    "desc_rumor_down": "24971",
+    "desc_buy": [
+      "24972",
+      "24973"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100006,
+    "time": 60,
+    "type": 3,
+    "price": 450,
+    "build": 406,
+    "build_lv": 2,
+    "skills": [
+      130006
+    ],
+    "desc_out": "24974",
+    "desc_rumor_rise": "24975",
+    "desc_rumor_down": "24976",
+    "desc_buy": [
+      "24977",
+      "24978"
+    ],
+    "market_img": "market/market1"
+  },
+  {
+    "tid": 100007,
+    "time": 60,
+    "type": 2,
+    "price": 800,
+    "build": 407,
+    "build_lv": 5,
+    "skills": [
+      130007
+    ],
+    "desc_out": "24979",
+    "desc_rumor_rise": "24980",
+    "desc_rumor_down": "24981",
+    "desc_buy": [
+      "24982",
+      "24983"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100010,
+    "time": 60,
+    "type": 3,
+    "price": 1800,
+    "build": 410,
+    "build_lv": 5,
+    "skills": [
+      130010
+    ],
+    "desc_out": "24984",
+    "desc_rumor_rise": "24985",
+    "desc_rumor_down": "24986",
+    "desc_buy": [
+      "24987",
+      "24988"
+    ],
+    "market_img": "market/market1"
+  },
+  {
+    "tid": 100008,
+    "time": 60,
+    "type": 2,
+    "price": 1350,
+    "build": 408,
+    "build_lv": 5,
+    "skills": [
+      130008
+    ],
+    "desc_out": "24989",
+    "desc_rumor_rise": "24990",
+    "desc_rumor_down": "24991",
+    "desc_buy": [
+      "24992",
+      "24993"
+    ],
+    "market_img": "market/market2"
+  },
+  {
+    "tid": 100016,
+    "time": 60,
+    "type": 2,
+    "price": 1300,
+    "build": 411,
+    "build_lv": 5,
+    "skills": [
+      130011
+    ],
+    "desc_out": "24994",
+    "desc_rumor_rise": "24995",
+    "desc_rumor_down": "24996",
+    "desc_buy": [
+      "24997",
+      "24998"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100009,
+    "time": 60,
+    "type": 3,
+    "price": 1600,
+    "build": 409,
+    "build_lv": 5,
+    "skills": [
+      130009
+    ],
+    "desc_out": "24999",
+    "desc_rumor_rise": "25000",
+    "desc_rumor_down": "25001",
+    "desc_buy": [
+      "25002",
+      "25003"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100015,
+    "time": 60,
+    "type": 3,
+    "price": 1750,
+    "build": 412,
+    "build_lv": 5,
+    "skills": [
+      130012
+    ],
+    "desc_out": "25004",
+    "desc_rumor_rise": "25005",
+    "desc_rumor_down": "25006",
+    "desc_buy": [
+      "25007",
+      "25008"
+    ],
+    "market_img": "market/market2"
+  },
+  {
+    "tid": 100014,
+    "time": 60,
+    "type": 2,
+    "price": 1400,
+    "build": 413,
+    "build_lv": 5,
+    "skills": [
+      130013
+    ],
+    "desc_out": "25009",
+    "desc_rumor_rise": "25010",
+    "desc_rumor_down": "25011",
+    "desc_buy": [
+      "25012",
+      "25013"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100013,
+    "time": 60,
+    "type": 3,
+    "price": 1900,
+    "build": 414,
+    "build_lv": 5,
+    "skills": [
+      130014
+    ],
+    "desc_out": "25014",
+    "desc_rumor_rise": "25015",
+    "desc_rumor_down": "25016",
+    "desc_buy": [
+      "25017",
+      "25018"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100023,
+    "time": 60,
+    "type": 2,
+    "price": 1800,
+    "build": 416,
+    "build_lv": 5,
+    "skills": [
+      130015
+    ],
+    "desc_out": "25019",
+    "desc_rumor_rise": "25020",
+    "desc_rumor_down": "25021",
+    "desc_buy": [
+      "25022",
+      "25023"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100018,
+    "time": 60,
+    "type": 3,
+    "price": 2400,
+    "build": 415,
+    "build_lv": 5,
+    "skills": [
+      130016
+    ],
+    "desc_out": "25024",
+    "desc_rumor_rise": "25025",
+    "desc_rumor_down": "25026",
+    "desc_buy": [
+      "25027",
+      "25028"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100029,
+    "time": 60,
+    "type": 2,
+    "price": 3700,
+    "build": 417,
+    "build_lv": 5,
+    "skills": [
+      130017
+    ],
+    "desc_out": "25029",
+    "desc_rumor_rise": "25030",
+    "desc_rumor_down": "25031",
+    "desc_buy": [
+      "25032",
+      "25033"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100030,
+    "time": 60,
+    "type": 3,
+    "price": 4800,
+    "build": 418,
+    "build_lv": 5,
+    "skills": [
+      130018
+    ],
+    "desc_out": "25034",
+    "desc_rumor_rise": "25035",
+    "desc_rumor_down": "25036",
+    "desc_buy": [
+      "25037",
+      "25038"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100031,
+    "time": 60,
+    "type": 2,
+    "price": 7220,
+    "build": 419,
+    "build_lv": 5,
+    "skills": [
+      130019
+    ],
+    "desc_out": "25039",
+    "desc_rumor_rise": "25040",
+    "desc_rumor_down": "25041",
+    "desc_buy": [
+      "25042",
+      "25043"
+    ],
+    "market_img": "market/market3"
+  },
+  {
+    "tid": 100032,
+    "time": 60,
+    "type": 2,
+    "price": 7200,
+    "build": 420,
+    "build_lv": 5,
+    "skills": [
+      130020
+    ],
+    "desc_out": "25044",
+    "desc_rumor_rise": "25045",
+    "desc_rumor_down": "25046",
+    "desc_buy": [
+      "25047",
+      "25048"
+    ],
+    "market_img": "market/market4"
+  },
+  {
+    "tid": 100033,
+    "time": 60,
+    "type": 2,
+    "price": 15000,
+    "build": 425,
+    "build_lv": 5,
+    "skills": [
+      130021
+    ],
+    "desc_out": "25049",
+    "desc_rumor_rise": "25050",
+    "desc_rumor_down": "25051",
+    "desc_buy": [
+      "25052",
+      "25053"
+    ],
+    "market_img": "market/market1"
+  },
+  {
+    "tid": 100034,
+    "time": 60,
+    "type": 3,
+    "price": 12000,
+    "build": 426,
+    "build_lv": 5,
+    "skills": [
+      130022
+    ],
+    "desc_out": "25054",
+    "desc_rumor_rise": "25055",
+    "desc_rumor_down": "25056",
+    "desc_buy": [
+      "25057",
+      "25058"
+    ],
+    "market_img": "market/market2"
+  },
+  {
+    "tid": 100035,
+    "time": 60,
+    "type": 2,
+    "price": 20000,
+    "build": 427,
+    "build_lv": 5,
+    "skills": [
+      130023
+    ],
+    "desc_out": "25059",
+    "desc_rumor_rise": "25060",
+    "desc_rumor_down": "25061",
+    "desc_buy": [
+      "25062",
+      "25063"
+    ],
+    "market_img": "market/market1"
+  },
+  {
+    "tid": 100036,
+    "time": 60,
+    "type": 3,
+    "price": 22000,
+    "build": 428,
+    "build_lv": 5,
+    "skills": [
+      130024
+    ],
+    "desc_out": "25064",
+    "desc_rumor_rise": "25065",
+    "desc_rumor_down": "25066",
+    "desc_buy": [
+      "25067",
+      "25068"
+    ],
+    "market_img": "market/market2"
+  },
+  {
+    "tid": 100037,
+    "time": 60,
+    "type": 3,
+    "price": 28000,
+    "build": 429,
+    "build_lv": 5,
+    "skills": [
+      130025
+    ],
+    "desc_out": "25069",
+    "desc_rumor_rise": "25070",
+    "desc_rumor_down": "25071",
+    "desc_buy": [
+      "25072",
+      "25073"
+    ],
+    "market_img": "market/market1"
+  }
+]

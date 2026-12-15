@@ -1,0 +1,373 @@
+[
+  {
+    "tid": 1,
+    "type": 1,
+    "talk": [
+      "8711",
+      "8712",
+      "8713",
+      "8714",
+      "8715",
+      "8716",
+      "8717",
+      "8718",
+      "8719",
+      "8720",
+      "8721",
+      "8722",
+      "8723",
+      "8724"
+    ],
+    "skel": [
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2"
+    ]
+  },
+  {
+    "tid": 2,
+    "type": 2,
+    "talk": [
+      "8725",
+      "8726",
+      "8727",
+      "8728",
+      "8729",
+      "8730",
+      "8731",
+      "8732",
+      "8733",
+      "8734"
+    ],
+    "skel": [
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/6"
+    ]
+  },
+  {
+    "tid": 3,
+    "type": 3,
+    "talk": [
+      "8735",
+      "8736",
+      "8737",
+      "8738",
+      "8739",
+      "8740",
+      "8741",
+      "8742",
+      "8743",
+      "8744",
+      "8745",
+      "8746",
+      "8747",
+      "8748",
+      "8749",
+      "8750",
+      "8751",
+      "8752"
+    ],
+    "skel": [
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/5"
+    ]
+  },
+  {
+    "tid": 4,
+    "type": 4,
+    "talk": [
+      "8753",
+      "8754",
+      "8755",
+      "8756",
+      "8757",
+      "8758",
+      "8759",
+      "8760",
+      "8761",
+      "8762",
+      "8763",
+      "8764",
+      "8765"
+    ],
+    "skel": [
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/5"
+    ]
+  },
+  {
+    "tid": 5,
+    "type": 5,
+    "talk": [
+      "8766",
+      "8767",
+      "8768",
+      "8769",
+      "8770",
+      "8771",
+      "8772",
+      "8773",
+      "8774",
+      "8775",
+      "8776",
+      "8777"
+    ],
+    "skel": [
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/6"
+    ]
+  },
+  {
+    "tid": 6,
+    "type": 6,
+    "talk": [
+      "8778",
+      "8779",
+      "8780",
+      "8781",
+      "8782",
+      "8783",
+      "8784",
+      "8785",
+      "8786",
+      "8787"
+    ],
+    "skel": [
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/3",
+      "skels/evergrande/emote/6",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/1",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/6"
+    ]
+  },
+  {
+    "tid": 7,
+    "type": 7,
+    "talk": [
+      "8788",
+      "8789",
+      "8790",
+      "8791",
+      "8792",
+      "8793",
+      "8794",
+      "8795",
+      "8796",
+      "8797",
+      "8798",
+      "8799",
+      "8800"
+    ],
+    "skel": [
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/4",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2"
+    ]
+  },
+  {
+    "tid": 8,
+    "type": 8,
+    "talk": [
+      "8801",
+      "8802",
+      "8803",
+      "8804",
+      "8805",
+      "8806"
+    ],
+    "skel": []
+  },
+  {
+    "tid": 9,
+    "type": 12,
+    "talk": [
+      "8807",
+      "8808",
+      "8809",
+      "8810",
+      "8811"
+    ],
+    "skel": []
+  },
+  {
+    "tid": 10,
+    "type": 9,
+    "talk": [
+      "8812",
+      "8813",
+      "8814",
+      "8815",
+      "8816"
+    ],
+    "skel": []
+  },
+  {
+    "tid": 11,
+    "type": 10,
+    "talk": [
+      "8817",
+      "8818",
+      "8819"
+    ],
+    "skel": []
+  },
+  {
+    "tid": 12,
+    "type": 13,
+    "talk": [
+      "8820",
+      "8821",
+      "8822",
+      "8633",
+      "8823"
+    ],
+    "skel": [
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5",
+      "skels/evergrande/emote/5"
+    ]
+  },
+  {
+    "tid": 13,
+    "type": 11,
+    "talk": [
+      "8824",
+      "8825",
+      "8826",
+      "8827",
+      "8828",
+      "8829",
+      "8830",
+      "8831",
+      "8832",
+      "8833",
+      "8834",
+      "8835"
+    ],
+    "skel": [
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2",
+      "skels/evergrande/emote/2"
+    ]
+  },
+  {
+    "tid": 15,
+    "type": 15,
+    "talk": [
+      "8836",
+      "8837",
+      "8838",
+      "8839",
+      "8840",
+      "8841",
+      "8842",
+      "8843",
+      "8844",
+      "8845",
+      "8846",
+      "8847"
+    ],
+    "skel": []
+  },
+  {
+    "tid": 16,
+    "type": 16,
+    "talk": [
+      "8848",
+      "8849",
+      "8850",
+      "8851",
+      "8852",
+      "8853",
+      "8854",
+      "8855",
+      "8856",
+      "8857",
+      "8858",
+      "8859"
+    ],
+    "skel": []
+  }
+]

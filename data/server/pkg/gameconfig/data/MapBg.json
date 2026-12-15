@@ -1,0 +1,777 @@
+[
+  {
+    "tid": 1,
+    "type": 4,
+    "age": 1,
+    "img": [
+      "map/bg/bg_egypt_01",
+      "map/bg/bg_egypt_02",
+      "map/bg/bg_egypt_03"
+    ],
+    "width": 2837,
+    "objList": [
+      56,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      73,
+      74,
+      75
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 2,
+    "type": 1,
+    "age": 1,
+    "img": [
+      "map/bg/bg_ice_01",
+      "map/bg/bg_ice_02"
+    ],
+    "width": 1811,
+    "objList": [],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 3,
+    "type": 1,
+    "age": 2,
+    "img": [
+      "map/bg/bg_stone_01",
+      "map/bg/bg_stone_02"
+    ],
+    "width": 1717,
+    "objList": [],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 4,
+    "type": 1,
+    "age": 3,
+    "img": [
+      "map/bg/bg_bronze_01",
+      "map/bg/bg_bronze_02",
+      "map/bg/bg_bronze_03"
+    ],
+    "width": 2280,
+    "objList": [
+      111,
+      666,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 5,
+    "type": 1,
+    "age": 4,
+    "img": [
+      "map/bg/bg_iron_01",
+      "map/bg/bg_iron_02",
+      "map/bg/bg_iron_03"
+    ],
+    "width": 3039,
+    "objList": [
+      111,
+      667,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 6,
+    "type": 1,
+    "age": 5,
+    "img": [
+      "map/bg/bg_emperor_01",
+      "map/bg/bg_emperor_02",
+      "map/bg/bg_emperor_03"
+    ],
+    "width": 3039,
+    "objList": [
+      111,
+      668,
+      602,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 7,
+    "type": 1,
+    "age": 6,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 8,
+    "type": 1,
+    "age": 7,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 9,
+    "type": 1,
+    "age": 8,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 10,
+    "type": 1,
+    "age": 9,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 11,
+    "type": 1,
+    "age": 10,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 12,
+    "type": 1,
+    "age": 11,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 13,
+    "type": 1,
+    "age": 12,
+    "img": [
+      "map/bg/bg_prosper_01",
+      "map/bg/bg_prosper_02",
+      "map/bg/bg_prosper_03",
+      "map/bg/bg_prosper_04"
+    ],
+    "width": 3805,
+    "objList": [
+      111,
+      669,
+      603,
+      672
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 14,
+    "type": 2,
+    "age": 1,
+    "img": [
+      "map/bg/bg_firearm_01",
+      "map/bg/bg_firearm_02"
+    ],
+    "width": 1537,
+    "objList": [
+      673,
+      676,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      632,
+      633,
+      664
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 15,
+    "type": 2,
+    "age": 7,
+    "img": [
+      "map/bg/bg_firearm_01",
+      "map/bg/bg_firearm_02"
+    ],
+    "width": 1537,
+    "objList": [
+      673,
+      676,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      632,
+      633,
+      664
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 16,
+    "type": 2,
+    "age": 8,
+    "img": [
+      "map/bg/bg_navigation_01",
+      "map/bg/bg_navigation_02",
+      "map/bg/bg_navigation_03"
+    ],
+    "width": 2129,
+    "objList": [
+      674,
+      677,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      632,
+      633,
+      665,
+      649,
+      651
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 17,
+    "type": 2,
+    "age": 9,
+    "img": [
+      "map/bg/bg_steam_01",
+      "map/bg/bg_steam_02",
+      "map/bg/bg_steam_03"
+    ],
+    "width": 2847,
+    "objList": [
+      675,
+      678,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      633,
+      665,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      694,
+      695,
+      697,
+      698,
+      701,
+      712,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      713
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 18,
+    "type": 2,
+    "age": 10,
+    "img": [
+      "map/bg/bg_steam_01",
+      "map/bg/bg_steam_02",
+      "map/bg/bg_steam_03"
+    ],
+    "width": 2847,
+    "objList": [
+      675,
+      678,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      633,
+      665,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      694,
+      695,
+      697,
+      698,
+      701,
+      712,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      713
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 19,
+    "type": 2,
+    "age": 11,
+    "img": [
+      "map/bg/bg_steam_01",
+      "map/bg/bg_steam_02",
+      "map/bg/bg_steam_03"
+    ],
+    "width": 2847,
+    "objList": [
+      675,
+      678,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      633,
+      665,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      694,
+      695,
+      697,
+      698,
+      701,
+      712,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      713
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 20,
+    "type": 2,
+    "age": 12,
+    "img": [
+      "map/bg/bg_steam_01",
+      "map/bg/bg_steam_02",
+      "map/bg/bg_steam_03"
+    ],
+    "width": 2847,
+    "objList": [
+      675,
+      678,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      633,
+      665,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      694,
+      695,
+      697,
+      698,
+      701,
+      712,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      713
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 21,
+    "type": 6,
+    "age": 7,
+    "img": [
+      "map/bg/bg_dianqi_1",
+      "map/bg/bg_dianqi_2"
+    ],
+    "width": 2040,
+    "objList": [
+      714,
+      715,
+      716,
+      734
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 22,
+    "type": 6,
+    "age": 8,
+    "img": [
+      "map/bg/bg_dianqi_1",
+      "map/bg/bg_dianqi_2"
+    ],
+    "width": 2040,
+    "objList": [
+      714,
+      715,
+      716,
+      734
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 23,
+    "type": 6,
+    "age": 9,
+    "img": [
+      "map/bg/bg_dianqi_1",
+      "map/bg/bg_dianqi_2"
+    ],
+    "width": 2040,
+    "objList": [
+      714,
+      715,
+      716,
+      734
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 24,
+    "type": 6,
+    "age": 10,
+    "img": [
+      "map/bg/bg_dianqi_1",
+      "map/bg/bg_dianqi_2"
+    ],
+    "width": 2040,
+    "objList": [
+      714,
+      715,
+      716,
+      734
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 25,
+    "type": 6,
+    "age": 11,
+    "img": [
+      "map/bg/bg_yuanzi_01",
+      "map/bg/bg_yuanzi_02",
+      "map/bg/bg_yuanzi_03"
+    ],
+    "width": 3070,
+    "objList": [
+      735,
+      736,
+      737,
+      738,
+      739
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 26,
+    "type": 6,
+    "age": 12,
+    "img": [
+      "map/bg/bg_xinxi_01",
+      "map/bg/bg_xinxi_02",
+      "map/bg/bg_xinxi_03",
+      "map/bg/bg_xinxi_04"
+    ],
+    "width": 3600,
+    "objList": [
+      714,
+      715,
+      716,
+      734
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 27,
+    "type": 6,
+    "age": 13,
+    "img": [
+      "map/bg/bg_zhineng_01",
+      "map/bg/bg_zhineng_02",
+      "map/bg/bg_zhineng_03",
+      "map/bg/bg_zhineng_04",
+      "map/bg/bg_zhineng_05"
+    ],
+    "width": 4371,
+    "objList": [
+      714,
+      715,
+      716,
+      734,
+      220
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  },
+  {
+    "tid": 28,
+    "type": 5,
+    "age": 1,
+    "img": [
+      "map/bg/bg_tang_market_01",
+      "map/bg/bg_tang_market_02",
+      "map/bg/bg_tang_market_03",
+      "map/bg/bg_tang_market_04",
+      "map/bg/bg_tang_market_05"
+    ],
+    "width": 4400,
+    "objList": [
+      870,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      903
+    ],
+    "img_f": [
+      "map/bg/bg_tang_market_f1",
+      "map/bg/bg_tang_market_f2"
+    ],
+    "img_m": [
+      "map/bg/bg_tang_market_m1",
+      "map/bg/bg_tang_market_m2",
+      "map/bg/bg_tang_market_m3"
+    ],
+    "img_c": [
+      "map/bg/bg_tang_market_c1",
+      "map/bg/bg_tang_market_c2",
+      "map/bg/bg_tang_market_c3",
+      "map/bg/bg_tang_market_c4",
+      "map/bg/bg_tang_market_c5"
+    ]
+  },
+  {
+    "tid": 29,
+    "type": 3,
+    "age": 1,
+    "img": [
+      "map/bg/bg_chunqiuzhanguo_01",
+      "map/bg/bg_chunqiuzhanguo_02",
+      "map/bg/bg_chunqiuzhanguo_03",
+      "map/bg/bg_chunqiuzhanguo_04"
+    ],
+    "width": 3171,
+    "objList": [
+      997,
+      998,
+      999,
+      1000,
+      1001,
+      1002,
+      1003
+    ],
+    "img_f": [],
+    "img_m": [],
+    "img_c": []
+  }
+]

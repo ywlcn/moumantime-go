@@ -1,0 +1,13 @@
+{
+  "DefensePowerBonus": 1,
+  "AttackPowerBonus": 2,
+  "TroopCapacityBonus": 3,
+  "MarchSpeedBonus": 4,
+  "ProductionSpeedBonus": 5,
+  "WoundedRecoveryBonus": 6,
+  "WoundedStorageLimit": 7,
+  "RecruitmentLimit": 8,
+  "MonsterBuff": 9,
+  "CityBuff": 10,
+  "SoldierAdd": 11
+}

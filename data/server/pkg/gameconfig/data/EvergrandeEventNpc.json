@@ -1,0 +1,482 @@
+[
+  {
+    "tid": 1,
+    "skel": "skepkg/school/21",
+    "face": 1
+  },
+  {
+    "tid": 2,
+    "skel": "giant/skel_small/suir",
+    "face": -1
+  },
+  {
+    "tid": 3,
+    "skel": "giant/skel_small/shenn",
+    "face": -1
+  },
+  {
+    "tid": 4,
+    "skel": "giant/skel_small/day",
+    "face": -1
+  },
+  {
+    "tid": 5,
+    "skel": "giant/skel_small/yiny",
+    "face": -1
+  },
+  {
+    "tid": 6,
+    "skel": "giant/skel_small/jif",
+    "face": -1
+  },
+  {
+    "tid": 7,
+    "skel": "giant/skel_small/jif2",
+    "face": -1
+  },
+  {
+    "tid": 8,
+    "skel": "giant/skel_small/zhoug",
+    "face": -1
+  },
+  {
+    "tid": 9,
+    "skel": "giant/skel_small/zhoug2",
+    "face": -1
+  },
+  {
+    "tid": 10,
+    "skel": "giant/skel_small/xuany",
+    "face": -1
+  },
+  {
+    "tid": 11,
+    "skel": "giant/skel_small/xuany1",
+    "face": -1
+  },
+  {
+    "tid": 12,
+    "skel": "giant/skel_small/tianj",
+    "face": -1
+  },
+  {
+    "tid": 13,
+    "skel": "giant/skel_small/lianp",
+    "face": -1
+  },
+  {
+    "tid": 14,
+    "skel": "giant/skel_small/gouj",
+    "face": -1
+  },
+  {
+    "tid": 15,
+    "skel": "giant/skel_small/jingk",
+    "face": -1
+  },
+  {
+    "tid": 16,
+    "skel": "giant/skel_small/jingk2",
+    "face": -1
+  },
+  {
+    "tid": 17,
+    "skel": "giant/skel_small/zhangl",
+    "face": -1
+  },
+  {
+    "tid": 18,
+    "skel": "giant/skel_small/zhangl2",
+    "face": -1
+  },
+  {
+    "tid": 19,
+    "skel": "giant/skel_small/lis",
+    "face": -1
+  },
+  {
+    "tid": 20,
+    "skel": "giant/skel_small/bianq",
+    "face": -1
+  },
+  {
+    "tid": 21,
+    "skel": "giant/skel_small/bianq2",
+    "face": -1
+  },
+  {
+    "tid": 22,
+    "skel": "giant/skel_small/fank",
+    "face": -1
+  },
+  {
+    "tid": 23,
+    "skel": "giant/skel_small/boyzq",
+    "face": -1
+  },
+  {
+    "tid": 24,
+    "skel": "giant/skel_small/xiangy",
+    "face": -1
+  },
+  {
+    "tid": 25,
+    "skel": "giant/skel_small/xiangy2",
+    "face": -1
+  },
+  {
+    "tid": 26,
+    "skel": "giant/skel_small/jiangzy",
+    "face": -1
+  },
+  {
+    "tid": 27,
+    "skel": "giant/skel_small/jiangzy2",
+    "face": -1
+  },
+  {
+    "tid": 28,
+    "skel": "giant/skel_small/baiq",
+    "face": -1
+  },
+  {
+    "tid": 29,
+    "skel": "giant/skel_small/baiq2",
+    "face": -1
+  },
+  {
+    "tid": 30,
+    "skel": "giant/skel_small/hanx",
+    "face": -1
+  },
+  {
+    "tid": 31,
+    "skel": "giant/skel_small/lanlw2",
+    "face": -1
+  },
+  {
+    "tid": 32,
+    "skel": "giant/skel_small/kongz",
+    "face": -1
+  },
+  {
+    "tid": 33,
+    "skel": "giant/skel_small/moz",
+    "face": -1
+  },
+  {
+    "tid": 34,
+    "skel": "giant/skel_small/moz2",
+    "face": -1
+  },
+  {
+    "tid": 35,
+    "skel": "giant/skel_small/chiy",
+    "face": -1
+  },
+  {
+    "tid": 36,
+    "skel": "giant/skel_small/chiy2",
+    "face": -1
+  },
+  {
+    "tid": 37,
+    "skel": "giant/skel_small/zhugl",
+    "face": -1
+  },
+  {
+    "tid": 38,
+    "skel": "giant/skel_small/zhugl2",
+    "face": -1
+  },
+  {
+    "tid": 39,
+    "skel": "giant/skel_small/qinsh",
+    "face": -1
+  },
+  {
+    "tid": 40,
+    "skel": "giant/skel_small/qinsh2",
+    "face": -1
+  },
+  {
+    "tid": 41,
+    "skel": "giant/skel_small/fuh",
+    "face": -1
+  },
+  {
+    "tid": 42,
+    "skel": "giant/skel_small/fuh2",
+    "face": -1
+  },
+  {
+    "tid": 43,
+    "skel": "giant/skel_small/bol",
+    "face": -1
+  },
+  {
+    "tid": 44,
+    "skel": "giant/skel_small/chengyj",
+    "face": -1
+  },
+  {
+    "tid": 45,
+    "skel": "giant/skel_small/lib",
+    "face": -1
+  },
+  {
+    "tid": 46,
+    "skel": "giant/skel_small/lib2",
+    "face": -1
+  },
+  {
+    "tid": 47,
+    "skel": "giant/skel_small/xuanz",
+    "face": -1
+  },
+  {
+    "tid": 48,
+    "skel": "giant/skel_small/xuanz2",
+    "face": -1
+  },
+  {
+    "tid": 49,
+    "skel": "giant/skel_small/wuzt",
+    "face": -1
+  },
+  {
+    "tid": 50,
+    "skel": "giant/skel_small/wuzt2",
+    "face": -1
+  },
+  {
+    "tid": 51,
+    "skel": "giant/skel_small/shaobl",
+    "face": -1
+  },
+  {
+    "tid": 52,
+    "skel": "giant/skel_small/lindz",
+    "face": -1
+  },
+  {
+    "tid": 53,
+    "skel": "giant/skel_small/gaos",
+    "face": -1
+  },
+  {
+    "tid": 54,
+    "skel": "giant/skel_small/ningss",
+    "face": -1
+  },
+  {
+    "tid": 55,
+    "skel": "giant/skel_small/zhaocj",
+    "face": -1
+  },
+  {
+    "tid": 56,
+    "skel": "giant/skel_small/huoqb",
+    "face": -1
+  },
+  {
+    "tid": 57,
+    "skel": "giant/skel_small/huoqb2",
+    "face": -1
+  },
+  {
+    "tid": 58,
+    "skel": "giant/skel_small/yug",
+    "face": -1
+  },
+  {
+    "tid": 59,
+    "skel": "giant/skel_small/zhis",
+    "face": -1
+  },
+  {
+    "tid": 60,
+    "skel": "giant/skel_small/wug",
+    "face": -1
+  },
+  {
+    "tid": 61,
+    "skel": "giant/skel_small/chaods",
+    "face": -1
+  },
+  {
+    "tid": 62,
+    "skel": "giant/skel_small/lumj",
+    "face": -1
+  },
+  {
+    "tid": 63,
+    "skel": "giant/skel_small/yangdx",
+    "face": -1
+  },
+  {
+    "tid": 64,
+    "skel": "giant/skel_small/baoen",
+    "face": -1
+  },
+  {
+    "tid": 65,
+    "skel": "giant/skel_small/tangbh",
+    "face": -1
+  },
+  {
+    "tid": 66,
+    "skel": "giant/skel_small/caoxq",
+    "face": -1
+  },
+  {
+    "tid": 67,
+    "skel": "giant/skel_small/simg",
+    "face": -1
+  },
+  {
+    "tid": 68,
+    "skel": "giant/skel_small/makbl",
+    "face": -1
+  },
+  {
+    "tid": 69,
+    "skel": "giant/skel_small/sus",
+    "face": -1
+  },
+  {
+    "tid": 70,
+    "skel": "giant/skel_small/qijg",
+    "face": -1
+  },
+  {
+    "tid": 71,
+    "skel": "giant/skel_small/baoz",
+    "face": -1
+  },
+  {
+    "tid": 72,
+    "skel": "giant/skel_small/wat",
+    "face": -1
+  },
+  {
+    "tid": 73,
+    "skel": "giant/skel_small/zhengh",
+    "face": -1
+  },
+  {
+    "tid": 74,
+    "skel": "giant/skel_small/linzx",
+    "face": -1
+  },
+  {
+    "tid": 75,
+    "skel": "giant/skel_small/songj",
+    "face": -1
+  },
+  {
+    "tid": 76,
+    "skel": "giant/skel_small/gelb",
+    "face": -1
+  },
+  {
+    "tid": 77,
+    "skel": "giant/skel_small/niud",
+    "face": -1
+  },
+  {
+    "tid": 78,
+    "skel": "giant/skel_small/dafq",
+    "face": -1
+  },
+  {
+    "tid": 79,
+    "skel": "giant/skel_small/yuef",
+    "face": -1
+  },
+  {
+    "tid": 80,
+    "skel": "giant/skel_small/napl",
+    "face": -1
+  },
+  {
+    "tid": 81,
+    "skel": "giant/skel_small/guany",
+    "face": -1
+  },
+  {
+    "tid": 82,
+    "skel": "giant/skel_small/sunw",
+    "face": -1
+  },
+  {
+    "tid": 83,
+    "skel": "giant/skel_small/sunw2",
+    "face": -1
+  },
+  {
+    "tid": 84,
+    "skel": "giant/skel_small/tangtz",
+    "face": -1
+  },
+  {
+    "tid": 85,
+    "skel": "giant/skel_small/tangtz2",
+    "face": -1
+  },
+  {
+    "tid": 86,
+    "skel": "giant/skel_small/liub",
+    "face": -1
+  },
+  {
+    "tid": 87,
+    "skel": "giant/skel_small/caoc",
+    "face": -1
+  },
+  {
+    "tid": 88,
+    "skel": "giant/skel_small/caoc2",
+    "face": -1
+  },
+  {
+    "tid": 89,
+    "skel": "giant/skel_small/sunq",
+    "face": -1
+  },
+  {
+    "tid": 90,
+    "skel": "giant/skel_small/hanwd",
+    "face": -1
+  },
+  {
+    "tid": 91,
+    "skel": "giant/skel_small/hanwd2",
+    "face": -1
+  },
+  {
+    "tid": 92,
+    "skel": "giant/skel_small/link",
+    "face": -1
+  },
+  {
+    "tid": 93,
+    "skel": "giant/skel_small/laoz",
+    "face": -1
+  },
+  {
+    "tid": 94,
+    "skel": "giant/skel_small/aiyst",
+    "face": -1
+  },
+  {
+    "tid": 95,
+    "skel": "giant/skel_small/songtz",
+    "face": -1
+  },
+  {
+    "tid": 96,
+    "skel": "giant/skel_small/songtz2",
+    "face": -1
+  }
+]

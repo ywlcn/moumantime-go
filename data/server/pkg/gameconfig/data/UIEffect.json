@@ -1,0 +1,4290 @@
+[
+  {
+    "tid": 1,
+    "skel": "skels/openBox/quality1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 2,
+    "skel": "skels/openBox/quality2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 3,
+    "skel": "skels/openBox/quality3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 4,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 5,
+    "skel": "giant/effect/skill_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 6,
+    "skel": "giant/effect/star_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 7,
+    "skel": "giant/effect/star_up",
+    "loop": false,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 8,
+    "skel": "giant/effect/star_up",
+    "loop": false,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 9,
+    "skel": "giant/effect/attr_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 10,
+    "skel": "giant/effect/star_up_light",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 11,
+    "skel": "giant/effect/star_full",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 12,
+    "skel": "giant/effect/rare_icon",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 13,
+    "skel": "giant/effect/rare_icon_horizontal",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 14,
+    "skel": "giant/effect/star_up_popup",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 15,
+    "skel": "giant/effect/link",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 16,
+    "skel": "giant/effect/card_star",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 17,
+    "skel": "giant/effect/rare_shine",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 18,
+    "skel": "skepkg/collect/foodclick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 19,
+    "skel": "skepkg/collect/woodclick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 20,
+    "skel": "skepkg/collect/stoneclick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 21,
+    "skel": "skepkg/collect/copperclick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 22,
+    "skel": "skepkg/collect/ironclick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 23,
+    "skel": "skepkg/collect/click",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 24,
+    "skel": "hunt/beat",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 25,
+    "skel": "skels/fight/skill/normal_attack_hit",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 26,
+    "skel": "skels/slotCommon",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 27,
+    "skel": "skels/slotOrange",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 28,
+    "skel": "skels/slotRed",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 29,
+    "skel": "skels/common/orange",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "show",
+    "speed": 0
+  },
+  {
+    "tid": 30,
+    "skel": "skels/common/red",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "show",
+    "speed": 0
+  },
+  {
+    "tid": 31,
+    "skel": "skels/achieveUnlock",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "show",
+    "speed": 0
+  },
+  {
+    "tid": 32,
+    "skel": "skels/miniGame1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 33,
+    "skel": "skels/miniGame2/rain",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 34,
+    "skel": "skels/miniGame2/rainSlow",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 35,
+    "skel": "skels/tasteGrass/hint",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 36,
+    "skel": "skels/bargain",
+    "loop": true,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 37,
+    "skel": "skels/bargain",
+    "loop": true,
+    "ani": "idle3",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 38,
+    "skel": "skels/bargain",
+    "loop": true,
+    "ani": "idle5",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 39,
+    "skel": "skels/bargain",
+    "loop": true,
+    "ani": "idle4",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 40,
+    "skel": "skels/bargain",
+    "loop": true,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 41,
+    "skel": "skels/building",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 2
+  },
+  {
+    "tid": 42,
+    "skel": "skels/tech/age_unlock",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "show",
+    "speed": 0
+  },
+  {
+    "tid": 43,
+    "skel": "hunt/beat",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 44,
+    "skel": "skels/tech/bg",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 45,
+    "skel": "tech/skel/exchange",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 46,
+    "skel": "skels/snowstorm",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 47,
+    "skel": "skels/rank",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 48,
+    "skel": "skels/offline/girl",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 49,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 50,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 51,
+    "skel": "market/effect/sale",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 52,
+    "skel": "market/effect/settle",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 53,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 54,
+    "skel": "skels/petGet/bw_normal",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 55,
+    "skel": "skels/petGet/catch",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 56,
+    "skel": "skels/petGet/selectCatch",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 57,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 58,
+    "skel": "skepkg/assist/npc",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 59,
+    "skel": "skepkg/assist/turntable",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 60,
+    "skel": "skepkg/assist/npcRight",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 61,
+    "skel": "skels/assist/learnLvShine",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 62,
+    "skel": "mate/effect/charm_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 63,
+    "skel": "skels/mateQualityUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 64,
+    "skel": "mate/effect/give_wine_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 65,
+    "skel": "mate/effect/love_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 66,
+    "skel": "skels/fight/mate_morale_effect",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 67,
+    "skel": "skels/recUp",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 68,
+    "skel": "guide/hand",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 69,
+    "skel": "skels/main/bubble",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 70,
+    "skel": "skels/event",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 71,
+    "skel": "skels/actEffect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 72,
+    "skel": "skels/petGet/red_light",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 73,
+    "skel": "skels/buildShine",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 74,
+    "skel": "skels/peopleShine",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 75,
+    "skel": "skels/peopleShineSmall",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 76,
+    "skel": "skels/box/boxProgressShine",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 77,
+    "skel": "skels/box/boxShine",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 78,
+    "skel": "skels/changeMap",
+    "loop": false,
+    "ani": "close",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 79,
+    "skel": "skels/changeMap",
+    "loop": false,
+    "ani": "open",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 80,
+    "skel": "giant/effect/star_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 81,
+    "skel": "skels/mass/slot",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 82,
+    "skel": "skels/mass/refresh",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 83,
+    "skel": "skels/mass/loop",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 84,
+    "skel": "skels/mass/help",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 85,
+    "skel": "skels/monster/monster_aperture",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 86,
+    "skel": "skels/buildingLvUpEffect",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 87,
+    "skel": "skels/voyage/boat",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 88,
+    "skel": "skels/voyage/reader",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 89,
+    "skel": "skels/voyage/killer",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 90,
+    "skel": "skels/voyage/stand",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 91,
+    "skel": "skels/voyage/ma",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 92,
+    "skel": "skels/voyage/car",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 93,
+    "skel": "skels/voyage/flag",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 94,
+    "skel": "build/skel/firearmsage/npc/steelworker2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 95,
+    "skel": "skepkg/mapmans/npc3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 96,
+    "skel": "skepkg/mapmans/npc4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 97,
+    "skel": "skels/voyage/buildBoat",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 98,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 99,
+    "skel": "skels/ceremony/draw",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 100,
+    "skel": "skels/ceremony/draw",
+    "loop": false,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 101,
+    "skel": "skels/ceremony/boom1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 102,
+    "skel": "skels/ceremony/boom2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 103,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 104,
+    "skel": "skels/rune/tiled_unlock",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 105,
+    "skel": "skels/rune/rand",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 106,
+    "skel": "skels/rune/casting",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 107,
+    "skel": "skels/rune/stone_full_effect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 108,
+    "skel": "skels/rune/full_effect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 109,
+    "skel": "skels/rune/fill_spearman",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 110,
+    "skel": "skels/rune/fill_archer",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 111,
+    "skel": "skels/rune/fill_shield",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 112,
+    "skel": "skels/rune/fill_sowar",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 113,
+    "skel": "skels/egypt/breadclick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 114,
+    "skel": "skels/egypt/enter",
+    "loop": false,
+    "ani": "close",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 115,
+    "skel": "skels/egypt/enter",
+    "loop": false,
+    "ani": "open",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 116,
+    "skel": "skels/egypt/floorComplete",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 117,
+    "skel": "skels/warState/citySelect",
+    "loop": false,
+    "ani": "",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 118,
+    "skel": "skels/warState/guiGuNpc",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 119,
+    "skel": "skels/warState/guiGuYun",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 120,
+    "skel": "skels/warState/mohistReward",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 121,
+    "skel": "skels/warState/mohistBigReward",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 122,
+    "skel": "skels/warState/sprintBlue",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 123,
+    "skel": "skels/warState/sprintYellow",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 124,
+    "skel": "skels/warState/sprintRed",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 125,
+    "skel": "skels/warState/guiGuSkillTitle",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 126,
+    "skel": "skels/warState/cityFire",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 127,
+    "skel": "skels/warState/cityAsh",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 128,
+    "skel": "skels/warState/cityShield",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 129,
+    "skel": "skels/warState/cityAffected",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 130,
+    "skel": "skels/warState/guiGuVerticalAttack",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 131,
+    "skel": "skels/warState/ghostMistMaze",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 132,
+    "skel": "skels/warState/whiteFlag",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 133,
+    "skel": "skels/warState/brazier",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 134,
+    "skel": "skels/warState/guiGuIcon",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 135,
+    "skel": "skels/warState/mohistSmog",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 136,
+    "skel": "skels/ploy/cultureNpc",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 137,
+    "skel": "skels/ploy/fightNpc",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 138,
+    "skel": "skels/ploy/drawScene",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 139,
+    "skel": "skels/ploy/drawEff",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 140,
+    "skel": "skels/ploy/drawEffNormal",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 141,
+    "skel": "skels/ploy/upgradeEff",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 142,
+    "skel": "skels/ploy/qua/2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 143,
+    "skel": "skels/ploy/qua/3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 144,
+    "skel": "skels/ploy/qua/4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 145,
+    "skel": "skels/ploy/qua/5",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 146,
+    "skel": "skels/ploy/qua/6",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 147,
+    "skel": "skels/ploy/drawBookEff/2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 148,
+    "skel": "skels/ploy/drawBookEff/3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 149,
+    "skel": "skels/ploy/drawBookEff/4",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 150,
+    "skel": "skels/ploy/drawBookEff/5",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 151,
+    "skel": "skels/ploy/drawBookEff/6",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 152,
+    "skel": "skels/ploy/resonanceUpgrade",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 153,
+    "skel": "skels/ploy/resonanceIdle",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 154,
+    "skel": "skels/ploy/slotFull/2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 155,
+    "skel": "skels/ploy/slotFull/3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 156,
+    "skel": "skels/ploy/slotFull/4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 157,
+    "skel": "skels/ploy/slotFull/5",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 158,
+    "skel": "skels/ploy/slotFull/6",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 159,
+    "skel": "skels/ploy/bird",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 160,
+    "skel": "skels/ploy/cloud",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 161,
+    "skel": "skels/ploy/fuceSel",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 162,
+    "skel": "skels/ploy/zhiduBg",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 163,
+    "skel": "skels/ploy/zhiduSel",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 164,
+    "skel": "skels/ploy/lightBall",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 165,
+    "skel": "skels/ploy/timeMin",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 166,
+    "skel": "skels/ploy/banBuBg",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 167,
+    "skel": "skels/ploy/timeAdd",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 168,
+    "skel": "skels/digMuseum",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 169,
+    "skel": "skels/digLevelUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 170,
+    "skel": "skels/digStarUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 171,
+    "skel": "skels/digDraw",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 172,
+    "skel": "skels/digDraw",
+    "loop": false,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 173,
+    "skel": "skels/treasure/refine",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 174,
+    "skel": "skels/treasure/refineRefresh",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 175,
+    "skel": "skels/treasure/refineFull",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "是",
+    "speed": 0
+  },
+  {
+    "tid": 176,
+    "skel": "giant/effect/level_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 177,
+    "skel": "school/effect/giantScanLevel",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 178,
+    "skel": "school/effect/giantScanStep",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 179,
+    "skel": "school/effect/giantLvUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 180,
+    "skel": "skels/school/study",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 181,
+    "skel": "legendEnter/effect",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 182,
+    "skel": "legendEnter/effect",
+    "loop": false,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 183,
+    "skel": "skels/fourSea/fire",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 184,
+    "skel": "skels/fourSea/waterFont",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 185,
+    "skel": "skels/fourSea/waterBack",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 186,
+    "skel": "skels/fourSea/boom",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 187,
+    "skel": "skels/fourSea/dan",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 188,
+    "skel": "build/skel/navigation/npc/crab",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 189,
+    "skel": "skels/fourSea/bird",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 190,
+    "skel": "skels/fourSea/sailEffect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 191,
+    "skel": "skels/drawAct/step/1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 192,
+    "skel": "skels/drawAct/step/2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 193,
+    "skel": "skels/drawAct/step/3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 194,
+    "skel": "skels/drawAct/qua/1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 195,
+    "skel": "skels/drawAct/qua/2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 196,
+    "skel": "skels/drawAct/qua/3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 197,
+    "skel": "skels/drawAct/qua/4",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 198,
+    "skel": "skels/drawAct/qua/5",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 199,
+    "skel": "skels/drawAct/step/1",
+    "loop": false,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 200,
+    "skel": "skels/drawAct/npcShine/5",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 201,
+    "skel": "skels/drawAct/npcShine/1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 202,
+    "skel": "skels/drawAct/npcShine/2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 203,
+    "skel": "skels/drawAct/npcShine/3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 204,
+    "skel": "skels/drawAct/npcShine/4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 205,
+    "skel": "skels/drawAct/scene/bird",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 206,
+    "skel": "skels/drawAct/scene/front",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 207,
+    "skel": "skels/drawAct/scene/back",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 208,
+    "skel": "skels/drawAct/selectGiant",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 209,
+    "skel": "skels/drawAct/tail",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 210,
+    "skel": "skels/fight/giant_skill_effect/giant_blue",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 211,
+    "skel": "skels/fight/giant_skill_effect/giant_blue_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 212,
+    "skel": "skels/fight/giant_skill_effect/giant_purple",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 213,
+    "skel": "skels/fight/giant_skill_effect/giant_purple_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 214,
+    "skel": "skels/fight/giant_skill_effect/giant_orange",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 215,
+    "skel": "skels/fight/giant_skill_effect/giant_orange_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 216,
+    "skel": "skels/fight/giant_skill_effect/giant_red",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 217,
+    "skel": "skels/fight/giant_skill_effect/giant_red_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 218,
+    "skel": "skels/fight/giant_skill_effect/myth_giant_shout",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 219,
+    "skel": "skels/fight/car_skill_effect/car_green",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 220,
+    "skel": "skels/fight/car_skill_effect/car_green_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 221,
+    "skel": "skels/fight/car_skill_effect/car_blue",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 222,
+    "skel": "skels/fight/car_skill_effect/car_blue_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 223,
+    "skel": "skels/fight/car_skill_effect/car_purple",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 224,
+    "skel": "skels/fight/car_skill_effect/car_purple_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 225,
+    "skel": "skels/fight/car_skill_effect/car_orange",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 226,
+    "skel": "skels/fight/car_skill_effect/car_orange_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 227,
+    "skel": "skels/fight/car_skill_effect/car_red",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 228,
+    "skel": "skels/fight/car_skill_effect/car_red_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 229,
+    "skel": "skels/fight/ploy_shout_green",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 230,
+    "skel": "skels/fight/ploy_shout_blue",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 231,
+    "skel": "skels/fight/ploy_shout_purple",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 232,
+    "skel": "skels/fight/ploy_shout_orange",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 233,
+    "skel": "skels/fight/ploy_shout_red",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 234,
+    "skel": "skels/fight/ploy_shout_green_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 235,
+    "skel": "skels/fight/ploy_shout_blue_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 236,
+    "skel": "skels/fight/ploy_shout_purple_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 237,
+    "skel": "skels/fight/ploy_shout_orange_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 238,
+    "skel": "skels/fight/ploy_shout_red_1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 239,
+    "skel": "skels/fight/ploy_value_max",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 240,
+    "skel": "skels/login/scene",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 241,
+    "skel": "skels/login/logo",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 242,
+    "skel": "skels/login/sceneJoyLife",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 243,
+    "skel": "skels/login/sceneAnniversary",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 244,
+    "skel": "skels/login/sceneYear",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 245,
+    "skel": "skels/login/logoYear",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 246,
+    "skel": "skels/snake/shine",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 247,
+    "skel": "skels/snake/broken",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 248,
+    "skel": "skels/snake/gate",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 249,
+    "skel": "skels/snake/getRes",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 250,
+    "skel": "skels/snake/headLvUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 251,
+    "skel": "skels/snake/bodyLvUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 252,
+    "skel": "skels/snake/revive",
+    "loop": false,
+    "ani": "animation",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 253,
+    "skel": "skels/snake/over",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 254,
+    "skel": "skels/snake/group",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 255,
+    "skel": "skels/snake/PropShine",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 256,
+    "skel": "snake/skel/emoj",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 257,
+    "skel": "snake/skel/sliderLight",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 258,
+    "skel": "snake/skel/sliderLef",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 259,
+    "skel": "skels/koi/poster",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 260,
+    "skel": "skels/koi/jump",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 261,
+    "skel": "skels/koi/bubble",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 262,
+    "skel": "skels/koi/scene",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 263,
+    "skel": "skels/tangMarket/upgrade",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 264,
+    "skel": "skels/sixCamp/map/bird1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 265,
+    "skel": "skels/sixCamp/map/bird2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 266,
+    "skel": "skels/sixCamp/map/bird3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 267,
+    "skel": "skels/sixCamp/map/bird4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 268,
+    "skel": "skels/sixCamp/map/bird5",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 269,
+    "skel": "skels/sixCamp/map/cloud",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 270,
+    "skel": "skels/sixCamp/city_fireworks",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 271,
+    "skel": "skels/sixCamp/city_fire",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 272,
+    "skel": "skels/sixCamp/shield",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 273,
+    "skel": "skels/sixCamp/shield_pass",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 274,
+    "skel": "skels/sixCamp/title_bottom/title1_bottom",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 275,
+    "skel": "skels/sixCamp/title_bottom/title1_upper",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 276,
+    "skel": "skels/sixCamp/title_bottom/title2_bottom",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 277,
+    "skel": "skels/sixCamp/title_bottom/title2_upper",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 278,
+    "skel": "skels/sixCamp/title_bottom/title3_bottom",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 279,
+    "skel": "skels/sixCamp/title_bottom/title3_upper",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 280,
+    "skel": "skels/sixCamp/title_bottom/title4_bottom",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 281,
+    "skel": "skels/sixCamp/title_bottom/title4_upper",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 282,
+    "skel": "skels/sixCamp/title_bottom/title5_bottom",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 283,
+    "skel": "skels/sixCamp/title_bottom/title5_upper",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 284,
+    "skel": "skels/sixCamp/title_bottom/title6_bottom",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 285,
+    "skel": "skels/sixCamp/title_bottom/title6_upper",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 286,
+    "skel": "skels/sixCamp/buff",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 287,
+    "skel": "skels/sixCamp/occupy_success",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 288,
+    "skel": "skels/sixCamp/occupy_eff",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 289,
+    "skel": "skels/sixCamp/ship_hit",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 290,
+    "skel": "skels/sixCamp/arrows",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 291,
+    "skel": "skels/sixCamp/city_damage",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 292,
+    "skel": "skels/sixCamp/wall_hit",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 293,
+    "skel": "skels/redCliff/cloud",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 294,
+    "skel": "skels/redCliff/fight_fire",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 295,
+    "skel": "skels/redCliff/screen_fire",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 296,
+    "skel": "sixCamp/guanDuGrainCart",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 297,
+    "skel": "sixCamp/guanDuFruit",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 298,
+    "skel": "skels/musterArmy/bingfuIdle",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 299,
+    "skel": "skels/musterArmy/bingfuUse",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 300,
+    "skel": "skels/musterArmy/combo",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 301,
+    "skel": "skels/musterArmy/junqi",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 302,
+    "skel": "skels/musterArmy/junqiBoom",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 303,
+    "skel": "skels/musterArmy/kill1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 304,
+    "skel": "skels/musterArmy/kill2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 305,
+    "skel": "skels/musterArmy/kill3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 306,
+    "skel": "skels/musterArmy/kill4",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 307,
+    "skel": "skels/musterArmy/mapRefresh",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 308,
+    "skel": "skels/musterArmy/tail1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 309,
+    "skel": "skels/musterArmy/tail2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 310,
+    "skel": "skels/musterArmy/tail3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 311,
+    "skel": "skels/musterArmy/tail4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 312,
+    "skel": "skels/musterArmy/upgrade",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 313,
+    "skel": "skels/musterArmy/zhangu",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 314,
+    "skel": "skels/musterArmy/zhanguBoom",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 315,
+    "skel": "skels/musterArmy/junqiThreeOne",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 316,
+    "skel": "skels/musterArmy/junqiThreeThree",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 317,
+    "skel": "skels/musterArmy/junqiOneThree",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 318,
+    "skel": "skels/musterArmy/white",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 319,
+    "skel": "skels/musterArmy/multi",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 320,
+    "skel": "skels/musterArmy/upgradeSingle",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 321,
+    "skel": "skels/musterArmy/dianjiangling",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 322,
+    "skel": "skels/tower/type1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 323,
+    "skel": "skels/tower/type2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 324,
+    "skel": "skels/tower/type3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 325,
+    "skel": "skels/tower/type4",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 326,
+    "skel": "skels/tower/type5",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 327,
+    "skel": "skels/embassy",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 328,
+    "skel": "skels/npc/shizhe",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 329,
+    "skel": "musterLottery/dian",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 330,
+    "skel": "musterLottery/bing",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 331,
+    "skel": "musterLottery/jiang",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 332,
+    "skel": "musterLottery/light_r_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 333,
+    "skel": "musterLottery/light_r_bottom",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 334,
+    "skel": "musterLottery/light_o_up",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 335,
+    "skel": "musterLottery/light_o_bottom",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 336,
+    "skel": "skels/fiveHill/trade1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 337,
+    "skel": "skels/fiveHill/trade2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 338,
+    "skel": "skels/fiveHill/fog",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 339,
+    "skel": "skels/fiveHill/dizz",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 340,
+    "skel": "skels/fiveHill/bird",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 341,
+    "skel": "skels/fiveHill/turtle",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 342,
+    "skel": "skels/fiveHill/bigBird",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 343,
+    "skel": "skels/fiveHill/tipEffect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 344,
+    "skel": "skels/fiveHill/suitAct",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 345,
+    "skel": "skels/fiveHill/rollTable",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 346,
+    "skel": "skels/fiveHill/chessBg",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 347,
+    "skel": "skels/fiveHill/selectRollTable",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 348,
+    "skel": "skels/fiveHill/unionGift",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 349,
+    "skel": "fiveHill/effect/targetTile",
+    "loop": false,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 350,
+    "skel": "fiveHill/effect/targetTileArrow",
+    "loop": false,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 351,
+    "skel": "fiveHill/effect/heal",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 352,
+    "skel": "skels/moBei/baGua/1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 353,
+    "skel": "skels/moBei/baGua/select",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 354,
+    "skel": "skels/moBei/baGua/3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 355,
+    "skel": "skels/moBei/baGua/4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 356,
+    "skel": "skels/moBei/baGua/5",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 357,
+    "skel": "skels/moBei/baGua/6",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 358,
+    "skel": "skels/moBei/baGua/7",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 359,
+    "skel": "skels/moBei/baGua/8",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 360,
+    "skel": "skels/moBei/baGua/select",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 361,
+    "skel": "skels/moBei/zhenYan/foot",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 362,
+    "skel": "skels/moBei/zhenYan/body",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 363,
+    "skel": "skels/moBei/suc",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 364,
+    "skel": "skels/moBei/fail",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 365,
+    "skel": "skels/moBei/in",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 366,
+    "skel": "skels/moBei/roleItem1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 367,
+    "skel": "skels/moBei/roleItem2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 368,
+    "skel": "skels/moBei/roleItem3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 369,
+    "skel": "skels/moBei/scene",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 370,
+    "skel": "skels/moBei/item/141101",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 371,
+    "skel": "skels/moBei/item/141102",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 372,
+    "skel": "skels/moBei/item/141103",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 373,
+    "skel": "skels/moBei/useHalf",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 374,
+    "skel": "skels/moBei/mengMian",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 375,
+    "skel": "unionWar/heal",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 376,
+    "skel": "seasonWar/skel/fightFail",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 377,
+    "skel": "skels/eleStation/chuanSongDai",
+    "loop": true,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 378,
+    "skel": "skels/eleStation/head",
+    "loop": true,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 379,
+    "skel": "skels/eleStation/body",
+    "loop": true,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 380,
+    "skel": "skels/eleStation/eat",
+    "loop": true,
+    "ani": "idle1",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 381,
+    "skel": "skels/electrical/in",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 382,
+    "skel": "skels/electrical/showFull1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 383,
+    "skel": "skels/electrical/showFull2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 384,
+    "skel": "skels/electrical/showFull3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 385,
+    "skel": "skels/electrical/full1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 386,
+    "skel": "skels/electrical/full2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 387,
+    "skel": "skels/electrical/full3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 388,
+    "skel": "skels/fight/firepower",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 389,
+    "skel": "skels/fight/armour",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 390,
+    "skel": "skels/dragonBoat/boat",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 391,
+    "skel": "skels/dragonBoat/lotusLeaf",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 392,
+    "skel": "skels/major/beat",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 393,
+    "skel": "skels/major/fight",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 394,
+    "skel": "skels/major/fire",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 395,
+    "skel": "skels/firepowerArmour/white",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 396,
+    "skel": "skels/firepowerArmour/green",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 397,
+    "skel": "skels/firepowerArmour/blue",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 398,
+    "skel": "skels/firepowerArmour/purple",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 399,
+    "skel": "skels/firepowerArmour/orange",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 400,
+    "skel": "skels/firepowerArmour/red",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 401,
+    "skel": "skels/firepowerArmour/GYellow",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 402,
+    "skel": "skels/firepowerArmour/CBlue",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 403,
+    "skel": "skels/river/boat",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 404,
+    "skel": "skels/river/river",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 405,
+    "skel": "skels/river/flash",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 406,
+    "skel": "song/effect/carrot",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 407,
+    "skel": "song/effect/speakers",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 408,
+    "skel": "skels/book/upgrade",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 409,
+    "skel": "skels/book/draw/spi",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 410,
+    "skel": "skels/book/draw/bird",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 411,
+    "skel": "skels/book/draw/light1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 412,
+    "skel": "skels/book/draw/light2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 413,
+    "skel": "skels/joyLife/leader",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 414,
+    "skel": "skels/joyLife/npc",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 415,
+    "skel": "skels/joyLife/equipDraw",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 416,
+    "skel": "joyLife/skels/trainExp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 417,
+    "skel": "joyLife/skels/trainExpBoom",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 418,
+    "skel": "joyLife/skels/gradeEffect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 419,
+    "skel": "joyLife/skels/leagueBox",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 420,
+    "skel": "joyLife/skels/funcMain",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 421,
+    "skel": "joyLife/skels/orange1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 422,
+    "skel": "joyLife/skels/orange2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 423,
+    "skel": "joyLife/skels/orange3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 424,
+    "skel": "joyLife/skels/red1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 425,
+    "skel": "joyLife/skels/red2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 426,
+    "skel": "joyLife/skels/red3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 427,
+    "skel": "joyLife/skels/leader",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 428,
+    "skel": "joyLife/skels/leader",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 429,
+    "skel": "joyLife/skels/shineSmall",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 430,
+    "skel": "joyLife/skels/shineMid",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 431,
+    "skel": "joyLife/skels/shineBig",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 432,
+    "skel": "joyLife/skels/drawBook",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 433,
+    "skel": "joyLife/skels/drawFang",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 434,
+    "skel": "joyLife/skels/lvUp",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 435,
+    "skel": "saveWorld/skels/longTouch",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 436,
+    "skel": "skels/evergrande/house_select",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 437,
+    "skel": "skels/evergrande/red_light",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 438,
+    "skel": "skels/evergrande/blue_light",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 439,
+    "skel": "skels/evergrande/staffLv",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 440,
+    "skel": "skels/evergrande/special_light",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 441,
+    "skel": "skels/evergrande/emote/1",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 442,
+    "skel": "skels/evergrande/emote/2",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 443,
+    "skel": "skels/evergrande/emote/3",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 444,
+    "skel": "skels/evergrande/emote/4",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 445,
+    "skel": "skels/evergrande/emote/5",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 446,
+    "skel": "skels/evergrande/emote/6",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 447,
+    "skel": "giant/skel/quality_up_yellow",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 448,
+    "skel": "giant/skel/quality_up_red",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 449,
+    "skel": "giant/skel/quality_up_scene",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 450,
+    "skel": "giant/skel/quality_up_node_active",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "show",
+    "speed": 0
+  },
+  {
+    "tid": 451,
+    "skel": "giant/skel/quality_up_progress",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 452,
+    "skel": "giant/skel/quality_up_last_node",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 453,
+    "skel": "giant/skel/quality_up_node_active1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 454,
+    "skel": "giant/skel/quality_up_node_unlock",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 455,
+    "skel": "skels/recharge/board",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 456,
+    "skel": "yanFire/skels/cheerUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 457,
+    "skel": "yanFire/skels/soldierCheerUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 458,
+    "skel": "skepkg/yyarms/wound",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 459,
+    "skel": "yanFire/skels/cityFire",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 460,
+    "skel": "yanFire/skels/selectTeam",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 461,
+    "skel": "skels/budo/fightIcon",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 462,
+    "skel": "yanFire/skels/superBottom",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 463,
+    "skel": "yanFire/skels/superLow",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 464,
+    "skel": "yanFire/skels/superHigh",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 465,
+    "skel": "battleZhuoLu/effect/fight1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 466,
+    "skel": "battleZhuoLu/effect/fight2",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 467,
+    "skel": "battleZhuoLu/effect/fight3",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 468,
+    "skel": "battleZhuoLu/effect/liandanlu",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 469,
+    "skel": "battleZhuoLu/effect/open_pos",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 470,
+    "skel": "battleZhuoLu/effect/wear_god",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 471,
+    "skel": "battleZhuoLu/effect/eye",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 472,
+    "skel": "battleZhuoLu/effect/lottery",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 473,
+    "skel": "seaTrade/skel/break",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 474,
+    "skel": "seaTrade/skel/gold",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 475,
+    "skel": "seaTrade/skel/goldCome",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 476,
+    "skel": "laurel/bg_front",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 477,
+    "skel": "laurel/box",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 478,
+    "skel": "laurel/npc",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 479,
+    "skel": "laurel/tree",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 480,
+    "skel": "laurel/flower/1",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 481,
+    "skel": "laurel/flower/2",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 482,
+    "skel": "laurel/flower/3",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 483,
+    "skel": "laurel/flower/4",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 484,
+    "skel": "laurel/flower/5",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 485,
+    "skel": "laurel/box_enter_effect",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 486,
+    "skel": "laurel/txt_num",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 487,
+    "skel": "laurel/txt_quality",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 488,
+    "skel": "laurel/txt_charge_up",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 489,
+    "skel": "laurel/txt_cut_down",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 490,
+    "skel": "wonderlandMap/skel/mapBoxOpen",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 491,
+    "skel": "wonderlandMap/skel/monsterLight",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 492,
+    "skel": "wonderlandMap/skel/mapClick",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 493,
+    "skel": "wonderlandMap/skel/break1",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 494,
+    "skel": "wonderlandMap/skel/attack",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 495,
+    "skel": "wonderlandMap/skel/attack_btn",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 496,
+    "skel": "wonderlandMap/skel/new_floor",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 497,
+    "skel": "wonderlandMap/skel/fuzhou_collect",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 498,
+    "skel": "wonderlandMap/skel/fuzhou_roll",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 499,
+    "skel": "wonderlandMap/skel/fuzhou_active",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 500,
+    "skel": "wonderlandMap/skel/boss_open",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 501,
+    "skel": "wonderland/ske/bossInEff",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 502,
+    "skel": "wonderland/ske/bossIn",
+    "loop": false,
+    "ani": "idle2",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 503,
+    "skel": "feast/skel/landHelp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 504,
+    "skel": "feast/skel/clear",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 505,
+    "skel": "feast/skel/speedUp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 506,
+    "skel": "feast/skel/cook",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 507,
+    "skel": "feast/skel/cheers",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 508,
+    "skel": "feast/skel/animalHelp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 509,
+    "skel": "feast/skel/fishHelp",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 510,
+    "skel": "feast/skel/harvest",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 511,
+    "skel": "feast/skel/decBg",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 512,
+    "skel": "feast/skel/decPeople",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 513,
+    "skel": "feast/skel/decCow",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 514,
+    "skel": "skyRepair/skels/draw",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 515,
+    "skel": "skyRepair/skels/box",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 516,
+    "skel": "skyRepair/skels/repair",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 517,
+    "skel": "skyRepair/skels/lottery",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 518,
+    "skel": "skyRepair/skels/lotteryBg",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 519,
+    "skel": "skyRepair/skels/lotterySmall",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 520,
+    "skel": "skels/congratulate",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 521,
+    "skel": "teamWestLand/effect/hit",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 522,
+    "skel": "teamWestLand/effect/encounter",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 523,
+    "skel": "teamWestLand/effect/divination",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 524,
+    "skel": "teamWestLand/effect/popupClose",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 525,
+    "skel": "teamWestLand/effect/orbFeedback",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 526,
+    "skel": "teamWestLand/effect/missionBtnShine",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 527,
+    "skel": "teamWestLand/effect/eventUnlock",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 528,
+    "skel": "skels/rocketExplore/explore_suc",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 529,
+    "skel": "skels/rocketExplore/live_suc",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 530,
+    "skel": "skels/rocketExplore/stamp",
+    "loop": false,
+    "ani": "open",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 531,
+    "skel": "skels/rocketExplore/fly_rocket",
+    "loop": false,
+    "ani": "",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 532,
+    "skel": "skels/rocketExplore/explore_light",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 533,
+    "skel": "skels/rocketExplore/galaxy_dot",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 534,
+    "skel": "skels/rocketExplore/drop_rocket",
+    "loop": false,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 535,
+    "skel": "skels/rocketExplore/space",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  },
+  {
+    "tid": 536,
+    "skel": "skels/rocketExplore/high_space",
+    "loop": true,
+    "ani": "idle",
+    "hit_event": "",
+    "speed": 0
+  }
+]
